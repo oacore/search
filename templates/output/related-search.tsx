@@ -1,9 +1,9 @@
 import React from 'react'
-import { Icon } from '@oacore/design'
 import { useStore as useStoreApi } from 'zustand'
 
 import styles from './styles.module.css'
 
+import Icon from 'components/common/icon'
 import { observe, useStore } from 'store'
 import relatedWords from 'utils/related-words'
 

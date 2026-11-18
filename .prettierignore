@@ -1,3 +1,4 @@
 vendor/
 next-env.d.ts
 styles/global/
+components/**/*.css

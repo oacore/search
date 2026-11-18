@@ -8,7 +8,8 @@
 // The served sprite: the design `Icon` renders
 // `<use href="<iconsPublicPath>#id">` with `iconsPublicPath` from the
 // postinstall-generated node_modules/@oacore/design/lib/config.js
-// (`/static/search/icons.svg`); the
+// (`/static/search/icons.svg`; since 7.1.3 the app's own Icon, ported from
+// it, holds the same value in components/common/icon/config.ts); the
 // gateway maps `/static/search/*` to the app's `/*` and Next serves
 // `public/icons.svg` at `/icons.svg`, the copy the Dockerfile makes of the
 // design build output `public/design/icons.svg` (Dockerfile:25).
@@ -157,6 +158,10 @@ describe('T-418 @P0 icon ids', () => {
       ))
         (found[id] = found[id] || new Set()).add(file)
     }
+    // 7.1.3 (DU-02 port): `#alert` is the example in the ported Icon's prop
+    // documentation, as in lib/elements/icon/icon.js, not an icon
+    expect([...found.alert]).toEqual(['components/common/icon/index.tsx'])
+    delete found.alert
     expect(Object.keys(found).sort()).toEqual(APP_IDS)
     expect(APP_IDS).toHaveLength(20)
     // the three ids search uses that only the design config supplies
@@ -198,6 +203,16 @@ describe('T-418 @P0 icon ids', () => {
     )
     expect(configText).toMatch(
       /iconsPublicPath: "\/static\/search\/icons\.svg"/
+    )
+    // 7.1.3 (DU-02 port): the app's Icon reads the same values from its
+    // ported config (components/common/icon/config.ts); the vendored units
+    // keep the generated one until 7.F
+    const portConfig = fs.readFileSync(
+      path.join(ROOT, 'components', 'common', 'icon', 'config.ts'),
+      'utf8'
+    )
+    expect(portConfig).toMatch(
+      /publicPath: '\/static\/search',\n {2}iconsPublicPath: '\/static\/search\/icons\.svg',\n\}/
     )
     // the served file is the Dockerfile copy of the design build output
     const served = fs.readFileSync(path.join(root, 'public', 'icons.svg'))

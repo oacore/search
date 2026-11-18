@@ -1,10 +1,11 @@
 import React from 'react'
-import { Modal, Button, Icon, Card } from '@oacore/design'
+import { Modal, Button, Card } from '@oacore/design'
 
 import { useReportController } from '../hooks'
 import { UPDATE_OPTIONS } from '../utils/dummy-data'
 import styles from './styles.module.css'
 
+import Icon from 'components/common/icon'
 import classNames from 'components/common/class-names'
 import { observe } from 'store'
 

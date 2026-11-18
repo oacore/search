@@ -1,10 +1,10 @@
 import React from 'react'
-import { Icon } from '@oacore/design/lib'
 import { useStore as useStoreApi } from 'zustand'
 import { useShallow } from 'zustand/react/shallow'
 
 import styles from './styles.module.css'
 
+import Icon from 'components/common/icon'
 import classNames from 'components/common/class-names'
 import { observe, useStore } from 'store'
 

@@ -1,9 +1,10 @@
 import React from 'react'
-import { Icon, Link, MetadataList } from '@oacore/design'
+import { Link, MetadataList } from '@oacore/design'
 import NextLink from 'next/link'
 
 import styles from './styles.module.css'
 
+import Icon from 'components/common/icon'
 import Search from 'modules/search-layout'
 
 const ResultCard = ({

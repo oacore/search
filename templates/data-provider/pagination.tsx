@@ -1,10 +1,11 @@
 import React from 'react'
 import { useRouter } from 'next/router'
-import { Button, Icon } from '@oacore/design'
+import { Button } from '@oacore/design'
 import Link from 'next/link'
 
 import styles from './styles.module.css'
 
+import Icon from 'components/common/icon'
 import * as classNames from 'components/common/class-names/namespace'
 import Search from 'modules/search-layout'
 

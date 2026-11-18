@@ -1,8 +1,9 @@
 import React, { useState, useRef } from 'react'
-import { Icon, ProgressSpinner } from '@oacore/design/lib/elements'
+import { ProgressSpinner } from '@oacore/design/lib/elements'
 
 import styles from './styles.module.css'
 
+import Icon from 'components/common/icon'
 import classNames from 'components/common/class-names'
 import useOutsideClick from 'hooks/use-outside-click'
 

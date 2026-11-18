@@ -1,12 +1,13 @@
 import React from 'react'
 import { useRouter } from 'next/router'
-import { Modal, Button, Link, Card, Icon } from '@oacore/design'
+import { Modal, Button, Link, Card } from '@oacore/design'
 
 import { useReportController } from '../hooks'
 import styles from './styles.module.css'
 import upvoteSVG from './images/modal/upvote.svg'
 import confirmedSVG from './images/modal/confirmed.svg'
 
+import Icon from 'components/common/icon'
 import Loader from 'modules/loader'
 import { observe } from 'store'
 

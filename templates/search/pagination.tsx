@@ -1,9 +1,10 @@
 import React, { useEffect } from 'react'
-import { Button, Icon } from '@oacore/design/lib'
+import { Button } from '@oacore/design/lib'
 import { useRouter } from 'next/router'
 
 import styles from './styles.module.css'
 
+import Icon from 'components/common/icon'
 import classNames from 'components/common/class-names'
 import { usePagination, DOTS } from 'hooks/use-pagination'
 

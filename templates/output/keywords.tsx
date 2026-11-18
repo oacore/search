@@ -1,7 +1,8 @@
 import React from 'react'
-import { Icon } from '@oacore/design'
 
 import styles from './styles.module.css'
+
+import Icon from 'components/common/icon'
 
 const Keywords = ({ tags = [], tag: Tag = 'div', ...htmlProps }: any) => (
   <Tag {...htmlProps}>
