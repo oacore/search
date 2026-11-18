@@ -110,6 +110,8 @@ Not run: WebKit and Firefox, `e2e/ops/t901-container` and `test/ops/t901.sh` (al
 
   Chromium has all of them natively, so nothing shows in the suite. The lost ones matter only for engines older than the code's other needs (`web.timers` is for IE 9's extra timer arguments; `Reflect.construct` exists from Firefox 42). Needs an accepted-diff row, or a check on the oldest `.browserslistrc` targets, before the deploy.
 
+- **C. T-805 (found at 7.0).** T-805 c1, c2, c4 and the c5 cascade probes went red in 6.9 (Next's own CSS minifier and no PostCSS plugins, `4c6433a`, `b2a8c1e`) and were missed because the phase suite ran the visual project with `-g T-801` only. The diff is serialisation, `font-family` order and rule merging, with no computed value changed; re-recorded in 7.0 PR 1 (`records/7.0.md`).
+
 ## 7. Before the deploy (owner)
 
 - Everything in `lean-final.md` §7 still applies (Node 24 memory, gateway rule, mention sweep).

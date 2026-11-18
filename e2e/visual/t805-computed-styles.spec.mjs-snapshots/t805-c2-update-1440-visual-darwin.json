@@ -151,13 +151,13 @@
     "body[1]/div[1]/div[1]/header[1]/nav[1]/div[1]/button[1]": {
       "hover": {
         ".": {
-          "--button-overlay": "rgba(0,0,0,0.06666666666666667)",
+          "--button-overlay": "rgba(0,0,0,.067)",
           "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))"
         }
       },
       "focus": {
         ".": {
-          "--button-overlay": "rgba(0,0,0,0.06666666666666667)",
+          "--button-overlay": "rgba(0,0,0,.067)",
           "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))",
           "outline-width": "0px"
         }
@@ -178,13 +178,13 @@
     "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/button[1]": {
       "hover": {
         ".": {
-          "--button-overlay": "rgba(0,0,0,0.06666666666666667)",
+          "--button-overlay": "rgba(0,0,0,.067)",
           "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))"
         }
       },
       "focus": {
         ".": {
-          "--button-overlay": "rgba(0,0,0,0.06666666666666667)",
+          "--button-overlay": "rgba(0,0,0,.067)",
           "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))",
           "outline-width": "0px"
         }
@@ -205,13 +205,13 @@
     "body[1]/div[1]/div[1]/header[1]/nav[1]/div[3]/button[1]": {
       "hover": {
         ".": {
-          "--button-overlay": "rgba(0,0,0,0.06666666666666667)",
+          "--button-overlay": "rgba(0,0,0,.067)",
           "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))"
         }
       },
       "focus": {
         ".": {
-          "--button-overlay": "rgba(0,0,0,0.06666666666666667)",
+          "--button-overlay": "rgba(0,0,0,.067)",
           "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))",
           "outline-width": "0px"
         }
@@ -250,13 +250,13 @@
     "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/button[1]": {
       "hover": {
         ".": {
-          "--button-overlay": "rgba(0,0,0,0.06666666666666667)",
+          "--button-overlay": "rgba(0,0,0,.067)",
           "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))"
         }
       },
       "focus": {
         ".": {
-          "--button-overlay": "rgba(0,0,0,0.06666666666666667)",
+          "--button-overlay": "rgba(0,0,0,.067)",
           "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))",
           "box-shadow": "none",
           "outline-width": "0px"

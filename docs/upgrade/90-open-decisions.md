@@ -44,7 +44,7 @@ Status lines: `OPEN (default: X)`: no owner answer, the plan runs under X. `DECI
 |OD-25|Fixture recording|DECIDED|once, scrubbed|X40.21, OQ-5|2.2|2.2 PR|
 |OD-26|`future.webpack5` step|OPEN|yes (W4b)|X20.2|W4b|record|
 |OD-27|Text/analytics libs|DECIDED|vendor i18n 6.8 data; ga4 W4c|X02.11-12, OQ-13|W0|record|
-|OD-28|Parity contract, ledger|DECIDED|approve; (c) approve (2026-11-18)|X90.2, OQ-9|2.1|2.8; (c) 7.0|
+|OD-28|Parity contract, ledger|DECIDED|approve; (c) approve, work session, lean (2026-11-18)|X90.2, OQ-9|2.1|2.8; (c) 7.0|
 |OD-29|CI and deploy gating|WITHDRAWN|today's deploy process|X50.1, OQ-4|-|-|
 |OD-30|Harness build|OPEN|separate build|X40.30|2.1|record|
 |OD-31|Change control|DECIDED|B: re-baseline (D15)|X00.6, OQ-2|2.4|each AD row|
