@@ -467,7 +467,12 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(I.Icon.name).toBe('Icon')
     expect(I.Icon.displayName).toBe('Icon')
     expect(Object.keys(I.Icon)).toEqual(['displayName', 'propTypes'])
-    expect(Object.keys(I.Icon.propTypes)).toEqual(['src', 'alt'])
+    // the values: the name and the keys of the prop types
+    expect(
+      Object.values(I.Icon).map((v) =>
+        typeof v === 'string' ? v : Object.keys(v)
+      )
+    ).toEqual(['Icon', ['src', 'alt']])
     expect(I.Icon.defaultProps).toBeUndefined()
   })
 
