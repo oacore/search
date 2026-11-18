@@ -1637,6 +1637,7 @@
   step: W5.5
   signedOffBy: 'SIGNED: owner, 2026-11-01 (jump 3 batch W5.5, approved in the work session)'
   date: '2026-11-01'
+  withdrawn: 'superseded by AD-839, which adds the pages/_document.tsx directive (7.0 PR 4): 37 in 30, 2026-11-18'
 - id: AD-157
   kind: product
   test: T-002
@@ -9215,8 +9216,8 @@
   kind: product
   test: T-001
   key: "c1 inline directives: count and INLINE_DISABLES"
-  from: "36 directives in 29 application files"
-  to: "37 directives in 30 application files; row pages/_document.tsx react/no-danger 1"
+  from: "38 directives; rows of pages/_app.jsx class-methods-use-this and import/no-mutable-exports"
+  to: "37 directives in 30 application files: AD-156's 36 in 29 plus the row pages/_document.tsx react/no-danger 1"
   reason: "T-001 c1. Step 7.0 PR 4 (CS-AN-1 part 2): pages/_document.tsx writes the antd SSR styles into <style data-antd-ssr> with dangerouslySetInnerHTML, disabled inline as at modules/meta and pages/data-providers. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
   ref: [OD-28, OD-31]
   step: '7.0.4'
