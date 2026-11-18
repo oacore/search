@@ -236,6 +236,19 @@ const nextConfig = {
           'index.js'
         )
       })
+      // antd's ConfigProvider renders this only with a `tooltip.unique`
+      // config, which search never sets; on the server it would load
+      // @rc-component/trigger and its popup stack for nothing
+      config.resolve.alias[
+        path.join(
+          __dirname,
+          'node_modules',
+          'antd',
+          'es',
+          'tooltip',
+          'UniqueProvider'
+        )
+      ] = false
       const bundled = new RegExp(
         `^(${ANTD_ES_PACKAGES.join('|')})(/|$)`.replace(/\//g, '\\/')
       )
