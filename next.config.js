@@ -124,8 +124,6 @@ const nextConfig = {
     // Next 15/16's main chunk adds next/dist/lib/route-pattern-normalizer.js,
     // also with an object spread (RC-1).
     // axios (api/http.ts, CS-AX-1) ships ES2018+ in its browser build.
-    // antd and the @ant-design and @rc-component modules it brings ship
-    // ES2022 (class fields, logical assignment; CS-AN-1).
     if (!isServer) {
       rules.push({
         test: /\.m?js$/,
@@ -133,9 +131,6 @@ const nextConfig = {
           /[\\/]node_modules[\\/]@sentry[\\/]/,
           /[\\/]node_modules[\\/]react-ga4[\\/]/,
           /[\\/]node_modules[\\/]axios[\\/]/,
-          /[\\/]node_modules[\\/]antd[\\/]/,
-          /[\\/]node_modules[\\/]@ant-design[\\/]/,
-          /[\\/]node_modules[\\/]@rc-component[\\/]/,
           /[\\/]node_modules[\\/]next[\\/]dist[\\/]lib[\\/]constants\.js$/,
           /[\\/]node_modules[\\/]next[\\/]dist[\\/]lib[\\/]route-pattern-normalizer\.js$/,
         ],
@@ -150,6 +145,42 @@ const nextConfig = {
             browserslistConfigFile: path.join(__dirname, '.browserslistrc'),
             presets: [
               ['@babel/preset-env', { modules: false, useBuiltIns: false }],
+            ],
+          },
+        },
+      })
+    }
+
+    // antd and the @ant-design and @rc-component modules it brings ship
+    // ES2022 (class fields, logical assignment, optional chaining; CS-AN-1).
+    // The client compilation compiles their syntax above ES2015 only, to the
+    // floor of the client chunks (T-015): Chrome 51 is the first target that
+    // needs no ES2015 transform. Compiled down to the .browserslistrc engines,
+    // every module would carry its own ES5 class helpers, which the
+    // first-load budget (OD-49) has no room for.
+    if (!isServer) {
+      rules.push({
+        test: /\.m?js$/,
+        include: [
+          /[\\/]node_modules[\\/]antd[\\/]/,
+          /[\\/]node_modules[\\/]@ant-design[\\/]/,
+          /[\\/]node_modules[\\/]@rc-component[\\/]/,
+        ],
+        use: {
+          loader: path.join(__dirname, 'babel-syntax-loader.js'),
+          options: {
+            babel: module.require('@babel/core'),
+            cwd: __dirname,
+            presets: [
+              [
+                '@babel/preset-env',
+                {
+                  modules: false,
+                  useBuiltIns: false,
+                  bugfixes: true,
+                  targets: 'chrome 51',
+                },
+              ],
             ],
           },
         },
