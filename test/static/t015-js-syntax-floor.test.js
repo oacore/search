@@ -46,7 +46,9 @@ const FLOORS = {
   // W7a, first measurement on 15.5.29: raised by Next 15's own client code
   '15.5.29': 'es2018',
   // W7c, first measurement on 16.4.6: es2018; RC-1 compiles the file that
-  // raised it (next/dist/lib/route-pattern-normalizer.js), back to es2015
+  // raised it (next/dist/lib/route-pattern-normalizer.js), back to es2015.
+  // 7.0 (antd 6.7.1): es2015; the client syntax rule compiles antd,
+  // @ant-design/* and @rc-component/* (ES2022) to ES2015 (AD-840, OD-16)
   '16.4.6': 'es2015',
 }
 
