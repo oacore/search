@@ -156,8 +156,8 @@ const nextConfig = {
     // The client compilation compiles their syntax above ES2015 only, to the
     // floor of the client chunks (T-015): Chrome 51 is the first target that
     // needs no ES2015 transform. Compiled down to the .browserslistrc engines,
-    // every module would carry its own ES5 class helpers, which the
-    // first-load budget (OD-49) has no room for.
+    // every module would carry its own ES5 class and spread helpers, which
+    // the first-load budget (OD-49) has no room for.
     if (!isServer) {
       rules.push({
         test: /\.m?js$/,
@@ -171,6 +171,14 @@ const nextConfig = {
           options: {
             babel: module.require('@babel/core'),
             cwd: __dirname,
+            // plain assignment for class fields and object spread, as the
+            // shipped code does in the browsers that run it, without a
+            // helper per module
+            assumptions: {
+              setPublicClassFields: true,
+              setSpreadProperties: true,
+              noDocumentAll: true,
+            },
             presets: [
               [
                 '@babel/preset-env',
