@@ -1,0 +1,46 @@
+/*
+ * Owned global CSS (DU-23, DU-24): the frozen design CSS of step 6.9 (DV7) in its import order.
+ * Global-only and owned units' files live here until their port moves them; antd-target files
+ * live in pending/ until their 7.2 step. Only pages/_app imports this file (R-086).
+ */
+@import "reboot.css";
+
+@import "foundation/index.css";
+
+@import "elements/app-bar/index.css";
+@import "pending/elements/button/index.css";
+@import "pending/elements/forms/index.css";
+@import "elements/label.css";
+@import "elements/table/index.css";
+@import "pending/elements/card/card.css";
+@import "elements/icon/icon.css";
+@import "elements/detail-list/detail-list.css";
+@import "elements/loading-bar/loading-bar.css";
+@import "pending/elements/progress-spinner/styles.css";
+@import "elements/message/message.css";
+@import "pending/elements/link/link.css";
+@import "elements/logo/logo.css";
+@import "elements/logo/group.css";
+@import "pending/elements/logo/data-provider.css";
+@import "elements/metadata-list/metadata-list.css";
+@import "elements/expandable-list/expandable-list.css";
+@import "elements/carousel/carousel.css";
+@import "pending/elements/fieldset/fieldset.css";
+@import "elements/histoslider/histoslider.css";
+@import "elements/footer/footer.css";
+@import "elements/cookies/cookies.css";
+@import "elements/math-markdown/math-markdown.css";
+@import "elements/switch/switch.css";
+
+@import "modules/search-result/index.css";
+@import "modules/select/select.css";
+@import "pending/modules/popover/popover.css";
+@import "pending/modules/modal/modal.css";
+@import "modules/header/styles.css";
+@import "modules/header/advanced-search.css";
+@import "modules/documentation-membership/styles.css";
+@import "modules/documentation-membership-nav/styles.css";
+@import "modules/docs-select/styles.css";
+@import "modules/video/styles.css";
+
+@import "helpers.css";

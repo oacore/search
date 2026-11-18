@@ -242,8 +242,8 @@ describe('T-002 @P0 CSS-module keys (source)', () => {
     expect(other.map((c) => c[1])).toEqual(
       expect.arrayContaining([
         'main/global.css',
-        // the frozen design CSS (CS-DSN-6, DV7)
-        '../styles/global/design/index.css',
+        // the owned global CSS (DV7 files, 7.1 DU-23)
+        '../styles/global/index.css',
       ])
     )
   })
