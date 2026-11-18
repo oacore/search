@@ -6,8 +6,8 @@
 // the author and subject counts; after a client navigation only <title> follows, the Meta tags stay stale.
 // c1 per fixture with varied author (1, 3, 4, 6, 30) and subject (0, 1, 5) counts = baseline; c2 the head after
 // client navigations = baseline (today's stale head; from Next 15 the head follows the navigation and the
-// per-version diff enters as an AD row, OD-39). Only the Next-owned head elements, build ID and chunk hashes
-// are normalised (normalise.mjs NORMALISATIONS.postHydrationHead).
+// per-version diff enters as an AD row, OD-39). Only the Next-owned head elements, antd <style> elements
+// (OD-28(c)(a)), build ID and chunk hashes are normalised (normalise.mjs NORMALISATIONS.postHydrationHead).
 import { test, expect } from '../fixtures/guard.mjs'
 import { T602_PAGES, fetchRaw } from '../lib/P0-10/pages.mjs'
 import { parseHead, liveHead } from '../lib/P0-10/dom.mjs'
@@ -124,7 +124,7 @@ test.describe('T-729 @P0 post-hydration head', () => {
       request,
       p2Env,
     }) => {
-      expect(NORMALISATIONS.postHydrationHead).toHaveLength(3)
+      expect(NORMALISATIONS.postHydrationHead).toHaveLength(4)
       const ssr = await ssrSequence(page, request, p2Env, fx.path)
       const tracker = trackPage(page)
       await page.goto(fx.path)

@@ -15,13 +15,18 @@
 // URLs, their count and order are build artefacts) -> one marker line each, their bytes being pinned by
 // T-610 / T-004. Harness artefact: the stack origins (http://127.0.0.1:<port>, a per-run port slot; the
 // resolver rewrites https://core.ac.uk links to the proxy origin, 40 §2.4) -> <stack>.
+// Replaced units (e2e/fixtures/replaced-units.mjs, OD-28(c)(b)): a unit's root or portal opens one
+// `<unit DU-nn>` line; inside it every node is written one level below that line, whatever its nesting, without
+// class, style and data-* attributes, and div/span elements left with no attribute (wrappers) are not written.
+// Tags, the other attributes, :value/:checked, text and order stay compared. Empty list: no change.
 import crypto from 'node:crypto'
+import { REPLACED_UNITS } from '../../fixtures/replaced-units.mjs'
 
 export const DOM_FORMAT = 2
 export const LONG_VALUE = 200
 
 // ---------- page side (serialisable functions: no closures over module scope) ----------
-export function serializeBodyInPage({ buildId, long }) {
+export function serializeBodyInPage({ buildId, long, units = [] }) {
   const MODULE_IDENT = /^([A-Za-z0-9-]+_[A-Za-z0-9_-]+?)__[A-Za-z0-9_-]{5}$/
   const enc = new TextEncoder()
   const hex = (buf) =>
@@ -57,8 +62,54 @@ export function serializeBodyInPage({ buildId, long }) {
     el.tagName === 'SCRIPT' &&
     (el.id === '__NEXT_DATA__' ||
       /\/_next\/static\//.test(el.getAttribute('src') || ''))
+  const unitOf = (el) => {
+    for (const u of units)
+      if (el.matches(u.root) || (u.portals || []).some((x) => el.matches(x)))
+        return u.du
+    return null
+  }
+  const unitAttr = (n) =>
+    n !== 'class' && n !== 'style' && !n.startsWith('data-')
+  // inside a replaced unit: one level below its `<unit>` line, wrappers and unit-free attributes dropped
+  const walkUnit = (node, depth, du) => {
+    const pad = '  '.repeat(depth)
+    const path = `<${du}>`
+    if (node.nodeType === 3) {
+      if (node.data.trim()) lines.push({ path, parts: [pad, val(node.data)] })
+      return
+    }
+    if (node.nodeType === 8) {
+      lines.push({ path, parts: [pad, '<!--', val(node.data), '-->'] })
+      return
+    }
+    if (node.nodeType !== 1) return
+    const el = node
+    const tag = el.tagName.toLowerCase()
+    const attrs = []
+    for (const a of Array.from(el.attributes))
+      if (unitAttr(a.name)) attrs.push([a.name, a.value])
+    if (tag === 'input' || tag === 'select' || tag === 'textarea') {
+      attrs.push([':value', String(el.value)])
+      if (tag === 'input') attrs.push([':checked', String(el.checked)])
+    }
+    attrs.sort((x, y) => (x[0] < y[0] ? -1 : x[0] > y[0] ? 1 : 0))
+    if (!((tag === 'div' || tag === 'span') && attrs.length === 0)) {
+      const parts = [pad, `<${tag}`]
+      for (const [n, v] of attrs) parts.push(` ${n}=`, val(v))
+      parts.push('>')
+      lines.push({ path, parts })
+    }
+    const kids = tag === 'template' ? el.content.childNodes : el.childNodes
+    for (const k of Array.from(kids)) walkUnit(k, depth, du)
+  }
   const walk = (node, depth, parentPath) => {
     const pad = '  '.repeat(depth)
+    const du = node.nodeType === 1 ? unitOf(node) : null
+    if (du) {
+      lines.push({ path: `<${du}>`, parts: [pad, `<unit ${du}>`] })
+      walkUnit(node, depth + 1, du)
+      return
+    }
     if (node.nodeType === 3) {
       lines.push({ path: parentPath, parts: [pad, val(node.data)] })
       return
@@ -172,10 +223,10 @@ export function moInitScript() {
     n.nodeType === 1
       ? n.tagName.toLowerCase()
       : n.nodeType === 3
-      ? '#text'
-      : n.nodeType === 8
-      ? '#comment'
-      : `#${n.nodeType}`
+        ? '#text'
+        : n.nodeType === 8
+          ? '#comment'
+          : `#${n.nodeType}`
   const inBody = (n) => {
     for (let e = n; e; e = e.parentNode) if (e === document.body) return true
     return false
@@ -229,8 +280,8 @@ export function moInitScript() {
 }
 
 // ---------- node side ----------
-export const serializeBody = (page, buildId) =>
-  page.evaluate(serializeBodyInPage, { buildId, long: LONG_VALUE })
+export const serializeBody = (page, buildId, units = REPLACED_UNITS) =>
+  page.evaluate(serializeBodyInPage, { buildId, long: LONG_VALUE, units })
 
 export const linesText = (lines) => lines.map((l) => l.text).join('\n')
 

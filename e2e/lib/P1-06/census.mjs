@@ -592,3 +592,92 @@ export function probeCensus({ exclude, origins }) {
   }
   return { div, probes: out }
 }
+
+// T-805 c5 layer probes (80 §1 PR 1, R-074, R-087): antd sits in `@layer antd`, search and design CSS stay
+// unlayered and win. Targets: bare probes of the design's element rules (button, label, input, select,
+// textarea, ul) and the first app element of a few selectors in #__next. For every property whose computed
+// value differs from a bare <div>'s (the sentinel), one rule sets the sentinel on all targets, first inside
+// `@layer antd`, then unlayered, with a selector of specificity (2,1,2) that beats the app's CSS-module rules.
+// Per target and property: `author` = the layered rule loses and the unlayered one wins (unlayered search or
+// design CSS beats antd's layer), `layer` = the layered rule wins (the value came from the UA sheet or from
+// inheritance, which any author layer overrides), `inert` = neither changes it (inline style, a more specific
+// rule, a used value). Transitions and animations are switched off while reading (so a read never lands mid
+// transition) and their properties are left out. With antd mounted (PR 4) the record must stay the same: a
+// layered antd sheet that lost its layer, or search CSS put into a layer, moves properties between the sets.
+export function layerProbes({ exclude, targets }) {
+  const ex = new Set(exclude)
+  const MARK = 'data-p106-layer-target'
+  const SEL = `html body [${MARK}]:not(#p106-a):not(#p106-b)`
+  const MOTION = /^(transition|animation)(-|$)/
+  const box = document.createElement('div')
+  box.setAttribute('data-p106-probe', '')
+  const bare = [
+    ['button', '<button>x</button>'],
+    ['label', '<label>x</label>'],
+    ['input', '<input>'],
+    ['select', '<select><option>x</option></select>'],
+    ['textarea', '<textarea></textarea>'],
+    ['ul', '<ul><li>x</li></ul>'],
+  ]
+  const div = document.createElement('div')
+  box.appendChild(div)
+  const els = []
+  for (const [name, html] of bare) {
+    const t = document.createElement('template')
+    t.innerHTML = html
+    const el = t.content.firstElementChild
+    box.appendChild(el)
+    els.push([`probe ${name}`, el])
+  }
+  document.body.appendChild(box)
+  const app = {}
+  for (const sel of targets) {
+    const el = document.querySelector(sel)
+    app[sel] = Boolean(el)
+    if (el) els.push([sel, el])
+  }
+  const still = document.createElement('style')
+  still.textContent = `[${MARK}], [${MARK}]::before, [${MARK}]::after { transition: none !important; animation: none !important; }`
+  document.head.appendChild(still)
+  for (const [, el] of els) el.setAttribute(MARK, '')
+  const read = (el) => {
+    const cs = getComputedStyle(el)
+    const o = {}
+    for (let i = 0; i < cs.length; i += 1) {
+      const n = cs[i]
+      if (!ex.has(n) && !MOTION.test(n)) o[n] = cs.getPropertyValue(n)
+    }
+    return o
+  }
+  const sentinel = read(div)
+  div.removeAttribute(MARK)
+  const s0 = els.map(([, el]) => read(el))
+  const props = s0.map((o) =>
+    Object.keys(o)
+      .filter((n) => n in sentinel && o[n] !== sentinel[n])
+      .sort()
+  )
+  const all = [...new Set(props.flat())].sort()
+  const decls = all.map((n) => `${n}: ${sentinel[n]};`).join(' ')
+  const probe = document.createElement('style')
+  document.head.appendChild(probe)
+  probe.textContent = `@layer antd { ${SEL} { ${decls} } }`
+  const s1 = els.map(([, el]) => read(el))
+  probe.textContent = `${SEL} { ${decls} }`
+  const s2 = els.map(([, el]) => read(el))
+  probe.remove()
+  still.remove()
+  for (const [, el] of els) el.removeAttribute(MARK)
+  box.remove()
+  const out = {}
+  els.forEach(([name], i) => {
+    const r = { author: [], layer: [], inert: [] }
+    for (const n of props[i]) {
+      if (s1[i][n] !== s0[i][n]) r.layer.push(n)
+      else if (s2[i][n] !== s0[i][n]) r.author.push(n)
+      else r.inert.push(n)
+    }
+    out[name] = r
+  })
+  return { app, targets: out }
+}
