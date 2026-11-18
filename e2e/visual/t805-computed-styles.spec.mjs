@@ -51,6 +51,7 @@ import {
   layerCensus,
   probeCensus,
   layerProbes,
+  importantProbe,
 } from '../lib/P1-06/census.mjs'
 import {
   expectJsonBaseline,
@@ -629,6 +630,33 @@ test.describe('T-805 c5 phase 7 cascade probes and layer rules', () => {
         url: rel(p2Env, page.url()),
         viewport: page.viewportSize(),
         ...probes,
+      })
+    })
+
+  for (const w of ENGINE_WIDTHS)
+    test(`T-805 c5 @P1 !important under layers ${w}: a layered !important rule beats the design's unlayered !important helper (.sr-only), a layered normal rule does not`, async ({
+      page,
+    }) => {
+      await page.addInitScript(installHelpers)
+      const { tracker } = await openAt(page, '/outputs/update/', w)
+      await settled(page, tracker)
+      const probe = await page.evaluate(importantProbe)
+      expect(probe).toEqual({
+        design: {
+          'position': 'absolute',
+          'width': '1px',
+          'margin-top': '-1px',
+        },
+        layeredNormal: {
+          'position': 'absolute',
+          'width': '1px',
+          'margin-top': '-1px',
+        },
+        layeredImportant: {
+          'position': 'static',
+          'width': '37px',
+          'margin-top': '0px',
+        },
       })
     })
 })
