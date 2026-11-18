@@ -70,6 +70,29 @@ const withContextMethods = (plugin) => ({
   ),
 })
 
+// antd and @ant-design/icons resolve to their CommonJS builds by name and
+// under lib/ (search/antd-imports below)
+const ANTD_LIB_MESSAGE =
+  'Import antd by path (antd/es/<component>, @ant-design/icons/es/icons/<Name>): the CommonJS build has its own cssinjs cache and contexts on the server.'
+const ANTD_IMPORTS = {
+  paths: ['antd', '@ant-design/icons', '@ant-design/cssinjs/lib'].map(
+    (name) => ({ name, message: ANTD_LIB_MESSAGE })
+  ),
+  patterns: [
+    {
+      group: [
+        'antd/lib',
+        'antd/lib/*',
+        '@ant-design/icons/lib',
+        '@ant-design/icons/lib/*',
+        '@ant-design/cssinjs/lib/*',
+      ],
+      message: ANTD_LIB_MESSAGE,
+    },
+  ],
+}
+const HARNESS_DIRS = ['test/**', 'e2e/**', 'scripts/**', 'tools/**']
+
 const coreRules = {
   'curly': ['error', 'multi-or-nest'],
   'eqeqeq': ['error', 'smart'],
@@ -1167,6 +1190,39 @@ module.exports = defineConfig([
         'error',
       ])
     ),
+  },
+  {
+    // antd value imports by path only (7.0 review): the server bundles
+    // antd/es/<component> and @ant-design/icons/es/icons/<Name> with the one
+    // cssinjs copy the providers use, but would require the CommonJS builds
+    // behind `antd` and `@ant-design/icons` (and every lib/ path), with their
+    // own cssinjs cache and contexts: no SSR styles, no theme, no layer.
+    // Type imports stay allowed.
+    name: 'search/antd-imports',
+    files: ['**/*.js', '**/*.jsx'],
+    ignores: HARNESS_DIRS,
+    rules: { 'no-restricted-imports': ['error', ANTD_IMPORTS] },
+  },
+  {
+    name: 'search/antd-imports-typescript',
+    files: ['**/*.ts', '**/*.tsx'],
+    ignores: HARNESS_DIRS,
+    plugins: tseslint.configs.base.plugins,
+    rules: {
+      '@typescript-eslint/no-restricted-imports': [
+        'error',
+        {
+          paths: ANTD_IMPORTS.paths.map((p) => ({
+            ...p,
+            allowTypeImports: true,
+          })),
+          patterns: ANTD_IMPORTS.patterns.map((p) => ({
+            ...p,
+            allowTypeImports: true,
+          })),
+        },
+      ],
+    },
   },
   {
     // the override the former @oacore/eslint-config-base gave config files

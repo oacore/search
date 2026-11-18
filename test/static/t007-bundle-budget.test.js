@@ -176,3 +176,28 @@ describe('T-007 @P1 antd modules left out of the client chunks', () => {
     expect(listed).toEqual([])
   })
 })
+
+// The server bundles antd's ES modules with the one @ant-design/cssinjs copy
+// the providers and _document share (next.config.js ANTD_ES_PACKAGES,
+// eslint.config.js search/antd-imports). A required CommonJS antd, cssinjs or
+// icons build would bring its own cssinjs cache and contexts: styles missing
+// from the SSR block, no theme, no layer (7.0 review).
+describe('T-007 @P1 antd on the server: bundled, one cssinjs copy', () => {
+  test('T-007 @P1 no server page or chunk requires antd, @ant-design/cssinjs or @ant-design/icons; the cssinjs StyleContext is in exactly one chunk', () => {
+    const build = openBuild(buildDirs('T-007'))
+    const server = build.serverScripts()
+    const requires = server
+      .filter((s) =>
+        /require\(\s*["'](antd|@ant-design\/cssinjs|@ant-design\/icons)(["'/])/.test(
+          s.code
+        )
+      )
+      .map((s) => s.rel)
+      .sort(byCodePoint)
+    expect(requires).toEqual([])
+    const styleContext = server
+      .filter((s) => /["']data-css-hash["']/.test(s.code))
+      .map((s) => s.rel)
+    expect(styleContext).toHaveLength(1)
+  })
+})
