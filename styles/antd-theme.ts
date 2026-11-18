@@ -30,4 +30,8 @@ const searchTheme: ThemeConfig = {
   cssVar: { key: 'css-var-search' },
 }
 
+// ConfigProvider `wave`: one object for every render, as ConfigProvider
+// compares its config keys by reference
+export const searchWave = { disabled: true } as const
+
 export default searchTheme
