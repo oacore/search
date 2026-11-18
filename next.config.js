@@ -124,6 +124,8 @@ const nextConfig = {
     // Next 15/16's main chunk adds next/dist/lib/route-pattern-normalizer.js,
     // also with an object spread (RC-1).
     // axios (api/http.ts, CS-AX-1) ships ES2018+ in its browser build.
+    // antd and the @ant-design and @rc-component modules it brings ship
+    // ES2022 (class fields, logical assignment; CS-AN-1).
     if (!isServer) {
       rules.push({
         test: /\.m?js$/,
@@ -131,6 +133,9 @@ const nextConfig = {
           /[\\/]node_modules[\\/]@sentry[\\/]/,
           /[\\/]node_modules[\\/]react-ga4[\\/]/,
           /[\\/]node_modules[\\/]axios[\\/]/,
+          /[\\/]node_modules[\\/]antd[\\/]/,
+          /[\\/]node_modules[\\/]@ant-design[\\/]/,
+          /[\\/]node_modules[\\/]@rc-component[\\/]/,
           /[\\/]node_modules[\\/]next[\\/]dist[\\/]lib[\\/]constants\.js$/,
           /[\\/]node_modules[\\/]next[\\/]dist[\\/]lib[\\/]route-pattern-normalizer\.js$/,
         ],

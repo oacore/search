@@ -10,7 +10,7 @@ import { useRouter } from 'next/router'
 import { HeadManagerContext } from 'next/dist/shared/lib/head-manager-context.shared-runtime'
 import { CookiesProvider } from '@oacore/design'
 import { StyleProvider } from '@ant-design/cssinjs'
-import { App as AntdApp, ConfigProvider } from 'antd'
+import { ConfigProvider } from 'antd'
 import LogRocket from 'logrocket'
 import * as Sentry from '@sentry/nextjs'
 
@@ -161,22 +161,20 @@ const App = ({
   return (
     <StyleProvider layer>
       <ConfigProvider theme={searchTheme} wave={{ disabled: true }}>
-        <AntdApp component={false}>
-          <CookiesProvider>
-            <ErrorBoundary loading={loading}>
-              <Main
-                isSearchPage={isSearchPage}
-                initialState={{
-                  statistics,
-                  dataProviders: pageProps?.initialState?.dataProviders,
-                }}
-                loading={loading}
-              >
-                <PageComponent {...pageProps} />
-              </Main>
-            </ErrorBoundary>
-          </CookiesProvider>
-        </AntdApp>
+        <CookiesProvider>
+          <ErrorBoundary loading={loading}>
+            <Main
+              isSearchPage={isSearchPage}
+              initialState={{
+                statistics,
+                dataProviders: pageProps?.initialState?.dataProviders,
+              }}
+              loading={loading}
+            >
+              <PageComponent {...pageProps} />
+            </Main>
+          </ErrorBoundary>
+        </CookiesProvider>
       </ConfigProvider>
     </StyleProvider>
   )
