@@ -7,6 +7,20 @@ const envConfig = require('./env.config')
 const cspConfig = require('./csp.config')
 const helpers = require('./utils/helpers')
 
+// packages the antd providers import, bundled from their ES builds on the
+// server (webpack() below)
+const ANTD_ES_PACKAGES = [
+  '@ant-design/colors',
+  '@ant-design/cssinjs',
+  '@ant-design/cssinjs-utils',
+  '@ant-design/fast-color',
+  '@rc-component/motion',
+  '@rc-component/portal',
+  '@rc-component/resize-observer',
+  '@rc-component/trigger',
+  '@rc-component/util',
+]
+
 const nextConfig = {
   trailingSlash: true,
   env: envConfig,
@@ -149,6 +163,101 @@ const nextConfig = {
           },
         },
       })
+    }
+
+    // antd and the @ant-design and @rc-component modules it brings ship
+    // ES2022 (class fields, logical assignment, optional chaining; CS-AN-1).
+    // The client compilation compiles their syntax above ES2015 only, to the
+    // floor of the client chunks (T-015): Chrome 51 is the first target that
+    // needs no ES2015 transform. Compiled down to the .browserslistrc engines,
+    // every module would carry its own ES5 class and spread helpers, which
+    // the first-load budget (OD-49) has no room for.
+    if (!isServer) {
+      rules.push({
+        test: /\.m?js$/,
+        include: [
+          /[\\/]node_modules[\\/]antd[\\/]/,
+          /[\\/]node_modules[\\/]@ant-design[\\/]/,
+          /[\\/]node_modules[\\/]@rc-component[\\/]/,
+        ],
+        use: {
+          loader: path.join(__dirname, 'babel-syntax-loader.js'),
+          options: {
+            babel: module.require('@babel/core'),
+            cwd: __dirname,
+            // plain assignment for class fields and object spread, as the
+            // shipped code does in the browsers that run it, without a
+            // helper per module
+            assumptions: {
+              setPublicClassFields: true,
+              setSpreadProperties: true,
+              noDocumentAll: true,
+            },
+            presets: [
+              [
+                '@babel/preset-env',
+                {
+                  modules: false,
+                  useBuiltIns: false,
+                  bugfixes: true,
+                  targets: 'chrome 51',
+                },
+              ],
+            ],
+          },
+        },
+      })
+    }
+
+    // The @ant-design and @rc-component packages declare no `sideEffects`,
+    // so a module that only re-exports keeps every module it names. Their
+    // modules have no import-time side effect: mark them so, as antd does for
+    // its own (package.json `sideEffects: ["*.css"]`), so both builds keep
+    // only what the providers use (OD-49, T-007 and T-611).
+    rules.push({
+      test: /\.m?js$/,
+      include: [
+        /[\\/]node_modules[\\/]@ant-design[\\/]/,
+        /[\\/]node_modules[\\/]@rc-component[\\/]/,
+      ],
+      sideEffects: false,
+    })
+    // The server would require their CommonJS builds (lib/index.js), which
+    // load every module of the package; bundle their ES builds instead, as
+    // the client does, so the server holds only the modules it renders
+    // (T-611 heap).
+    if (isServer) {
+      ANTD_ES_PACKAGES.forEach((pkg) => {
+        config.resolve.alias[`${pkg}$`] = path.join(
+          __dirname,
+          'node_modules',
+          pkg,
+          'es',
+          'index.js'
+        )
+      })
+      // antd's ConfigProvider renders this only with a `tooltip.unique`
+      // config, which search never sets; on the server it would load
+      // @rc-component/trigger and its popup stack for nothing
+      config.resolve.alias[
+        path.join(
+          __dirname,
+          'node_modules',
+          'antd',
+          'es',
+          'tooltip',
+          'UniqueProvider'
+        )
+      ] = false
+      const bundled = new RegExp(
+        `^(${ANTD_ES_PACKAGES.join('|')})(/|$)`.replace(/\//g, '\\/')
+      )
+      config.externals = config.externals.map((external) =>
+        typeof external === 'function'
+          ? (data, callback) =>
+              bundled.test(data.request) ? callback() : external(data, callback)
+          : external
+      )
     }
 
     // logrocket 12 (171 KB of source) is larger than the 160 KB from which

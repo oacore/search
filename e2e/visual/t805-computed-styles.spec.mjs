@@ -11,10 +11,12 @@
 //       animations still running and the computed transition-* / animation-* longhands = B0. State changes are
 //       made without pointer movement where the state is not a pointer state (a dispatched click, a key), so
 //       the census holds the motion of the state change and not hover or press transitions (those are c2).
-//   c4  media-rule census of the runtime document.styleSheets and adoptedStyleSheets (CSS-in-JS included) per
-//       page shell, with the match state of every condition at the M widths = B0.
-//   c5  phase 7 (antd) cascade probes and layer rules: today no @layer rule, no CSS-in-JS sheet or style
-//       element, no ant- class or --ant custom property on any page shell, and the design's global element
+//   c4  media-rule census of the runtime document.styleSheets and adoptedStyleSheets (CSS-in-JS included,
+//       antd's own <style> elements left out, OD-28(c)(a)) per page shell, with the match state of every
+//       condition at the M widths = B0.
+//   c5  phase 7 (antd) cascade probes and layer rules: outside antd's own <style> elements (OD-28(c)(a)) no
+//       @layer rule, no CSS-in-JS sheet or style element, no ant- class or --ant custom property on any page
+//       shell, and the design's global element
 //       rules (R-087: button, label, input, select, textarea, ul) on bare probes = B0; the probes antd adds at
 //       7.0 (80 §1 PR 1) compare against this record. The 7.0 layer probes: a rule in `@layer antd` loses to the
 //       unlayered search and design CSS on bare probes and app elements, the same rule unlayered wins = B0
@@ -55,6 +57,7 @@ import {
   explainStyleCensus,
 } from '../lib/P1-06/baseline.mjs'
 import { exclusionsFor } from '../lib/P1-06/exclusions.mjs'
+import { ANTD_STYLE_ATTRS } from '../lib/P0-10/normalise.mjs'
 import {
   ENGINE_STATES,
   ENGINE_WIDTHS,
@@ -486,6 +489,7 @@ test.describe('T-805 c4 media-rule census', () => {
       await settled(page, tracker)
       const census = await page.evaluate(mediaCensus, {
         origins: stackOrigins(p2Env),
+        antdAttrs: ANTD_STYLE_ATTRS,
       })
       expect(census.sheets.length).toBeGreaterThan(0)
       const matches = {}
@@ -521,7 +525,9 @@ test.describe('T-805 c5 phase 7 cascade probes and layer rules', () => {
     for (const shell of SHELLS_C4) {
       const { tracker } = await openAt(page, shell.path, 1440)
       await settled(page, tracker)
-      pages[shell.id] = await page.evaluate(layerCensus)
+      pages[shell.id] = await page.evaluate(layerCensus, {
+        antdAttrs: ANTD_STYLE_ATTRS,
+      })
     }
     for (const [id, c] of Object.entries(pages))
       expect(c, id).toMatchObject({

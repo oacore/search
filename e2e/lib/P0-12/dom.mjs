@@ -227,6 +227,14 @@ export function moInitScript() {
         : n.nodeType === 8
           ? '#comment'
           : `#${n.nodeType}`
+  // @ant-design/cssinjs reads its SSR style map once on the client through a hidden
+  // div.data-ant-cssinjs-cache-path that it adds to <body> and removes in the same task
+  // (util/cacheMapUtil.js prepare()): an antd runtime record, not an app mutation
+  // (OD-28(c)(a), as the cssinjs <style> tags of T-602 and T-729)
+  const isAntdProbe = (n) =>
+    n.nodeType === 1 &&
+    n.tagName === 'DIV' &&
+    n.classList.contains('data-ant-cssinjs-cache-path')
   const inBody = (n) => {
     for (let e = n; e; e = e.parentNode) if (e === document.body) return true
     return false
@@ -250,6 +258,12 @@ export function moInitScript() {
         removed.length === 0 &&
         added.length > 0 &&
         added.every(isNextScript)
+      )
+        continue
+      if (
+        m.type === 'childList' &&
+        added.length + removed.length > 0 &&
+        [...added, ...removed].every(isAntdProbe)
       )
         continue
       s.lastMutationAt = performance.now()

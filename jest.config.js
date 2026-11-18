@@ -49,6 +49,10 @@ const shared = {
     '^data/\\.(statistics|formap|members)\\.json$':
       '<rootDir>/test/fixtures/data/.$1.json',
     '^next/router$': '<rootDir>/test/mocks/next-router.js',
+    // pages/_app imports antd's ConfigProvider from its ES module (the
+    // bundles tree-shake it); Node loads the same module from antd's
+    // CommonJS build
+    '^antd/es/(.*)$': 'antd/lib/$1',
     // global CSS (not CSS modules) -> empty style object
     '^(?!.*\\.module\\.css$).+\\.css$': '<rootDir>/test/mocks/style.js',
     [`^(${ALIASES.join('|')})(/.*)?$`]: '<rootDir>/$1$2',

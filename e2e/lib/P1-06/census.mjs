@@ -407,10 +407,15 @@ export function finiteAnimationsDone() {
 // T-805 c4: media-rule census of the runtime style sheets (document.styleSheets and adoptedStyleSheets, so a
 // CSS-in-JS sheet is included): per sheet its owner, href (stack origin and the content hash of a Next CSS
 // chunk replaced), rule counts by type, and every @media rule (also nested) with its at-rule chain, condition,
-// number of child rules and the child selectors; plus the distinct media conditions
-export function mediaCensus({ origins }) {
+// number of child rules and the child selectors; plus the distinct media conditions. antd's own <style>
+// elements (`antdAttrs`: the T-602 / T-729 list, OD-28(c)(a)) are left out, as in the head comparisons.
+export function mediaCensus({ origins, antdAttrs = [] }) {
   const h = window.__p106
   h.setOrigins(origins)
+  const isAntd = (s) =>
+    !!s.ownerNode &&
+    s.ownerNode.tagName === 'STYLE' &&
+    antdAttrs.some((a) => s.ownerNode.hasAttribute(a))
   const label = (r) => {
     const t = r.constructor.name
     if (r.selectorText !== undefined) return r.selectorText
@@ -430,7 +435,7 @@ export function mediaCensus({ origins }) {
   const list = [
     ...[...document.styleSheets].map((s) => [s, 'document']),
     ...[...(document.adoptedStyleSheets || [])].map((s) => [s, 'adopted']),
-  ]
+  ].filter(([s]) => !isAntd(s))
   list.forEach(([s, kind], index) => {
     const owner = s.ownerNode
       ? `${s.ownerNode.tagName.toLowerCase()}${
@@ -487,8 +492,12 @@ export function mediaCensus({ origins }) {
 export const mediaMatches = (conditions) =>
   conditions.map((c) => [c, window.matchMedia(c).matches])
 
-// T-805 c5: cascade-layer and CSS-in-JS census (phase 7 brings antd's layered cssinjs; today none exists)
-export function layerCensus() {
+// T-805 c5: cascade-layer and CSS-in-JS census (phase 7 brings antd's layered cssinjs). antd's own <style>
+// elements (`antdAttrs`, OD-28(c)(a)) are left out: outside them no layer, cssinjs sheet or antd class or
+// property may appear.
+export function layerCensus({ antdAttrs = [] } = {}) {
+  const isAntd = (n) =>
+    !!n && n.tagName === 'STYLE' && antdAttrs.some((a) => n.hasAttribute(a))
   const counts = {
     CSSLayerBlockRule: 0,
     CSSLayerStatementRule: 0,
@@ -510,6 +519,7 @@ export function layerCensus() {
     ...document.styleSheets,
     ...(document.adoptedStyleSheets || []),
   ]) {
+    if (isAntd(s.ownerNode)) continue
     try {
       visit(s.cssRules)
     } catch {
@@ -527,10 +537,14 @@ export function layerCensus() {
     rules: counts,
     layerNames: [...names].sort(),
     adoptedStyleSheets: (document.adoptedStyleSheets || []).length,
-    styleElements: document.querySelectorAll('style').length,
-    cssinjsStyleElements: document.querySelectorAll(
-      CSSINJS.map((a) => `style[${a}]`).join(', ')
+    styleElements: [...document.querySelectorAll('style')].filter(
+      (n) => !isAntd(n)
     ).length,
+    cssinjsStyleElements: [
+      ...document.querySelectorAll(
+        CSSINJS.map((a) => `style[${a}]`).join(', ')
+      ),
+    ].filter((n) => !isAntd(n)).length,
     antClassElements: document.querySelectorAll('[class*="ant-"]').length,
     antCustomProperties: [...getComputedStyle(document.documentElement)].filter(
       (p) => p.startsWith('--ant')

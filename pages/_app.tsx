@@ -9,8 +9,12 @@ import { flushSync } from 'react-dom'
 import { useRouter } from 'next/router'
 import { HeadManagerContext } from 'next/dist/shared/lib/head-manager-context.shared-runtime'
 import { CookiesProvider } from '@oacore/design'
+import { StyleProvider } from '@ant-design/cssinjs'
+import ConfigProvider from 'antd/es/config-provider'
 import LogRocket from 'logrocket'
 import * as Sentry from '@sentry/nextjs'
+
+import searchTheme from '../styles/antd-theme'
 
 import useMarkAppHydrated from 'hooks/use-app-hydrated'
 import { getDataProviders, getMembers, getStatistics } from 'lib'
@@ -155,20 +159,24 @@ const App = ({
   const isSearchPage = router.asPath.match(/search/gm)
 
   return (
-    <CookiesProvider>
-      <ErrorBoundary loading={loading}>
-        <Main
-          isSearchPage={isSearchPage}
-          initialState={{
-            statistics,
-            dataProviders: pageProps?.initialState?.dataProviders,
-          }}
-          loading={loading}
-        >
-          <PageComponent {...pageProps} />
-        </Main>
-      </ErrorBoundary>
-    </CookiesProvider>
+    <StyleProvider layer>
+      <ConfigProvider theme={searchTheme} wave={{ disabled: true }}>
+        <CookiesProvider>
+          <ErrorBoundary loading={loading}>
+            <Main
+              isSearchPage={isSearchPage}
+              initialState={{
+                statistics,
+                dataProviders: pageProps?.initialState?.dataProviders,
+              }}
+              loading={loading}
+            >
+              <PageComponent {...pageProps} />
+            </Main>
+          </ErrorBoundary>
+        </CookiesProvider>
+      </ConfigProvider>
+    </StyleProvider>
   )
 }
 
