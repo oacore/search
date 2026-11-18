@@ -7,6 +7,20 @@ const envConfig = require('./env.config')
 const cspConfig = require('./csp.config')
 const helpers = require('./utils/helpers')
 
+// packages the antd providers import, bundled from their ES builds on the
+// server (webpack() below)
+const ANTD_ES_PACKAGES = [
+  '@ant-design/colors',
+  '@ant-design/cssinjs',
+  '@ant-design/cssinjs-utils',
+  '@ant-design/fast-color',
+  '@rc-component/motion',
+  '@rc-component/portal',
+  '@rc-component/resize-observer',
+  '@rc-component/trigger',
+  '@rc-component/util',
+]
+
 const nextConfig = {
   trailingSlash: true,
   env: envConfig,
@@ -198,16 +212,29 @@ const nextConfig = {
     // The @ant-design and @rc-component packages declare no `sideEffects`,
     // so a module that only re-exports keeps every module it names. Their
     // modules have no import-time side effect: mark them so, as antd does for
-    // its own (package.json `sideEffects: ["*.css"]`), so the client build
-    // keeps only what the providers use (OD-49).
-    if (!isServer) {
-      rules.push({
-        test: /\.m?js$/,
-        include: [
-          /[\\/]node_modules[\\/]@ant-design[\\/]/,
-          /[\\/]node_modules[\\/]@rc-component[\\/]/,
-        ],
-        sideEffects: false,
+    // its own (package.json `sideEffects: ["*.css"]`), so both builds keep
+    // only what the providers use (OD-49, T-007 and T-611).
+    rules.push({
+      test: /\.m?js$/,
+      include: [
+        /[\\/]node_modules[\\/]@ant-design[\\/]/,
+        /[\\/]node_modules[\\/]@rc-component[\\/]/,
+      ],
+      sideEffects: false,
+    })
+    // The server would require their CommonJS builds (lib/index.js), which
+    // load every module of the package; bundle their ES builds instead, as
+    // the client does, so the server holds only the modules it renders
+    // (T-611 heap).
+    if (isServer) {
+      ANTD_ES_PACKAGES.forEach((pkg) => {
+        config.resolve.alias[`${pkg}$`] = path.join(
+          __dirname,
+          'node_modules',
+          pkg,
+          'es',
+          'index.js'
+        )
       })
     }
 
