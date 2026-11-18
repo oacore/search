@@ -1,8 +1,9 @@
-import { classNames } from '@oacore/design/lib/utils'
 import { MetadataList } from '@oacore/design'
 import React from 'react'
 
 import styles from './styles.module.css'
+
+import * as classNames from 'components/common/class-names/namespace'
 
 const Chip = ({ children, className, variant = 'text', ...htmlProps }: any) => (
   <span

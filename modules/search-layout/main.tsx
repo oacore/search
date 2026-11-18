@@ -1,7 +1,8 @@
 import React from 'react'
-import { classNames } from '@oacore/design/lib/utils'
 
 import styles from './styles.module.css'
+
+import * as classNames from 'components/common/class-names/namespace'
 
 const Main = ({ children, className, tag: Tag = 'div', ...restProps }: any) => (
   <Tag className={classNames.use(styles.main, className)} {...restProps}>

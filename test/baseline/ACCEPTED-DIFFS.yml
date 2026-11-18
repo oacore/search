@@ -9223,6 +9223,7 @@
   step: '7.0.4'
   signedOffBy: 'SIGNED: owner, 2026-11-18 (decided by the work session under the owner''s lean direction, 2026-11-18)'
   date: '2026-11-18'
+  withdrawn: 'superseded by AD-841, which adds the two components/common/class-names/index.tsx directives (7.1.2): 39 in 31, 2026-11-19'
 - id: AD-840
   kind: product
   test: T-015
@@ -9234,3 +9235,25 @@
   step: '7.0.5'
   signedOffBy: 'SIGNED: owner, 2026-11-18 (decided by the work session under the owner''s lean direction, 2026-11-18)'
   date: '2026-11-18'
+- id: AD-841
+  kind: product
+  test: T-001
+  key: "c1 inline directives: count and INLINE_DISABLES"
+  from: "37 directives in 30 application files (AD-839)"
+  to: "39 directives in 31 application files: AD-839's 37 in 30 plus the rows components/common/class-names/index.tsx import/no-extraneous-dependencies 1 and react-hooks/rules-of-hooks 1"
+  reason: "T-001 c1. Step 7.1.2 (DV8, DU-01 classNames port): the port imports classnames, which still comes with @oacore/design until 7.F declares it, and keeps the design source's name useModule for a plain function the hooks rule reads as a hook; both are disabled inline on their line. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.2'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-842
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-01 port (7.1.2): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list beside AD-061, AD-201)"
+  from: "the 6.9 list: 5 entries external commonjs @oacore/design/lib/utils and 6 entries external commonjs @oacore/design/lib/utils/class-names among 34"
+  to: "0 entries external commonjs @oacore/design/lib/utils and 7 entries external commonjs @oacore/design/lib/utils/class-names among 30; the other entries unchanged"
+  reason: "T-016 c2. Step 7.1.2 (DV8): the 37 app imports of classNames point at components/common/class-names, which the server bundles and which requires the vendored class it extends until 7.F, so the server maps list the class-names external once more and lib/utils no longer. externals [] (AD-140) holds. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.2'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'

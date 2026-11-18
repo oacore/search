@@ -2,10 +2,10 @@ import React from 'react'
 import { useRouter } from 'next/router'
 import { Button, Icon } from '@oacore/design'
 import Link from 'next/link'
-import { classNames } from '@oacore/design/lib/utils'
 
 import styles from './styles.module.css'
 
+import * as classNames from 'components/common/class-names/namespace'
 import Search from 'modules/search-layout'
 
 const getEnabledActions = ({ offset, limit, total }: any) => ({

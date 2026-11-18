@@ -1,8 +1,9 @@
 import Icon from '@oacore/design/lib/elements/icon'
-import { classNames } from '@oacore/design/lib/utils'
 import React from 'react'
 
 import styles from './styles.module.css'
+
+import * as classNames from 'components/common/class-names/namespace'
 
 const DataProviderLogo = ({
   alt,

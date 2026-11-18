@@ -475,9 +475,14 @@ describe('T-016 @P0 vendored design', () => {
     // W7a (Next 15.5): the same entries, the order not pinned
     // 6.9 (CS-DSN-6, DV7): _app imports the frozen copy of the design CSS
     // (styles/global/design), not lib/index.css
+    // 7.1.2 (DU-01 port): the app imports classNames from
+    // components/common/class-names, which requires the vendored class (its
+    // base until 7.F): the five lib/utils entries go, one class-names entry
+    // comes (AD-842)
     expect([...server.bundled].sort()).toEqual(
       [
         'webpack://search/external commonjs "@oacore/design"',
+        'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design"',
@@ -485,17 +490,14 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib"',
         'webpack://search/external commonjs "@oacore/design/lib/elements"',
-        'webpack://search/external commonjs "@oacore/design/lib/utils"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
-        'webpack://search/external commonjs "@oacore/design/lib/utils"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib/elements"',
         'webpack://search/external commonjs "@oacore/design/lib/modules"',
-        'webpack://search/external commonjs "@oacore/design/lib/utils"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib"',
@@ -504,12 +506,10 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib"',
         'webpack://search/external commonjs "@oacore/design/lib/elements"',
         'webpack://search/external commonjs "@oacore/design/lib/modules"',
-        'webpack://search/external commonjs "@oacore/design/lib/utils"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib/elements"',
         'webpack://search/external commonjs "@oacore/design/lib/modules"',
-        'webpack://search/external commonjs "@oacore/design/lib/utils"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
       ].sort()
     ) // AD-061, AD-201

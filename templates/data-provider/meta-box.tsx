@@ -1,8 +1,9 @@
 import React from 'react'
 import { Card } from '@oacore/design/lib/elements'
-import { classNames } from '@oacore/design/lib/utils'
 
 import styles from './styles.module.css'
+
+import * as classNames from 'components/common/class-names/namespace'
 
 const numberWithCommas = (num?: any) =>
   num?.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',')
