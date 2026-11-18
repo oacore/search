@@ -14,7 +14,7 @@ import ConfigProvider from 'antd/es/config-provider'
 import LogRocket from 'logrocket'
 import * as Sentry from '@sentry/nextjs'
 
-import searchTheme from '../styles/antd-theme'
+import searchTheme, { searchWave } from '../styles/antd-theme'
 
 import useMarkAppHydrated from 'hooks/use-app-hydrated'
 import { getDataProviders, getMembers, getStatistics } from 'lib'
@@ -160,7 +160,7 @@ const App = ({
 
   return (
     <StyleProvider layer>
-      <ConfigProvider theme={searchTheme} wave={{ disabled: true }}>
+      <ConfigProvider theme={searchTheme} wave={searchWave}>
         <CookiesProvider>
           <ErrorBoundary loading={loading}>
             <Main
