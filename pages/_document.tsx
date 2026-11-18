@@ -2,14 +2,14 @@ import React from 'react'
 import Document, { Html, Head, Main, NextScript } from 'next/document'
 
 class SearchDocument extends Document {
-  // eslint-disable-next-line class-methods-use-this
   render() {
+    const { nonce } = this.props
     return (
       <Html>
-        <Head />
+        <Head nonce={nonce} />
         <body>
           <Main />
-          <NextScript />
+          <NextScript nonce={nonce} />
         </body>
       </Html>
     )
