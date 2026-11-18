@@ -236,6 +236,15 @@ const nextConfig = {
           'index.js'
         )
       })
+      const bundled = new RegExp(
+        `^(${ANTD_ES_PACKAGES.join('|')})(/|$)`.replace(/\//g, '\\/')
+      )
+      config.externals = config.externals.map((external) =>
+        typeof external === 'function'
+          ? (data, callback) =>
+              bundled.test(data.request) ? callback() : external(data, callback)
+          : external
+      )
     }
 
     // logrocket 12 (171 KB of source) is larger than the 160 KB from which
