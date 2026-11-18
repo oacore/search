@@ -15,10 +15,13 @@
   },
   "homepage": "https://github.com/oacore/search#readme",
   "dependencies": {
+    "@ant-design/cssinjs": "2.1.2",
+    "@ant-design/icons": "6.3.4",
     "@babel/runtime": "7.29.14",
     "@mdi/svg": "7.4.47",
     "@oacore/design": "file:vendor/oacore-design",
     "@sentry/nextjs": "11.14.0",
+    "antd": "6.7.1",
     "axios": "1.21.1",
     "core-js": "3.51.0",
     "js-file-download": "^0.4.12",
