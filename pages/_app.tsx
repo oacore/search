@@ -10,7 +10,7 @@ import { useRouter } from 'next/router'
 import { HeadManagerContext } from 'next/dist/shared/lib/head-manager-context.shared-runtime'
 import { CookiesProvider } from '@oacore/design'
 import { StyleProvider } from '@ant-design/cssinjs'
-import { ConfigProvider } from 'antd'
+import ConfigProvider from 'antd/es/config-provider'
 import LogRocket from 'logrocket'
 import * as Sentry from '@sentry/nextjs'
 

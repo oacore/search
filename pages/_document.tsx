@@ -3,7 +3,12 @@ import Document, { Html, Head, Main, NextScript } from 'next/document'
 import { StyleProvider, createCache, extractStyle } from '@ant-design/cssinjs'
 
 class SearchDocument extends Document {
-  // CS-AN-1 part 2: antd styles rendered on the server go into the head
+  // CS-AN-1 part 2: antd styles rendered on the server go into the head, as
+  // <style data-antd-ssr>. Only the component CSS variables are inlined for
+  // now: no unit is replaced yet, so no element uses antd's styles, and the
+  // providers' own sheets (the theme's `.css-var-search` tokens, about 11 KB,
+  // and the icon reset, about 0.7 KB) would take pages over their T-611 size
+  // budget (OD-49). The client adds those two at hydration.
   static async getInitialProps(ctx?: any) {
     const cache = createCache()
     const { renderPage } = ctx
@@ -27,7 +32,9 @@ class SearchDocument extends Document {
           <style
             data-antd-ssr
             // eslint-disable-next-line react/no-danger
-            dangerouslySetInnerHTML={{ __html: extractStyle(cache, true) }}
+            dangerouslySetInnerHTML={{
+              __html: extractStyle(cache, { plain: true, types: ['cssVar'] }),
+            }}
           />
         </>
       ),
