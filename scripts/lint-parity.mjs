@@ -29,7 +29,7 @@
 //                  @typescript-eslint/*, aside) and none is stale (ESLint exit 2). stylelint findings equal the
 //                  ratchet, and the ratchet equals the baseline less what the format-only commit resolved. Every
 //                  file of the lint scope is Prettier-formatted except the baseline's list less the format-only
-//                  commit's files. The 36 inline `eslint-disable` directives of the application files are counted.
+//                  commit's files. The 37 inline `eslint-disable` directives of the application files are counted.
 //   c2 harness     no ESLint finding in the harness scope (test/**, e2e/**, jest.config.js: the `search/test-harness`
 //                  block of eslint.config.js, 40 §7 rule 7); the report carries the effective config of harness
 //                  files and of an application file, and a control run of the harness files without that block (it
@@ -57,7 +57,7 @@ export const DEFAULT_BASELINE = 'test/baseline/t001-lint-w1.json'
 export const SUPPRESSIONS = 'eslint-suppressions.json'
 // 41 T-001, 02 (the 38 `eslint-disable` comments): inline directives in the application files; 36 since CS-R18-4
 // and CS-R18-7 (W5.5)
-export const INLINE_DISABLES = 36 // AD-156
+export const INLINE_DISABLES = 37 // AD-156; +1 pages/_document.tsx (W7.0.4)
 // rules of the plugins CS-LINT-5 (6.2) added after the W1 capture: their
 // findings on the existing code are bulk suppressions that the baseline
 // cannot hold, so c1 compares the bulk suppressions of the other rules only
