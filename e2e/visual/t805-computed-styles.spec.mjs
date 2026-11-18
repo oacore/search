@@ -522,12 +522,15 @@ test.describe('T-805 c5 phase 7 cascade probes and layer rules', () => {
   }) => {
     await page.addInitScript(installHelpers)
     const pages = {}
+    const antdSheets = {}
     for (const shell of SHELLS_C4) {
       const { tracker } = await openAt(page, shell.path, 1440)
       await settled(page, tracker)
-      pages[shell.id] = await page.evaluate(layerCensus, {
+      const { antd, ...census } = await page.evaluate(layerCensus, {
         antdAttrs: ANTD_STYLE_ATTRS,
       })
+      pages[shell.id] = census
+      antdSheets[shell.id] = antd
     }
     for (const [id, c] of Object.entries(pages))
       expect(c, id).toMatchObject({
@@ -538,6 +541,45 @@ test.describe('T-805 c5 phase 7 cascade probes and layer rules', () => {
         antClassElements: 0,
         antCustomProperties: 0,
       })
+    // antd's own sheets (OD-28(c)(a)): every top-level rule is in @layer antd, except what cssinjs never
+    // layers: the cache-path rule, the CSS-variable sheets (only --ant- custom properties) and the icon reset's
+    // @keyframes loadingCircle, a name no other sheet uses. The SSR block is there on every shell.
+    for (const [id, a] of Object.entries(antdSheets)) {
+      expect(
+        a.sheets.filter((s) => s.attr === 'data-antd-ssr'),
+        `${id} SSR block`
+      ).toHaveLength(1)
+      const outside = a.sheets.flatMap((s) =>
+        s.rules
+          .filter(
+            (r) =>
+              !(
+                (['CSSLayerBlockRule', 'CSSLayerStatementRule'].includes(
+                  r.type
+                ) &&
+                  r.names.every((n) => n === 'antd')) ||
+                (r.type === 'CSSStyleRule' &&
+                  r.selector === '.data-ant-cssinjs-cache-path' &&
+                  r.props.join() === 'content' &&
+                  r.customProps === 0) ||
+                (r.type === 'CSSStyleRule' &&
+                  r.props.length === 0 &&
+                  r.antCustomOnly) ||
+                (r.type === 'CSSKeyframesRule' &&
+                  r.name === 'loadingCircle' &&
+                  !a.otherKeyframes.includes(r.name))
+              )
+          )
+          .map((r) => ({ attr: s.attr, ...r }))
+      )
+      expect(outside, `${id} antd rules outside @layer antd`).toEqual([])
+      expect(
+        a.sheets.some((s) =>
+          s.rules.some((r) => r.type === 'CSSLayerBlockRule')
+        ),
+        `${id} antd's @layer antd block`
+      ).toBe(true)
+    }
     await expectJsonBaseline('t805-c5-layers', { pages })
   })
 

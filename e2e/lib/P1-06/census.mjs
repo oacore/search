@@ -493,8 +493,10 @@ export const mediaMatches = (conditions) =>
   conditions.map((c) => [c, window.matchMedia(c).matches])
 
 // T-805 c5: cascade-layer and CSS-in-JS census (phase 7 brings antd's layered cssinjs). antd's own <style>
-// elements (`antdAttrs`, OD-28(c)(a)) are left out: outside them no layer, cssinjs sheet or antd class or
-// property may appear.
+// elements (`antdAttrs`, OD-28(c)(a)) are left out of the counts: outside them no layer, cssinjs sheet or antd
+// class or property may appear. They are recorded on their own in `antd`: per sheet, the owning attribute and
+// each top-level rule (type, layer or keyframes names, selector, the properties that are not custom properties),
+// with the @keyframes names of every other sheet, so c5 can check that antd's rules stay in @layer antd.
 export function layerCensus({ antdAttrs = [] } = {}) {
   const isAntd = (n) =>
     !!n && n.tagName === 'STYLE' && antdAttrs.some((a) => n.hasAttribute(a))
@@ -505,21 +507,45 @@ export function layerCensus({ antdAttrs = [] } = {}) {
     CSSContainerRule: 0,
   }
   const names = new Set()
+  const keyframes = new Set()
   const visit = (rs) => {
     for (let i = 0; i < rs.length; i += 1) {
       const r = rs[i]
       const t = r.constructor.name
       if (t in counts) counts[t] += 1
+      if (t === 'CSSKeyframesRule') keyframes.add(r.name)
       if (t === 'CSSLayerBlockRule') names.add(r.name)
       if (t === 'CSSLayerStatementRule') r.nameList.forEach((n) => names.add(n))
       if (r.cssRules) visit(r.cssRules)
     }
   }
+  const antd = []
+  const describe = (r) => {
+    const t = r.constructor.name
+    const out = { type: t }
+    if (t === 'CSSLayerBlockRule') out.names = [r.name]
+    if (t === 'CSSLayerStatementRule') out.names = [...r.nameList]
+    if (t === 'CSSKeyframesRule') out.name = r.name
+    if (t === 'CSSStyleRule') {
+      const props = [...r.style]
+      out.selector = r.selectorText
+      out.props = props.filter((p) => !p.startsWith('--'))
+      out.customProps = props.length - out.props.length
+      out.antCustomOnly = props.every((p) => p.startsWith('--ant-'))
+    }
+    return out
+  }
   for (const s of [
     ...document.styleSheets,
     ...(document.adoptedStyleSheets || []),
   ]) {
-    if (isAntd(s.ownerNode)) continue
+    if (isAntd(s.ownerNode)) {
+      antd.push({
+        attr: antdAttrs.find((a) => s.ownerNode.hasAttribute(a)),
+        rules: [...s.cssRules].map(describe),
+      })
+      continue
+    }
     try {
       visit(s.cssRules)
     } catch {
@@ -549,6 +575,7 @@ export function layerCensus({ antdAttrs = [] } = {}) {
     antCustomProperties: [...getComputedStyle(document.documentElement)].filter(
       (p) => p.startsWith('--ant')
     ).length,
+    antd: { sheets: antd, otherKeyframes: [...keyframes].sort() },
   }
 }
 

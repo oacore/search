@@ -575,12 +575,12 @@ describe('T-001 @P0 lint parity', () => {
 
   test('T-001 c1 @P0 37 inline eslint-disable directives in 30 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(37) // AD-156; +1 pages/_document.tsx (W7.0.4)
+    expect(scan.comments).toBe(37) // AD-839
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    expect(report.disables.total).toBe(37) // AD-156; +1 W7.0.4
+    expect(report.disables.total).toBe(37) // AD-839
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(30) // AD-156; +1 W7.0.4
+    expect(report.disables.files).toBe(30) // AD-839
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })

@@ -84,6 +84,26 @@ const PRECONNECT_SELF = {
   },
 }
 
+// the antd SSR block of pages/_document (CS-AN-1 part 2) in the raw SSR head, read before any normalisation
+const antdBlock = (html) => {
+  const head = html.slice(0, html.indexOf('</head>'))
+  const tags = [...head.matchAll(/<(style|link|script|noscript)\b[^>]*>/g)]
+  const blocks = [...head.matchAll(/<style data-antd-ssr(?=[\s=>])[^>]*>/g)]
+  const at = blocks.length ? blocks[0].index : -1
+  const sheets = tags.filter(
+    (m) => /^<link\b/.test(m[0]) && /\brel="stylesheet"/.test(m[0])
+  )
+  return {
+    count: blocks.length,
+    last: tags.length > 0 && tags[tags.length - 1].index === at,
+    stylesBefore: sheets.length > 0 && sheets.every((m) => m.index < at),
+    text:
+      at < 0
+        ? null
+        : head.slice(at + blocks[0][0].length, head.indexOf('</style>', at)),
+  }
+}
+
 const titleOf = (page, resolver) =>
   page.api
     ? `${apiObject(resolver, page.api).title} - CORE`
@@ -281,6 +301,17 @@ test.describe('T-602 @P0 SSR head', () => {
         contentType: raw.headers['content-type'] ?? null,
       }
       if (p.type !== 'redirect') {
+        // the antd SSR block (CS-AN-1 part 2) is in the raw head before the normaliser drops it: one, after
+        // Next's styles and scripts, the head's last tag, ending with the cssinjs cache-path rule
+        const antd = antdBlock(raw.text)
+        expect(antd.count, `${p.id} one style[data-antd-ssr]`).toBe(1)
+        expect(antd.last, `${p.id} antd block is the head's last tag`).toBe(
+          true
+        )
+        expect(antd.stylesBefore, `${p.id} Next's styles before it`).toBe(true)
+        expect(antd.text, `${p.id} antd block text`).toMatch(
+          /\.data-ant-cssinjs-cache-path\{content:"[^"]*";\}$/
+        )
         const parsed = await parseHead(page, raw.text)
         Object.assign(entry, {
           titleRaw: rawTitleBytes(raw.body).toString('utf8'),
