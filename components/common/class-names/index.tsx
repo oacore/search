@@ -19,7 +19,13 @@ const useModule = (className: any, module: any) => {
     .join(' ')
 }
 
-class ClassNames {
+// Until 7.F the vendored components keep their own copy and test
+// `instanceof` against it in `use()` and `join()`: extending it lets these
+// instances pass that test, so an instance given to a vendored component
+// reads as before (an empty one adds nothing, not even a space). Every
+// member below is the port's own; the vendored constructor only defines the
+// same two fields first.
+class ClassNames extends VendoredClassNames {
   [key: string]: any
 
   static [key: string]: any
@@ -60,12 +66,6 @@ class ClassNames {
       .join(' ')
   }
 }
-
-// Until 7.F the vendored components keep their own copy and test
-// `instanceof` against it in `use()` and `join()`: these instances pass that
-// test, so an instance given to a vendored component reads as before (an
-// empty one adds nothing, not even a space).
-Object.setPrototypeOf(ClassNames.prototype, VendoredClassNames.prototype)
 
 const use = (...args: any[]) => new ClassNames().use(...args)
 const from = (...args: [any]) => new ClassNames().from(...args)
