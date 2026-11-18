@@ -222,6 +222,19 @@ const nextConfig = {
       ],
       sideEffects: false,
     })
+    // antd's ConfigProvider renders this only with a `tooltip.unique`
+    // config, which search never sets; both builds would load
+    // @rc-component/trigger and its popup stack for nothing (OD-49, T-007)
+    config.resolve.alias[
+      path.join(
+        __dirname,
+        'node_modules',
+        'antd',
+        'es',
+        'tooltip',
+        'UniqueProvider'
+      )
+    ] = false
     // The server would require their CommonJS builds (lib/index.js), which
     // load every module of the package; bundle their ES builds instead, as
     // the client does, so the server holds only the modules it renders
@@ -236,19 +249,6 @@ const nextConfig = {
           'index.js'
         )
       })
-      // antd's ConfigProvider renders this only with a `tooltip.unique`
-      // config, which search never sets; on the server it would load
-      // @rc-component/trigger and its popup stack for nothing
-      config.resolve.alias[
-        path.join(
-          __dirname,
-          'node_modules',
-          'antd',
-          'es',
-          'tooltip',
-          'UniqueProvider'
-        )
-      ] = false
       const bundled = new RegExp(
         `^(${ANTD_ES_PACKAGES.join('|')})(/|$)`.replace(/\//g, '\\/')
       )

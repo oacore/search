@@ -19,7 +19,12 @@ const fs = require('fs')
 const path = require('path')
 const zlib = require('zlib')
 
-const { buildDirs, openBuild, byCodePoint } = require('./adapters')
+const {
+  buildDirs,
+  openBuild,
+  byCodePoint,
+  bundledSources,
+} = require('./adapters')
 const { baselineBuild } = require('./adapters/reference')
 
 const BUDGET_PERCENT = 10
@@ -153,5 +158,21 @@ describe('T-007 @P1 bundle budget (first-load JS gzip per route)', () => {
       expect(entry.gzip).toBeGreaterThan(0)
       expect(entry.files).toBeGreaterThan(0)
     })
+  })
+})
+
+// antd's ConfigProvider imports its tooltip UniqueProvider unconditionally and
+// renders it only with `tooltip.unique`, which search never sets; both builds
+// alias it to an empty module (next.config.js), so no client chunk carries
+// the tooltip or @rc-component/trigger's popup stack (7.0 review, OD-49)
+describe('T-007 @P1 antd modules left out of the client chunks', () => {
+  test('T-007 @P1 no client chunk source map lists @rc-component/trigger or antd/es/tooltip', () => {
+    const build = openBuild(buildDirs('T-007'))
+    const listed = [...bundledSources(build, build.clientScripts())]
+      .filter((p) =>
+        /node_modules\/(@rc-component\/trigger|antd\/es\/tooltip)\//.test(p)
+      )
+      .sort(byCodePoint)
+    expect(listed).toEqual([])
   })
 })
