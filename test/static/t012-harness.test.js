@@ -28,12 +28,12 @@ const walk = (dir) => {
 // for the T-610 start-up time of Next 13.5 (owner SIGNED: 2026-11-05; was
 // 24b8faf8…) and for the antd <style> elements of T-602 and T-729
 // (OD-28(c)(a), decided 2026-11-18; was ab4e769d…) and for the cssinjs
-// cache-map probe in the T-728 MutationObserver log (OD-28(c)(a), 7.0 PR 4;
-// was 1485a7ba…)
+// cache-map probe in the T-728 MutationObserver log and antd's <style>
+// elements in the T-805 census (OD-28(c)(a), 7.0 PR 4; was 1485a7ba…)
 const PINNED_DOC_CONSTANTS = {
   t805: 'd4f5fa58f13465be33e010a65ff2217d92f25a35c3a65731f4f2662b0ef24f23',
   normalisations:
-    'ca3826732abc1062b7fa6cd3ba0b0f6b11827e5d0847000415a80582c286ccea',
+    '58063f1fdac53d937b4a151bf7da8d215394b94f8b92200f1da8529c3bed501d',
   adKeyRule: '6edfe76c66ed7ecb4ebe7e667a67ff8550230ececbf596119fb832a601ae08bd',
 }
 // seeded synthetic bootstrap of scripts/gate-stats.mjs (seed 20261020, 10,000
