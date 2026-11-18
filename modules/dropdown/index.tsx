@@ -1,12 +1,13 @@
 import React, { useEffect, useState } from 'react'
 import { Button, Card, DataProviderLogo } from '@oacore/design/lib/elements'
-import classNames from '@oacore/design/lib/utils/class-names'
 import { Popover } from '@oacore/design/lib/modules'
 import LogRocket from 'logrocket'
 
 import redirect from '../../public/static/images/redirect.svg'
 import styles from './styles.module.css'
 import { capitalizeFirstLetter } from '../../utils/titleCase'
+
+import classNames from 'components/common/class-names'
 
 const DropDown = ({
   title,

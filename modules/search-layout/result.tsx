@@ -1,8 +1,9 @@
 import React from 'react'
-import { classNames } from '@oacore/design/lib/utils'
 import { Card } from '@oacore/design'
 
 import styles from './styles.module.css'
+
+import * as classNames from 'components/common/class-names/namespace'
 
 const Result = ({ children, className, tag = 'div', ...restProps }: any) => (
   <Card

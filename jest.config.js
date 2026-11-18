@@ -24,6 +24,7 @@ const ALIASES = [
   'templates',
   'modules',
   'lib',
+  'components',
 ]
 
 const shared = {

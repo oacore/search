@@ -68,6 +68,29 @@ const IMPLS = {
   },
 }
 
+// `port` = the package with the 7.1 ports in place of their units, through
+// the paths the app now imports them from: DU-01 classNames
+// (components/common/class-names/namespace and components/common/class-names)
+IMPLS.port = () => {
+  const design = IMPLS.design()
+  const classNamesNamespace = require('components/common/class-names/namespace')
+  const classNamesModule = require('components/common/class-names')
+  return {
+    ...design,
+    name: 'port',
+    paths: {
+      ...design.paths,
+      '@oacore/design/lib/utils': {
+        ...design.paths['@oacore/design/lib/utils'],
+        classNames: classNamesNamespace,
+      },
+      '@oacore/design/lib/utils/class-names': classNamesModule,
+    },
+    classNamesNamespace,
+    classNamesDefault: classNamesModule.default,
+  }
+}
+
 const IMPL_NAMES = Object.keys(IMPLS)
 
 const implName = (env = process.env) => env.T417_IMPL || 'design'

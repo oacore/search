@@ -1,9 +1,9 @@
 import React, { useState, useRef } from 'react'
 import { Icon, ProgressSpinner } from '@oacore/design/lib/elements'
-import classNames from '@oacore/design/lib/utils/class-names'
 
 import styles from './styles.module.css'
 
+import classNames from 'components/common/class-names'
 import useOutsideClick from 'hooks/use-outside-click'
 
 const FILTERS_LABELS = [

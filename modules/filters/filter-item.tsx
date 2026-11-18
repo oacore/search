@@ -1,11 +1,11 @@
 import React from 'react'
 import { Icon } from '@oacore/design/lib'
-import classNames from '@oacore/design/lib/utils/class-names'
 import { useStore as useStoreApi } from 'zustand'
 import { useShallow } from 'zustand/react/shallow'
 
 import styles from './styles.module.css'
 
+import classNames from 'components/common/class-names'
 import { observe, useStore } from 'store'
 
 const FilterItem = observe(

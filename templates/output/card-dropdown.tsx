@@ -1,11 +1,11 @@
 import React, { useMemo, useState } from 'react'
 import { Card, Icon, Link } from '@oacore/design/lib/elements'
-import classNames from '@oacore/design/lib/utils/class-names'
 
 import styles from './card-dropdown.module.css'
 import { checkType } from '../../utils/data-providers-transform'
 import { capitalizeFirstLetter } from '../../utils/titleCase'
 
+import classNames from 'components/common/class-names'
 import { formatDate, getAssetsPath } from 'utils/helpers'
 import useCopyToClipboard from 'hooks/use-copy-to-clipboard'
 import useDateTimeZone from 'hooks/use-date-time-zone'

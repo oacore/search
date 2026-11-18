@@ -1,8 +1,9 @@
 import React from 'react'
 import dynamic from 'next/dynamic'
-import { classNames } from '@oacore/design/lib/utils'
 
 import styles from './styles.module.css'
+
+import * as classNames from 'components/common/class-names/namespace'
 
 const Map = dynamic(() => import('./map'), {
   ssr: false,

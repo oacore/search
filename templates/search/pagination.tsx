@@ -1,10 +1,10 @@
 import React, { useEffect } from 'react'
 import { Button, Icon } from '@oacore/design/lib'
-import classNames from '@oacore/design/lib/utils/class-names'
 import { useRouter } from 'next/router'
 
 import styles from './styles.module.css'
 
+import classNames from 'components/common/class-names'
 import { usePagination, DOTS } from 'hooks/use-pagination'
 
 const Pagination = ({ totalCount, pageSize, siblingCount, urlPage }: any) => {

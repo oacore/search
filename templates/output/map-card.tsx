@@ -1,9 +1,9 @@
 import React from 'react'
 import { Card } from '@oacore/design'
-import { classNames } from '@oacore/design/lib/utils'
 
 import styles from './styles.module.css'
 
+import * as classNames from 'components/common/class-names/namespace'
 import Map from 'modules/map'
 
 const MapCard = ({ id, metadata }: any) => (

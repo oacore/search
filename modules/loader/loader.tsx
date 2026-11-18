@@ -1,7 +1,8 @@
 import React from 'react'
-import classNames from '@oacore/design/lib/utils/class-names'
 
 import styles from './loader.module.css'
+
+import classNames from 'components/common/class-names'
 
 // TODO: If we will need to use loader circle component in different
 // components - move it to Design library

@@ -1,7 +1,8 @@
 import React from 'react'
-import { classNames } from '@oacore/design/lib/utils'
 
 import styles from './styles.module.css'
+
+import * as classNames from 'components/common/class-names/namespace'
 
 const Search: any = ({
   children,

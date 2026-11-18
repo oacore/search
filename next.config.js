@@ -292,6 +292,7 @@ const nextConfig = {
       'templates': path.join(__dirname, 'templates'),
       'modules': path.join(__dirname, 'modules'),
       'lib': path.join(__dirname, 'lib'),
+      'components': path.join(__dirname, 'components'),
       'react': path.join(__dirname, 'node_modules', 'react'),
       'react-dom': path.join(__dirname, 'node_modules', 'react-dom'),
     })

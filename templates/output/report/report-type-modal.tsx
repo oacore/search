@@ -1,11 +1,11 @@
 import React from 'react'
 import { Modal, Button, Icon, Card } from '@oacore/design'
-import classNames from '@oacore/design/lib/utils/class-names'
 
 import { useReportController } from '../hooks'
 import { UPDATE_OPTIONS } from '../utils/dummy-data'
 import styles from './styles.module.css'
 
+import classNames from 'components/common/class-names'
 import { observe } from 'store'
 
 const selectOperation = (state?: any) => ({ updateOption: state.updateOption })

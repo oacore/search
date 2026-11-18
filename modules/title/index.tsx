@@ -1,6 +1,7 @@
 import React from 'react'
 import Head from 'next/head'
-import { classNames } from '@oacore/design/lib/utils'
+
+import * as classNames from 'components/common/class-names/namespace'
 
 const Title = ({ children, hidden = false, tag: Tag = 'h1' }: any) => {
   if (!(typeof children === 'string'))
