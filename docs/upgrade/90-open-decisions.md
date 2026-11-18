@@ -44,7 +44,7 @@ Status lines: `OPEN (default: X)`: no owner answer, the plan runs under X. `DECI
 |OD-25|Fixture recording|DECIDED|once, scrubbed|X40.21, OQ-5|2.2|2.2 PR|
 |OD-26|`future.webpack5` step|OPEN|yes (W4b)|X20.2|W4b|record|
 |OD-27|Text/analytics libs|DECIDED|vendor i18n 6.8 data; ga4 W4c|X02.11-12, OQ-13|W0|record|
-|OD-28|Parity contract, ledger|DECIDED|approve; (c) open|X90.2, OQ-9|2.1|2.8; (c) 7.0|
+|OD-28|Parity contract, ledger|DECIDED|approve; (c) approve (2026-11-18)|X90.2, OQ-9|2.1|2.8; (c) 7.0|
 |OD-29|CI and deploy gating|WITHDRAWN|today's deploy process|X50.1, OQ-4|-|-|
 |OD-30|Harness build|OPEN|separate build|X40.30|2.1|record|
 |OD-31|Change control|DECIDED|B: re-baseline (D15)|X00.6, OQ-2|2.4|each AD row|
@@ -150,7 +150,7 @@ Phase 2: OD-24, OD-25 and OD-28 gate 2.1-2.2 (X90.1). OD-03 and OD-32 are needed
 **DECIDED (2026-10-20, owner confirmed the recommended defaults): vendor the 250-name `en` map of `i18n-iso-countries` 6.8.0 as owned data and drop the dependency (CS-I18N-1, W0): no text change; `react-ga4` → 3.0.1 at W4c (CS-GA-1) (OQ-13).** 7.14.0 changes 9 names (R-031). `react-ga4` 3 is ESM-only (builds from Next 11.1.4). i18n options: B 7.14.0 plus an override map; C accept the 9 changes (D1 waiver).
 
 ### OD-28 Parity contract and ledger
-**DECIDED (2026-10-20, owner confirmed the recommended defaults): approve (a) the parity contract (40 §1, console output is behaviour) and (b) the accepted-diff ledger (42 §8); (c) phase-7 amendments stay OPEN (default: approve; needed by 7.0): T-602 and T-729 ignore antd `<style>` elements; inside replaced units (root plus portals) wrappers, nesting, class tokens, `style` and unread `data-*` may change; behavioural attributes (40 §1), roles, names, focus order and keyboard may not (80 §0) (OQ-9).**
+**DECIDED (2026-10-20, owner confirmed the recommended defaults): approve (a) the parity contract (40 §1, console output is behaviour) and (b) the accepted-diff ledger (42 §8); (c) phase-7 amendments DECIDED 2026-11-18, default approve, decided by the work session under the owner's lean direction ("Start Phase 7"): T-602 and T-729 ignore antd `<style>` elements; inside replaced units (root plus portals) wrappers, nesting, class tokens, `style` and unread `data-*` may change; behavioural attributes (40 §1), roles, names, focus order and keyboard may not (80 §0) (OQ-9).**
 
 ### OD-29 CI and deploy gating
 **WITHDRAWN (2026-10-20, owner in chat: not related to the upgrade).** The plan uses today's deploy process unchanged: a merge to `main` deploys prod (`aks_deploy.yml`), stage works as today, the nightly stays as it is. Rollback = revert the merge and let the existing workflow redeploy, or re-run the deploy workflow on the previous commit (01 §5). R-088 stays documented, mitigated by the merge rule: a step PR merges only after the full pre-merge suite is green, in working hours, and prod is watched 48 h with the existing monitoring (01 §4). No gate depends on a stage soak or on deploy by digest. Was: DECIDED (OQ-4): stage cron on `stage` (CS-OPS-2), prod only from `main` with `paths-ignore` and concurrency (CS-OPS-3), deploy by digest (CS-OPS-4), nightly build-only, deploy workflows calling `ci` (CI-6); all WITHDRAWN.

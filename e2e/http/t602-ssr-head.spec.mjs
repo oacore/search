@@ -271,7 +271,7 @@ test.describe('T-602 @P0 SSR head', () => {
   }) => {
     const origins = stackOrigins(p2Env)
     const buildId = p2Env.build ? p2Env.build.buildId : null
-    expect(NORMALISATIONS.head).toHaveLength(10)
+    expect(NORMALISATIONS.head).toHaveLength(11)
     for (const p of T602_PAGES) {
       const raw = await load(request, p2Env, p)
       const entry = {

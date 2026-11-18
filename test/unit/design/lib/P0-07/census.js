@@ -33,6 +33,8 @@ const {
   screen,
 } = require('../../../../utils/render')
 const { FIXED_NOW } = require('../../../../utils/clock')
+// OD-28(c)(b): the units replaced by antd (unitDom below)
+const replacedUnits = require('../../../../../e2e/fixtures/replaced-units.json')
 
 const INTERACTIONS = [
   'click',
@@ -143,8 +145,36 @@ const serialize = (node, depth = 0, out = []) => {
   return out
 }
 
+// OD-28(c)(b) (80 §0 item 2): a unit listed in e2e/fixtures/replaced-units.json
+// (replaced by antd) is compared without wrappers, nesting, class, style and
+// data-*: every node one level deep, div/span elements left with no attribute
+// not written, whitespace-only text dropped. Tags, the other attributes, text
+// and order stay compared. Empty list: every unit is serialised in full.
+const REPLACED_DUS = new Set(replacedUnits.units.map((u) => u.du))
+const unitAttr = (n) => n !== 'class' && n !== 'style' && !n.startsWith('data-')
+const serializeReplaced = (node, out = []) => {
+  for (const child of Array.from(node.childNodes)) {
+    if (child.nodeType === 1) {
+      const tag = child.tagName.toLowerCase()
+      const a = Array.from(child.attributes)
+        .filter((x) => unitAttr(x.name))
+        .map((x) => `${x.name}=${literal(x.value)}`)
+        .join(' ')
+      if (!((tag === 'div' || tag === 'span') && !a))
+        out.push(`  <${tag}${a ? ` ${a}` : ''}>`)
+      serializeReplaced(child, out)
+    } else if (child.nodeType === 3) {
+      if (child.data.trim()) out.push(`  ${literal(child.data)}`)
+    } else if (child.nodeType === 8) out.push(`  <!--${child.data}-->`)
+  }
+  return out
+}
+
 // the unit's DOM: everything in body (RTL's container first, then portals)
-const unitDom = () => serialize(document.body)
+const unitDom = (unit) =>
+  unit && REPLACED_DUS.has(unit.du)
+    ? [`<unit ${unit.du}>`, ...serializeReplaced(document.body)]
+    : serialize(document.body)
 
 const unitElements = () =>
   Array.from(document.body.querySelectorAll('*')).filter(
@@ -534,7 +564,7 @@ const compact = (obs) => (Object.keys(obs).length ? obs : '-')
 const staticCensus = async (unit, stateName, impl, opts) => {
   const mounted = await mountState(unit, stateName, impl, opts)
   const out = {
-    dom: unitDom(),
+    dom: unitDom(unit),
     mount: compact({
       ...(mounted.logs.network.length ? { n: [...mounted.logs.network] } : {}),
       ...(mounted.logs.console.length
@@ -631,7 +661,7 @@ const overlayCensus = async (unit, impl, opts) => {
   {
     const mounted = await mountState(unit, state, impl, opts)
     result.open = compact(await observe(mounted, () => open(mounted.ctx)))
-    result.openDom = unitDom()
+    result.openDom = unitDom(unit)
     await unmountState(mounted)
   }
   for (const event of WINDOW_EVENTS) {

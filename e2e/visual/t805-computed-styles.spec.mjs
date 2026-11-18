@@ -16,7 +16,9 @@
 //   c5  phase 7 (antd) cascade probes and layer rules: today no @layer rule, no CSS-in-JS sheet or style
 //       element, no ant- class or --ant custom property on any page shell, and the design's global element
 //       rules (R-087: button, label, input, select, textarea, ul) on bare probes = B0; the probes antd adds at
-//       7.0 (80 §1 PR 1) compare against this record.
+//       7.0 (80 §1 PR 1) compare against this record. The 7.0 layer probes: a rule in `@layer antd` loses to the
+//       unlayered search and design CSS on bare probes and app elements, the same rule unlayered wins = B0
+//       (census.mjs layerProbes).
 // Baselines: JSON next to this spec (expectJsonBaseline; host baseline macOS arm64, owner notes §1). Pages are
 // settled first (fonts, images, quiet network; 40 §5); the fixed clock; cookie state `essential` unless the
 // state is the cookie popup.
@@ -46,6 +48,7 @@ import {
   mediaMatches,
   layerCensus,
   probeCensus,
+  layerProbes,
 } from '../lib/P1-06/census.mjs'
 import {
   expectJsonBaseline,
@@ -78,6 +81,16 @@ const SHELLS = [
   { id: 'providers', path: '/data-providers/' },
 ]
 const SHELLS_C4 = [...SHELLS, { id: 'provider', path: '/data-providers/86/' }]
+// c5 layer probes: the first app element of each selector on /outputs/update/
+const LAYER_TARGETS = [
+  '#__next header button',
+  '#__next button',
+  '#__next a',
+  '#__next input',
+  '#__next label',
+  '#__next form',
+  '#__next h1',
+]
 
 // the exclusion list of this engine: absent (null) = not captured yet for the engine, which fails the census
 function exclusions(browserName) {
@@ -539,6 +552,32 @@ test.describe('T-805 c5 phase 7 cascade probes and layer rules', () => {
       // the design styles a bare button (lib/elements/button/button.css): the probe differs from a <div>
       expect(Object.keys(probes.probes.button).length).toBeGreaterThan(0)
       await expectJsonBaseline(`t805-c5-probes-${w}`, {
+        url: rel(p2Env, page.url()),
+        viewport: page.viewportSize(),
+        ...probes,
+      })
+    })
+
+  for (const w of ENGINE_WIDTHS)
+    test(`T-805 c5 @P1 layer probes ${w}: a rule in @layer antd loses to the unlayered search and design CSS, the same rule unlayered wins = B0`, async ({
+      page,
+      p2Env,
+      browserName,
+    }) => {
+      const exclude = exclusions(browserName)
+      await page.addInitScript(installHelpers)
+      const { tracker } = await openAt(page, '/outputs/update/', w)
+      await settled(page, tracker)
+      const probes = await page.evaluate(layerProbes, {
+        exclude,
+        targets: LAYER_TARGETS,
+      })
+      // the design styles a bare button and the app's own CSS its button: both beat the layered rule
+      expect(probes.targets['probe button'].author.length).toBeGreaterThan(0)
+      expect(probes.targets['#__next button'].author.length).toBeGreaterThan(0)
+      // the layer is live: a UA or inherited value gives way to it
+      expect(probes.targets['probe button'].layer.length).toBeGreaterThan(0)
+      await expectJsonBaseline(`t805-c5-layer-probes-${w}`, {
         url: rel(p2Env, page.url()),
         viewport: page.viewportSize(),
         ...probes,

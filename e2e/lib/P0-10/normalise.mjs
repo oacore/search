@@ -5,6 +5,8 @@
 //   Post-hydration head (T-729): the same document head, live; only the Next-owned elements (script/preload/
 //   prefetch tags of /_next/, the CSS Next injects on client navigation, next-head-count), build ID and chunk
 //   hashes are removed; every other element is kept in document order (the corruption is the order and count).
+//   antd <style> elements (T-602 and T-729, OD-28(c)(a), 80 §0 item 2): the SSR block style[data-antd-ssr] of
+//   pages/_document and the @ant-design/cssinjs runtime tags (ANTD_STYLE_ATTRS below) are dropped with their CSS.
 //   Classes (T-605): hash suffix -> [name]_[local].
 //   Server output (T-610): buildId, other Next-owned keys, console.time labels and durations
 //   (pages/search/index.jsx:49-66), allow-listed Next 13.5/16 uncaughtException lines, the line:column numbers of
@@ -29,12 +31,14 @@ export const NORMALISATIONS = {
     'build ID and chunk hashes replaced',
     'inter-tag whitespace ignored (DOM children only)',
     'attribute order ignored (sorted)',
+    'antd <style> elements dropped (style[data-antd-ssr], cssinjs style[data-css-hash|data-token-hash|data-ant-cssinjs-cache-path]; OD-28(c)(a))',
   ],
   classes: ['CSS-module hash suffix: [name]_[local]__[hash] -> [name]_[local]'],
   postHydrationHead: [
     'Next-owned elements dropped (_next/ scripts, preload/prefetch/stylesheet links, style[data-n-href], noscript[data-n-css], next-head-count)',
     'build ID and chunk hashes replaced',
     'attribute order ignored (sorted)',
+    'antd <style> elements dropped (style[data-antd-ssr], cssinjs style[data-css-hash|data-token-hash|data-ant-cssinjs-cache-path]; OD-28(c)(a))',
   ],
   serverOutput: [
     'buildId and other Next-owned keys of __NEXT_DATA__ replaced',
@@ -92,6 +96,31 @@ export function replaceBuild(value, buildId) {
     )
 }
 
+// ---------- antd <style> elements (T-602, T-729; OD-28(c)(a)) ----------
+// data-antd-ssr: the SSR block pages/_document writes (80 §1, CS-AN-1 part 2). The runtime tags, read from the
+// source of @ant-design/cssinjs 2.1.2 (the copy antd 6.7.1 resolves) and 2.2.0, identical in both: every
+// <style> the library writes goes through @rc-component/util updateCSS with `mark: ATTR_MARK`, so it carries
+// data-css-hash (StyleContext.js ATTR_MARK; useStyleRegister, useCacheToken, useCSSVarRegister, and the
+// extractStyle output via util toStyleStr); token and CSS-variable sheets add data-token-hash (ATTR_TOKEN);
+// the SSR cache map is style[data-ant-cssinjs-cache-path] (util/cacheMapUtil.js ATTR_CACHE_MAP). data-rc-order
+// and data-rc-priority ride along but are not a mark of their own: the scroll locker of @rc-component/portal
+// (useScrollLocker.js, `html body { overflow-y: hidden }` while a modal is open) writes a <style> with
+// data-rc-order and no cssinjs mark; it is behaviour and stays compared. data-cache-path (dev builds only) is
+// always beside data-css-hash.
+export const ANTD_STYLE_ATTRS = [
+  'data-antd-ssr',
+  'data-css-hash',
+  'data-token-hash',
+  'data-ant-cssinjs-cache-path',
+]
+export const isAntdStyle = (el) =>
+  el.tag === 'style' && ANTD_STYLE_ATTRS.some((a) => a in el.attrs)
+const ANTD_STYLE_TAG = new RegExp(
+  `^<style\\b[^>]*\\s(${ANTD_STYLE_ATTRS.join('|')})(?=[\\s=/>])`,
+  'i'
+)
+export const isAntdStyleTag = (tagText) => ANTD_STYLE_TAG.test(tagText)
+
 // ---------- SSR head (T-602, T-729) ----------
 const SEO_META = /^(citation_|DC\.|DCTERMS\.)/
 export function classifyHeadElement(el) {
@@ -121,6 +150,7 @@ export function classifyHeadElement(el) {
       return 'next'
     return 'other'
   }
+  if (isAntdStyle(el)) return 'antd'
   if (tag === 'noscript' && 'data-n-css' in a) return 'next'
   // the page CSS Next 10 inserts on a client navigation (<style data-n-href="/_next/static/css/...">)
   if (tag === 'style' && /\/_next\//.test(a['data-n-href'] || '')) return 'next'
@@ -161,7 +191,7 @@ export function normaliseHead(head, { origins = [], buildId = null } = {}) {
   const other = []
   for (const el of head) {
     const kind = classifyHeadElement(el)
-    if (kind === 'next') continue
+    if (kind === 'next' || kind === 'antd') continue
     const c = clean(el)
     if (kind === 'seo') seo.push(c)
     else if (kind === 'favicon') favicons.push(c)
@@ -172,8 +202,8 @@ export function normaliseHead(head, { origins = [], buildId = null } = {}) {
     JSON.stringify(x) < JSON.stringify(y)
       ? -1
       : JSON.stringify(x) > JSON.stringify(y)
-      ? 1
-      : 0
+        ? 1
+        : 0
   )
   return { seo, favicons, frame, other }
 }
@@ -184,10 +214,10 @@ export const seoNames = (seo) =>
     e.tag === 'meta'
       ? e.attrs.name
       : e.tag === 'script'
-      ? 'ld+json'
-      : e.tag === 'title'
-      ? 'title'
-      : e.tag
+        ? 'ld+json'
+        : e.tag === 'title'
+          ? 'title'
+          : e.tag
   )
 
 // ---------- post-hydration head (T-729) ----------
@@ -196,7 +226,8 @@ export const seoNames = (seo) =>
 export function headSequence(head, { origins = [], buildId = null } = {}) {
   const out = []
   for (const el of head) {
-    if (classifyHeadElement(el) === 'next') continue
+    const kind = classifyHeadElement(el)
+    if (kind === 'next' || kind === 'antd') continue
     const attrs = {}
     for (const [k, v] of Object.entries(el.attrs))
       if (!DROP_ATTRS.has(k))
@@ -224,8 +255,8 @@ export const sequenceNames = (seq) =>
       return a.name
         ? `meta[name=${a.name}]`
         : a.charset !== undefined
-        ? 'meta[charset]'
-        : 'meta'
+          ? 'meta[charset]'
+          : 'meta'
     if (e.tag === 'link') return `link[${a.rel}${a.sizes ? ` ${a.sizes}` : ''}]`
     if (e.tag === 'script')
       return a.src ? `script[src=${a.src}]` : `script[${a.type || 'inline'}]`
@@ -284,16 +315,17 @@ export function normaliseFindings(html, messages, { origins = [] } = {}) {
   for (const m of messages) {
     const tagText =
       typeof m.offset === 'number' ? startTagAt(html, m.offset) : ''
-    if (tagText && isNextOwnedTag(tagText)) continue
+    if (tagText && (isNextOwnedTag(tagText) || isAntdStyleTag(tagText)))
+      continue
     const inHead = headEnd < 0 || (m.offset ?? 0) < headEnd
     const selector =
       m.selector && /^html > head > /.test(m.selector) && tagText
         ? headDescriptor(tagText)
         : m.selector
-        ? m.selector
-        : inHead
-        ? 'head'
-        : null
+          ? m.selector
+          : inHead
+            ? 'head'
+            : null
     out.push({
       ruleId: m.ruleId,
       severity: m.severity,
