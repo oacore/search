@@ -321,6 +321,67 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(view.container.firstChild.getAttribute('class')).toBe('k j')
   })
 
+  test('T-417 c1 @P0 classNames: chaining, snapshots, module merge, own keys and the app instances inside the components (60 §6 row 13)', async () => {
+    const ns = impl.classNamesNamespace
+    const Cls = impl.classNamesDefault
+    // every call returns the same instance
+    const chain = ns.use('a')
+    expect(chain.use('b')).toBe(chain)
+    expect(chain.from({})).toBe(chain)
+    expect(chain.join('c')).toBe(chain)
+    expect(String(chain)).toBe('a b c')
+    expect(String(chain)).toBe('a b c')
+    // the last join wins; falsy appendices are dropped
+    expect(String(ns.use('a').join('b').join('c'))).toBe('a c')
+    expect(String(ns.use('a').join(0))).toBe('a')
+    expect(String(ns.use('a').join(''))).toBe('a')
+    expect(String(ns.use('a').join(Cls.use()))).toBe('a')
+    expect(String(ns.use().join('z'))).toBe('z')
+    // a ClassNames inside use() and join() is read when it is passed
+    const inner = Cls.use('i')
+    const outer = ns.use(inner)
+    const joined = ns.use('o').join(inner)
+    inner.use('later')
+    expect(String(outer)).toBe('i')
+    expect(String(joined)).toBe('o i')
+    // modules merge; only own names map, inherited names stay as written
+    expect(
+      String(ns.from({ a: 'A' }).from({ b: 'B' }).use('a b toString'))
+    ).toBe('A B toString')
+    expect(String(Cls.use({ x: true }).from({ x: 'X' }))).toBe('X')
+    // own keys: appendix appears with the first join
+    expect(Object.keys(ns.use('a'))).toEqual(['classList', 'module'])
+    expect(Object.keys(ns.use('a').join('b'))).toEqual([
+      'classList',
+      'module',
+      'appendix',
+    ])
+    expect(Object.keys(Cls).sort()).toEqual(['from', 'use'])
+    // an instance as className of a component that joins it (Card, Button,
+    // Modal: `.join(className)`): empty adds nothing, not even a space
+    const classOf = async (element) => {
+      const v = await mount(element)
+      const value = v.container.firstChild.getAttribute('class')
+      v.unmount()
+      return value
+    }
+    const card = await classOf(<I.Card>x</I.Card>)
+    expect(await classOf(<I.Card className={ns.use()}>x</I.Card>)).toBe(card)
+    expect(
+      await classOf(<I.Card className={ns.use(undefined)}>x</I.Card>)
+    ).toBe(card)
+    expect(await classOf(<I.Card className={ns.use('extra')}>x</I.Card>)).toBe(
+      `${card} extra`
+    )
+    const button = await classOf(<I.Button>x</I.Button>)
+    expect(await classOf(<I.Button className={Cls.use()}>x</I.Button>)).toBe(
+      button
+    )
+    expect(
+      await classOf(<I.Button className={ns.use('p', { q: true })}>x</I.Button>)
+    ).toBe(`${button} p q`)
+  })
+
   test('T-417 c1 @P0 useCookie: absent cookies give the declared defaults, "true"/"false" become booleans, other values stay strings', async () => {
     const Probe = ({ name }) => (
       <output data-name={name}>{String(impl.useCookie(name))}</output>
