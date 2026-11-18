@@ -722,3 +722,35 @@ export function layerProbes({ exclude, targets }) {
   })
   return { app, targets: out }
 }
+
+// T-805 c5 `!important` under layers (7.0 review, R-087): a layered `!important` beats an unlayered one, the
+// reverse of normal declarations. A probe <div> carries the design's `.sr-only` helper (unlayered, every
+// declaration `!important`, styles/global/design/helpers.css); one rule in `@layer antd` sets three of its
+// properties, first as normal declarations (they lose to the helper), then `!important` (they win). So a
+// replaced unit must not put a design `!important` helper on an antd element whose sheet sets the same
+// property `!important` (80 §3 per-PR acceptance item 8).
+export function importantProbe() {
+  const MARK = 'data-p106-important-target'
+  const PROPS = ['position', 'width', 'margin-top']
+  const el = document.createElement('div')
+  el.className = 'sr-only'
+  el.setAttribute(MARK, '')
+  el.textContent = 'x'
+  document.body.appendChild(el)
+  const read = () => {
+    const cs = getComputedStyle(el)
+    return Object.fromEntries(PROPS.map((n) => [n, cs.getPropertyValue(n)]))
+  }
+  const design = read()
+  const probe = document.createElement('style')
+  document.head.appendChild(probe)
+  const decls = (imp) =>
+    `position: static${imp}; width: 37px${imp}; margin-top: 0${imp};`
+  probe.textContent = `@layer antd { [${MARK}] { ${decls('')} } }`
+  const layeredNormal = read()
+  probe.textContent = `@layer antd { [${MARK}] { ${decls(' !important')} } }`
+  const layeredImportant = read()
+  probe.remove()
+  el.remove()
+  return { design, layeredNormal, layeredImportant }
+}
