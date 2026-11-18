@@ -195,6 +195,22 @@ const nextConfig = {
       })
     }
 
+    // The @ant-design and @rc-component packages declare no `sideEffects`,
+    // so a module that only re-exports keeps every module it names. Their
+    // modules have no import-time side effect: mark them so, as antd does for
+    // its own (package.json `sideEffects: ["*.css"]`), so the client build
+    // keeps only what the providers use (OD-49).
+    if (!isServer) {
+      rules.push({
+        test: /\.m?js$/,
+        include: [
+          /[\\/]node_modules[\\/]@ant-design[\\/]/,
+          /[\\/]node_modules[\\/]@rc-component[\\/]/,
+        ],
+        sideEffects: false,
+      })
+    }
+
     // logrocket 12 (171 KB of source) is larger than the 160 KB from which
     // Next moves a node_modules module into a chunk of its own (the `lib`
     // split chunk), which would add one more script to every page. Keep the
