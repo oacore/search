@@ -9269,3 +9269,14 @@
   step: '7.1.3'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+- id: AD-844
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-02 port (7.1.3): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list beside AD-061, AD-201, AD-842)"
+  from: "AD-842's list: 4 entries external commonjs @oacore/design/lib among 30"
+  to: "3 entries external commonjs @oacore/design/lib among 29; the other entries unchanged"
+  reason: "T-016 c2. Step 7.1.3 (DV8): modules/filters/filter-item.tsx imported only Icon from @oacore/design/lib; it now imports components/common/icon, so its server map no longer lists that external. externals [] (AD-140) holds; the client still bundles the 108 design modules. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.3'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
