@@ -6,6 +6,7 @@ const { withSentryConfig } = require('@sentry/nextjs/config')
 const envConfig = require('./env.config')
 const cspConfig = require('./csp.config')
 const helpers = require('./utils/helpers')
+const { serverStubAliases } = require('./utils/server-stubs')
 
 // packages the antd providers import, bundled from their ES builds on the
 // server (webpack() below)
@@ -279,6 +280,15 @@ const nextConfig = {
           ? (data, callback) =>
               bundled.test(data.request) ? callback() : external(data, callback)
           : external
+      )
+    }
+    // the client-only parts of the antd units render nothing on the server:
+    // there `<name>.server.<ext>` beside a module under components/ replaces it
+    // (utils/server-stubs.js, T-611 heap); the client keeps the module
+    if (isServer) {
+      Object.assign(
+        config.resolve.alias,
+        serverStubAliases(path.join(__dirname, 'components'))
       )
     }
 

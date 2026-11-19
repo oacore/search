@@ -12,6 +12,10 @@
 // DU-09 since 7.1.12: the client build resolves the vendored header.js to the port
 // (next.config.js), so the IMPL=design states du-09-bar-* run the port's code on the client and
 // IMPL=design equals the port there; DU-09's evidence is the frozen 7.0 captures (c2) and T-417 c1.
+// CASCADE (7.2, antd's CSS in old browsers; records/7.2.md): `nolayer` deletes every @layer block and
+// statement from the page's sheets before the shot, as the .browserslistrc versions without cascade layers
+// drop them; `nowhere` also deletes every style rule with a :where() selector, as the versions without
+// :where() drop it. Unset, nothing is deleted. Each antd unit is 0 px under both.
 // The harness page path is not a gateway route, so pages load through the allow-all proxy; their assets
 // (assetPrefix /static/search) are fetched through the gateway, which maps /static/search/* to the app's
 // /* exactly as in production (kube/prod/httproute.yaml).
@@ -22,6 +26,9 @@ import { expectPixelExact } from '../fixtures/pixel-exact.mjs'
 import { spriteCheck, useBox } from '../fixtures/visual-ready.mjs'
 
 const IMPL = process.env.IMPL || 'design'
+const CASCADE = process.env.CASCADE || ''
+if (!['', 'nolayer', 'nowhere'].includes(CASCADE))
+  throw new Error(`T-802: unknown CASCADE ${CASCADE}`)
 const HEIGHTS = { 1440: 900, 375: 812 }
 const LONG_OPTION =
   'A very long suggestion that is much wider than the input of the select and has to wrap or overflow somewhere in the menu'
@@ -397,12 +404,46 @@ const settleAnimations = async (page) => {
     .toBe(true)
 }
 
+// the rules an old browser of .browserslistrc would not have (CASCADE above); returns the count deleted
+const emulateCascade = async (page) => {
+  if (!CASCADE) return
+  const deleted = await page.evaluate((mode) => {
+    let n = 0
+    const strip = (owner) => {
+      const rules = owner.cssRules
+      for (let i = rules.length - 1; i >= 0; i -= 1) {
+        const rule = rules[i]
+        const layer =
+          (typeof CSSLayerBlockRule !== 'undefined' &&
+            rule instanceof CSSLayerBlockRule) ||
+          (typeof CSSLayerStatementRule !== 'undefined' &&
+            rule instanceof CSSLayerStatementRule)
+        const where =
+          mode === 'nowhere' &&
+          rule instanceof CSSStyleRule &&
+          rule.selectorText.includes(':where(')
+        if (layer || where) {
+          owner.deleteRule(i)
+          n += 1
+        } else if (rule.cssRules) strip(rule)
+      }
+    }
+    for (const sheet of document.styleSheets) strip(sheet)
+    return n
+  }, CASCADE)
+  test
+    .info()
+    .annotations.push({ type: 'cascade', description: `${CASCADE} ${deleted}` })
+  await settleAnimations(page)
+}
+
 async function captureState(page, p2Env, c, width) {
   if (process.env.RECORD === '1' && IMPL !== 'design')
     throw new Error('T-802: captures are recorded only with IMPL=design')
   const root = await openState(page, p2Env, c, width)
   await act(page, c)
   await settleAnimations(page)
+  await emulateCascade(page)
   const target = targetOf(page, root, c)
   if (target !== page) await expect(target).toBeVisible()
   await expectPixelExact(target, `${c.name}-${width}.png`, { fullPage: false })
@@ -462,6 +503,7 @@ test.describe('T-802 @P0 component visuals', () => {
         const root = await openState(page, p2Env, c, width)
         await act(page, c)
         await settleAnimations(page)
+        await emulateCascade(page)
         const box = root.getByRole('combobox')
         await expect(box).toHaveValue(c.edge.value)
         await expect(box).toHaveAttribute(
