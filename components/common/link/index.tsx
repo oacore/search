@@ -69,7 +69,7 @@ const ANT_DEFAULTS = {
  *
  * See more: https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-a-element
  */
-const BaseLink = forwardRef(
+const BaseLink: any = forwardRef(
   (
     {
       children,
@@ -131,7 +131,7 @@ const BaseLink = forwardRef(
 
 BaseLink.displayName = 'BaseLink'
 
-const Link = forwardRef(
+const Link: any = forwardRef(
   ({ children, external = false, icon = external, ...restProps }: any, ref) => {
     const ownProps: any = {}
     if (external) {
