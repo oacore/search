@@ -146,6 +146,7 @@ const CAPTURES = [
   C('du-11-visible', { action: 'tippy-shown', target: 'viewport' }),
   C('du-12-items'),
   C('du-13-sizes', { use: 3 }),
+  C('du-13-images', { logos: 5 }),
   C('du-13-no-default'),
   C('du-14-default'),
   C('du-14-fixed', { target: 'viewport' }),

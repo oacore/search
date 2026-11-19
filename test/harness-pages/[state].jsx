@@ -150,6 +150,10 @@ const ICON_IDS = [
 // logo fixtures exist for these providers (test/fixtures/api/logos)
 const PROVIDER_A = { id: 86, name: 'Open Research Online' }
 const PROVIDER_B = { id: 2313, name: 'Aberdeen University Research Archive' }
+// DU-13 images: a provider logo as the app loads it (the proxy serves it),
+// and an image that does not decode
+const LOGO_A = `https://api.core.ac.uk/data-providers/${PROVIDER_A.id}/logo`
+const LOGO_BROKEN = 'data:image/png;base64,AA=='
 
 const SELECT_OPTIONS = [
   { id: 1, icon: '#magnify', value: 'Option A' },
@@ -563,6 +567,18 @@ const STATES = {
       <I.DataProviderLogo alt="Logo sm" imageSrc="" size="sm" />
       <I.DataProviderLogo alt="Logo md" imageSrc="" size="md" />
       <I.DataProviderLogo alt="Logo lg" imageSrc="" size="lg" />
+    </div>
+  ),
+  // the image branch (an <img> child of the Avatar root): every size, no
+  // circle, broken
+  'du-13-images': (I) => (
+    <div>
+      <I.DataProviderLogo alt="Logo sm" imageSrc={LOGO_A} size="sm" />
+      <I.DataProviderLogo alt="Logo md" imageSrc={LOGO_A} size="md" />
+      <I.DataProviderLogo alt="Logo ml" imageSrc={LOGO_A} size="ml" />
+      <I.DataProviderLogo alt="Logo lg" imageSrc={LOGO_A} size="lg" />
+      <I.DataProviderLogo alt="Plain" imageSrc={LOGO_A} useDefault={false} />
+      <I.DataProviderLogo alt="Broken" imageSrc={LOGO_BROKEN} size="ml" />
     </div>
   ),
   'du-13-no-default': (I) => (
