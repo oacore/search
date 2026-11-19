@@ -784,7 +784,7 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(markup(<MM />)).toBe('<span></span>')
     expect(markup(<MM>{5}</MM>)).toBe('<span></span>')
     expect(markup(<MM>{['a', 'b']}</MM>)).toBe('<span></span>')
-    expect(markup(<MM>{''}</MM>)).toBe('<span></span>')
+    expect(markup(React.createElement(MM, null, ''))).toBe('<span></span>')
     expect(
       markup(
         <MM className="c" id="i">
@@ -808,15 +808,15 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     // a displayMode prop reaches every formula (the options are the
     // formula's prototype)
     expect(
-      box(<MM displayMode>{'$x$'}</MM>).querySelectorAll('.katex-display')
+      box(<MM displayMode>$x$</MM>).querySelectorAll('.katex-display')
     ).toHaveLength(1)
     // output: html drops the MathML, mathml falls back to htmlAndMathml when
     // the probe finds no MathML layout (jsdom), unless enforceOutput
-    const html = box(<MM output="html">{'$x$'}</MM>)
+    const html = box(<MM output="html">$x$</MM>)
     expect(html.querySelector('.katex-mathml')).toBeNull()
     expect(html.querySelector('.katex-html')).not.toBeNull()
     const before = document.body.innerHTML
-    const mathml = await mount(<MM output="mathml">{'$x$'}</MM>)
+    const mathml = await mount(<MM output="mathml">$x$</MM>)
     expect(document.body.innerHTML).toBe(
       `${before}<div>${mathml.container.innerHTML}</div>`
     )
@@ -825,7 +825,7 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     mathml.unmount()
     const enforced = box(
       <MM output="mathml" enforceOutput>
-        {'$x$'}
+        $x$
       </MM>
     )
     expect(enforced.querySelector('math')).not.toBeNull()
@@ -855,7 +855,7 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     // strict defaults to 'warn'
     const warn = expectConsole()
     try {
-      box(<MM>{'$é$'}</MM>)
+      box(<MM>$é$</MM>)
     } finally {
       warn.restore()
     }
@@ -874,9 +874,10 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(lines.childNodes[6].textContent).toBe('d\ne')
     expect(lines.childNodes).toHaveLength(7)
     expect(markup(<MM>{'a\n\nb'}</MM>)).toBe('<span>a\n\nb</span>')
-    // a ref is a prop under React 19: it goes to the KaTeX options, not the span
+    // a ref is a prop under React 19: it goes to the KaTeX options, not the
+    // span
     const ref = React.createRef()
-    const view = await mount(<MM ref={ref}>{'$x$'}</MM>)
+    const view = await mount(<MM ref={ref}>$x$</MM>)
     expect(ref.current).toBeNull()
     view.unmount()
     // a plain function component; the statics in the package's order
