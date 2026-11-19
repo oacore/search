@@ -9633,3 +9633,14 @@
   step: '7.2.DU-03'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+- id: AD-875
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-05 unit (7.2.DU-05): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list that follows AD-872)"
+  from: "AD-872's list: 42 entries, eleven of them external commonjs @oacore/design/lib/elements/link"
+  to: "31 entries: AD-872's 42 without the eleven external commonjs @oacore/design/lib/elements/link entries; the other entries unchanged"
+  reason: "T-016 c2. Step 7.2.DU-05 (Link and BaseLink on antd Typography): components/common/search-result and components/layout/footer imported the vendored BaseLink from @oacore/design/lib/elements/link (AD-851, AD-853) and now import components/common/link, so no server bundle lists that external. externals [] (AD-140) holds. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-05'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
