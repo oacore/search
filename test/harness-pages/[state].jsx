@@ -41,6 +41,7 @@ import {
 import { Popover } from '@oacore/design/lib/modules'
 
 import PortIcon from 'components/common/icon'
+import PortLoadingBar from 'components/common/loading-bar'
 
 const DESIGN = {
   Button,
@@ -66,8 +67,11 @@ const DESIGN = {
 
 // `port` = the package with the 7.1 ports in place of their units, through
 // the paths the app now imports them from (DU-02 Icon:
-// components/common/icon)
-const IMPLS = { design: DESIGN, port: { ...DESIGN, Icon: PortIcon } }
+// components/common/icon, DU-14 LoadingBar: components/common/loading-bar)
+const IMPLS = {
+  design: DESIGN,
+  port: { ...DESIGN, Icon: PortIcon, LoadingBar: PortLoadingBar },
+}
 
 // the 30 icon ids of T-418: the app's 20 and the rendered design units' 14
 const ICON_IDS = [

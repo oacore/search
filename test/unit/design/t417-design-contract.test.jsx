@@ -476,6 +476,71 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(I.Icon.defaultProps).toBeUndefined()
   })
 
+  test('T-417 c1 @P0 LoadingBar: class order, fixed, tag, className join, ignored props, ref and statics (DU-14)', async () => {
+    const markup = (element) => ReactDOMServer.renderToStaticMarkup(element)
+    const bar = 'loading-bar-loading-bar-2YaxI'
+    const fixed = 'loading-bar-fixed-DHfYx'
+    // an empty div with the frozen class; fixed adds its class after it
+    expect(markup(<I.LoadingBar />)).toBe(`<div class="${bar}"></div>`)
+    expect(markup(<I.LoadingBar fixed={false} />)).toBe(
+      `<div class="${bar}"></div>`
+    )
+    expect(markup(<I.LoadingBar fixed />)).toBe(
+      `<div class="${bar} ${fixed}"></div>`
+    )
+    expect(markup(<I.LoadingBar fixed="yes" />)).toBe(
+      `<div class="${bar} ${fixed}"></div>`
+    )
+    // tag picks the element or component; it gets className only
+    expect(markup(<I.LoadingBar fixed tag="span" className="extra" />)).toBe(
+      `<span class="${bar} ${fixed} extra"></span>`
+    )
+    const seen = []
+    const Probe = (props) => {
+      const { className } = props
+      seen.push(Object.keys(props))
+      return <b className={className} />
+    }
+    expect(markup(<I.LoadingBar tag={Probe} />)).toBe(`<b class="${bar}"></b>`)
+    expect(seen).toEqual([['className']])
+    // className is joined after, also as a classNames instance
+    expect(markup(<I.LoadingBar className="x y" />)).toBe(
+      `<div class="${bar} x y"></div>`
+    )
+    expect(
+      markup(<I.LoadingBar className={impl.classNamesNamespace.use('z')} />)
+    ).toBe(`<div class="${bar} z"></div>`)
+    expect(
+      markup(<I.LoadingBar className={impl.classNamesNamespace.use()} />)
+    ).toBe(`<div class="${bar}"></div>`)
+    // every other prop is dropped, children too
+    expect(
+      markup(
+        <I.LoadingBar
+          id="i"
+          aria-label="L"
+          role="progressbar"
+          style={{ color: 'red' }}
+          data-x="1"
+        >
+          text
+        </I.LoadingBar>
+      )
+    ).toBe(`<div class="${bar}"></div>`)
+    // a ref does not reach the element
+    const ref = React.createRef()
+    const view = await mount(<I.LoadingBar ref={ref} />)
+    expect(ref.current).toBeNull()
+    expect(view.container.innerHTML).toBe(`<div class="${bar}"></div>`)
+    view.unmount()
+    // a plain function component with displayName only
+    expect(typeof I.LoadingBar).toBe('function')
+    expect(I.LoadingBar.name).toBe('LoadingBar')
+    expect(I.LoadingBar.displayName).toBe('LoadingBar')
+    expect(Object.keys(I.LoadingBar)).toEqual(['displayName'])
+    expect(I.LoadingBar.defaultProps).toBeUndefined()
+  })
+
   test('T-417 c1 @P0 useCookie: absent cookies give the declared defaults, "true"/"false" become booleans, other values stay strings', async () => {
     const Probe = ({ name }) => (
       <output data-name={name}>{String(impl.useCookie(name))}</output>
