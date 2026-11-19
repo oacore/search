@@ -9412,8 +9412,8 @@
 - id: AD-856
   kind: product
   test: T-601
-  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([27, 8])` of the clause '.map 200 (S-9)')"
-  from: "[27, 8]"
+  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([22, 8])` of the clause '.map 200 (S-9)')"
+  from: "[22, 8]"
   to: "[23, 8]"
   reason: "T-601 c5, S-9. Step 7.2.DU-21 (ProgressSpinner on antd Spin): webpack splits one more shared client chunk (antd Spin and its style hooks with the zustand modules /search shares with another route), so 23 client .js files carry a map; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect: T-801, T-802 0 px. Supersedes AD-102."
   ref: [OD-39, S-9, OD-49, OD-31]
