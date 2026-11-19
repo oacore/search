@@ -404,6 +404,17 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(markup(<I.Icon src={{ toString: () => '#menu' }} />)).toBe(
       svg(base, '/static/search/icons.svg#menu')
     )
+    // the app's Icon (7.1.3) holds the values the package postinstall
+    // generates from design.config.js; the vendored units read the generated
+    // file until 7.F, so both must name the same sprite
+    expect(
+      require(path.join(ROOT, 'components', 'common', 'icon', 'config.ts'))
+        .default
+    ).toEqual(
+      require(
+        path.join(ROOT, 'node_modules', '@oacore', 'design', 'lib', 'config.js')
+      ).default
+    )
     // alt is the aria-label; the rest props come after role, aria-label,
     // width and height, so they override them
     expect(markup(<I.Icon src="#a" alt="A" />)).toBe(

@@ -29,7 +29,8 @@
 //                  @typescript-eslint/*, aside) and none is stale (ESLint exit 2). stylelint findings equal the
 //                  ratchet, and the ratchet equals the baseline less what the format-only commit resolved. Every
 //                  file of the lint scope is Prettier-formatted except the baseline's list less the format-only
-//                  commit's files. The 41 inline `eslint-disable` directives of the application files are counted.
+//                  commit's files. The 86 inline `eslint-disable` directives of the application files are counted
+//                  (AD-854).
 //   c2 harness     no ESLint finding in the harness scope (test/**, e2e/**, jest.config.js: the `search/test-harness`
 //                  block of eslint.config.js, 40 §7 rule 7); the report carries the effective config of harness
 //                  files and of an application file, and a control run of the harness files without that block (it
