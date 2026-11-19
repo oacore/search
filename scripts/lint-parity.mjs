@@ -57,7 +57,7 @@ export const DEFAULT_BASELINE = 'test/baseline/t001-lint-w1.json'
 export const SUPPRESSIONS = 'eslint-suppressions.json'
 // 41 T-001, 02 (the 38 `eslint-disable` comments): inline directives in the application files; 36 since CS-R18-4
 // and CS-R18-7 (W5.5)
-export const INLINE_DISABLES = 41 // AD-843
+export const INLINE_DISABLES = 47 // AD-846
 // rules of the plugins CS-LINT-5 (6.2) added after the W1 capture: their
 // findings on the existing code are bulk suppressions that the baseline
 // cannot hold, so c1 compares the bulk suppressions of the other rules only

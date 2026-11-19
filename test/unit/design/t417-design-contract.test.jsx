@@ -541,6 +541,138 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(I.LoadingBar.defaultProps).toBeUndefined()
   })
 
+  test('T-417 c1 @P0 MetadataList: dl and item markup, empty class, className join, prop spread, microdata, ref and statics (DU-12)', async () => {
+    const markup = (element) => ReactDOMServer.renderToStaticMarkup(element)
+    const list = 'metadata-list-list-3uNb8'
+    const group = 'metadata-list-group-1lOSg'
+    const empty = 'metadata-list-empty-1hpLJ'
+    const { Item } = I.MetadataList
+    // a dl with the frozen class; children as given
+    expect(markup(<I.MetadataList>x</I.MetadataList>)).toBe(
+      `<dl class="${list}">x</dl>`
+    )
+    expect(markup(<I.MetadataList />)).toBe(`<dl class="${list}"></dl>`)
+    // className joined after (string or classNames instance), other props
+    // spread on the dl
+    expect(
+      markup(
+        <I.MetadataList className="a b" id="m" aria-busy="true" data-x="1">
+          y
+        </I.MetadataList>
+      )
+    ).toBe(`<dl class="${list} a b" id="m" aria-busy="true" data-x="1">y</dl>`)
+    expect(
+      markup(<I.MetadataList className={impl.classNamesNamespace.use('z')} />)
+    ).toBe(`<dl class="${list} z"></dl>`)
+    expect(
+      markup(<I.MetadataList className={impl.classNamesNamespace.use()} />)
+    ).toBe(`<dl class="${list}"></dl>`)
+    // an item: div.group with a hidden dt (id-title) and a dd labelled by it
+    expect(
+      markup(
+        <Item id="f" label="Field">
+          CS
+        </Item>
+      )
+    ).toBe(
+      `<div class="${group}"><dt id="f-title">Field</dt><dd aria-labelledby="f-title">CS</dd></div>`
+    )
+    // children == null adds the empty class; other falsy children do not
+    expect(markup(<Item id="e" label="E" />)).toBe(
+      `<div class="${group} ${empty}"><dt id="e-title">E</dt><dd aria-labelledby="e-title"></dd></div>`
+    )
+    expect(
+      markup(
+        <Item id="e" label="E">
+          {null}
+        </Item>
+      )
+    ).toBe(
+      `<div class="${group} ${empty}"><dt id="e-title">E</dt><dd aria-labelledby="e-title"></dd></div>`
+    )
+    for (const child of [0, '', false]) {
+      expect(markup(<Item id="e">{child}</Item>)).toBe(
+        `<div class="${group}"><dt id="e-title"></dt><dd aria-labelledby="e-title">${
+          child === 0 ? '0' : ''
+        }</dd></div>`
+      )
+    }
+    // no id gives "undefined-title"
+    expect(markup(<Item label="L">v</Item>)).toBe(
+      `<div class="${group}"><dt id="undefined-title">L</dt><dd aria-labelledby="undefined-title">v</dd></div>`
+    )
+    // microdata goes to the dd, the rest of the props and className to the div
+    expect(
+      markup(
+        <Item
+          id="d"
+          label="Date"
+          className="c"
+          itemProp="datePublished"
+          itemScope="s"
+          itemType="https://schema.org/Date"
+          title="t"
+          aria-busy="true"
+        >
+          2016
+        </Item>
+      )
+    ).toBe(
+      `<div class="${group} c" title="t" aria-busy="true"><dt id="d-title">Date</dt><dd aria-labelledby="d-title" itemProp="datePublished" itemScope="" itemType="https://schema.org/Date">2016</dd></div>`
+    )
+    expect(
+      markup(
+        <Item id="d" className={impl.classNamesNamespace.use('w')}>
+          v
+        </Item>
+      )
+    ).toBe(
+      `<div class="${group} w"><dt id="d-title"></dt><dd aria-labelledby="d-title">v</dd></div>`
+    )
+    // a ref reaches the dl and the item's div (spread with the other props)
+    const listRef = React.createRef()
+    const itemRef = React.createRef()
+    const view = await mount(
+      <I.MetadataList ref={listRef}>
+        <Item ref={itemRef} id="r" label="R">
+          v
+        </Item>
+      </I.MetadataList>
+    )
+    expect(listRef.current).toBe(view.container.firstChild)
+    expect(itemRef.current).toBe(view.container.firstChild.firstChild)
+    expect(view.container.innerHTML).toBe(
+      `<dl class="${list}"><div class="${group}"><dt id="r-title">R</dt><dd aria-labelledby="r-title">v</dd></div></dl>`
+    )
+    view.unmount()
+    // plain function components; the statics in the package's order
+    expect(typeof I.MetadataList).toBe('function')
+    expect(I.MetadataList.name).toBe('MetadataList')
+    expect(I.MetadataList.displayName).toBe('MetadataList')
+    expect(Object.keys(I.MetadataList)).toEqual([
+      'displayName',
+      'Item',
+      'propTypes',
+    ])
+    expect(Object.keys(Reflect.get(I.MetadataList, 'propTypes'))).toEqual([
+      'children',
+      'className',
+    ])
+    expect(I.MetadataList.defaultProps).toBeUndefined()
+    expect(typeof Item).toBe('function')
+    expect(Item.name).toBe('MetaDataListItem')
+    expect(Item.displayName).toBe('MetaDataList.Item')
+    expect(Object.keys(Item)).toEqual(['displayName', 'propTypes'])
+    expect(Object.keys(Reflect.get(Item, 'propTypes'))).toEqual([
+      'id',
+      'label',
+      'itemProp',
+      'itemScope',
+      'itemType',
+    ])
+    expect(Item.defaultProps).toBeUndefined()
+  })
+
   test('T-417 c1 @P0 useCookie: absent cookies give the declared defaults, "true"/"false" become booleans, other values stay strings', async () => {
     const Probe = ({ name }) => (
       <output data-name={name}>{String(impl.useCookie(name))}</output>
