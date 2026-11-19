@@ -9397,3 +9397,14 @@
   step: '7.1.12'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+- id: AD-855
+  kind: product
+  test: T-016
+  key: "c2 and c4 client design modules after the DU-09 port (7.1.12): count and require edges"
+  from: "108 emitted design modules; app-tree edges only the two cookies ones (AD-205)"
+  to: "106 emitted design modules (lib/modules/header/header.js and search-bar.js not emitted); one more app-tree edge, lib/modules/header/index.js -> components/layout/header/index.tsx"
+  reason: "T-016 c2, c4. Step 7.1.12 (DV8): no vendored unit renders the vendored Header (the barrels only re-export it), so the client build resolves lib/modules/header/header.js to the DU-09 port; otherwise its 34 KB services illustration ships twice and every route goes over OD-49 (T-007, about 5 KB over). The server keeps requiring the package as an external. vendor/ is unchanged; 7.F removes the package. Visitor effect: none."
+  ref: [OD-31, OD-49]
+  step: '7.1.12'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
