@@ -8,7 +8,7 @@ import {
   coverSsrGaps,
   probeBrowserGaps,
 } from './harness-gaps.mjs'
-import { moInitScript } from './dom.mjs'
+import { MO_ARG, moInitScript } from './dom.mjs'
 
 export const p012Fixtures = {
   p012Gaps: [
@@ -28,7 +28,7 @@ export const p012Fixtures = {
   p012Page: [
     async ({ context, p2Env, resolver, p012Gaps }, use) => {
       await coverBrowserGaps(context, { p2Env, resolver, gaps: p012Gaps })
-      await context.addInitScript(moInitScript)
+      await context.addInitScript(moInitScript, MO_ARG)
       await use(true)
     },
     { auto: true },

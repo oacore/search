@@ -80,11 +80,13 @@ const BUDGET = [
 // The committed heap is 199 since AD-152: the same formula, on other builds and other machine loads, the upper
 // envelope of the 81 plain sweeps of T-611 c2 kept on Next 12.3.7 and Node 24.18.1 (76 of the jump-check build,
 // 5 of three earlier builds), read from their app logs, 2026-10-29 to 2026-10-31: 195.56-198.06, median 196.56,
-// 198.06 rounded up; the limit moves from 198 to 218.9
+// 198.06 rounded up; the limit moves from 198 to 218.9. Per unit (docs/upgrade/records/7.2.md section 3.1):
+// three runs on the unit's tip, B0 = the largest over 1.1 when above B0. 7.2.DU-13 (build 1b36edc631276ecb):
+// 219.8, 219.0, 218.2 MiB, 219.8 / 1.1 = 199.82, rounded up to 199.9 (+0.5 %); the limit moves to 219.89
 const MEMORY_B0 = {
   peakRssMiB: 785, // AD-151
   heapUsedAfterGcMiB: 132.9,
-  heapTotalMiB: 199, // AD-152
+  heapTotalMiB: 199.9, // AD-871 (7.2.DU-13; AD-152 before)
 }
 const SWEEP_ROUNDS = 3
 

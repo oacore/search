@@ -33,7 +33,7 @@ import {
 } from './dev-inventory-check.mjs'
 import { T728_ROUTES } from './routes.mjs'
 import { TIME_ZONES, ssrNextMarkup } from './page.mjs'
-import { moInitScript } from './dom.mjs'
+import { MO_ARG, moInitScript } from './dom.mjs'
 import {
   coverBrowserGaps,
   coverSsrGaps,
@@ -345,7 +345,7 @@ try {
       baseURL: devEnv.baseURL,
     })
     await coverBrowserGaps(ctx, { p2Env: devEnv, resolver, gaps })
-    await ctx.addInitScript(moInitScript)
+    await ctx.addInitScript(moInitScript, MO_ARG)
     // React 17 development warnings are printf-style (console.error('Warning: ...%s', ...args)); format them
     // in the page so the recorded text is the message a developer reads (the browser console of next dev)
     await ctx.addInitScript(() => {
