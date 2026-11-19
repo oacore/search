@@ -1,7 +1,8 @@
 import { useCallback, useEffect } from 'react'
 import { useRouter } from 'next/router'
 import ReactGA from 'react-ga4'
-import { useCookie } from '@oacore/design'
+
+import { useCookie } from 'components/common/cookies/use-cookies'
 
 const useAnalytics = () => {
   const analyticsAllowed = useCookie('analytics_cookies_allowed')
