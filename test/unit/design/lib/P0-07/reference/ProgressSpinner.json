@@ -12,42 +12,36 @@
   "states": {
     "indeterminate": {
       "dom": [
-        "<div>",
-        "  <svg class=\"styles-spinner-3zm_K styles-indeterminate-24wOy\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">",
-        "    <circle stroke-width=\"2\" stroke-linecap=\"butt\" cx=\"12\" cy=\"12\" r=\"9\">"
+        "<unit DU-21>",
+        "  <svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">",
+        "  <circle stroke-width=\"2\" stroke-linecap=\"butt\" cx=\"12\" cy=\"12\" r=\"9\">"
       ],
       "mount": { "f": "body" },
-      "nodes": ["0:div>0:svg", "0:div>0:svg>0:circle"],
-      "interactions": {
-        "quiet": ["0:div>0:svg", "0:div>0:svg>0:circle"],
-        "active": {}
-      }
+      "nodes": ["0:svg", "0:svg>0:circle"],
+      "interactions": { "quiet": ["0:svg", "0:svg>0:circle"], "active": {} }
     },
     "determinate": {
       "dom": [
-        "<div>",
-        "  <svg class=\"styles-spinner-3zm_K\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">",
-        "    <circle stroke-width=\"2\" stroke-linecap=\"butt\" stroke-dasharray=\"29 28\" cx=\"12\" cy=\"12\" r=\"9\">"
+        "<unit DU-21>",
+        "  <svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">",
+        "  <circle stroke-width=\"2\" stroke-linecap=\"butt\" stroke-dasharray=\"29 28\" cx=\"12\" cy=\"12\" r=\"9\">"
       ],
       "mount": { "f": "body" },
-      "nodes": ["0:div>0:svg", "0:div>0:svg>0:circle"],
-      "interactions": {
-        "quiet": ["0:div>0:svg", "0:div>0:svg>0:circle"],
-        "active": {}
-      }
+      "nodes": ["0:svg", "0:svg>0:circle"],
+      "interactions": { "quiet": ["0:svg", "0:svg>0:circle"], "active": {} }
     },
     "value-of-max": {
       "dom": [
-        "<div>",
-        "  <svg class=\"styles-spinner-3zm_K extra\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">",
-        "    <circle stroke-width=\"2\" stroke-linecap=\"butt\" stroke-dasharray=\"29 28\" cx=\"12\" cy=\"12\" r=\"9\">",
-        "    <title>",
-        "      \"Loading\""
+        "<unit DU-21>",
+        "  <svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">",
+        "  <circle stroke-width=\"2\" stroke-linecap=\"butt\" stroke-dasharray=\"29 28\" cx=\"12\" cy=\"12\" r=\"9\">",
+        "  <title>",
+        "  \"Loading\""
       ],
       "mount": { "f": "body" },
-      "nodes": ["0:div>0:svg", "0:div>0:svg>0:circle", "0:div>0:svg>1:title"],
+      "nodes": ["0:svg", "0:svg>0:circle", "0:svg>1:title"],
       "interactions": {
-        "quiet": ["0:div>0:svg", "0:div>0:svg>0:circle", "0:div>0:svg>1:title"],
+        "quiet": ["0:svg", "0:svg>0:circle", "0:svg>1:title"],
         "active": {}
       }
     }

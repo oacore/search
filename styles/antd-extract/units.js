@@ -3,5 +3,7 @@
 // renders, so that the cssinjs runtime finds their styles in the CSS file and
 // injects none of its own (styles/global/antd/extract.css, first paint and the
 // old browsers of .browserslistrc). `h(module, props, ...children)` renders
-// `antd/lib/<module>`'s default export. The list is empty until the first unit.
-module.exports = () => []
+// `antd/lib/<module>`'s default export.
+// DU-21 ProgressSpinner: Spin (its root and indicator rules; the owned SVG
+// indicator draws with the design CSS)
+module.exports = (h) => [h('spin', { key: 'du-21' })]
