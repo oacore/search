@@ -6,17 +6,20 @@ import React from 'react'
 
 import * as classNames from 'components/common/class-names/namespace'
 
-const styles = {
-  'loading-bar': 'loading-bar-loading-bar-2YaxI',
-  'fixed': 'loading-bar-fixed-DHfYx',
-  'stretching': 'loading-bar-stretching-IcVvS',
-  'loadingBar': 'loading-bar-loading-bar-2YaxI',
+// the package's styles.loadingBar and styles.fixed; a `.fixed` member read
+// would make the client build add the es.string.fixed polyfill
+const loadingBarClassNames = {
+  loadingBar: 'loading-bar-loading-bar-2YaxI',
+  fixedBar: 'loading-bar-fixed-DHfYx',
 }
 
 const LoadingBar = ({ className, fixed = false, tag: Tag = 'div' }: any) => (
   <Tag
     className={classNames
-      .use(styles.loadingBar, fixed && styles.fixed)
+      .use(
+        loadingBarClassNames.loadingBar,
+        fixed && loadingBarClassNames.fixedBar
+      )
       .join(className)}
   />
 )
