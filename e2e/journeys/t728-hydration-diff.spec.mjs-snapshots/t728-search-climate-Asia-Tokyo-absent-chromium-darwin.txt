@@ -69,20 +69,20 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/svg[1] <svg class="icon-icon-35iz-" height="24" role="img" width="24">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/svg[1]/use[1] <use href="/static/search/icons.svg#menu-down">
 @@ -230 +294 @@
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[3]/header[1]/div[1]/div[1] <div class="data-provider-sm-6ZNTy data-provider-circle-1YXHk">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[3]/header[1]/div[1]/div[1]/img[1] <img alt="UNT (University of North Texas) Digital Library" class="data-provider-image-2JFrU" src="https://api.core.ac.uk/data-providers/2313/logo">
++ <DU-13> <unit DU-13>
++ <DU-13> <img alt="UNT (University of North Texas) Digital Library" src="https://api.core.ac.uk/data-providers/2313/logo">
 @@ -511 +577 @@
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[8]/header[1]/div[1]/div[1] <div class="data-provider-sm-6ZNTy data-provider-circle-1YXHk">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[8]/header[1]/div[1]/div[1]/img[1] <img alt="ScholarsArchive@OSU" class="data-provider-image-2JFrU" src="https://api.core.ac.uk/data-providers/197/logo">
++ <DU-13> <unit DU-13>
++ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
 @@ -560 +628 @@
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[9]/header[1]/div[1]/div[1] <div class="data-provider-sm-6ZNTy data-provider-circle-1YXHk">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[9]/header[1]/div[1]/div[1]/img[1] <img alt="ScholarsArchive@OSU" class="data-provider-image-2JFrU" src="https://api.core.ac.uk/data-providers/197/logo">
++ <DU-13> <unit DU-13>
++ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
 @@ -609 +679 @@
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[10]/header[1]/div[1]/div[1] <div class="data-provider-sm-6ZNTy data-provider-circle-1YXHk">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[10]/header[1]/div[1]/div[1]/img[1] <img alt="ScholarsArchive@OSU" class="data-provider-image-2JFrU" src="https://api.core.ac.uk/data-providers/197/logo">
++ <DU-13> <unit DU-13>
++ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
 @@ -658 +730 @@
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[11]/header[1]/div[1]/div[1] <div class="data-provider-sm-6ZNTy data-provider-circle-1YXHk">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[11]/header[1]/div[1]/div[1]/img[1] <img alt="ScholarsArchive@OSU" class="data-provider-image-2JFrU" src="https://api.core.ac.uk/data-providers/197/logo">
++ <DU-13> <unit DU-13>
++ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
 @@ -712 +786 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/ul[1]/li[5] <li>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/ul[1]/li[5]/button[1] <button class="button-button-3fr3r button-text-2Jjil styles_pagination-item">

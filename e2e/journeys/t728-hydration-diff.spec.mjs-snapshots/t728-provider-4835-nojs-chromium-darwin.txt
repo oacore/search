@@ -154,8 +154,8 @@
         <div class="styles_container styles_layout">
           <div class="styles_main">
             <header class="styles_header">
-              <div class="data-provider-lg-1dRNT data-provider-circle-1YXHk">
-                <img alt="Aberystwyth Research Portal" class="data-provider-image-2JFrU" src=<len=127542 sha256=cabd9dea128e9e86 "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAj"...>>
+              <unit DU-13>
+                <img alt="Aberystwyth Research Portal" src=<len=127542 sha256=cabd9dea128e9e86 "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAj"...>>
               <div>
                 <h1 class="styles_header-info-title">
                   "Aberystwyth University"

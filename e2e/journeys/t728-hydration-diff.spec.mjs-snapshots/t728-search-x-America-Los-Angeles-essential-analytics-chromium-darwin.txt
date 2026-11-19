@@ -75,8 +75,8 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[3]/dl[1]/div[3]/dd[1] "22/08/2019"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[3]/dl[1]/div[3]/dd[1] "21/08/2019"
 @@ -267 +331 @@
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[4]/header[1]/div[1]/div[1] <div class="data-provider-sm-6ZNTy data-provider-circle-1YXHk">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[4]/header[1]/div[1]/div[1]/img[1] <img alt="Nottingham Trent Institutional Repository (NORA)" class="data-provider-image-2JFrU" src="https://api.core.ac.uk/data-providers/53/logo">
++ <DU-13> <unit DU-13>
++ <DU-13> <img alt="Nottingham Trent Institutional Repository (NORA)" src="https://api.core.ac.uk/data-providers/53/logo">
 @@ -285 +351 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[4]/dl[1]/div[3]/dd[1] "01/01/2009"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[4]/dl[1]/div[3]/dd[1] "31/12/2008"

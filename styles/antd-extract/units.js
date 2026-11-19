@@ -6,4 +6,9 @@
 // `antd/lib/<module>`'s default export.
 // DU-21 ProgressSpinner: Spin (its root and indicator rules; the owned SVG
 // indicator draws with the design CSS)
-module.exports = (h) => [h('spin', { key: 'du-21' })]
+// DU-13 DataProviderLogo: Avatar (its root and image rules; the box and the
+// image draw with the design CSS)
+module.exports = (h) => [
+  h('spin', { key: 'du-21' }),
+  h('avatar', { key: 'du-13' }),
+]

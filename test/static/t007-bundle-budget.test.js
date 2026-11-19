@@ -62,23 +62,25 @@ const B0 = {
 }
 
 // the cap table of the last antd unit (OD-49 per unit): its build's measure
-// was: none (B0 + 10 % until 7.2.DU-21); 7.2.DU-21 review fix (the fallback
-// class of the Spin root): /search 1400817 -> 1400826 (build 21a059d8a018fca7)
+// was: 7.2.DU-21 (build f5cc94e4bd0364cc, /search 1400826). 7.2.DU-13
+// (DataProviderLogo on Avatar): /data-providers/[id] +9836, /outputs/[id]
+// +9902, /works/[id] +9901 (Avatar and the shared antd style chunk those
+// routes did not load), /search +5617, /data-providers -368, the others +25
 const UNIT = {
-  link: '7.2.DU-21',
-  build: 'f5cc94e4bd0364cc',
+  link: '7.2.DU-13',
+  build: '1b36edc631276ecb',
   routes: {
-    '/': { files: 5, gzip: 1376113 },
-    '/404': { files: 5, gzip: 1376707 },
-    '/_app': { files: 4, gzip: 1375844 },
-    '/_error': { files: 5, gzip: 1376998 },
-    '/data-providers': { files: 7, gzip: 1389346 },
-    '/data-providers/[id]': { files: 8, gzip: 1395509 },
-    '/error-card': { files: 5, gzip: 1376510 },
-    '/outputs/[id]': { files: 9, gzip: 1398513 },
-    '/outputs/update': { files: 6, gzip: 1381703 },
-    '/search': { files: 7, gzip: 1400826 },
-    '/works/[id]': { files: 9, gzip: 1398529 },
+    '/': { files: 5, gzip: 1376138 },
+    '/404': { files: 5, gzip: 1376732 },
+    '/_app': { files: 4, gzip: 1375869 },
+    '/_error': { files: 5, gzip: 1377023 },
+    '/data-providers': { files: 6, gzip: 1388978 },
+    '/data-providers/[id]': { files: 8, gzip: 1405345 },
+    '/error-card': { files: 5, gzip: 1376535 },
+    '/outputs/[id]': { files: 9, gzip: 1408415 },
+    '/outputs/update': { files: 6, gzip: 1381728 },
+    '/search': { files: 7, gzip: 1406443 },
+    '/works/[id]': { files: 9, gzip: 1408430 },
   },
 }
 

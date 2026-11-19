@@ -154,8 +154,8 @@
         <div class="styles_container styles_layout">
           <div class="styles_main">
             <header class="styles_header">
-              <div class="data-provider-lg-1dRNT data-provider-circle-1YXHk">
-                <img alt="Open Research Online (The Open University)" class="data-provider-image-2JFrU" src=<len=3750 sha256=b628fd9900da7064 "data:image/jpg;base64,iVBORw0KGgoAAAANSUhEUgAAAM"...>>
+              <unit DU-13>
+                <img alt="Open Research Online (The Open University)" src=<len=3750 sha256=b628fd9900da7064 "data:image/jpg;base64,iVBORw0KGgoAAAANSUhEUgAAAM"...>>
               <div>
                 <h1 class="styles_header-info-title">
                   "The Open University"

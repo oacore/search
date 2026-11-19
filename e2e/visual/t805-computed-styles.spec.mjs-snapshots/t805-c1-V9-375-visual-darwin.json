@@ -4603,7 +4603,7 @@
       "row-rule-color": "rgb(97, 97, 97)",
       "text-decoration-color": "rgb(97, 97, 97)",
       "text-emphasis-color": "rgb(97, 97, 97)",
-      "transform-origin": "22px 22px",
+      "transform-origin": null,
       "unicode-bidi": "normal",
       "vertical-align": "middle",
       "width": "44px"
@@ -7672,7 +7672,7 @@
     "body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/span[1]/div[2]/div[1]/div[1]/div[1]/div[1] 134",
     "body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/span[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1] 135",
     "body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/span[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1] 136 ::before=\" \"",
-    "body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/span[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/img[1] 137",
+    "body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/span[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/<DU-13>/img[1] 137",
     "body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/span[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2] 138",
     "body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/span[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/h3[1] 139",
     "body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/span[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/img[1] 140",

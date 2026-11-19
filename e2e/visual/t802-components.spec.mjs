@@ -22,10 +22,12 @@
 // c4 is the known answer of the emulation (a probe page: a parser, a linked, an attached and a rewritten
 // <style>, each with a layered, a :where() and a plain rule). Each antd unit is 0 px under both.
 // CONTENTS (7.2.DU-21, the .browserslistrc versions without display: contents: bb 7, bb 10, ie_mob 10 and 11):
-// `none` removes the inline display: contents of every antd root (`.ant-spin`) before the shot, as those
-// browsers drop it, so the unit's fallback (components/common/progress-spinner/progress-spinner.css) lays it out;
+// `none` removes the inline display: contents of every antd root (`.ant-spin`, and `.ant-avatar` from 7.2.DU-13)
+// before the shot, as those browsers drop it, so the unit's fallback (components/common/progress-spinner/
+// progress-spinner.css, shared by DU-21 and DU-13) lays it out;
 // `bare` (the known negative) also removes the root's non-antd class tokens, so the root is a plain block box
-// and the shot must differ. Combine with CASCADE=nowhere for the browsers that also lack :where().
+// and the shot must differ. Combine with CASCADE=nowhere for the browsers that also lack :where(); all four
+// do, so for DU-13 (whose Avatar rules size and clip the root once it is a box) only that combination is real.
 // Runtime sheets (80 per-PR item 1): once styles/global/antd/extract-paths.json lists any path, the page
 // holds no antd component <style> after a state is opened (only the css-var sheets, data-token-hash): an
 // extracted (unlayered) rule would beat a runtime one in @layer antd whatever the specificity.
@@ -582,12 +584,12 @@ const expectNoRuntimeSheets = async (page) => {
 }
 
 // CONTENTS: the antd roots lose display: contents (and with `bare` their own class tokens); the count goes to
-// an annotation, and a DU-21 state of IMPL=antd must have had one
+// an annotation, and a DU-21 state of IMPL=antd must have had one, a DU-13 state at least one
 const dropContents = async (page, c) => {
   if (!CONTENTS) return
   const n = await page.evaluate((mode) => {
     let k = 0
-    for (const el of document.querySelectorAll('.ant-spin')) {
+    for (const el of document.querySelectorAll('.ant-spin, .ant-avatar')) {
       if (el.style.getPropertyValue('display') !== 'contents') continue
       el.style.removeProperty('display')
       if (mode === 'bare')
@@ -604,6 +606,11 @@ const dropContents = async (page, c) => {
   })
   if (IMPL === 'antd' && c.id.startsWith('du-21-'))
     expect(n, `${CONTENTS}: antd roots without display: contents`).toBe(1)
+  if (IMPL === 'antd' && c.id.startsWith('du-13-'))
+    expect(
+      n,
+      `${CONTENTS}: antd roots without display: contents`
+    ).toBeGreaterThanOrEqual(1)
 }
 
 async function captureState(page, p2Env, c, width) {

@@ -192,16 +192,38 @@ export function moInitScript() {
     lastMutationAt: 0,
     overflow: 0,
   })
+  // OD-28(c)(b) (7.2.DU-13): an antd wrapper (a div or span with an `ant-` class token and no attribute but
+  // class, style and data-*; antd elements exist only inside replaced units) is no path step: an element's
+  // index counts its tag among the non-wrapper children of its nearest non-wrapper ancestor, so the paths of
+  // the design and the antd tree line up. A childList or characterData record on a wrapper is its nearest
+  // non-wrapper ancestor's (the children it changes are that ancestor's in the design tree); an attribute
+  // record on a wrapper (class, style or data-*) is not kept.
+  const isWrapper = (el) =>
+    (el.tagName === 'DIV' || el.tagName === 'SPAN') &&
+    Array.from(el.classList).some((c) => c.startsWith('ant-')) &&
+    Array.from(el.attributes).every(
+      (a) =>
+        a.name === 'class' || a.name === 'style' || a.name.startsWith('data-')
+    )
+  const flatKids = (p) =>
+    Array.from(p.children).flatMap((c) => (isWrapper(c) ? flatKids(c) : [c]))
+  const flatParent = (el) => {
+    let p = el.parentElement
+    while (p && isWrapper(p)) p = p.parentElement
+    return p
+  }
   const pathOf = (n) => {
     const parts = []
-    for (
-      let el = n && n.nodeType === 1 ? n : n && n.parentElement;
-      el && el.nodeType === 1;
-      el = el.parentElement
-    ) {
+    let el = n && n.nodeType === 1 ? n : n && n.parentElement
+    if (el && isWrapper(el)) el = flatParent(el)
+    for (; el && el.nodeType === 1; el = flatParent(el)) {
+      const p = flatParent(el)
+      const sibs = p ? flatKids(p) : [el]
       let i = 1
-      for (let x = el.previousElementSibling; x; x = x.previousElementSibling)
+      for (const x of sibs) {
+        if (x === el) break
         if (x.tagName === el.tagName) i++
+      }
       parts.unshift(`${el.tagName.toLowerCase()}[${i}]`)
     }
     return parts.join('/')
@@ -264,6 +286,12 @@ export function moInitScript() {
         m.type === 'childList' &&
         added.length + removed.length > 0 &&
         [...added, ...removed].every(isAntdProbe)
+      )
+        continue
+      if (
+        m.type === 'attributes' &&
+        m.target.nodeType === 1 &&
+        isWrapper(m.target)
       )
         continue
       s.lastMutationAt = performance.now()

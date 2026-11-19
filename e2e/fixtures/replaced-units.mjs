@@ -9,7 +9,10 @@
 // siblings and parent are not (T-805 keys it under its parent, T-803 counts it among the unit's elements; T-605
 // and T-728 open the unit at the boundary as for every root). DU-21 is scoped to its one app consumer, the
 // loading box of modules/filters/loading-block.tsx, so another parent of a design ProgressSpinner (the vendored
-// TextField's progress addon, DU-07) is not matched.
+// TextField's progress addon, DU-07) is not matched. DU-13 (DataProviderLogo on Avatar) is a container entry:
+// the root is the design's logo box (one of its four size classes), the same element in both trees; below it
+// the Avatar root is a display: contents wrapper. T-417 applies the same rule below a DU-13 root that another
+// unit renders (SearchResult).
 // plus `"rcPortalDefault": true` where the unit leaves @rc-component/portal's unused default container (an
 // empty, attribute-less <div> appended to <body>, also with getContainer={false}) in the page: T-805 then
 // leaves such <body> children out. The T-805 (c1, c3, c5) and T-803 normalisers read the same entries

@@ -111,15 +111,29 @@ const elementChildren = (node) => Array.from(node.children || [])
 // serialisation below writes them. The same rule applies to the package
 // reference, so the paths of both trees line up when the elements that carry
 // behaviour do.
+// 7.2.DU-13: a replaced unit rendered by another unit (DataProviderLogo in
+// SearchResult) gets the same rule below its root (with `self`, from its root
+// element on), where the readers of e2e/ open it too; the other unit's
+// elements are compared in full, and its serialisation leaves only those
+// wrappers out.
 let replacedMode = false
+const NESTED_ROOTS = replacedUnits.units.map((u) => ({
+  selector: u.root,
+  self: !!u.self,
+}))
+const inNestedUnit = (el) =>
+  NESTED_ROOTS.some(({ selector, self }) => {
+    const from = self ? el : el.parentElement
+    return !!(from && from.closest && from.closest(selector))
+  })
 const isWrapper = (el) =>
-  replacedMode &&
   el.nodeType === 1 &&
   (el.tagName === 'DIV' || el.tagName === 'SPAN') &&
   Array.from(el.attributes).every(
     (a) =>
       a.name === 'class' || a.name === 'style' || a.name.startsWith('data-')
-  )
+  ) &&
+  (replacedMode || inNestedUnit(el))
 const flatChildren = (node) =>
   elementChildren(node).flatMap((c) => (isWrapper(c) ? flatChildren(c) : [c]))
 const flatParent = (el) => {
@@ -146,11 +160,10 @@ const pathOf = (node) => {
   const parts = []
   let n = node
   while (n && n !== document.body) {
-    const parent = replacedMode ? flatParent(n) : n.parentElement
+    // flatParent and flatChildren are the plain ones where no wrapper is
+    const parent = flatParent(n)
     if (!parent) return `(detached)${parts.length ? `>${parts.join('>')}` : ''}`
-    const siblings = replacedMode
-      ? flatChildren(parent)
-      : elementChildren(parent)
+    const siblings = flatChildren(parent)
     parts.unshift(`${siblings.indexOf(n)}:${n.tagName.toLowerCase()}`)
     n = parent
   }
@@ -165,7 +178,9 @@ const attrs = (el) =>
 const serialize = (node, depth = 0, out = []) => {
   const pad = '  '.repeat(depth)
   for (const child of Array.from(node.childNodes)) {
-    if (child.nodeType === 1) {
+    // a wrapper of a nested replaced unit: its children in its place
+    if (child.nodeType === 1 && isWrapper(child)) serialize(child, depth, out)
+    else if (child.nodeType === 1) {
       const a = attrs(child)
       out.push(`${pad}<${child.tagName.toLowerCase()}${a ? ` ${a}` : ''}>`)
       serialize(child, depth + 1, out)
@@ -252,7 +267,8 @@ const summarizeMutations = (records) =>
       .filter(
         (r) =>
           !(
-            replacedMode &&
+            (replacedMode ||
+              (r.target.nodeType === 1 && inNestedUnit(r.target))) &&
             r.type === 'attributes' &&
             (r.attributeName === 'class' ||
               r.attributeName === 'style' ||
@@ -597,9 +613,7 @@ const elementAt = (path) => {
   let node = document.body
   for (const part of path.split('>')) {
     const [index, tag] = part.split(':')
-    node = (replacedMode ? flatChildren(node) : elementChildren(node))[
-      Number(index)
-    ]
+    node = flatChildren(node)[Number(index)]
     if (!node || node.tagName.toLowerCase() !== tag) return null
   }
   return node
@@ -761,8 +775,23 @@ const unitCensus = async (unit, impl, opts) => {
   }
 }
 
+// a copy of `node` without the wrappers of nested replaced units (their
+// children in their place), for the outerHTML checks of T-417
+const withoutUnitWrappers = (node) => {
+  const copy = node.cloneNode(true)
+  const host = document.createElement('div')
+  host.appendChild(copy)
+  // the roots match in the document only: mark the wrappers there first
+  const marks = Array.from(node.querySelectorAll('div,span')).map(isWrapper)
+  Array.from(copy.querySelectorAll('div,span'))
+    .filter((el, i) => marks[i])
+    .forEach((el) => el.replaceWith(...Array.from(el.childNodes)))
+  return host.firstChild
+}
+
 module.exports = {
   sha256,
+  withoutUnitWrappers,
   installWindowGuards,
   attachNetwork,
   setLogs,
