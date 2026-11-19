@@ -62,10 +62,11 @@ const B0 = {
 }
 
 // the cap table of the last antd unit (OD-49 per unit): its build's measure
-// was: none (B0 + 10 % until 7.2.DU-21)
+// was: none (B0 + 10 % until 7.2.DU-21); 7.2.DU-21 review fix (the fallback
+// class of the Spin root): /search 1400817 -> 1400826 (build 21a059d8a018fca7)
 const UNIT = {
   link: '7.2.DU-21',
-  build: '21a059d8a018fca7',
+  build: 'f5cc94e4bd0364cc',
   routes: {
     '/': { files: 5, gzip: 1376113 },
     '/404': { files: 5, gzip: 1376707 },
@@ -76,7 +77,7 @@ const UNIT = {
     '/error-card': { files: 5, gzip: 1376510 },
     '/outputs/[id]': { files: 9, gzip: 1398513 },
     '/outputs/update': { files: 6, gzip: 1381703 },
-    '/search': { files: 7, gzip: 1400817 },
+    '/search': { files: 7, gzip: 1400826 },
     '/works/[id]': { files: 9, gzip: 1398529 },
   },
 }

@@ -4,6 +4,12 @@
 // order and behavioural attributes only: wrapper elements, nesting, class tokens, `style` and `data-*` may
 // change; behavioural attributes, roles (tags), text and order may not. A 7.2 step adds its unit:
 //   { "du": "DU-06", "root": "<CSS selector of the unit root>", "portals": ["<CSS selector>"] }
+// With `"self": true` the root selector matches the unit's own element in both trees (the design element and
+// antd's root, whose tags may differ), not a container: the element is inside the unit with what it holds, its
+// siblings and parent are not (T-805 keys it under its parent, T-803 counts it among the unit's elements; T-605
+// and T-728 open the unit at the boundary as for every root). DU-21 is scoped to its one app consumer, the
+// loading box of modules/filters/loading-block.tsx, so another parent of a design ProgressSpinner (the vendored
+// TextField's progress addon, DU-07) is not matched.
 // plus `"rcPortalDefault": true` where the unit leaves @rc-component/portal's unused default container (an
 // empty, attribute-less <div> appended to <body>, also with getContainer={false}) in the page: T-805 then
 // leaves such <body> children out. The T-805 (c1, c3, c5) and T-803 normalisers read the same entries

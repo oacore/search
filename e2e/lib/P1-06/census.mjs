@@ -10,7 +10,10 @@
 // empty), applied where a census passes `units`:
 //   - keys: below a unit's root or portal element (the boundary, which keeps its own path) an element is keyed
 //     `<boundary path>/<DU-nn>/<tag>[n]`, n = its ordinal among the boundary's non-wrapper descendants of that
-//     tag in document order, so added or re-nested wrappers move no key;
+//     tag in document order, so added or re-nested wrappers move no key. A `self` entry's root is the unit's
+//     own element (its tag may differ between the trees): it and its descendants are keyed under its parent,
+//     `<parent path>/<DU-nn>/<tag>[n]`, it may be a wrapper itself, and it is no sibling step of its parent's
+//     other children, which keep their B0 keys and are compared as outside any unit;
 //   - wrappers: a descendant with computed `display: contents`, no non-blank text node of its own and no
 //     generated ::before / ::after content. It has no box and shows nothing itself; whatever it passes down by
 //     inheritance is compared on its descendants. c1 leaves wrappers out; c3 keeps a wrapper whose
@@ -53,7 +56,8 @@ export function installHelpers() {
     ) {
       let i = 1
       for (let s = e.previousElementSibling; s; s = s.previousElementSibling)
-        if (s.tagName === e.tagName && !skip.has(s)) i += 1
+        if (s.tagName === e.tagName && !skip.has(s) && !selfUnitOf(s, units))
+          i += 1
       parts.unshift(`${e.tagName.toLowerCase()}[${i}]`)
     }
     return parts.join('/')
@@ -61,8 +65,16 @@ export function installHelpers() {
   // OD-28(c)(b): the replaced unit an element opens (its root or a portal element), and wrappers below it
   const unitOf = (el, units) => {
     for (const u of units || [])
-      if (el.matches(u.root) || (u.portals || []).some((s) => el.matches(s)))
+      if (
+        (!u.self && el.matches(u.root)) ||
+        (u.portals || []).some((s) => el.matches(s))
+      )
         return u.du
+    return null
+  }
+  // a `self` entry: the element is the unit's own root (keyed under its parent, see the header)
+  function selfUnitOf(el, units) {
+    for (const u of units || []) if (u.self && el.matches(u.root)) return u.du
     return null
   }
   const generates = (el, pe) => {
@@ -112,6 +124,13 @@ export function installHelpers() {
         const tag = c.tagName.toLowerCase()
         // the empty container @rc-component/portal appends to <body> even when the unit renders inline
         if (skip.has(c)) continue
+        const self = !inner && units.length ? selfUnitOf(c, units) : null
+        if (self) {
+          const unit = { du: self, at: path, counts: {} }
+          if (!isWrapper(c)) unit.counts[tag] = 1
+          visit(c, `${path}/<${self}>/${tag}[1]`, unit)
+          continue
+        }
         counts[tag] = (counts[tag] || 0) + 1
         if (SKIP.has(tag)) continue
         if (inner) {
@@ -137,15 +156,24 @@ export function installHelpers() {
     if (!el || el.nodeType !== 1) return null
     if (units && units.length) {
       let boundary = null
-      for (let e = el.parentElement; e; e = e.parentElement)
-        if (unitOf(e, units)) boundary = e
+      let self = false
+      for (let e = el; e; e = e.parentElement)
+        if (e !== el && unitOf(e, units)) {
+          boundary = e
+          self = false
+        } else if (selfUnitOf(e, units)) {
+          boundary = e
+          self = true
+        }
       if (boundary) {
-        const du = unitOf(boundary, units)
-        const at = pathOf(boundary, units)
+        const du = self ? selfUnitOf(boundary, units) : unitOf(boundary, units)
+        const at = pathOf(self ? boundary.parentElement : boundary, units)
         const tag = el.localName
         if (isWrapper(el)) return `${at}/<${du}>/~${tag}`
         let n = 0
-        for (const d of boundary.querySelectorAll(tag)) {
+        const below = [...boundary.querySelectorAll(tag)]
+        if (self && boundary.localName === tag) below.unshift(boundary)
+        for (const d of below) {
           if (!isWrapper(d)) n += 1
           if (d === el) break
         }
@@ -745,7 +773,8 @@ export const mediaMatches = (conditions) =>
 // class or property may appear. They are recorded on their own in `antd`: per sheet, the owning attribute and
 // each top-level rule (type, layer or keyframes names, selector, the properties that are not custom properties),
 // with the @keyframes names of every other sheet, so c5 can check that antd's rules stay in @layer antd.
-// Replaced units (`units`, OD-28(c)(b)): ant- class tokens below a unit's root or portal element are not counted
+// Replaced units (`units`, OD-28(c)(b)): ant- class tokens below a unit's root or portal element (and on a `self`
+// root) are not counted
 // (class tokens may change there); everywhere else they still are.
 export function layerCensus({ antdAttrs = [], units = [] } = {}) {
   const isAntd = (n) =>
@@ -823,11 +852,11 @@ export function layerCensus({ antdAttrs = [], units = [] } = {}) {
     ].filter((n) => !isAntd(n)).length,
     antClassElements: [...document.querySelectorAll('[class*="ant-"]')].filter(
       (el) => {
-        for (let e = el.parentElement; e; e = e.parentElement)
+        for (let e = el; e; e = e.parentElement)
           for (const u of units)
             if (
-              e.matches(u.root) ||
-              (u.portals || []).some((sel) => e.matches(sel))
+              (e.matches(u.root) && (u.self || e !== el)) ||
+              (u.portals || []).some((sel) => e !== el && e.matches(sel))
             )
               return false
         return true

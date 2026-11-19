@@ -12,7 +12,8 @@
 // axe target is a CSS selector that can name a CSS-module class, whose hash suffix changes with the build, so
 // the selectors are keyed on the class names without it (the same normalisation as the class census of T-605:
 // `[name]_[local]`). Replaced units (OD-28(c)(b), e2e/fixtures/replaced-units.mjs): a target element below a
-// unit's root or portal element (or the boundary itself) is keyed `<DU-nn> <role>#<n>` instead of its selector
+// unit's root or portal element (or the boundary itself; a `self` root counts as one of its elements) is keyed
+// `<DU-nn> <role>#<n>` instead of its selector
 // (role = its role attribute, else its tag; n = its ordinal among the boundary's descendants of that role, not
 // counting role-less wrappers: display: contents, no text of their own, no ::before / ::after content), because
 // class tokens and nesting may change there; the rule, impact and number of nodes stay compared.
@@ -85,6 +86,8 @@ function unitKeysInPage({ targets, units }) {
         return u.du
     return null
   }
+  // a `self` root is the unit's own element: counted among its elements, no `root` key
+  const isSelf = (el) => units.some((u) => u.self && el.matches(u.root))
   const generates = (el, pe) => {
     const c = getComputedStyle(el, pe).getPropertyValue('content')
     return !!c && c !== 'none' && c !== 'normal'
@@ -110,10 +113,13 @@ function unitKeysInPage({ targets, units }) {
     for (let e = el; e; e = e.parentElement) if (unitOf(e)) boundary = e
     if (!boundary) return null
     const du = unitOf(boundary)
-    if (el === boundary) return `<${du}> root`
+    const self = isSelf(boundary)
+    if (el === boundary && !self) return `<${du}> root`
     const role = roleOf(el)
     let n = 0
-    for (const d of boundary.querySelectorAll('*')) {
+    const below = [...boundary.querySelectorAll('*')]
+    if (self) below.unshift(boundary)
+    for (const d of below) {
       if (roleOf(d) === role && !wrapper(d)) n += 1
       if (d === el) break
     }

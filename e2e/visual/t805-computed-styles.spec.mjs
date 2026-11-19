@@ -350,6 +350,32 @@ test.describe('T-805 c1 replaced-unit normaliser', () => {
     expect(wrappers).toHaveLength(2)
     for (const k of wrappers)
       expect(k).toMatch(/^body\[1\]\/div\[\d+\]\/<DU-KA>\/~div$/)
+    // a `self` entry (DU-21, e2e/fixtures/replaced-units.json): the spinner is keyed under the loading box
+    // in both trees; the box and its 'Loading' span are compared as outside any unit; another parent of a
+    // design spinner (the TextField progress addon) is no unit
+    const svg =
+      '<svg class="styles-spinner-3zm_K styles-indeterminate-24wOy" viewBox="0 0 24 24" width="24" height="24"><circle r="9"></circle></svg>'
+    const spin = `<div class="ant-spin ant-spin-spinning" style="display: contents; color: inherit; line-height: inherit">${svg}</div>`
+    const box = (unit, span = '') =>
+      `<div class="styles_loading-box__BBBBB" style="display: flex; align-items: center">${unit}<span${span}>Loading</span></div>`
+    const du21 = { units: REPLACED_UNITS }
+    const spinDesign = await run(box(svg), du21)
+    expect(spinDesign.census).toContain('/<DU-21>/svg[1]')
+    expect(spinDesign.census).toMatch(/"body\[1\]\/div\[\d+\]\/span\[1\]"/)
+    expect((await run(box(spin), du21)).census).toBe(spinDesign.census)
+    expect((await run(box(spin), { units: [] })).census).not.toBe(
+      (await run(box(svg), { units: [] })).census
+    )
+    expect(
+      (await run(box(spin, ' style="margin-left: 1px"'), du21)).census
+    ).not.toBe(spinDesign.census)
+    expect(
+      (await run(box(spin).replace('align-items: center', ''), du21)).census
+    ).not.toBe(spinDesign.census)
+    const other = (unit) => `<div class="styles_addon__CCCCC">${unit}</div>`
+    const otherDesign = await run(other(svg), du21)
+    expect(otherDesign.census).not.toContain('<DU-21>')
+    expect((await run(other(spin), du21)).census).not.toBe(otherDesign.census)
   })
 
   test('T-805 c3 @P1 OD-28(c)(b) motion origin known answers: below a unit an animation records its transform-origin; the same keyframes from another origin differ', async ({
