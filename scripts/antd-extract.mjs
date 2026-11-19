@@ -6,9 +6,11 @@
 // (scripts/antd-flatten.cjs), to styles/global/antd/extract.css, which styles/global/index.css imports first.
 // The cache paths go to styles/global/antd/extract-paths.json; pages/_document puts them in the cssinjs
 // cache-path rule, so the runtime takes those styles as present in a CSS file and injects none of them.
-// The cache keys of the css-var sheets the extract holds go to styles/global/antd/extract-cssvar.json;
+// The cache keys of the css-var sheets of these elements go to styles/global/antd/extract-cssvar.json;
 // pages/_document leaves those sheets out of its SSR block (the CSS file has them for the first paint, and
-// cssinjs injects them again at hydration either way).
+// cssinjs injects them again at hydration either way). An element marked `pathOnly` in units.js keeps its
+// paths and css-var keys, but its sheets stay out of the CSS: the runtime injects none of its component
+// rules, and its css-var sheet (custom properties only) comes at hydration, as every css-var sheet does.
 // NODE_ENV is production, as in the built app: antd names its hash class differently in development (the
 // dev server then injects its own styles as before).
 //   node scripts/antd-extract.mjs           write both files
@@ -39,30 +41,44 @@ export function extract(units = require('./styles/antd-extract/units.js')) {
   const ConfigProvider = require('antd/lib/config-provider').default
   const theme = require('./styles/antd-theme.ts')
   const { flatten } = require('./scripts/antd-flatten.cjs')
-  const h = (module, props, ...children) =>
-    React.createElement(
+  // `pathOnly`: the element's styles are listed (paths, css-var keys) but
+  // left out of the CSS, for a unit whose element keeps no antd rule
+  const pathOnly = new Set()
+  const h = (module, { pathOnly: only, ...props } = {}, ...children) => {
+    const element = React.createElement(
       require(`antd/lib/${module}`).default,
       props,
       ...children
     )
+    if (only) pathOnly.add(element)
+    return element
+  }
   const elements = units(h)
   if (!elements.length) return { css: HEADER, paths: {}, cssVars: [] }
-  const cache = createCache()
-  renderToString(
-    React.createElement(
-      StyleProvider,
-      { cache, layer: true },
+  const render = (list) => {
+    const cache = createCache()
+    renderToString(
       React.createElement(
-        ConfigProvider,
-        { theme: theme.default, wave: theme.searchWave },
-        ...elements
+        StyleProvider,
+        { cache, layer: true },
+        React.createElement(
+          ConfigProvider,
+          { theme: theme.default, wave: theme.searchWave },
+          ...list
+        )
       )
     )
-  )
+    return cache
+  }
+  const cache = render(elements)
   const cssVars = [...cache.cache.keys()]
     .filter((key) => key.startsWith('cssVar%'))
     .sort()
-  const { css, paths } = flatten(extractStyle(cache, { plain: true }))
+  const { paths } = flatten(extractStyle(cache, { plain: true }))
+  const styled = elements.filter((element) => !pathOnly.has(element))
+  const { css } = styled.length
+    ? flatten(extractStyle(render(styled), { plain: true }))
+    : { css: '' }
   return { css: HEADER + css, paths, cssVars }
 }
 
