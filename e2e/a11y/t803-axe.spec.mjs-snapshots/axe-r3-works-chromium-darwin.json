@@ -69,17 +69,7 @@
         { "target": [".citation_cite-button > svg[width=\"24\"]"] },
         {
           "target": [
-            ".styles_card-item.card-dropdown_dropdown:nth-child(2) > .styles_header > .styles_content > .styles_header-wrapper.styles_header-wrapper-clickable > .styles_item-wrapper > .data-provider-md.data-provider-circle > .data-provider-image[width=\"24\"]"
-          ]
-        },
-        {
-          "target": [
             ".styles_card-item.card-dropdown_dropdown:nth-child(2) > .styles_header > .styles_content > .styles_oai-title.styles_subtitle.card-description > .card-dropdown_identifier.card-description > div:nth-child(2) > .card-dropdown_icon-copy[width=\"24\"]"
-          ]
-        },
-        {
-          "target": [
-            ".styles_card-item.card-dropdown_dropdown:nth-child(3) > .styles_header > .styles_content > .styles_header-wrapper.styles_header-wrapper-clickable > .styles_item-wrapper > .data-provider-md.data-provider-circle > .data-provider-image[width=\"24\"]"
           ]
         },
         {
@@ -87,13 +77,11 @@
             ".styles_card-item.card-dropdown_dropdown:nth-child(3) > .styles_header > .styles_content > .styles_oai-title.styles_subtitle.card-description > .card-dropdown_identifier.card-description > div:nth-child(2) > .card-dropdown_icon-copy[width=\"24\"]"
           ]
         },
-        {
-          "target": [
-            ".styles_card-item.card-dropdown_dropdown:nth-child(4) > .styles_header > .styles_content > .styles_header-wrapper.styles_header-wrapper-clickable > .styles_item-wrapper > .data-provider-md.data-provider-circle > .data-provider-image[width=\"24\"]"
-          ]
-        },
         { "target": [".styles_related-searches-icon"] },
-        { "target": [".thumbnail-card_icon"] }
+        { "target": [".thumbnail-card_icon"] },
+        { "target": ["<DU-13> img#1"] },
+        { "target": ["<DU-13> img#1"] },
+        { "target": ["<DU-13> img#1"] }
       ]
     }
   ],

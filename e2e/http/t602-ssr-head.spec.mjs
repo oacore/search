@@ -284,6 +284,47 @@ test.describe('T-602 @P0 SSR head', () => {
     }
   })
 
+  // the raw HTML without the antd wrappers of replaced units (T-602 c4): each start tag with an `ant-` class
+  // token and a display: contents style goes, with its matching end tag; what it holds stays in its place
+  const withoutAntdWrappers = (html) => {
+    let out = html
+    const open = /<(span|div)\s[^>]*>/g
+    for (;;) {
+      open.lastIndex = 0
+      let m
+      let hit = null
+      while ((m = open.exec(out))) {
+        const tag = m[0]
+        if (
+          /\sclass="(?:[^"]*\s)?ant-/.test(tag) &&
+          /\sstyle="[^"]*display:\s*contents/.test(tag)
+        ) {
+          hit = m
+          break
+        }
+      }
+      if (!hit) return out
+      const name = hit[1]
+      const re = new RegExp(`<${name}[\\s>]|</${name}>`, 'g')
+      re.lastIndex = hit.index + hit[0].length
+      let depth = 1
+      let end = null
+      let x
+      while ((x = re.exec(out))) {
+        depth += x[0].startsWith('</') ? -1 : 1
+        if (!depth) {
+          end = x
+          break
+        }
+      }
+      if (!end) throw new Error('T-602: unclosed antd wrapper')
+      out =
+        out.slice(0, hit.index) +
+        out.slice(hit.index + hit[0].length, end.index) +
+        out.slice(end.index + end[0].length)
+    }
+  }
+
   test('T-602 c3 @P0 head with only the 40 §1 normalisations = baseline', async ({
     page,
     request,
@@ -359,9 +400,13 @@ test.describe('T-602 @P0 SSR head', () => {
     for (const p of T602_PAGES) {
       if (p.type === 'redirect') continue
       const raw = await load(request, p2Env, p)
-      const report = await validator.validateString(raw.text)
+      // OD-28(c)(b) (7.2.DU-13): the HTML is validated without the antd wrappers of the replaced units (an
+      // element with an `ant-` class token and an inline display: contents, its children kept in its place),
+      // so their inline style is not a finding and the selectors of what they hold are the design's
+      const html = withoutAntdWrappers(raw.text)
+      const report = await validator.validateString(html)
       const messages = report.results.flatMap((r) => r.messages)
-      const findings = normaliseFindings(raw.text, messages, { origins })
+      const findings = normaliseFindings(html, messages, { origins })
       expectBaseline(
         `t602-html-validate-${p.id}`,
         findings,

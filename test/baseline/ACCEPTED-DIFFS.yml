@@ -9431,6 +9431,7 @@
   step: '7.2.DU-21'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+  withdrawn: 'superseded by AD-870 (7.2.DU-13: one shared client chunk fewer, 22 JS maps), 2026-11-19'
 - id: AD-857
   kind: product
   test: T-003
@@ -9571,6 +9572,17 @@
   to: "89 directives in 52 application files: AD-854's 86 in 51 plus one row each for components/common/data-provider-logo/index.tsx @next/next/no-img-element, import/no-extraneous-dependencies, react/require-default-props"
   reason: "T-001 c1. Step 7.2.DU-13 (DataProviderLogo on antd Avatar): the unit renders the design's plain img, imports prop-types (held, comes with @oacore/design until 7.F) and keeps the package's prop types without default props, as the DU-02 Icon port does. Each is disabled inline. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
   ref: [OD-31]
+  step: '7.2.DU-13'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-870
+  kind: product
+  test: T-601
+  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([23, 8])` of the clause '.map 200 (S-9)')"
+  from: "[23, 8]"
+  to: "[22, 8]"
+  reason: "T-601 c5, S-9. Step 7.2.DU-13 (DataProviderLogo on antd Avatar): webpack now puts antd's shared style hooks, Spin, Avatar and the zustand modules into one shared client chunk where 7.2.DU-21 had a separate one, so 22 client .js files carry a map; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect: T-801, T-802 0 px. Supersedes AD-856."
+  ref: [OD-39, S-9, OD-49, OD-31]
   step: '7.2.DU-13'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'

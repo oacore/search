@@ -162,9 +162,9 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/span[1] <span>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/span[1] "No results"
 @@ -235 +392 @@
-- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/span[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/svg[1] <svg class="icon-icon-35iz- data-provider-image-2JFrU" height="24" role="img" width="24">
-- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/span[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/svg[1]/use[1] <use href="/static/search/icons.svg#office-building">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/span[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/img[1] <img alt="Open Research Online (The Open University)" class="data-provider-image-2JFrU" src="https://api.core.ac.uk/data-providers/86/logo">
+- <DU-13> <svg height="24" role="img" width="24">
+- <DU-13> <use href="/static/search/icons.svg#office-building">
++ <DU-13> <img alt="Open Research Online (The Open University)" src="https://api.core.ac.uk/data-providers/86/logo">
 @@ -269 +425 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1] <div class="card-container-11P0y card-outlined-1ScI1 styles_card">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1] <div class="card-container-11P0y card-outlined-1ScI1 styles_card" id="full-text-thumbnail-2004-body">

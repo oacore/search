@@ -157,6 +157,7 @@
 + html[1]/body[1]/next-route-announcer[1]/p[1] "Data providers search"
 + html[1]/body[1]/script[3] <script next-owned="chunk">
 + html[1]/body[1]/script[4] <script next-owned="chunk">
++ html[1]/body[1]/script[5] <script next-owned="chunk">
 ## MutationObserver (from the first Next chunk script)
 * attributes html[1]/body[1]/div[1]/div[1]/div[1] @class
 * attributes html[1]/body[1]/div[1]/div[1]/footer[1] @class

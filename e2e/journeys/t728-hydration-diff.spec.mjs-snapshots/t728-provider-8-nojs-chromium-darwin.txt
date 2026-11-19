@@ -154,8 +154,8 @@
         <div class="styles_container styles_layout">
           <div class="styles_main">
             <header class="styles_header">
-              <div class="data-provider-lg-1dRNT data-provider-circle-1YXHk">
-                <img alt="Birkbeck Institutional Research Online" class="data-provider-image-2JFrU" src=<len=8210 sha256=0531bf1df5e16263 "data:image/jpg;base64,iVBORw0KGgoAAAANSUhEUgAAAM"...>>
+              <unit DU-13>
+                <img alt="Birkbeck Institutional Research Online" src=<len=8210 sha256=0531bf1df5e16263 "data:image/jpg;base64,iVBORw0KGgoAAAANSUhEUgAAAM"...>>
               <div>
                 <h1 class="styles_header-info-title">
                   "Birkbeck, University of London"

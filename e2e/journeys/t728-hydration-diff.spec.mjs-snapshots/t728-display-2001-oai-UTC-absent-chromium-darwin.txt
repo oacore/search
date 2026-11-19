@@ -169,9 +169,9 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/div[1]/span[1] <span>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/div[1]/span[1] "No results"
 @@ -268 +419 @@
-- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[3]/span[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/svg[1] <svg class="icon-icon-35iz- data-provider-image-2JFrU" height="24" role="img" width="24">
-- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[3]/span[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/svg[1]/use[1] <use href="/static/search/icons.svg#office-building">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[3]/span[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/img[1] <img alt="Open Research Online (The Open University)" class="data-provider-image-2JFrU" src="https://api.core.ac.uk/data-providers/86/logo">
+- <DU-13> <svg height="24" role="img" width="24">
+- <DU-13> <use href="/static/search/icons.svg#office-building">
++ <DU-13> <img alt="Open Research Online (The Open University)" src="https://api.core.ac.uk/data-providers/86/logo">
 @@ -304 +454 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[3]/div[1]/div[1]/div[1] <div class="styles_map leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" id="map" tabindex="0">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);">

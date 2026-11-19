@@ -264,9 +264,9 @@
                     <div class="styles_content">
                       <div class="styles_header-wrapper">
                         <div class="styles_item-wrapper">
-                          <div class="data-provider-md-1r-YM data-provider-circle-1YXHk">
-                            <svg class="icon-icon-35iz- data-provider-image-2JFrU" height="24" role="img" width="24">
-                              <use href="/static/search/icons.svg#office-building">
+                          <unit DU-13>
+                            <svg height="24" role="img" width="24">
+                            <use href="/static/search/icons.svg#office-building">
                           <div class="styles_inner-wrapper">
                             <h3 class="card-title-2rvi9 styles_title">
                               "Open Research Online (The Open University)"

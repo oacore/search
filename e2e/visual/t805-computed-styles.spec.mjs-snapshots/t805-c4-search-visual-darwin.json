@@ -11,7 +11,7 @@
       "media": "",
       "topLevelRules": 1040,
       "types": {
-        "CSSStyleRule": 1096,
+        "CSSStyleRule": 1120,
         "CSSMediaRule": 36,
         "CSSSupportsRule": 2,
         "CSSKeyframesRule": 14,

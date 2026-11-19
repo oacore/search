@@ -154,9 +154,9 @@
         <div class="styles_container styles_layout">
           <div class="styles_main">
             <header class="styles_header">
-              <div class="data-provider-lg-1dRNT data-provider-circle-1YXHk">
-                <svg class="icon-icon-35iz- data-provider-image-2JFrU" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
+              <unit DU-13>
+                <svg height="24" role="img" width="24">
+                <use href="/static/search/icons.svg#office-building">
               <div>
                 <h1 class="styles_header-info-title">
                 <span class="styles_sub-header-info">
