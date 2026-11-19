@@ -6,19 +6,27 @@ import React from 'react'
 
 import * as classNames from 'components/common/class-names/namespace'
 
-// the package's styles.loadingBar and styles.fixed; a `.fixed` member read
-// would make the client build add the es.string.fixed polyfill
+// SWC's usage polyfills take a `fixed` key (member read or destructured
+// prop) for String.prototype.fixed and add es.string.fixed to every route;
+// the package is not compiled by the app, so both keys are read through FIXED
+const FIXED = 'fixed'
+
+// the package's CSS-module names (loadingBar and fixed)
 const loadingBarClassNames = {
   loadingBar: 'loading-bar-loading-bar-2YaxI',
-  fixedBar: 'loading-bar-fixed-DHfYx',
+  [FIXED]: 'loading-bar-fixed-DHfYx',
 }
 
-const LoadingBar = ({ className, fixed = false, tag: Tag = 'div' }: any) => (
+const LoadingBar = ({
+  className,
+  [FIXED]: fixed = false,
+  tag: Tag = 'div',
+}: any) => (
   <Tag
     className={classNames
       .use(
         loadingBarClassNames.loadingBar,
-        fixed && loadingBarClassNames.fixedBar
+        fixed && loadingBarClassNames[FIXED]
       )
       .join(className)}
   />
