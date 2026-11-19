@@ -185,9 +185,9 @@
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-19211324" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/19211324/?t=fafad9968b7cd268c5fd64342bf88a26-19211324&search=q=climate">
-                      <span>
-                        "Climate change 2015: growing risks, critical choices"
+                    <unit DU-05>
+                      <a href="<stack>/works/19211324/?t=fafad9968b7cd268c5fd64342bf88a26-19211324&search=q=climate">
+                      "Climate change 2015: growing risks, critical choices"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-19211324-author-title">
@@ -213,26 +213,27 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-19211324-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a href="<stack>/download/30671329.pdf">
+                  <unit DU-05>
+                    <a href="<stack>/download/30671329.pdf">
                     <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30671329/large">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "Full text link"
+                    "Full text link"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=882 sha256=ee8adc8e507f9fc7 "This latest Climate Council report provides an u"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19211324">
+                    <unit DU-05>
+                      <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19211324">
                       <span itemprop="name">
-                        "Analysis and Policy Observatory (APO)"
+                      "Analysis and Policy Observatory (APO)"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles-container-recommended-2a9gS styles_search-results" id="work-search-output-62704171" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <div class="styles-text-upper-header-3Z0Zx">
                   "Recommended from our members"
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/62704171/?t=fafad9968b7cd268c5fd64342bf88a26-62704171&search=q=climate">
-                      <span>
-                        "Climate and Airborne Pollutants"
+                    <unit DU-05>
+                      <a href="<stack>/works/62704171/?t=fafad9968b7cd268c5fd64342bf88a26-62704171&search=q=climate">
+                      "Climate and Airborne Pollutants"
                   <div class="group-group-2Ka5T">
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
@@ -259,24 +260,25 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-62704171-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a href="<stack>/download/216240794.pdf">
+                  <unit DU-05>
+                    <a href="<stack>/download/216240794.pdf">
                     <img alt="" itemprop="image" loading="lazy" src="<stack>/image/216240794/large">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "Full text link"
+                    "Full text link"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     "Pamphlet describing climate projections based on emission scenarios for long-lived and short-lived radiatively active gases and aerosols"
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/2313?t=fafad9968b7cd268c5fd64342bf88a26-62704171">
+                    <unit DU-05>
+                      <a href="/data-providers/2313?t=fafad9968b7cd268c5fd64342bf88a26-62704171">
                       <span itemprop="name">
-                        "UNT (University of North Texas) Digital Library"
+                      "UNT (University of North Texas) Digital Library"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-19212910" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/19212910/?t=fafad9968b7cd268c5fd64342bf88a26-19212910&search=q=climate">
-                      <span>
-                        "Thirsty country: climate change and drought in Australia"
+                    <unit DU-05>
+                      <a href="<stack>/works/19212910/?t=fafad9968b7cd268c5fd64342bf88a26-19212910&search=q=climate">
+                      "Thirsty country: climate change and drought in Australia"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-19212910-author-title">
@@ -302,24 +304,25 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-19212910-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a href="<stack>/download/30672389.pdf">
+                  <unit DU-05>
+                    <a href="<stack>/download/30672389.pdf">
                     <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30672389/large">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "Full text link"
+                    "Full text link"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=1172 sha256=1a0c29a91b8bc934 "This report argues that climate change is likely"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19212910">
+                    <unit DU-05>
+                      <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19212910">
                       <span itemprop="name">
-                        "Analysis and Policy Observatory (APO)"
+                      "Analysis and Policy Observatory (APO)"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-18872441" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/18872441/?t=fafad9968b7cd268c5fd64342bf88a26-18872441&search=q=climate">
-                      <span>
-                        "Midwestern Regional Climate Center"
+                    <unit DU-05>
+                      <a href="<stack>/works/18872441/?t=fafad9968b7cd268c5fd64342bf88a26-18872441&search=q=climate">
+                      "Midwestern Regional Climate Center"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-18872441-author-title">
@@ -345,24 +348,25 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-18872441-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a href="<stack>/download/158316893.pdf">
+                  <unit DU-05>
+                    <a href="<stack>/download/158316893.pdf">
                     <img alt="" itemprop="image" loading="lazy" src="<stack>/image/158316893/large">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "Full text link"
+                    "Full text link"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=709 sha256=a261557a0adc1ebc "Made available in DSpace on 2016-11-14T22:36:27Z"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/198?t=fafad9968b7cd268c5fd64342bf88a26-18872441">
+                    <unit DU-05>
+                      <a href="/data-providers/198?t=fafad9968b7cd268c5fd64342bf88a26-18872441">
                       <span itemprop="name">
-                        "Illinois Digital Environment for Access to Learning and Scholarship Repository"
+                      "Illinois Digital Environment for Access to Learning and Scholarship Repository"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-17489114" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/17489114/?t=fafad9968b7cd268c5fd64342bf88a26-17489114&search=q=climate">
-                      <span>
-                        "Seasonal Climate Forecasts and Risk Management Among Georgia Farmers"
+                    <unit DU-05>
+                      <a href="<stack>/works/17489114/?t=fafad9968b7cd268c5fd64342bf88a26-17489114&search=q=climate">
+                      "Seasonal Climate Forecasts and Risk Management Among Georgia Farmers"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-17489114-author-title">
@@ -448,28 +452,30 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-17489114-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a href="<stack>/download/29255347.pdf">
+                  <unit DU-05>
+                    <a href="<stack>/download/29255347.pdf">
                     <img alt="" itemprop="image" loading="lazy" src="<stack>/image/29255347/large">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "Full text link"
+                    "Full text link"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=1548 sha256=eb4e678488e58074 "Recent increases in the scientific robustness of"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/679?t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                    <unit DU-05>
+                      <a href="/data-providers/679?t=fafad9968b7cd268c5fd64342bf88a26-17489114">
                       <span itemprop="name">
-                        "Wageningen University & Research Publications"
+                      "Wageningen University & Research Publications"
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/14567?t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                    <unit DU-05>
+                      <a href="/data-providers/14567?t=fafad9968b7cd268c5fd64342bf88a26-17489114">
                       <span itemprop="name">
-                        "University of Miami: Scholarship@Miami"
+                      "University of Miami: Scholarship@Miami"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-19213079" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/19213079/?t=fafad9968b7cd268c5fd64342bf88a26-19213079&search=q=climate">
-                      <span>
-                        "Going for zero: state decarbonisation strategies for prosperity in a zero-emission world"
+                    <unit DU-05>
+                      <a href="<stack>/works/19213079/?t=fafad9968b7cd268c5fd64342bf88a26-19213079&search=q=climate">
+                      "Going for zero: state decarbonisation strategies for prosperity in a zero-emission world"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-19213079-author-title">
@@ -495,26 +501,27 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-19213079-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a href="<stack>/download/30672404.pdf">
+                  <unit DU-05>
+                    <a href="<stack>/download/30672404.pdf">
                     <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30672404/large">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "Full text link"
+                    "Full text link"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=2153 sha256=2149212b3a9f60d8 "This paper explains why states should have a dec"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19213079">
+                    <unit DU-05>
+                      <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19213079">
                       <span itemprop="name">
-                        "Analysis and Policy Observatory (APO)"
+                      "Analysis and Policy Observatory (APO)"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-153927213" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <div class="styles-text-upper-header-3Z0Zx">
                   "Recommended from our members"
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/153927213/?t=fafad9968b7cd268c5fd64342bf88a26-153927213&search=q=climate">
-                      <span>
-                        "Sixth Oregon climate assessment"
+                    <unit DU-05>
+                      <a href="<stack>/works/153927213/?t=fafad9968b7cd268c5fd64342bf88a26-153927213&search=q=climate">
+                      "Sixth Oregon climate assessment"
                   <div class="group-group-2Ka5T">
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
@@ -544,26 +551,27 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-153927213-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/153927213/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-153927213">
+                    <unit DU-05>
+                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-153927213">
                       <span itemprop="name">
-                        "ScholarsArchive@OSU"
+                      "ScholarsArchive@OSU"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-385302858" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <div class="styles-text-upper-header-3Z0Zx">
                   "Recommended from our members"
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/385302858/?t=fafad9968b7cd268c5fd64342bf88a26-385302858&search=q=climate">
-                      <span>
-                        "Sixth Oregon climate assessment"
+                    <unit DU-05>
+                      <a href="<stack>/works/385302858/?t=fafad9968b7cd268c5fd64342bf88a26-385302858&search=q=climate">
+                      "Sixth Oregon climate assessment"
                   <div class="group-group-2Ka5T">
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
@@ -593,26 +601,27 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-385302858-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/385302858/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-385302858">
+                    <unit DU-05>
+                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-385302858">
                       <span itemprop="name">
-                        "ScholarsArchive@OSU"
+                      "ScholarsArchive@OSU"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-366588237" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <div class="styles-text-upper-header-3Z0Zx">
                   "Recommended from our members"
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/366588237/?t=fafad9968b7cd268c5fd64342bf88a26-366588237&search=q=climate">
-                      <span>
-                        "Sixth Oregon climate assessment"
+                    <unit DU-05>
+                      <a href="<stack>/works/366588237/?t=fafad9968b7cd268c5fd64342bf88a26-366588237&search=q=climate">
+                      "Sixth Oregon climate assessment"
                   <div class="group-group-2Ka5T">
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
@@ -642,26 +651,27 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-366588237-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/366588237/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-366588237">
+                    <unit DU-05>
+                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-366588237">
                       <span itemprop="name">
-                        "ScholarsArchive@OSU"
+                      "ScholarsArchive@OSU"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-164917271" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <div class="styles-text-upper-header-3Z0Zx">
                   "Recommended from our members"
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/164917271/?t=fafad9968b7cd268c5fd64342bf88a26-164917271&search=q=climate">
-                      <span>
-                        "Seventh Oregon climate assessment"
+                    <unit DU-05>
+                      <a href="<stack>/works/164917271/?t=fafad9968b7cd268c5fd64342bf88a26-164917271&search=q=climate">
+                      "Seventh Oregon climate assessment"
                   <div class="group-group-2Ka5T">
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
@@ -691,18 +701,19 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-164917271-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/164917271/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=553 sha256=f491ce6ba6793398 "Consistent with its charge under Oregon House Bi"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-164917271">
+                    <unit DU-05>
+                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-164917271">
                       <span itemprop="name">
-                        "ScholarsArchive@OSU"
+                      "ScholarsArchive@OSU"
               <ul class="styles_pagination">
                 <li>
                   <unit DU-03>
@@ -733,84 +744,94 @@
                     <svg height="24" role="img" width="24">
                     <use href="/static/search/icons.svg#chevron-right">
             <div class="styles_sidebar" tag="aside">
-              <a class="styles_logo" href="https://core.ac.uk/data-providers/86" rel="noopener noreferrer" target="_blank">
-                <div class="styles_member-info">
-                  <span class="styles_member-badge">
-                    "CORE membership"
-                  <div class="styles_member-body">
-                    <div class="styles_repository-logo-wrap">
-                      <img alt="Open University (ORO)" class="styles_repository-logo" src="https://api.core.ac.uk/data-providers/86/logo">
-                    <div class="styles_member-meta">
-                      <p class="styles_member-billing-type">
-                        "Sustaining"
-                        <!--" "-->
-                        " member"
-                      <p class="styles_organisation-name">
-                        "Open University (ORO)"
-              <a class="styles_logo" href="https://www.core.ac.uk" rel="noopener noreferrer" target="_blank">
-                <img alt="core" class="styles_sidebar-image" src="/static/search/_next/static/images/CoreB-ed256ea8a1c9661ee748e8203dc4296b.png">
+              <unit DU-05>
+                <a href="https://core.ac.uk/data-providers/86" rel="noopener noreferrer" target="_blank">
+                "CORE membership"
+                <img alt="Open University (ORO)" src="https://api.core.ac.uk/data-providers/86/logo">
+                <p>
+                "Sustaining"
+                <!--" "-->
+                " member"
+                <p>
+                "Open University (ORO)"
+              <unit DU-05>
+                <a href="https://www.core.ac.uk" rel="noopener noreferrer" target="_blank">
+                <img alt="core" src="/static/search/_next/static/images/CoreB-ed256ea8a1c9661ee748e8203dc4296b.png">
       <footer class="footer-footer-7joNV" id="footer">
         <div class="footer-container-1XrUr">
           <div class="footer-section-logos-1_Ejr">
             <div class="footer-logos-28CCb">
-              <a href="https://core.ac.uk">
-                <svg aria-label="core logo" class="icon-icon-35iz- footer-footer-main-logo-1jMdX" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#coreLogo">
+              <unit DU-05>
+                <a href="https://core.ac.uk">
+                <svg aria-label="core logo" height="24" role="img" width="24">
+                <use href="/static/search/icons.svg#coreLogo">
             <p>
               "CORE (COnnecting REpositories) is a not-for-profit service supported by"
               <!--" "-->
               " "
-              <a href="https://core.ac.uk/governance/supporters#membership-list">
-                <span>
-                  "CORE Members."
+              <unit DU-05>
+                <a href="https://core.ac.uk/governance/supporters#membership-list">
+                "CORE Members."
           <menu class="footer-menu-2JIRS">
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Product"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/services">
+                  <unit DU-05>
+                    <a href="/services">
                     "Services"
                 <li class="footer-item-1F33t">
-                  <a href="/membership">
+                  <unit DU-05>
+                    <a href="/membership">
                     "Membership"
                 <li class="footer-item-1F33t">
-                  <a href="/sponsorship">
+                  <unit DU-05>
+                    <a href="/sponsorship">
                     "Sponsorship"
                 <li class="footer-item-1F33t">
-                  <a href="/innovations/labs">
+                  <unit DU-05>
+                    <a href="/innovations/labs">
                     "Labs"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Organisation"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/about">
+                  <unit DU-05>
+                    <a href="/about">
                     "About us"
                 <li class="footer-item-1F33t">
-                  <a href="/about#our-mission">
+                  <unit DU-05>
+                    <a href="/about#our-mission">
                     "Governance"
                 <li class="footer-item-1F33t">
-                  <a href="/about#team">
+                  <unit DU-05>
+                    <a href="/about#team">
                     "Team"
                 <li class="footer-item-1F33t">
-                  <a href="/benefits">
+                  <unit DU-05>
+                    <a href="/benefits">
                     "Data providers"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Support"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/terms">
+                  <unit DU-05>
+                    <a href="/terms">
                     "Terms"
                 <li class="footer-item-1F33t">
-                  <a href="/faq">
+                  <unit DU-05>
+                    <a href="/faq">
                     "FAQs"
                 <li class="footer-item-1F33t">
-                  <a href="https://blog.core.ac.uk/">
+                  <unit DU-05>
+                    <a href="https://blog.core.ac.uk/">
                     "Blog"
                 <li class="footer-item-1F33t">
-                  <a href="/about#contact">
+                  <unit DU-05>
+                    <a href="/about#contact">
                     "Contact us"
           <div class="footer-section-card-3esBH">
             <div class="footer-card-1yZdd">
@@ -821,7 +842,8 @@
                   "Discover our"
                   <!--" "-->
                   " "
-                  <a href="/about/research-outputs">
+                  <unit DU-05>
+                    <a href="/about/research-outputs">
                     "research outputs"
                   " and cite our work."
                 " "
@@ -831,20 +853,26 @@
               <span class="footer-contact-2b5lt">
                 "Follow us:"
               <div class="footer-footer-icons-2NPaF">
-                <a href="https://twitter.com/oacore" target="_blank">
-                  <svg aria-label="twitter" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#twitter">
-                <a href="https://www.linkedin.com/company/coreoa" target="_blank">
-                  <svg aria-label="linkedin" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#linkedin">
-                <a href="https://github.com/oacore" target="_blank">
-                  <svg aria-label="github" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#github">
+                <unit DU-05>
+                  <a href="https://twitter.com/oacore" target="_blank">
+                  <svg aria-label="twitter" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#twitter">
+                <unit DU-05>
+                  <a href="https://www.linkedin.com/company/coreoa" target="_blank">
+                  <svg aria-label="linkedin" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#linkedin">
+                <unit DU-05>
+                  <a href="https://github.com/oacore" target="_blank">
+                  <svg aria-label="github" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#github">
         <div class="footer-bottom-3E5D_">
-          <a class="footer-bottom-link-PaLMR" href="/accessibility">
+          <unit DU-05>
+            <a href="/accessibility">
             "Accessibility"
-          <a class="footer-bottom-link-PaLMR" href="/cookies">
+          <unit DU-05>
+            <a href="/cookies">
             "Cookies"
-          <a class="footer-bottom-link-PaLMR" href="/privacy">
+          <unit DU-05>
+            <a href="/privacy">
             "Privacy"
   <script next-owned="__NEXT_DATA__">

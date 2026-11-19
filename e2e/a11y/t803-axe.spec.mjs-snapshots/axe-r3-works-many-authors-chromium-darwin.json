@@ -24,32 +24,12 @@
             ".styles_card-item.card-dropdown_dropdown:nth-child(3) > .styles_header > .styles_content > .styles_oai-title.styles_subtitle.card-description > .card-dropdown_identifier.card-description > .card-dropdown_inner-identifier > .card-dropdown_ellipsis"
           ]
         },
-        {
-          "target": [
-            "#work-similar-output-17489114 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-similar-output-18872441 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-similar-output-19211324 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-similar-output-19212910 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-similar-output-62704171 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        { "target": ["p > a > span"] }
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] }
       ]
     },
     {

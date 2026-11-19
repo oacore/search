@@ -20,8 +20,8 @@
       "impact": "serious",
       "nodes": [
         { "target": ["#data-provider-url-helper"] },
-        { "target": ["label[for=\"select-app-bar-search\"]"] },
-        { "target": ["p > a > span"] }
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["label[for=\"select-app-bar-search\"]"] }
       ]
     },
     {
@@ -37,7 +37,7 @@
     {
       "id": "link-in-text-block",
       "impact": "serious",
-      "nodes": [{ "target": ["a[title=\"Harvested by CORE Logo\"]"] }]
+      "nodes": [{ "target": ["<DU-05> a#1"] }]
     },
     {
       "id": "page-has-heading-one",

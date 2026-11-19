@@ -19,8 +19,8 @@
       "id": "color-contrast",
       "impact": "serious",
       "nodes": [
-        { "target": ["label[for=\"select-app-bar-search\"]"] },
-        { "target": ["p > a > span"] }
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["label[for=\"select-app-bar-search\"]"] }
       ]
     },
     {

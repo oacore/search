@@ -185,9 +185,9 @@
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-148204186" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/148204186/?t=c8682877689bc9c9fef37d8ba61c8b86-148204186&search=q=x">
-                      <span>
-                        "x"
+                    <unit DU-05>
+                      <a href="<stack>/works/148204186/?t=c8682877689bc9c9fef37d8ba61c8b86-148204186&search=q=x">
+                      "x"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-148204186-author-title">
@@ -213,23 +213,24 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-148204186-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/148204186/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/324?t=c8682877689bc9c9fef37d8ba61c8b86-148204186">
+                    <unit DU-05>
+                      <a href="/data-providers/324?t=c8682877689bc9c9fef37d8ba61c8b86-148204186">
                       <span itemprop="name">
-                        "ZENODO"
+                      "ZENODO"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-337605194" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/337605194/?t=c8682877689bc9c9fef37d8ba61c8b86-337605194&search=q=x">
-                      <span>
-                        "X : X"
+                    <unit DU-05>
+                      <a href="<stack>/works/337605194/?t=c8682877689bc9c9fef37d8ba61c8b86-337605194&search=q=x">
+                      "X : X"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-337605194-author-title">
@@ -254,10 +255,10 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-337605194-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/337605194/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=6036 sha256=41c55e7c588c349f "Orientador :Dissertação (mestrado) - Universidad"...>
@@ -267,9 +268,9 @@
                   "Recommended from our members"
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/7793987/?t=c8682877689bc9c9fef37d8ba61c8b86-7793987&search=q=x">
-                      <span>
-                        "Enhanced colour encoding of materials discrimination information for multiple view dual-energy x-ray imaging"
+                    <unit DU-05>
+                      <a href="<stack>/works/7793987/?t=c8682877689bc9c9fef37d8ba61c8b86-7793987&search=q=x">
+                      "Enhanced colour encoding of materials discrimination information for multiple view dual-energy x-ray imaging"
                   <div class="group-group-2Ka5T">
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
@@ -295,24 +296,25 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-7793987-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a href="<stack>/download/30624399.pdf">
+                  <unit DU-05>
+                    <a href="<stack>/download/30624399.pdf">
                     <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30624399/large">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "Full text link"
+                    "Full text link"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=1659 sha256=22e66f5f2d0fcde5 "This thesis reports an investigation into dual-e"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/53?t=c8682877689bc9c9fef37d8ba61c8b86-7793987">
+                    <unit DU-05>
+                      <a href="/data-providers/53?t=c8682877689bc9c9fef37d8ba61c8b86-7793987">
                       <span itemprop="name">
-                        "Nottingham Trent Institutional Repository (NORA)"
+                      "Nottingham Trent Institutional Repository (NORA)"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-327200" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/327200/?t=c8682877689bc9c9fef37d8ba61c8b86-327200&search=q=x">
-                      <span>
-                        "CpG islands in human X-inactivation"
+                    <unit DU-05>
+                      <a href="<stack>/works/327200/?t=c8682877689bc9c9fef37d8ba61c8b86-327200&search=q=x">
+                      "CpG islands in human X-inactivation"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-327200-author-title">
@@ -345,28 +347,30 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-327200-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/327200/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=1271 sha256=7434f2c7de4e8341 "Sequence comparison analyses have been carried o"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/34?t=c8682877689bc9c9fef37d8ba61c8b86-327200">
+                    <unit DU-05>
+                      <a href="/data-providers/34?t=c8682877689bc9c9fef37d8ba61c8b86-327200">
                       <span itemprop="name">
-                        "Southampton (e-Prints Soton)"
+                      "Southampton (e-Prints Soton)"
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/234?t=c8682877689bc9c9fef37d8ba61c8b86-327200">
+                    <unit DU-05>
+                      <a href="/data-providers/234?t=c8682877689bc9c9fef37d8ba61c8b86-327200">
                       <span itemprop="name">
-                        "The University of Manchester - Institutional Repository"
+                      "The University of Manchester - Institutional Repository"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-70057142" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/70057142/?t=c8682877689bc9c9fef37d8ba61c8b86-70057142&search=q=x">
-                      <span>
-                        "PENENTUAN SENSITIVITAS DETEKTOR SINAR-X  BERBASIS FOTOTRANSISTOR"
+                    <unit DU-05>
+                      <a href="<stack>/works/70057142/?t=c8682877689bc9c9fef37d8ba61c8b86-70057142&search=q=x">
+                      "PENENTUAN SENSITIVITAS DETEKTOR SINAR-X  BERBASIS FOTOTRANSISTOR"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-70057142-author-title">
@@ -392,28 +396,30 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-70057142-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/70057142/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=1623 sha256=5907c7963c7fd007 "AbstractX-ray interaction with matter can produc"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/5828?t=c8682877689bc9c9fef37d8ba61c8b86-70057142">
+                    <unit DU-05>
+                      <a href="/data-providers/5828?t=c8682877689bc9c9fef37d8ba61c8b86-70057142">
                       <span itemprop="name">
-                        "Koordinasi Perguruan Tinggi Swasta Wilayah X"
+                      "Koordinasi Perguruan Tinggi Swasta Wilayah X"
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/12372?t=c8682877689bc9c9fef37d8ba61c8b86-70057142">
+                    <unit DU-05>
+                      <a href="/data-providers/12372?t=c8682877689bc9c9fef37d8ba61c8b86-70057142">
                       <span itemprop="name">
-                        "E-Journal Kopertis Wilayah X (Koordinasi Perguruan Tinggi Swasta - Kementerian Riset, Teknologi, dan Pendidikan Tinggi)"
+                      "E-Journal Kopertis Wilayah X (Koordinasi Perguruan Tinggi Swasta - Kementerian Riset, Teknologi, dan Pendidikan Tinggi)"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-316387398" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/316387398/?t=c8682877689bc9c9fef37d8ba61c8b86-316387398&search=q=x">
-                      <span>
-                        "Estudios de los hábitos alimentarios y estilo de vida en los estudiantes de la Universidad Alfonso X El Sabio. /"
+                    <unit DU-05>
+                      <a href="<stack>/works/316387398/?t=c8682877689bc9c9fef37d8ba61c8b86-316387398&search=q=x">
+                      "Estudios de los hábitos alimentarios y estilo de vida en los estudiantes de la Universidad Alfonso X El Sabio. /"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-316387398-author-title">
@@ -439,24 +445,25 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-316387398-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/316387398/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=319 sha256=59b1b4020dcc8c45 "Tesis de la Universidad Alfonso X \"El sabio\"- Fa"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/22908?t=c8682877689bc9c9fef37d8ba61c8b86-316387398">
+                    <unit DU-05>
+                      <a href="/data-providers/22908?t=c8682877689bc9c9fef37d8ba61c8b86-316387398">
                       <span itemprop="name">
-                        "UAX Archive (Univ. Alfonso X el Sabi)"
+                      "UAX Archive (Univ. Alfonso X el Sabi)"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-11177556" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/11177556/?t=c8682877689bc9c9fef37d8ba61c8b86-11177556&search=q=x">
-                      <span>
-                        "Time Resolved Two Dimensional X-Ray Densitometry of a Two Phase Flow Downstream of a Ventilated Cavity"
+                    <unit DU-05>
+                      <a href="<stack>/works/11177556/?t=c8682877689bc9c9fef37d8ba61c8b86-11177556&search=q=x">
+                      "Time Resolved Two Dimensional X-Ray Densitometry of a Two Phase Flow Downstream of a Ventilated Cavity"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-11177556-author-title">
@@ -522,40 +529,45 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-11177556-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a href="<stack>/download/29137759.pdf">
+                  <unit DU-05>
+                    <a href="<stack>/download/29137759.pdf">
                     <img alt="" itemprop="image" loading="lazy" src="<stack>/image/29137759/large">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "Full text link"
+                    "Full text link"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=992 sha256=722b7187f7417353 "To measure the void fraction distribution in gas"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/4786?t=c8682877689bc9c9fef37d8ba61c8b86-11177556">
+                    <unit DU-05>
+                      <a href="/data-providers/4786?t=c8682877689bc9c9fef37d8ba61c8b86-11177556">
                       <span itemprop="name">
-                        "Crossref"
+                      "Crossref"
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/1510?t=c8682877689bc9c9fef37d8ba61c8b86-11177556">
+                    <unit DU-05>
+                      <a href="/data-providers/1510?t=c8682877689bc9c9fef37d8ba61c8b86-11177556">
                       <span itemprop="name">
-                        "HAL Descartes"
+                      "HAL Descartes"
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/621?t=c8682877689bc9c9fef37d8ba61c8b86-11177556">
+                    <unit DU-05>
+                      <a href="/data-providers/621?t=c8682877689bc9c9fef37d8ba61c8b86-11177556">
                       <span itemprop="name">
-                        "SAM : Science Arts et Métiers"
+                      "SAM : Science Arts et Métiers"
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/2973?t=c8682877689bc9c9fef37d8ba61c8b86-11177556">
+                    <unit DU-05>
+                      <a href="/data-providers/2973?t=c8682877689bc9c9fef37d8ba61c8b86-11177556">
                       <span itemprop="name">
-                        "HAL"
+                      "HAL"
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/15262?t=c8682877689bc9c9fef37d8ba61c8b86-11177556">
+                    <unit DU-05>
+                      <a href="/data-providers/15262?t=c8682877689bc9c9fef37d8ba61c8b86-11177556">
                       <span itemprop="name">
-                        "Oskar Bordeaux"
+                      "Oskar Bordeaux"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-401394820" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/401394820/?t=c8682877689bc9c9fef37d8ba61c8b86-401394820&search=q=x">
-                      <span>
-                        "Estudios de los hábitos alimentarios y estilo de vida en los estudiantes de la Universidad Alfonso X El Sabio. /"
+                    <unit DU-05>
+                      <a href="<stack>/works/401394820/?t=c8682877689bc9c9fef37d8ba61c8b86-401394820&search=q=x">
+                      "Estudios de los hábitos alimentarios y estilo de vida en los estudiantes de la Universidad Alfonso X El Sabio. /"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-401394820-author-title">
@@ -581,24 +593,25 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-401394820-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/401394820/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=319 sha256=59b1b4020dcc8c45 "Tesis de la Universidad Alfonso X \"El sabio\"- Fa"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/22908?t=c8682877689bc9c9fef37d8ba61c8b86-401394820">
+                    <unit DU-05>
+                      <a href="/data-providers/22908?t=c8682877689bc9c9fef37d8ba61c8b86-401394820">
                       <span itemprop="name">
-                        "UAX Archive (Univ. Alfonso X el Sabi)"
+                      "UAX Archive (Univ. Alfonso X el Sabi)"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-148187298" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/148187298/?t=c8682877689bc9c9fef37d8ba61c8b86-148187298&search=q=x">
-                      <span>
-                        "Studies of photoreflectance spectra in Cd(1-x)Mn(x)Te/CdTe superlattices with high compositions"
+                    <unit DU-05>
+                      <a href="<stack>/works/148187298/?t=c8682877689bc9c9fef37d8ba61c8b86-148187298&search=q=x">
+                      "Studies of photoreflectance spectra in Cd(1-x)Mn(x)Te/CdTe superlattices with high compositions"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-148187298-author-title">
@@ -663,24 +676,25 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-148187298-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/148187298/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=675 sha256=91d0c42072b55111 "Photoreflectance spectra of Cd(1-x)Mn(x)Te/CdTe "...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/11475?t=c8682877689bc9c9fef37d8ba61c8b86-148187298">
+                    <unit DU-05>
+                      <a href="/data-providers/11475?t=c8682877689bc9c9fef37d8ba61c8b86-148187298">
                       <span itemprop="name">
-                        "Archivio Istituzionale della Ricerca - Università degli Studi di Pavia"
+                      "Archivio Istituzionale della Ricerca - Università degli Studi di Pavia"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-401323267" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/401323267/?t=c8682877689bc9c9fef37d8ba61c8b86-401323267&search=q=x">
-                      <span>
-                        "Acordes arquitectónicos : otra geometría de la proporción y la armonía en la arquitectura"
+                    <unit DU-05>
+                      <a href="<stack>/works/401323267/?t=c8682877689bc9c9fef37d8ba61c8b86-401323267&search=q=x">
+                      "Acordes arquitectónicos : otra geometría de la proporción y la armonía en la arquitectura"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-401323267-author-title">
@@ -706,18 +720,19 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-401323267-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/401323267/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=283 sha256=968022ff37df5e11 "Tesis de la Universidad Alfonso X \"El Sabio\". Es"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/22908?t=c8682877689bc9c9fef37d8ba61c8b86-401323267">
+                    <unit DU-05>
+                      <a href="/data-providers/22908?t=c8682877689bc9c9fef37d8ba61c8b86-401323267">
                       <span itemprop="name">
-                        "UAX Archive (Univ. Alfonso X el Sabi)"
+                      "UAX Archive (Univ. Alfonso X el Sabi)"
               <ul class="styles_pagination">
                 <li>
                   <unit DU-03>
@@ -748,84 +763,94 @@
                     <svg height="24" role="img" width="24">
                     <use href="/static/search/icons.svg#chevron-right">
             <div class="styles_sidebar" tag="aside">
-              <a class="styles_logo" href="https://core.ac.uk/data-providers/86" rel="noopener noreferrer" target="_blank">
-                <div class="styles_member-info">
-                  <span class="styles_member-badge">
-                    "CORE membership"
-                  <div class="styles_member-body">
-                    <div class="styles_repository-logo-wrap">
-                      <img alt="Open University (ORO)" class="styles_repository-logo" src="https://api.core.ac.uk/data-providers/86/logo">
-                    <div class="styles_member-meta">
-                      <p class="styles_member-billing-type">
-                        "Sustaining"
-                        <!--" "-->
-                        " member"
-                      <p class="styles_organisation-name">
-                        "Open University (ORO)"
-              <a class="styles_logo" href="https://www.core.ac.uk" rel="noopener noreferrer" target="_blank">
-                <img alt="core" class="styles_sidebar-image" src="/static/search/_next/static/images/CoreB-ed256ea8a1c9661ee748e8203dc4296b.png">
+              <unit DU-05>
+                <a href="https://core.ac.uk/data-providers/86" rel="noopener noreferrer" target="_blank">
+                "CORE membership"
+                <img alt="Open University (ORO)" src="https://api.core.ac.uk/data-providers/86/logo">
+                <p>
+                "Sustaining"
+                <!--" "-->
+                " member"
+                <p>
+                "Open University (ORO)"
+              <unit DU-05>
+                <a href="https://www.core.ac.uk" rel="noopener noreferrer" target="_blank">
+                <img alt="core" src="/static/search/_next/static/images/CoreB-ed256ea8a1c9661ee748e8203dc4296b.png">
       <footer class="footer-footer-7joNV" id="footer">
         <div class="footer-container-1XrUr">
           <div class="footer-section-logos-1_Ejr">
             <div class="footer-logos-28CCb">
-              <a href="https://core.ac.uk">
-                <svg aria-label="core logo" class="icon-icon-35iz- footer-footer-main-logo-1jMdX" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#coreLogo">
+              <unit DU-05>
+                <a href="https://core.ac.uk">
+                <svg aria-label="core logo" height="24" role="img" width="24">
+                <use href="/static/search/icons.svg#coreLogo">
             <p>
               "CORE (COnnecting REpositories) is a not-for-profit service supported by"
               <!--" "-->
               " "
-              <a href="https://core.ac.uk/governance/supporters#membership-list">
-                <span>
-                  "CORE Members."
+              <unit DU-05>
+                <a href="https://core.ac.uk/governance/supporters#membership-list">
+                "CORE Members."
           <menu class="footer-menu-2JIRS">
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Product"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/services">
+                  <unit DU-05>
+                    <a href="/services">
                     "Services"
                 <li class="footer-item-1F33t">
-                  <a href="/membership">
+                  <unit DU-05>
+                    <a href="/membership">
                     "Membership"
                 <li class="footer-item-1F33t">
-                  <a href="/sponsorship">
+                  <unit DU-05>
+                    <a href="/sponsorship">
                     "Sponsorship"
                 <li class="footer-item-1F33t">
-                  <a href="/innovations/labs">
+                  <unit DU-05>
+                    <a href="/innovations/labs">
                     "Labs"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Organisation"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/about">
+                  <unit DU-05>
+                    <a href="/about">
                     "About us"
                 <li class="footer-item-1F33t">
-                  <a href="/about#our-mission">
+                  <unit DU-05>
+                    <a href="/about#our-mission">
                     "Governance"
                 <li class="footer-item-1F33t">
-                  <a href="/about#team">
+                  <unit DU-05>
+                    <a href="/about#team">
                     "Team"
                 <li class="footer-item-1F33t">
-                  <a href="/benefits">
+                  <unit DU-05>
+                    <a href="/benefits">
                     "Data providers"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Support"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/terms">
+                  <unit DU-05>
+                    <a href="/terms">
                     "Terms"
                 <li class="footer-item-1F33t">
-                  <a href="/faq">
+                  <unit DU-05>
+                    <a href="/faq">
                     "FAQs"
                 <li class="footer-item-1F33t">
-                  <a href="https://blog.core.ac.uk/">
+                  <unit DU-05>
+                    <a href="https://blog.core.ac.uk/">
                     "Blog"
                 <li class="footer-item-1F33t">
-                  <a href="/about#contact">
+                  <unit DU-05>
+                    <a href="/about#contact">
                     "Contact us"
           <div class="footer-section-card-3esBH">
             <div class="footer-card-1yZdd">
@@ -836,7 +861,8 @@
                   "Discover our"
                   <!--" "-->
                   " "
-                  <a href="/about/research-outputs">
+                  <unit DU-05>
+                    <a href="/about/research-outputs">
                     "research outputs"
                   " and cite our work."
                 " "
@@ -846,20 +872,26 @@
               <span class="footer-contact-2b5lt">
                 "Follow us:"
               <div class="footer-footer-icons-2NPaF">
-                <a href="https://twitter.com/oacore" target="_blank">
-                  <svg aria-label="twitter" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#twitter">
-                <a href="https://www.linkedin.com/company/coreoa" target="_blank">
-                  <svg aria-label="linkedin" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#linkedin">
-                <a href="https://github.com/oacore" target="_blank">
-                  <svg aria-label="github" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#github">
+                <unit DU-05>
+                  <a href="https://twitter.com/oacore" target="_blank">
+                  <svg aria-label="twitter" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#twitter">
+                <unit DU-05>
+                  <a href="https://www.linkedin.com/company/coreoa" target="_blank">
+                  <svg aria-label="linkedin" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#linkedin">
+                <unit DU-05>
+                  <a href="https://github.com/oacore" target="_blank">
+                  <svg aria-label="github" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#github">
         <div class="footer-bottom-3E5D_">
-          <a class="footer-bottom-link-PaLMR" href="/accessibility">
+          <unit DU-05>
+            <a href="/accessibility">
             "Accessibility"
-          <a class="footer-bottom-link-PaLMR" href="/cookies">
+          <unit DU-05>
+            <a href="/cookies">
             "Cookies"
-          <a class="footer-bottom-link-PaLMR" href="/privacy">
+          <unit DU-05>
+            <a href="/privacy">
             "Privacy"
   <script next-owned="__NEXT_DATA__">

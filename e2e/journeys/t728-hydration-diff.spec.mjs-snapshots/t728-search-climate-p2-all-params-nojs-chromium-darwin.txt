@@ -185,9 +185,9 @@
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-80231700" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/80231700/?t=4c40c26125fce3f4ed314570a8f9b337-80231700&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                      <span>
-                        "An Analysis of the Relationship Between School-Based Management/shared Decision Making and School Climate"
+                    <unit DU-05>
+                      <a href="<stack>/works/80231700/?t=4c40c26125fce3f4ed314570a8f9b337-80231700&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "An Analysis of the Relationship Between School-Based Management/shared Decision Making and School Climate"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-80231700-author-title">
@@ -212,10 +212,10 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-80231700-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80231700/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=952 sha256=04be39138f03d6db "214 p.Thesis (Ph.D.)--University of Illinois at "...>
@@ -223,9 +223,9 @@
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-80234289" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/80234289/?t=4c40c26125fce3f4ed314570a8f9b337-80234289&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                      <span>
-                        "Modeling Hydrological Response to Potential Climate Change and Urbanization in the Kishwaukee River Basin"
+                    <unit DU-05>
+                      <a href="<stack>/works/80234289/?t=4c40c26125fce3f4ed314570a8f9b337-80234289&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Modeling Hydrological Response to Potential Climate Change and Urbanization in the Kishwaukee River Basin"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-80234289-author-title">
@@ -250,10 +250,10 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-80234289-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80234289/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=2198 sha256=39d71bd1bcc1e4c3 "210 p.Thesis (Ph.D.)--University of Illinois at "...>
@@ -261,9 +261,9 @@
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-27467543" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/27467543/?t=4c40c26125fce3f4ed314570a8f9b337-27467543&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                      <span>
-                        "Land use and climate change controls on recharge, northern High Plains aquifer, USA"
+                    <unit DU-05>
+                      <a href="<stack>/works/27467543/?t=4c40c26125fce3f4ed314570a8f9b337-27467543&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Land use and climate change controls on recharge, northern High Plains aquifer, USA"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-27467543-author-title">
@@ -289,10 +289,10 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-27467543-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/27467543/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=1532 sha256=59d2500fea5a7c0f "Understanding the controls of land use/land cove"...>
@@ -300,9 +300,9 @@
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-11556528" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/11556528/?t=4c40c26125fce3f4ed314570a8f9b337-11556528&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                      <span>
-                        "Variability of temperature and chlorophyll of the Iberian Peninsula near costal ecosystem during an upwelling event for the present climate and a future climate scenario"
+                    <unit DU-05>
+                      <a href="<stack>/works/11556528/?t=4c40c26125fce3f4ed314570a8f9b337-11556528&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Variability of temperature and chlorophyll of the Iberian Peninsula near costal ecosystem during an upwelling event for the present climate and a future climate scenario"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-11556528-author-title">
@@ -340,28 +340,30 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-11556528-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/11556528/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=1997 sha256=7612f53d955fd95c "Understanding the importance and the implication"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/4786?t=4c40c26125fce3f4ed314570a8f9b337-11556528">
+                    <unit DU-05>
+                      <a href="/data-providers/4786?t=4c40c26125fce3f4ed314570a8f9b337-11556528">
                       <span itemprop="name">
-                        "Crossref"
+                      "Crossref"
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-11556528">
+                    <unit DU-05>
+                      <a href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-11556528">
                       <span itemprop="name">
-                        "Repositório Institucional da Universidade de Aveiro"
+                      "Repositório Institucional da Universidade de Aveiro"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-80233820" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/80233820/?t=4c40c26125fce3f4ed314570a8f9b337-80233820&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                      <span>
-                        "Influence of Climate Variability on Terrestrial Hydrology in North America"
+                    <unit DU-05>
+                      <a href="<stack>/works/80233820/?t=4c40c26125fce3f4ed314570a8f9b337-80233820&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Influence of Climate Variability on Terrestrial Hydrology in North America"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-80233820-author-title">
@@ -386,10 +388,10 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-80233820-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80233820/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=1204 sha256=0ede4a462785f212 "218 p.Thesis (Ph.D.)--University of Illinois at "...>
@@ -397,9 +399,9 @@
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-11485299" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/11485299/?t=4c40c26125fce3f4ed314570a8f9b337-11485299&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                      <span>
-                        "Fire weather risk assessment under climate change using a dynamical downscaling approach"
+                    <unit DU-05>
+                      <a href="<stack>/works/11485299/?t=4c40c26125fce3f4ed314570a8f9b337-11485299&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Fire weather risk assessment under climate change using a dynamical downscaling approach"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-11485299-author-title">
@@ -461,24 +463,25 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-11485299-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/11485299/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=2482 sha256=b555fe1a5b6bd79e "Results from general circulation models suggest "...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-11485299">
+                    <unit DU-05>
+                      <a href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-11485299">
                       <span itemprop="name">
-                        "Repositório Institucional da Universidade de Aveiro"
+                      "Repositório Institucional da Universidade de Aveiro"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-80224613" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/80224613/?t=4c40c26125fce3f4ed314570a8f9b337-80224613&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                      <span>
-                        "The effects of data aggregation on econometric estimates of climate change impact on corn and soybean production in the Midwest"
+                    <unit DU-05>
+                      <a href="<stack>/works/80224613/?t=4c40c26125fce3f4ed314570a8f9b337-80224613&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "The effects of data aggregation on econometric estimates of climate change impact on corn and soybean production in the Midwest"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-80224613-author-title">
@@ -503,10 +506,10 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-80224613-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80224613/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     "Climatologists have attempted to predict changes in regional climate patterns caused by increasing levels of CO"
@@ -517,9 +520,9 @@
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-27467818" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/27467818/?t=4c40c26125fce3f4ed314570a8f9b337-27467818&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                      <span>
-                        "Effects of climate change on the prevalence of avian malaria in Alaska"
+                    <unit DU-05>
+                      <a href="<stack>/works/27467818/?t=4c40c26125fce3f4ed314570a8f9b337-27467818&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Effects of climate change on the prevalence of avian malaria in Alaska"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-27467818-author-title">
@@ -545,10 +548,10 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-27467818-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/27467818/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=1605 sha256=87d28867e96494b3 "Parasite prevalence is widely influenced by biol"...>
@@ -556,9 +559,9 @@
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-361023302" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/361023302/?t=4c40c26125fce3f4ed314570a8f9b337-361023302&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                      <span>
-                        "Groundwater management in transboundary watersheds: vulnerability, environmental risk and climate changes"
+                    <unit DU-05>
+                      <a href="<stack>/works/361023302/?t=4c40c26125fce3f4ed314570a8f9b337-361023302&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Groundwater management in transboundary watersheds: vulnerability, environmental risk and climate changes"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-361023302-author-title">
@@ -583,24 +586,25 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-361023302-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/361023302/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     "Apresentação efetuada no &quot;Two days International Workshop on Climate Change Impacts on Groundwater Quality and Health Issues&quot;, na India (on-line), 202"
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/2274?t=4c40c26125fce3f4ed314570a8f9b337-361023302">
+                    <unit DU-05>
+                      <a href="/data-providers/2274?t=4c40c26125fce3f4ed314570a8f9b337-361023302">
                       <span itemprop="name">
-                        "Universidade do Minho: RepositoriUM"
+                      "Universidade do Minho: RepositoriUM"
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-6490824" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
                   <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <a href="<stack>/works/6490824/?t=4c40c26125fce3f4ed314570a8f9b337-6490824&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                      <span>
-                        "The impact of spatial resolution on area burned and fire occurrence projections in Portugal under climate change"
+                    <unit DU-05>
+                      <a href="<stack>/works/6490824/?t=4c40c26125fce3f4ed314570a8f9b337-6490824&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "The impact of spatial resolution on area burned and fire occurrence projections in Portugal under climate change"
                 <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                   <div class="metadata-list-group-1lOSg">
                     <dt id="search-output-6490824-author-title">
@@ -654,22 +658,24 @@
                       "Field of study"
                     <dd aria-labelledby="search-output-6490824-field-title" itemprop="about">
                 <figure class="styles-thumbnail-1xurx">
-                  <a>
+                  <unit DU-05>
+                    <a>
                     <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/6490824/medium">
-                    <span class="styles-thumbnail-caption-2Qdvz">
-                      "No full text"
+                    "No full text"
                 <div class="styles-content-35LN7" itemprop="abstract">
                   <span>
                     <len=851 sha256=d2a8d5719b98b92f "In this study, we investigated the impact of fut"...>
                 <div class="styles-footnote-2WLsl">
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/4786?t=4c40c26125fce3f4ed314570a8f9b337-6490824">
+                    <unit DU-05>
+                      <a href="/data-providers/4786?t=4c40c26125fce3f4ed314570a8f9b337-6490824">
                       <span itemprop="name">
-                        "Crossref"
+                      "Crossref"
                   <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <a class="styles-repository-link-xUkbI" href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-6490824">
+                    <unit DU-05>
+                      <a href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-6490824">
                       <span itemprop="name">
-                        "Repositório Institucional da Universidade de Aveiro"
+                      "Repositório Institucional da Universidade de Aveiro"
               <ul class="styles_pagination">
                 <li>
                   <unit DU-03>
@@ -700,84 +706,94 @@
                     <svg height="24" role="img" width="24">
                     <use href="/static/search/icons.svg#chevron-right">
             <div class="styles_sidebar" tag="aside">
-              <a class="styles_logo" href="https://core.ac.uk/data-providers/86" rel="noopener noreferrer" target="_blank">
-                <div class="styles_member-info">
-                  <span class="styles_member-badge">
-                    "CORE membership"
-                  <div class="styles_member-body">
-                    <div class="styles_repository-logo-wrap">
-                      <img alt="Open University (ORO)" class="styles_repository-logo" src="https://api.core.ac.uk/data-providers/86/logo">
-                    <div class="styles_member-meta">
-                      <p class="styles_member-billing-type">
-                        "Sustaining"
-                        <!--" "-->
-                        " member"
-                      <p class="styles_organisation-name">
-                        "Open University (ORO)"
-              <a class="styles_logo" href="https://www.core.ac.uk" rel="noopener noreferrer" target="_blank">
-                <img alt="core" class="styles_sidebar-image" src="/static/search/_next/static/images/CoreB-ed256ea8a1c9661ee748e8203dc4296b.png">
+              <unit DU-05>
+                <a href="https://core.ac.uk/data-providers/86" rel="noopener noreferrer" target="_blank">
+                "CORE membership"
+                <img alt="Open University (ORO)" src="https://api.core.ac.uk/data-providers/86/logo">
+                <p>
+                "Sustaining"
+                <!--" "-->
+                " member"
+                <p>
+                "Open University (ORO)"
+              <unit DU-05>
+                <a href="https://www.core.ac.uk" rel="noopener noreferrer" target="_blank">
+                <img alt="core" src="/static/search/_next/static/images/CoreB-ed256ea8a1c9661ee748e8203dc4296b.png">
       <footer class="footer-footer-7joNV" id="footer">
         <div class="footer-container-1XrUr">
           <div class="footer-section-logos-1_Ejr">
             <div class="footer-logos-28CCb">
-              <a href="https://core.ac.uk">
-                <svg aria-label="core logo" class="icon-icon-35iz- footer-footer-main-logo-1jMdX" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#coreLogo">
+              <unit DU-05>
+                <a href="https://core.ac.uk">
+                <svg aria-label="core logo" height="24" role="img" width="24">
+                <use href="/static/search/icons.svg#coreLogo">
             <p>
               "CORE (COnnecting REpositories) is a not-for-profit service supported by"
               <!--" "-->
               " "
-              <a href="https://core.ac.uk/governance/supporters#membership-list">
-                <span>
-                  "CORE Members."
+              <unit DU-05>
+                <a href="https://core.ac.uk/governance/supporters#membership-list">
+                "CORE Members."
           <menu class="footer-menu-2JIRS">
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Product"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/services">
+                  <unit DU-05>
+                    <a href="/services">
                     "Services"
                 <li class="footer-item-1F33t">
-                  <a href="/membership">
+                  <unit DU-05>
+                    <a href="/membership">
                     "Membership"
                 <li class="footer-item-1F33t">
-                  <a href="/sponsorship">
+                  <unit DU-05>
+                    <a href="/sponsorship">
                     "Sponsorship"
                 <li class="footer-item-1F33t">
-                  <a href="/innovations/labs">
+                  <unit DU-05>
+                    <a href="/innovations/labs">
                     "Labs"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Organisation"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/about">
+                  <unit DU-05>
+                    <a href="/about">
                     "About us"
                 <li class="footer-item-1F33t">
-                  <a href="/about#our-mission">
+                  <unit DU-05>
+                    <a href="/about#our-mission">
                     "Governance"
                 <li class="footer-item-1F33t">
-                  <a href="/about#team">
+                  <unit DU-05>
+                    <a href="/about#team">
                     "Team"
                 <li class="footer-item-1F33t">
-                  <a href="/benefits">
+                  <unit DU-05>
+                    <a href="/benefits">
                     "Data providers"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Support"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/terms">
+                  <unit DU-05>
+                    <a href="/terms">
                     "Terms"
                 <li class="footer-item-1F33t">
-                  <a href="/faq">
+                  <unit DU-05>
+                    <a href="/faq">
                     "FAQs"
                 <li class="footer-item-1F33t">
-                  <a href="https://blog.core.ac.uk/">
+                  <unit DU-05>
+                    <a href="https://blog.core.ac.uk/">
                     "Blog"
                 <li class="footer-item-1F33t">
-                  <a href="/about#contact">
+                  <unit DU-05>
+                    <a href="/about#contact">
                     "Contact us"
           <div class="footer-section-card-3esBH">
             <div class="footer-card-1yZdd">
@@ -788,7 +804,8 @@
                   "Discover our"
                   <!--" "-->
                   " "
-                  <a href="/about/research-outputs">
+                  <unit DU-05>
+                    <a href="/about/research-outputs">
                     "research outputs"
                   " and cite our work."
                 " "
@@ -798,20 +815,26 @@
               <span class="footer-contact-2b5lt">
                 "Follow us:"
               <div class="footer-footer-icons-2NPaF">
-                <a href="https://twitter.com/oacore" target="_blank">
-                  <svg aria-label="twitter" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#twitter">
-                <a href="https://www.linkedin.com/company/coreoa" target="_blank">
-                  <svg aria-label="linkedin" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#linkedin">
-                <a href="https://github.com/oacore" target="_blank">
-                  <svg aria-label="github" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#github">
+                <unit DU-05>
+                  <a href="https://twitter.com/oacore" target="_blank">
+                  <svg aria-label="twitter" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#twitter">
+                <unit DU-05>
+                  <a href="https://www.linkedin.com/company/coreoa" target="_blank">
+                  <svg aria-label="linkedin" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#linkedin">
+                <unit DU-05>
+                  <a href="https://github.com/oacore" target="_blank">
+                  <svg aria-label="github" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#github">
         <div class="footer-bottom-3E5D_">
-          <a class="footer-bottom-link-PaLMR" href="/accessibility">
+          <unit DU-05>
+            <a href="/accessibility">
             "Accessibility"
-          <a class="footer-bottom-link-PaLMR" href="/cookies">
+          <unit DU-05>
+            <a href="/cookies">
             "Cookies"
-          <a class="footer-bottom-link-PaLMR" href="/privacy">
+          <unit DU-05>
+            <a href="/privacy">
             "Privacy"
   <script next-owned="__NEXT_DATA__">

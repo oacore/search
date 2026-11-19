@@ -7,11 +7,11 @@
 + <DU-03> <button>
 + <DU-03> <svg aria-label="Search icon" height="24" role="img" width="24">
 + <DU-03> <use href="/static/search/icons.svg#magnify">
-@@ -292 +297 @@
+@@ -324 +329 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[4]/dd[1]/ol[1]/li[1] <li id="doi" itemprop="doi" itemtype="doi">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[4]/dd[1]/ol[1]/li[1] "DOI: 10.5194/ASR-12-171-2015"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[4]/dd[1]/ol[1]/li[2] <li id="doi" itemprop="doi" itemtype="doi">
-@@ -309 +317 @@
+@@ -341 +349 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-19211324" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1] <header class="styles-header-13tcI">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
@@ -40,18 +40,19 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[4]/dt[1] "Field of study"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-19211324-field-title" itemprop="about">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/figure[1] <figure class="styles-thumbnail-1xurx">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/figure[1]/a[1] <a href="<stack>/reader/30671329">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/figure[1]/a[1]/img[1] <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/figure[1]/a[1]/span[1] <span class="styles-thumbnail-caption-2Qdvz">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/figure[1]/a[1]/span[1] "Full text link"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="<stack>/reader/30671329">
++ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-05> "Full text link"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[1]/span[1] <span>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[1]/span[1] <len=882 sha256=ee8adc8e507f9fc7 "This latest Climate Council report provides an u"...>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[2] <div class="styles-footnote-2WLsl">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[2]/div[1]/a[1] <a class="styles-repository-link-xUkbI" href="/data-providers/713">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[2]/div[1]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[2]/div[1]/a[1]/span[1] "Analysis and Policy Observatory (APO)"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="/data-providers/713">
++ <DU-05> <span itemprop="name">
++ <DU-05> "Analysis and Policy Observatory (APO)"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-62704171" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/header[1] <header class="styles-header-13tcI">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
@@ -83,18 +84,19 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[4]/dt[1] "Field of study"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-62704171-field-title" itemprop="about">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/figure[1] <figure class="styles-thumbnail-1xurx">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/figure[1]/a[1] <a href="<stack>/reader/216240794">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/figure[1]/a[1]/img[1] <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/figure[1]/a[1]/span[1] <span class="styles-thumbnail-caption-2Qdvz">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/figure[1]/a[1]/span[1] "Full text link"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="<stack>/reader/216240794">
++ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-05> "Full text link"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[1]/span[1] <span>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[1]/span[1] "Pamphlet describing climate projections based on emission scenarios for long-lived and short-lived radiatively active gases and aerosols"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[2] <div class="styles-footnote-2WLsl">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[2]/div[1]/a[1] <a class="styles-repository-link-xUkbI" href="/data-providers/2313">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[2]/div[1]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[2]/div[1]/a[1]/span[1] "UNT (University of North Texas) Digital Library"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="/data-providers/2313">
++ <DU-05> <span itemprop="name">
++ <DU-05> "UNT (University of North Texas) Digital Library"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-19212910" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/header[1] <header class="styles-header-13tcI">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
@@ -123,18 +125,19 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[4]/dt[1] "Field of study"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-19212910-field-title" itemprop="about">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/figure[1] <figure class="styles-thumbnail-1xurx">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/figure[1]/a[1] <a href="<stack>/reader/30672389">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/figure[1]/a[1]/img[1] <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/figure[1]/a[1]/span[1] <span class="styles-thumbnail-caption-2Qdvz">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/figure[1]/a[1]/span[1] "Full text link"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="<stack>/reader/30672389">
++ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-05> "Full text link"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[1]/span[1] <span>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[1]/span[1] <len=1172 sha256=1a0c29a91b8bc934 "This report argues that climate change is likely"...>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[2] <div class="styles-footnote-2WLsl">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[2]/div[1]/a[1] <a class="styles-repository-link-xUkbI" href="/data-providers/713">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[2]/div[1]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[2]/div[1]/a[1]/span[1] "Analysis and Policy Observatory (APO)"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="/data-providers/713">
++ <DU-05> <span itemprop="name">
++ <DU-05> "Analysis and Policy Observatory (APO)"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-18872441" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/header[1] <header class="styles-header-13tcI">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
@@ -163,18 +166,19 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[4]/dt[1] "Field of study"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-18872441-field-title" itemprop="about">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/figure[1] <figure class="styles-thumbnail-1xurx">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/figure[1]/a[1] <a href="<stack>/reader/158316893">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/figure[1]/a[1]/img[1] <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/figure[1]/a[1]/span[1] <span class="styles-thumbnail-caption-2Qdvz">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/figure[1]/a[1]/span[1] "Full text link"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="<stack>/reader/158316893">
++ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-05> "Full text link"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[1]/span[1] <span>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[1]/span[1] <len=709 sha256=a261557a0adc1ebc "Made available in DSpace on 2016-11-14T22:36:27Z"...>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[2] <div class="styles-footnote-2WLsl">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[2]/div[1]/a[1] <a class="styles-repository-link-xUkbI" href="/data-providers/198">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[2]/div[1]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[2]/div[1]/a[1]/span[1] "Illinois Digital Environment for Access to Learning and Scholarship Repository"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="/data-providers/198">
++ <DU-05> <span itemprop="name">
++ <DU-05> "Illinois Digital Environment for Access to Learning and Scholarship Repository"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-17489114" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/header[1] <header class="styles-header-13tcI">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
@@ -261,32 +265,35 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[4]/dt[1] "Field of study"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-17489114-field-title" itemprop="about">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/figure[1] <figure class="styles-thumbnail-1xurx">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/figure[1]/a[1] <a href="<stack>/reader/29255347">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/figure[1]/a[1]/img[1] <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/figure[1]/a[1]/span[1] <span class="styles-thumbnail-caption-2Qdvz">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/figure[1]/a[1]/span[1] "Full text link"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="<stack>/reader/29255347">
++ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-05> "Full text link"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[1]/span[1] <span>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[1]/span[1] <len=1548 sha256=eb4e678488e58074 "Recent increases in the scientific robustness of"...>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2] <div class="styles-footnote-2WLsl">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2]/div[1]/a[1] <a class="styles-repository-link-xUkbI" href="/data-providers/679">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2]/div[1]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2]/div[1]/a[1]/span[1] "Wageningen University & Research Publications"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="/data-providers/679">
++ <DU-05> <span itemprop="name">
++ <DU-05> "Wageningen University & Research Publications"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2]/div[2] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2]/div[2]/a[1] <a class="styles-repository-link-xUkbI" href="/data-providers/14567">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2]/div[2]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2]/div[2]/a[1]/span[1] "University of Miami: Scholarship@Miami"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="/data-providers/14567">
++ <DU-05> <span itemprop="name">
++ <DU-05> "University of Miami: Scholarship@Miami"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/h2[1] <h2>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/h2[1] "Related searches"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2] <div class="styles_related-searches-result">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/svg[1] <svg class="icon-icon-35iz- styles_related-searches-icon" height="24" role="img" width="24">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/svg[1]/use[1] <use href="/static/search/icons.svg#magnify">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1] <div class="styles_detach-dot">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1] <a href="//core.ac.uk/search?q=climate" rel="noreferrer" target="_blank">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1] "climate"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="//core.ac.uk/search?q=climate" rel="noreferrer" target="_blank">
++ <DU-05> "climate"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/span[1] <span>
-@@ -530 +812 @@
+@@ -582 +871 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
 ## MutationObserver (from the first Next chunk script)

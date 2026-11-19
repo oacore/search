@@ -20,7 +20,7 @@
       "impact": "serious",
       "nodes": [
         { "target": [".card-dropdown_member-highlight"] },
-        { "target": [".styles_oai > a"] }
+        { "target": ["<DU-05> a#1"] }
       ]
     },
     {

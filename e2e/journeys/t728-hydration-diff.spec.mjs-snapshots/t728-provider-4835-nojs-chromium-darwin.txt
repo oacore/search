@@ -200,9 +200,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-698118548" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/698118548">
-                    <span>
-                      "Self-Organising Explainable Multi-View Representation Learning for Remote Sensing Scene Classification"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/698118548">
+                    "Self-Organising Explainable Multi-View Representation Learning for Remote Sensing Scene Classification"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-698118548-author-title">
@@ -259,10 +259,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-698118548-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/698118548/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1575 sha256=c032fdc85ce9d668 "Remote sensing scene classification is widely co"...>
@@ -270,9 +270,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-746590961" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/746590961">
-                    <span>
-                      "Public perspectives on the 20 mph speed reduction in Wales:A Latent Dirichlet Allocation Approach"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/746590961">
+                    "Public perspectives on the 20 mph speed reduction in Wales:A Latent Dirichlet Allocation Approach"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-746590961-author-title">
@@ -309,10 +309,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-746590961-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/746590961/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1605 sha256=362d0d3342885b71 "INTRODUCTION: This study investigates public att"...>
@@ -320,9 +320,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-746591005" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/746591005">
-                    <span>
-                      "Self-Organising Explainable Multi-View Representation Learning for Remote Sensing Scene Classification"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/746591005">
+                    "Self-Organising Explainable Multi-View Representation Learning for Remote Sensing Scene Classification"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-746591005-author-title">
@@ -379,10 +379,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-746591005-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/746591005/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1575 sha256=c032fdc85ce9d668 "Remote sensing scene classification is widely co"...>
@@ -390,9 +390,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-746591105" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/746591105">
-                    <span>
-                      "Modern Breeding Technologies for Fall Armyworm Management in Maize in Eastern Africa"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/746591105">
+                    "Modern Breeding Technologies for Fall Armyworm Management in Maize in Eastern Africa"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-746591105-author-title">
@@ -441,10 +441,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-746591105-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/746591105/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1646 sha256=071497d10a71a70e "Fall armyworm (Spodoptera frugiperda J.E. Smith)"...>
@@ -452,9 +452,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-752950323" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/752950323">
-                    <span>
-                      "The Generalised Method of Moments and the transformation of data"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/752950323">
+                    "The Generalised Method of Moments and the transformation of data"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-752950323-author-title">
@@ -491,10 +491,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-752950323-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/752950323/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1009 sha256=a4e2bdafe366a6ce "It is not unusual to find empirical work for whi"...>
@@ -502,9 +502,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-684734412" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/684734412">
-                    <span>
-                      "The Generalised Method of Moments and the transformation of data"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/684734412">
+                    "The Generalised Method of Moments and the transformation of data"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-684734412-author-title">
@@ -541,10 +541,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-684734412-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/684734412/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1009 sha256=a4e2bdafe366a6ce "It is not unusual to find empirical work for whi"...>
@@ -552,9 +552,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-684723699" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/684723699">
-                    <span>
-                      "Public perspectives on the 20 mph speed reduction in Wales:A Latent Dirichlet Allocation Approach"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/684723699">
+                    "Public perspectives on the 20 mph speed reduction in Wales:A Latent Dirichlet Allocation Approach"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-684723699-author-title">
@@ -591,10 +591,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-684723699-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/684723699/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1605 sha256=362d0d3342885b71 "INTRODUCTION: This study investigates public att"...>
@@ -602,9 +602,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-752951385" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/752951385">
-                    <span>
-                      "Self-Organising Explainable Multi-View Representation Learning for Remote Sensing Scene Classification"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/752951385">
+                    "Self-Organising Explainable Multi-View Representation Learning for Remote Sensing Scene Classification"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-752951385-author-title">
@@ -661,10 +661,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-752951385-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/752951385/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1575 sha256=c032fdc85ce9d668 "Remote sensing scene classification is widely co"...>
@@ -672,9 +672,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-746589744" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/746589744">
-                    <span>
-                      "Mobilities, design and passenger experiences"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/746589744">
+                    "Mobilities, design and passenger experiences"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-746589744-author-title">
@@ -703,10 +703,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-746589744-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/746589744/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1060 sha256=5b3d362820baa205 "This special issue showcases new and emerging re"...>
@@ -714,9 +714,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-746589975" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/746589975">
-                    <span>
-                      "The Generalised Method of Moments and the transformation of data"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/746589975">
+                    "The Generalised Method of Moments and the transformation of data"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-746589975-author-title">
@@ -753,10 +753,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-746589975-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/746589975/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1009 sha256=a4e2bdafe366a6ce "It is not unusual to find empirical work for whi"...>
@@ -842,64 +842,77 @@
         <div class="footer-container-1XrUr">
           <div class="footer-section-logos-1_Ejr">
             <div class="footer-logos-28CCb">
-              <a href="https://core.ac.uk">
-                <svg aria-label="core logo" class="icon-icon-35iz- footer-footer-main-logo-1jMdX" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#coreLogo">
+              <unit DU-05>
+                <a href="https://core.ac.uk">
+                <svg aria-label="core logo" height="24" role="img" width="24">
+                <use href="/static/search/icons.svg#coreLogo">
             <p>
               "CORE (COnnecting REpositories) is a not-for-profit service supported by"
               <!--" "-->
               " "
-              <a href="https://core.ac.uk/governance/supporters#membership-list">
-                <span>
-                  "CORE Members."
+              <unit DU-05>
+                <a href="https://core.ac.uk/governance/supporters#membership-list">
+                "CORE Members."
           <menu class="footer-menu-2JIRS">
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Product"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/services">
+                  <unit DU-05>
+                    <a href="/services">
                     "Services"
                 <li class="footer-item-1F33t">
-                  <a href="/membership">
+                  <unit DU-05>
+                    <a href="/membership">
                     "Membership"
                 <li class="footer-item-1F33t">
-                  <a href="/sponsorship">
+                  <unit DU-05>
+                    <a href="/sponsorship">
                     "Sponsorship"
                 <li class="footer-item-1F33t">
-                  <a href="/innovations/labs">
+                  <unit DU-05>
+                    <a href="/innovations/labs">
                     "Labs"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Organisation"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/about">
+                  <unit DU-05>
+                    <a href="/about">
                     "About us"
                 <li class="footer-item-1F33t">
-                  <a href="/about#our-mission">
+                  <unit DU-05>
+                    <a href="/about#our-mission">
                     "Governance"
                 <li class="footer-item-1F33t">
-                  <a href="/about#team">
+                  <unit DU-05>
+                    <a href="/about#team">
                     "Team"
                 <li class="footer-item-1F33t">
-                  <a href="/benefits">
+                  <unit DU-05>
+                    <a href="/benefits">
                     "Data providers"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Support"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/terms">
+                  <unit DU-05>
+                    <a href="/terms">
                     "Terms"
                 <li class="footer-item-1F33t">
-                  <a href="/faq">
+                  <unit DU-05>
+                    <a href="/faq">
                     "FAQs"
                 <li class="footer-item-1F33t">
-                  <a href="https://blog.core.ac.uk/">
+                  <unit DU-05>
+                    <a href="https://blog.core.ac.uk/">
                     "Blog"
                 <li class="footer-item-1F33t">
-                  <a href="/about#contact">
+                  <unit DU-05>
+                    <a href="/about#contact">
                     "Contact us"
           <div class="footer-section-card-3esBH">
             <div class="footer-card-1yZdd">
@@ -910,7 +923,8 @@
                   "Discover our"
                   <!--" "-->
                   " "
-                  <a href="/about/research-outputs">
+                  <unit DU-05>
+                    <a href="/about/research-outputs">
                     "research outputs"
                   " and cite our work."
                 " "
@@ -920,20 +934,26 @@
               <span class="footer-contact-2b5lt">
                 "Follow us:"
               <div class="footer-footer-icons-2NPaF">
-                <a href="https://twitter.com/oacore" target="_blank">
-                  <svg aria-label="twitter" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#twitter">
-                <a href="https://www.linkedin.com/company/coreoa" target="_blank">
-                  <svg aria-label="linkedin" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#linkedin">
-                <a href="https://github.com/oacore" target="_blank">
-                  <svg aria-label="github" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#github">
+                <unit DU-05>
+                  <a href="https://twitter.com/oacore" target="_blank">
+                  <svg aria-label="twitter" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#twitter">
+                <unit DU-05>
+                  <a href="https://www.linkedin.com/company/coreoa" target="_blank">
+                  <svg aria-label="linkedin" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#linkedin">
+                <unit DU-05>
+                  <a href="https://github.com/oacore" target="_blank">
+                  <svg aria-label="github" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#github">
         <div class="footer-bottom-3E5D_">
-          <a class="footer-bottom-link-PaLMR" href="/accessibility">
+          <unit DU-05>
+            <a href="/accessibility">
             "Accessibility"
-          <a class="footer-bottom-link-PaLMR" href="/cookies">
+          <unit DU-05>
+            <a href="/cookies">
             "Cookies"
-          <a class="footer-bottom-link-PaLMR" href="/privacy">
+          <unit DU-05>
+            <a href="/privacy">
             "Privacy"
   <script next-owned="__NEXT_DATA__">
