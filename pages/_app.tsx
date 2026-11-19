@@ -8,7 +8,6 @@ import React, {
 import { flushSync } from 'react-dom'
 import { useRouter } from 'next/router'
 import { HeadManagerContext } from 'next/dist/shared/lib/head-manager-context.shared-runtime'
-import { CookiesProvider } from '@oacore/design'
 import { StyleProvider } from '@ant-design/cssinjs'
 import ConfigProvider from 'antd/es/config-provider'
 import LogRocket from 'logrocket'
@@ -16,6 +15,7 @@ import * as Sentry from '@sentry/nextjs'
 
 import searchTheme, { searchWave } from '../styles/antd-theme'
 
+import CookiesProvider from 'components/common/cookies/cookies-provider'
 import useMarkAppHydrated from 'hooks/use-app-hydrated'
 import { getDataProviders, getMembers, getStatistics } from 'lib'
 import cachedStatistics from 'data/.statistics.json'

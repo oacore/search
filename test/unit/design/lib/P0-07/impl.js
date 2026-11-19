@@ -80,7 +80,9 @@ const IMPLS = {
 // (components/common/math-markdown, in place of MathMarkdown in every barrel),
 // DU-19 Histoslider (components/common/histoslider, in place of Histoslider in
 // every barrel), DU-16 SearchResult (components/common/search-result, in place
-// of SearchResult in every barrel)
+// of SearchResult in every barrel), DU-17 Cookies, CookiesProvider and
+// useCookie (components/common/cookies, its cookies-provider and use-cookies,
+// in place of them in the root and lib/elements barrels)
 IMPLS.port = () => {
   const design = IMPLS.design()
   const classNamesNamespace = require('components/common/class-names/namespace')
@@ -93,6 +95,10 @@ IMPLS.port = () => {
   const MathMarkdown = require('components/common/math-markdown').default
   const Histoslider = require('components/common/histoslider').default
   const SearchResult = require('components/common/search-result').default
+  const Cookies = require('components/common/cookies').default
+  const CookiesProvider =
+    require('components/common/cookies/cookies-provider').default
+  const { useCookie } = require('components/common/cookies/use-cookies')
   const root = {
     ...design.paths['@oacore/design'],
     Icon,
@@ -102,6 +108,9 @@ IMPLS.port = () => {
     MathMarkdown,
     Histoslider,
     SearchResult,
+    Cookies,
+    CookiesProvider,
+    useCookie,
   }
   return {
     ...design,
@@ -118,6 +127,8 @@ IMPLS.port = () => {
         ExpandableList,
         MathMarkdown,
         Histoslider,
+        Cookies,
+        CookiesProvider,
       },
       '@oacore/design/lib/modules': {
         ...design.paths['@oacore/design/lib/modules'],
@@ -139,7 +150,10 @@ IMPLS.port = () => {
       MathMarkdown,
       Histoslider,
       SearchResult,
+      Cookies,
+      CookiesProvider,
     },
+    useCookie,
     classNamesNamespace,
     classNamesDefault: classNamesModule.default,
   }
