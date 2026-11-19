@@ -1,7 +1,6 @@
 import React from 'react'
 import Head from 'next/head'
 import { useRouter } from 'next/router'
-import { Header } from '@oacore/design/lib/modules'
 
 import ErrorCard from '../error-card'
 
@@ -14,6 +13,7 @@ import Template from 'templates/search'
 import QueryError from 'templates/error/query'
 import { transformDataProviders } from 'utils/data-providers-transform'
 import { pickFeaturedMember } from 'templates/search/utils/featured-member'
+import Header from 'components/layout/header'
 
 export const getServerSideProps = async ({ query: searchParams }: any) => {
   if (Object.keys(searchParams).length === 0) {

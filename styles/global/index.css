@@ -8,7 +8,7 @@
 
 @import "foundation/index.css";
 
-@import "elements/app-bar/index.css";
+@import "../../components/layout/app-bar/index.css";
 @import "pending/elements/button/index.css";
 @import "pending/elements/forms/index.css";
 @import "elements/label.css";
@@ -20,7 +20,7 @@
 @import "pending/elements/progress-spinner/styles.css";
 @import "elements/message/message.css";
 @import "pending/elements/link/link.css";
-@import "elements/logo/logo.css";
+@import "../../components/layout/logo/logo.css";
 @import "elements/logo/group.css";
 @import "pending/elements/logo/data-provider.css";
 @import "../../components/common/metadata-list/metadata-list.css";
@@ -34,11 +34,11 @@
 @import "elements/switch/switch.css";
 
 @import "../../components/common/search-result/index.css";
-@import "modules/select/select.css";
+@import "../../components/common/select/select.css";
 @import "pending/modules/popover/popover.css";
 @import "pending/modules/modal/modal.css";
-@import "modules/header/styles.css";
-@import "modules/header/advanced-search.css";
+@import "../../components/layout/header/styles.css";
+@import "../../components/common/select/advanced-search.css";
 @import "modules/documentation-membership/styles.css";
 @import "modules/documentation-membership-nav/styles.css";
 @import "modules/docs-select/styles.css";

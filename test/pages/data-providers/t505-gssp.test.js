@@ -20,7 +20,6 @@ const { renderToString } = require('react-dom/server')
 const {
   HeadManagerContext,
 } = require('next/dist/shared/lib/head-manager-context.shared-runtime')
-const { Header } = require('@oacore/design')
 
 const { setupMsw } = require('../../utils/msw')
 const {
@@ -28,6 +27,8 @@ const {
   default: DataProvidersPage,
 } = require('../../../pages/data-providers/index')
 const { StoreProvider } = require('../../../store')
+// the app's Header is the DU-09 port (components/layout/header)
+const Header = require('../../../components/layout/header').default
 const RootStore = require('../../../store/root').default
 const { createDataProvidersStore } = require('../../../store/data-providers')
 

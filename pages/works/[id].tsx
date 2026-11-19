@@ -1,6 +1,5 @@
 import React from 'react'
 import Head from 'next/head'
-import { Header } from '@oacore/design'
 import { useRouter } from 'next/router'
 
 import log from 'utils/logger'
@@ -12,6 +11,7 @@ import Template from 'templates/output'
 import Error404 from 'templates/error/404'
 import { findUrlsByType } from 'utils/helpers'
 import { checkLogo, checkMembership } from 'utils/data-providers-transform'
+import Header from 'components/layout/header'
 
 const LOCALE = 'en-GB'
 const CITATION_STYLES = ['apa', 'bibtex']

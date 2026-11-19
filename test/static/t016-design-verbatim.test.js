@@ -443,11 +443,19 @@ describe('T-016 @P0 vendored design', () => {
     // lib/index.js re-exports everything: 108 of the 114 lib modules are
     // evaluated (60 §3; 110 before CS-DSN-4 removed the require of
     // lib/elements/carousel/index.js and carousel.js, AD-047)
-    expect(res.designSources).toBe(108)
-    expect(new Set(res.modules).size).toBe(108)
+    // 7.1.12 (DU-09 port): the client resolves lib/modules/header/header.js
+    // to components/layout/header (next.config.js), so header.js and the
+    // search-bar.js only it requires are not emitted: 106 (AD-855)
+    expect(res.designSources).toBe(106)
+    expect(new Set(res.modules).size).toBe(106)
     expect(res.modules).not.toContain(
       'node_modules/@oacore/design/lib/elements/carousel/carousel.js'
     )
+    for (const file of ['header.js', 'search-bar.js']) {
+      expect(res.modules).not.toContain(
+        `node_modules/@oacore/design/lib/modules/header/${file}`
+      )
+    }
     // W7a (Next 15.5): context.js now equal, elements/icon/index.js differs
     // by the minifier's chunk context (no source change); order not pinned
     // W7c (Next 16.4): icon/index.js equal again, loading-bar/index.js and

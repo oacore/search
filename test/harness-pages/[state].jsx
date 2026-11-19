@@ -47,6 +47,8 @@ import PortLoadingBar from 'components/common/loading-bar'
 import PortMathMarkdown from 'components/common/math-markdown'
 import PortMetadataList from 'components/common/metadata-list'
 import PortSearchResult from 'components/common/search-result'
+import PortSelect from 'components/common/select'
+import PortHeader from 'components/layout/header'
 
 const DESIGN = {
   Button,
@@ -77,7 +79,10 @@ const DESIGN = {
 // components/common/expandable-list, DU-20 MathMarkdown:
 // components/common/math-markdown, DU-19 Histoslider:
 // components/common/histoslider, DU-16 SearchResult:
-// components/common/search-result)
+// components/common/search-result, DU-08 Select: components/common/select,
+// DU-09 Header: components/layout/header). The app shell's Header and
+// DesignProvider are the ports since 7.1.12, so the du-09 bar states show a
+// bar only through the port's useSearchBar (one context, 60 §8 trap 9)
 const IMPLS = {
   design: DESIGN,
   port: {
@@ -89,6 +94,8 @@ const IMPLS = {
     MathMarkdown: PortMathMarkdown,
     Histoslider: PortHistoslider,
     SearchResult: PortSearchResult,
+    Select: PortSelect,
+    Header: PortHeader,
   },
 }
 

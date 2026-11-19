@@ -178,6 +178,32 @@ describe('T-418 @P0 icon ids', () => {
       expect([...found[id]]).toEqual([FOOTER])
       delete found[id]
     }
+    // 7.1.12 (DU-08, DU-09 ports): the ids of the select, the advanced
+    // search, the header, its search bar and the logo moved with their lib
+    // files into components/; each port references exactly the design ids
+    // of its lib file, and they stay design ids (DESIGN_IDS)
+    const PORTS = {
+      'components/common/select/advanced-search.tsx':
+        'lib/modules/header/advanced-search.js',
+      'components/common/select/select.tsx': 'lib/modules/select/select.js',
+      'components/layout/header/index.tsx': 'lib/modules/header/header.js',
+      'components/layout/header/search-bar.tsx':
+        'lib/modules/header/search-bar.js',
+      'components/layout/logo/index.tsx': 'lib/elements/logo/logo.js',
+    }
+    for (const [file, lib] of Object.entries(PORTS)) {
+      const ids = Object.keys(found).filter((id) => found[id].has(file))
+      expect([file, ids.sort()]).toEqual([
+        file,
+        Object.keys(DESIGN_IDS)
+          .filter((id) => DESIGN_IDS[id].includes(lib))
+          .sort(),
+      ])
+      for (const id of ids) {
+        found[id].delete(file)
+        if (found[id].size === 0) delete found[id]
+      }
+    }
     expect(Object.keys(found).sort()).toEqual(APP_IDS)
     expect(APP_IDS).toHaveLength(20)
     // the three ids search uses that only the design config supplies

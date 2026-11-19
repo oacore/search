@@ -83,7 +83,10 @@ const IMPLS = {
 // of SearchResult in every barrel), DU-17 Cookies, CookiesProvider and
 // useCookie (components/common/cookies, its cookies-provider and use-cookies,
 // in place of them in the root and lib/elements barrels), DU-18 Footer
-// (components/layout/footer, in place of Footer in every barrel)
+// (components/layout/footer, in place of Footer in every barrel), DU-08
+// Select (components/common/select), DU-09 Header (components/layout/header)
+// and DU-10 DesignProvider (components/layout/design-provider), in place of
+// them in every barrel (one context, 60 §8 trap 9)
 IMPLS.port = () => {
   const design = IMPLS.design()
   const classNamesNamespace = require('components/common/class-names/namespace')
@@ -101,6 +104,9 @@ IMPLS.port = () => {
     require('components/common/cookies/cookies-provider').default
   const { useCookie } = require('components/common/cookies/use-cookies')
   const Footer = require('components/layout/footer').default
+  const Select = require('components/common/select').default
+  const Header = require('components/layout/header').default
+  const { DesignProvider } = require('components/layout/design-provider')
   const root = {
     ...design.paths['@oacore/design'],
     Icon,
@@ -114,6 +120,9 @@ IMPLS.port = () => {
     CookiesProvider,
     useCookie,
     Footer,
+    Select,
+    Header,
+    DesignProvider,
   }
   return {
     ...design,
@@ -137,6 +146,8 @@ IMPLS.port = () => {
       '@oacore/design/lib/modules': {
         ...design.paths['@oacore/design/lib/modules'],
         SearchResult,
+        Select,
+        Header,
       },
       '@oacore/design/lib/elements/icon': iconModule,
       '@oacore/design/lib/utils': {
@@ -157,6 +168,9 @@ IMPLS.port = () => {
       Cookies,
       CookiesProvider,
       Footer,
+      Select,
+      Header,
+      DesignProvider,
     },
     useCookie,
     classNamesNamespace,

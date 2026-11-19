@@ -195,9 +195,9 @@ describe('T-016 @P0 vendored design: client require edges', () => {
   test('T-016 c4 @P0 every require of the 108 bundled design modules resolves to a package module, none into the app tree (R-025 alias hit)', () => {
     const build = openBuild(buildDirs('T-016'))
     const res = designEdges(build.clientScripts())
-    // the same 108 modules as c2 (lib/index.js re-exports everything; 110
-    // before CS-DSN-4, AD-047)
-    expect(res.designModules).toBe(108)
+    // the same 106 modules as c2 (lib/index.js re-exports everything; 110
+    // before CS-DSN-4, AD-047; 108 before the 7.1.12 header alias, AD-855)
+    expect(res.designModules).toBe(106)
     expect(res.edges).toBeGreaterThan(0)
     expect(res.unresolved).toEqual([])
     // the chunk's content hash changes with every dependency bump
@@ -207,7 +207,10 @@ describe('T-016 @P0 vendored design: client require edges', () => {
     expect(unhashed).toEqual([
       'node_modules/@oacore/design/lib/elements/cookies/cookies-provider.js -> <unmapped:static/chunks/pages/_app-<hash>.js:56554>',
       'node_modules/@oacore/design/lib/hooks/use-cookies.js -> <unmapped:static/chunks/pages/_app-<hash>.js:56554>',
-    ]) // AD-138, AD-155, AD-173, AD-181, AD-205
+      // 7.1.12: the deliberate client alias of the vendored header.js to the
+      // DU-09 port (next.config.js); the barrels re-export the app's Header
+      'node_modules/@oacore/design/lib/modules/header/index.js -> components/layout/header/index.tsx',
+    ]) // AD-138, AD-155, AD-173, AD-181, AD-205, AD-855
   }, 120000)
 
   test('T-016 c4 @P0 the edge check sees a design require resolved into the app tree, and ignores a nested local of the same name (negative control)', () => {
