@@ -45,6 +45,8 @@ const {
   FIELDSET_ITEMS,
   HeaderPage,
   headerConfig,
+  SelectHarness,
+  optionList,
 } = require('./lib/P0-07/units')
 const { loadImpl, implName } = require('./lib/P0-07/impl')
 
@@ -1518,6 +1520,210 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(I.Footer.displayName).toBe('Footer')
     expect(Object.keys(I.Footer)).toEqual(['displayName'])
     expect(I.Footer.defaultProps).toBeUndefined()
+  })
+
+  test('T-417 c1 @P0 Select, Header and DesignProvider (DU-08, DU-09, DU-10): one context, keyboard and mouse selection, fast typing, the advanced-search prefill, the window mouseup listener and statics', async () => {
+    const ctx = {
+      calls: [],
+      spy: (name) => (data) => ctx.calls.push([name, data]),
+    }
+    const user = census.userSetup()
+    const inputValue = () => screen.getByRole('combobox').value
+    const menuClass = () =>
+      document
+        .getElementById('suggestion-results-du-select')
+        .getAttribute('class')
+
+    // keyboard: ArrowDown takes the first option, the next one the second,
+    // ArrowUp goes back; Enter closes the menu and reports the active option
+    let view = await mount(
+      <SelectHarness I={I} ctx={ctx} options={optionList(4)} initial="" />
+    )
+    const input = screen.getByRole('combobox')
+    await user.click(input)
+    await settle()
+    expect(menuClass()).toMatch(/select-show-/)
+    await user.keyboard('{ArrowDown}{ArrowDown}{ArrowUp}{ArrowDown}{ArrowDown}')
+    await settle()
+    expect(inputValue()).toBe('Option 3')
+    expect(input.getAttribute('aria-activedescendant')).toBe(
+      'suggestion-result-du-select-3'
+    )
+    ctx.calls.length = 0
+    await user.keyboard('{Enter}')
+    await settle()
+    expect(menuClass()).not.toMatch(/select-show-/)
+    expect(ctx.calls.filter(([n]) => n === 'onChange')).toEqual([
+      ['onChange', { value: 'Option 3', id: 3 }],
+    ])
+    view.unmount()
+
+    // mouse: mousedown then mouseup on the same option selects it; a mouseup
+    // on another option does not; a mouseup outside the select closes the menu
+    ctx.calls.length = 0
+    view = await mount(
+      <SelectHarness I={I} ctx={ctx} options={optionList(4)} initial="" />
+    )
+    await user.click(screen.getByRole('combobox'))
+    await settle()
+    const options = screen.getAllByRole('option')
+    await act(async () => {
+      options[0].dispatchEvent(new MouseEvent('mousedown', { bubbles: true }))
+    })
+    await act(async () => {
+      options[1].dispatchEvent(new MouseEvent('mouseup', { bubbles: true }))
+    })
+    await settle()
+    expect(inputValue()).toBe('')
+    await act(async () => {
+      options[1].dispatchEvent(new MouseEvent('mousedown', { bubbles: true }))
+    })
+    await act(async () => {
+      options[1].dispatchEvent(new MouseEvent('mouseup', { bubbles: true }))
+    })
+    await settle()
+    expect(inputValue()).toBe('Option 2')
+    expect(ctx.calls.filter(([n]) => n === 'onChange')).toEqual([
+      ['onChange', { value: 'Option 2', id: 2, customValue: false }],
+    ])
+    view.unmount()
+
+    // fast typing keeps every character and reports each value (CS-R19-7)
+    ctx.calls.length = 0
+    view = await mount(
+      <SelectHarness I={I} ctx={ctx} options={[]} initial="" />
+    )
+    await user.click(screen.getByRole('combobox'))
+    await user.keyboard('abcdef')
+    await settle()
+    expect(inputValue()).toBe('abcdef')
+    expect(
+      ctx.calls.filter(([n]) => n === 'onInput').map(([, d]) => d.value)
+    ).toEqual(['', 'a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef'])
+    view.unmount()
+
+    // one window mouseup listener (capture false), added on mount and the same
+    // function removed on unmount
+    const add = jest.spyOn(window, 'addEventListener')
+    const remove = jest.spyOn(window, 'removeEventListener')
+    view = await mount(
+      <SelectHarness I={I} ctx={ctx} options={[]} initial="" />
+    )
+    const added = add.mock.calls.filter(([type]) => type === 'mouseup')
+    expect(added.map((c) => c.length)).toEqual([2])
+    view.unmount()
+    const removed = remove.mock.calls.filter(([type]) => type === 'mouseup')
+    expect(removed.map((c) => c[1])).toEqual([added[0][1]])
+    add.mockRestore()
+    remove.mockRestore()
+
+    // the header search bar: useSearchBar under DesignProvider configures the
+    // header's bar through one context; the advanced-search panel opens from
+    // "How to search?", and "search by doi" prefills the input, focuses it and
+    // closes the panel
+    ctx.calls.length = 0
+    view = await mount(
+      <I.DesignProvider>
+        <HeaderPage
+          I={I}
+          config={headerConfig(ctx, {
+            useAdvancedSearch: true,
+            searchBarProps: { label: 'Search papers', changeOnBlur: false },
+          })}
+          isHidden={false}
+        />
+      </I.DesignProvider>
+    )
+    const bar = screen.getByRole('combobox')
+    expect(bar.id).toBe('select-app-bar-search')
+    expect(screen.queryByText('How to search?')).not.toBeNull()
+    await user.click(bar)
+    await settle()
+    await user.click(screen.getByText('How to search?'))
+    await settle()
+    expect(screen.queryByText(/To refine your searches/)).not.toBeNull()
+    await user.click(screen.getByRole('button', { name: 'search by doi' }))
+    await settle()
+    expect(bar.value).toBe('doi:" "')
+    expect(document.activeElement).toBe(bar)
+    expect(screen.queryByText(/To refine your searches/)).toBeNull()
+    view.unmount()
+
+    // without a provider the header renders no bar and nothing is logged
+    const logs = expectConsole()
+    try {
+      view = await mount(
+        <HeaderPage I={I} config={headerConfig(ctx)} isHidden={false} />
+      )
+      expect(screen.queryByRole('combobox')).toBeNull()
+      view.unmount()
+      view = await mount(
+        <I.DesignProvider>
+          <p>child</p>
+        </I.DesignProvider>
+      )
+      expect(view.container.innerHTML).toBe('<p>child</p>')
+      view.unmount()
+    } finally {
+      logs.restore()
+    }
+    expect(logs.lines).toEqual([])
+
+    // statics and names
+    expect(typeof I.Header).toBe('function')
+    expect(I.Header.name).toBe('Header')
+    expect(I.Header.displayName).toBe('Header')
+    expect(Object.keys(I.Header)).toEqual(['displayName', 'useSearchBar'])
+    expect(I.Header.useSearchBar.name).toBe('useSearchBar')
+    expect(typeof I.DesignProvider).toBe('function')
+    expect(I.DesignProvider.name).toBe('DesignProvider')
+    expect(Object.keys(I.DesignProvider)).toEqual(['displayName'])
+    expect(I.DesignProvider.displayName).toBe('DesignProvider')
+    expect(I.Select.$$typeof).toBe(Symbol.for('react.memo'))
+    expect(Object.keys(I.Select)).toEqual([
+      '$$typeof',
+      'type',
+      'compare',
+      'propTypes',
+      'Option',
+    ])
+    expect(Object.keys(Reflect.get(I.Select, 'propTypes'))).toEqual([
+      'id',
+      'label',
+      'value',
+      'onInput',
+      'onChange',
+      'changeOnBlur',
+      'className',
+      'selectMenuClassName',
+      'prependIcon',
+      'prependIconClassName',
+      'clearButton',
+      'clearButtonClassName',
+      'clearOnFocus',
+      'placeholder',
+      'appendText',
+      'useAdvancedSearch',
+      'variant',
+    ])
+    expect(I.Select.type.name).toBe('')
+    expect(I.Select.Option.$$typeof).toBe(Symbol.for('react.memo'))
+    expect(Object.keys(I.Select.Option)).toEqual([
+      '$$typeof',
+      'type',
+      'compare',
+      'propTypes',
+    ])
+    expect(Object.keys(Reflect.get(I.Select.Option, 'propTypes'))).toEqual([
+      'id',
+      'className',
+      'icon',
+      'selected',
+      'customValue',
+    ])
+    expect(I.Select.Option.displayName).toBe('SelectOption')
+    // React names the anonymous inner function after the memo's displayName
+    expect(I.Select.Option.type.name).toBe('SelectOption')
   })
 
   describe('T-417 c1 @P0 preserved behaviours (60 §6)', () => {
