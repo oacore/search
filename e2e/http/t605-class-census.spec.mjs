@@ -122,6 +122,51 @@ const lines = (census, p2Env) =>
     buildId: p2Env.build ? p2Env.build.buildId : null,
   })
 
+// OD-28(c)(b) known answers: inside a replaced unit the app's CSS-module tokens are censused per unit wherever
+// the unit puts them; design and antd tokens, wrappers and nesting may change; a dropped app token or a changed
+// behaviour attribute still differs
+test.describe('T-605 replaced-unit class tokens', () => {
+  test('T-605 c1 @P0 OD-28(c)(b) app class tokens inside a replaced unit are still censused (known answers)', async ({
+    page,
+  }) => {
+    const units = [{ du: 'DU-KA', root: '[data-p605-ka]', portals: [] }]
+    const at = async (html, u = units) => {
+      await page.setContent(`<div id="page">${html}</div>`)
+      return censusLines((await liveCensus(page, u)).rows)
+    }
+    const design = await at(
+      '<div data-p605-ka class="modal-modal-HYDcG cite_modal__a1B2c"><button type="button" class="modal-close-3fr3r">x</button></div>'
+    )
+    expect(design).toContain('<DU-KA>/(app classes) class="cite_modal"')
+    expect(
+      await at(
+        '<div data-p605-ka class="modal-overlay-root-HYDcG"><div class="ant-modal-root"><div class="ant-modal cite_modal__a1B2c"><span><button type="button" class="ant-modal-close">x</button></span></div></div></div>'
+      )
+    ).toEqual(design)
+    // the app token dropped by the unit
+    expect(
+      await at(
+        '<div data-p605-ka class="ant-modal"><button type="button">x</button></div>'
+      )
+    ).not.toEqual(design)
+    // a behaviour attribute changed
+    expect(
+      await at(
+        '<div data-p605-ka class="cite_modal__a1B2c"><button type="submit">x</button></div>'
+      )
+    ).not.toEqual(design)
+    // no unit listed: no unit row
+    expect(
+      (
+        await at(
+          '<div data-p605-ka class="cite_modal__a1B2c"><button type="button">x</button></div>',
+          []
+        )
+      ).some((l) => l.includes('(app classes)'))
+    ).toBe(false)
+  })
+})
+
 test.describe('T-605 @P0 class census', () => {
   // a settled state can take a minute when the parallel packages' stacks load the CPUs (settle.mjs)
   test.describe.configure({ timeout: 240000 })

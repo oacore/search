@@ -3,7 +3,9 @@
 //       custom properties included, plus the `content` of ::before / ::after, minus
 //       test/baseline/t805-exclusions.json) of every element under <body> (the #__next tree and the portals)
 //       on the 41 §2.5 engine subset at 1440 and 375; tagged @engines, so the runner's WebKit and Firefox
-//       projects run it with their own baselines.
+//       projects run it with their own baselines. Replaced units (OD-28(c)(b), e2e/fixtures/replaced-units.mjs):
+//       elements below a unit's root or portal are keyed by unit and ordinal and its wrappers are left out
+//       (census.mjs head; known answers in the c1 normaliser test).
 //   c2  Chromium CDP CSS.forcePseudoState: per interactive element of five page shells, the style changes in
 //       its subtree under a forced :hover, :focus, :focus-visible and :active (one at a time) = B0.
 //   c3  motion census with reducedMotion 'no-preference' and animations on: per state change (modal, select,
@@ -11,6 +13,7 @@
 //       animations still running and the computed transition-* / animation-* longhands = B0. State changes are
 //       made without pointer movement where the state is not a pointer state (a dispatched click, a key), so
 //       the census holds the motion of the state change and not hover or press transitions (those are c2).
+//       Replaced units as in c1; a wrapper's motion is kept.
 //   c4  media-rule census of the runtime document.styleSheets and adoptedStyleSheets (CSS-in-JS included,
 //       antd's own <style> elements left out, OD-28(c)(a)) per page shell, with the match state of every
 //       condition at the M widths = B0.
@@ -20,7 +23,9 @@
 //       rules (R-087: button, label, input, select, textarea, ul) on bare probes = B0; the probes antd adds at
 //       7.0 (80 §1 PR 1) compare against this record. The 7.0 layer probes: a rule in `@layer antd` loses to the
 //       unlayered search and design CSS on bare probes and app elements, the same rule unlayered wins = B0
-//       (census.mjs layerProbes).
+//       (census.mjs layerProbes). antd's hashed keyframes (`css-<hash>-<name>`) may stand outside @layer antd
+//       when no other sheet uses the name; c1 and c3 name them by the keyframes they hold (known answers below).
+//       Below a replaced unit's root or portal ant- class tokens are not counted (OD-28(c)(b)).
 // Baselines: JSON next to this spec (expectJsonBaseline; host baseline macOS arm64, owner notes §1). Pages are
 // settled first (fonts, images, quiet network; 40 §5); the fixed clock; cookie state `essential` unless the
 // state is the cookie popup.
@@ -59,6 +64,7 @@ import {
 } from '../lib/P1-06/baseline.mjs'
 import { exclusionsFor } from '../lib/P1-06/exclusions.mjs'
 import { ANTD_STYLE_ATTRS } from '../lib/P0-10/normalise.mjs'
+import { REPLACED_UNITS } from '../fixtures/replaced-units.mjs'
 import {
   ENGINE_STATES,
   ENGINE_WIDTHS,
@@ -149,6 +155,8 @@ test.describe('T-805 c1 computed-style census, engine subset', () => {
           const census = await page.evaluate(styleCensus, {
             exclude,
             origins: stackOrigins(p2Env),
+            units: REPLACED_UNITS,
+            antdAttrs: ANTD_STYLE_ATTRS,
           })
           expect(census.elements.length).toBeGreaterThan(50)
           await expectJsonBaseline(
@@ -165,6 +173,156 @@ test.describe('T-805 c1 computed-style census, engine subset', () => {
           )
         })
     })
+})
+
+// OD-28(c)(b) known answers on a settled page: a synthetic unit appended to <body> (the same place each time)
+// in a design form and in an antd-like form (display: contents wrappers, deeper nesting, other class tokens and
+// style), censused with the unit listed. Equal with the unit listed, different without it; a 1 px change, an
+// inherited value set on a wrapper, a wrapper with its own text or ::before content, and an added box all
+// still differ. c3: a wrapper that declares motion keeps its row.
+const KA_UNITS = [{ du: 'DU-KA', root: '[data-p106-ka]', portals: [] }]
+const KA_DESIGN =
+  '<div data-p106-ka><div class="ka-box"><h2>Title</h2><button type="button">Close</button></div></div>'
+const kaAntd = ({ wrapper = '', h2 = '', inner = '' } = {}) =>
+  `<div data-p106-ka class="p106-ka-root"><div class="p106-ka-a" style="display: contents;${wrapper}"><div class="p106-ka-b" style="display: contents"><div class="ka-box p106-ka-c"><h2 style="${h2}">Title</h2>${inner}<button type="button">Close</button></div></div></div></div>`
+
+function kaCensus({ html, exclude, units, css = '' }) {
+  const t = document.createElement('template')
+  t.innerHTML = html
+  const el = t.content.firstElementChild
+  const style = document.createElement('style')
+  style.textContent = css
+  document.head.appendChild(style)
+  document.body.appendChild(el)
+  const h = window.__p106
+  const ex = new Set(exclude)
+  const out = h
+    .walk(null, { units })
+    .filter(([e]) => e === el || el.contains(e))
+    .map(([e, path]) => [path, h.styleOf(e, ex), h.pseudoContent(e)])
+  const motion = []
+  for (const [e, path, wrapper] of h.walk(null, { units, wrappers: true }))
+    if (wrapper && el.contains(e)) motion.push(path)
+  el.remove()
+  style.remove()
+  return { census: JSON.stringify(out), wrappers: motion }
+}
+
+test.describe('T-805 c1 replaced-unit normaliser', () => {
+  test.describe.configure({ timeout: TEST_TIMEOUT })
+  test('T-805 c1 @P1 OD-28(c)(b) normaliser known answers: wrappers, nesting, classes and style pass; a 1 px change, an inherited value on a wrapper, wrapper text or ::before and an added box fail', async ({
+    page,
+    browserName,
+  }) => {
+    const exclude = exclusions(browserName)
+    await page.addInitScript(installHelpers)
+    const { tracker } = await openAt(page, '/outputs/update/', 1440)
+    await settled(page, tracker)
+    const run = (html, { units = KA_UNITS, css = '' } = {}) =>
+      page.evaluate(kaCensus, { html, exclude, units, css })
+    const design = await run(KA_DESIGN)
+    expect(design.census).toContain('/<DU-KA>/h2[1]')
+    expect((await run(kaAntd())).census).toBe(design.census)
+    // the normaliser is what makes them equal
+    expect((await run(kaAntd(), { units: [] })).census).not.toBe(
+      (await run(KA_DESIGN, { units: [] })).census
+    )
+    // still compared: a 1 px change of a visible element
+    expect((await run(kaAntd({ h2: 'padding-top: 1px' }))).census).not.toBe(
+      design.census
+    )
+    // an inherited value set on a wrapper reaches what it wraps
+    expect(
+      (await run(kaAntd({ wrapper: ' letter-spacing: 1px;' }))).census
+    ).not.toBe(design.census)
+    // a display: contents element with its own text, or with ::before content, is not a wrapper
+    expect(
+      (await run(kaAntd({ inner: '<div style="display: contents">x</div>' })))
+        .census
+    ).not.toBe(design.census)
+    expect(
+      (
+        await run(
+          kaAntd({
+            inner: '<div data-p106-ka-b style="display: contents"></div>',
+          }),
+          { css: '[data-p106-ka-b]::before { content: "x"; }' }
+        )
+      ).census
+    ).not.toBe(design.census)
+    // an added element with a box
+    expect((await run(kaAntd({ inner: '<div></div>' }))).census).not.toBe(
+      design.census
+    )
+    // c3: wrappers are listed for the motion census, under the unit's wrapper key
+    const { wrappers } = await run(kaAntd())
+    expect(wrappers).toHaveLength(2)
+    for (const k of wrappers)
+      expect(k).toMatch(/^body\[1\]\/div\[\d+\]\/<DU-KA>\/~div$/)
+  })
+
+  test('T-805 c5 @P1 OD-28(c)(b) hashed antd keyframes known answers: named by the keyframes they hold, a different animation still differs', async ({
+    page,
+    browserName,
+  }) => {
+    const exclude = exclusions(browserName)
+    await page.addInitScript(installHelpers)
+    const { tracker } = await openAt(page, '/outputs/update/', 1440)
+    await settled(page, tracker)
+    const names = await page.evaluate(
+      ({ antdAttrs, exclude }) => {
+        const h = window.__p106
+        const add = (attrs, css) => {
+          const s = document.createElement('style')
+          for (const a of attrs) s.setAttribute(a, 'p106-ka')
+          s.textContent = css
+          document.head.appendChild(s)
+          return s
+        }
+        const own = add(
+          [],
+          '@keyframes p106-ka-fade { from { opacity: 0.13 } to { opacity: 0.37 } }'
+        )
+        const same = add(
+          ['data-css-hash'],
+          '@keyframes css-ka1b2c-kaFade { from { opacity: 0.13 } to { opacity: 0.37 } } @keyframes css-ka1b2c-kaHalf { from { opacity: 0.13 } to { opacity: 0.38 } }'
+        )
+        const plain = add(
+          [],
+          '@keyframes css-ka1b2c-kaPlain { from { opacity: 0 } to { opacity: 1 } }'
+        )
+        h.setAnimationNames(antdAttrs)
+        const el = document.createElement('div')
+        el.style.animation = 'css-ka1b2c-kaFade 1s paused'
+        document.body.appendChild(el)
+        const census = h.styleOf(el, new Set(exclude))['animation-name']
+        const out = {
+          same: h.animationName('css-ka1b2c-kaFade'),
+          half: h.animationName('css-ka1b2c-kaHalf'),
+          list: h.animationName('css-ka1b2c-kaFade, p106-ka-fade'),
+          plain: h.animationName('css-ka1b2c-kaPlain'),
+          own: h.animationName('p106-ka-fade'),
+          census,
+        }
+        el.remove()
+        for (const s of [own, same, plain]) s.remove()
+        h.setAnimationNames(antdAttrs)
+        out.after = h.animationName('css-ka1b2c-kaFade')
+        return out
+      },
+      { antdAttrs: ANTD_STYLE_ATTRS, exclude }
+    )
+    expect(names).toMatchObject({
+      same: 'p106-ka-fade',
+      list: 'p106-ka-fade, p106-ka-fade',
+      // not antd's (no antd attribute): left as it is
+      plain: 'css-ka1b2c-kaPlain',
+      own: 'p106-ka-fade',
+      census: 'p106-ka-fade',
+      after: 'css-ka1b2c-kaFade',
+    })
+    expect(names.half).toMatch(/^antd-keyframes\(kaHalf:[0-9a-f]{8}\)$/)
+  })
 })
 
 // ---------- c2 ----------
@@ -260,6 +418,8 @@ async function phase(page, p2Env, name) {
     ...(await page.evaluate(motionPhase, {
       origins: stackOrigins(p2Env),
       initial: name === 'load',
+      units: REPLACED_UNITS,
+      antdAttrs: ANTD_STYLE_ATTRS,
     })),
   }
 }
@@ -449,7 +609,9 @@ test.describe('T-805 c3 motion census', () => {
         const g = sc.before ? await sc.before(page) : null
         await page.emulateMedia({ reducedMotion: 'no-preference' })
         await page.addInitScript(installHelpers)
-        await page.addInitScript(installMotionRecorder)
+        await page.addInitScript(installMotionRecorder, {
+          units: REPLACED_UNITS,
+        })
         // a held request keeps the page from being quiet: the load phase is taken once hydrated
         const { tracker } = await openAt(page, sc.path, 1440, {
           settled: !sc.held,
@@ -529,6 +691,7 @@ test.describe('T-805 c5 phase 7 cascade probes and layer rules', () => {
       await settled(page, tracker)
       const { antd, ...census } = await page.evaluate(layerCensus, {
         antdAttrs: ANTD_STYLE_ATTRS,
+        units: REPLACED_UNITS,
       })
       pages[shell.id] = census
       antdSheets[shell.id] = antd
@@ -543,8 +706,9 @@ test.describe('T-805 c5 phase 7 cascade probes and layer rules', () => {
         antCustomProperties: 0,
       })
     // antd's own sheets (OD-28(c)(a)): every top-level rule is in @layer antd, except what cssinjs never
-    // layers: the cache-path rule, the CSS-variable sheets (only --ant- custom properties) and the icon reset's
-    // @keyframes loadingCircle, a name no other sheet uses. The SSR block is there on every shell.
+    // layers: the cache-path rule, the CSS-variable sheets (only --ant- custom properties), the icon reset's
+    // @keyframes loadingCircle and the hashed keyframes of the components (`css-<hash>-<name>`, OD-28(c)(b)),
+    // names no other sheet uses. The SSR block is there on every shell.
     for (const [id, a] of Object.entries(antdSheets)) {
       expect(
         a.sheets.filter((s) => s.attr === 'data-antd-ssr'),
@@ -567,7 +731,8 @@ test.describe('T-805 c5 phase 7 cascade probes and layer rules', () => {
                   r.props.length === 0 &&
                   r.antCustomOnly) ||
                 (r.type === 'CSSKeyframesRule' &&
-                  r.name === 'loadingCircle' &&
+                  (r.name === 'loadingCircle' ||
+                    /^css-[0-9a-z]+-[A-Za-z_][\w-]*$/.test(r.name)) &&
                   !a.otherKeyframes.includes(r.name))
               )
           )

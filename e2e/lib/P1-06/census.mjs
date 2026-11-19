@@ -5,8 +5,21 @@
 // render into <body>), except head-only and non-rendered tags (script, style, link, meta, noscript,
 // template). Element key: the DOM path from <html>, one `tag[n]` per level with n = the 1-based position among
 // siblings of the same tag (`body[1]/div[1]/div[2]/header[1]`). Values that hold a URL of the test stack
-// (its ports change per run) have the stack origin replaced by `<stack>`; nothing else is normalised (40 §1:
-// the style aspects have no normalisation).
+// (its ports change per run) have the stack origin replaced by `<stack>`. The other normalisations are the
+// OD-28(c)(b) replaced-unit rules (40 §1 Styles row, e2e/fixtures/replaced-units.mjs; no-ops while the list is
+// empty), applied where a census passes `units`:
+//   - keys: below a unit's root or portal element (the boundary, which keeps its own path) an element is keyed
+//     `<boundary path>/<DU-nn>/<tag>[n]`, n = its ordinal among the boundary's non-wrapper descendants of that
+//     tag in document order, so added or re-nested wrappers move no key;
+//   - wrappers: a descendant with computed `display: contents`, no non-blank text node of its own and no
+//     generated ::before / ::after content. It has no box and shows nothing itself; whatever it passes down by
+//     inheritance is compared on its descendants. c1 leaves wrappers out; c3 keeps a wrapper whose
+//     transition-* / animation-* values differ from the base (and every motion event on one) under
+//     `<boundary path>/<DU-nn>/~<tag>`, so motion on a wrapper still fails;
+//   - antd's hashed keyframes (`css-<hash>-<name>` in antd's own <style> elements, OD-28(c)(a)): an
+//     animation name that refers to one is replaced by the name of a non-antd @keyframes rule with the same
+//     keyframes (key text and declarations), else by `antd-keyframes(<name>:<digest of its keyframes>)`, so
+//     what it animates is compared and a different animation still differs from B0.
 
 export function installHelpers() {
   if (window.__p106) return
@@ -37,26 +50,139 @@ export function installHelpers() {
     }
     return parts.join('/')
   }
-  // [element, path] in document order
-  const walk = (root) => {
+  // OD-28(c)(b): the replaced unit an element opens (its root or a portal element), and wrappers below it
+  const unitOf = (el, units) => {
+    for (const u of units || [])
+      if (el.matches(u.root) || (u.portals || []).some((s) => el.matches(s)))
+        return u.du
+    return null
+  }
+  const generates = (el, pe) => {
+    const c = getComputedStyle(el, pe).getPropertyValue('content')
+    return !!c && c !== 'none' && c !== 'normal'
+  }
+  const isWrapper = (el) => {
+    if (getComputedStyle(el).display !== 'contents') return false
+    for (const n of el.childNodes)
+      if (n.nodeType === 3 && n.data.trim()) return false
+    return !generates(el, '::before') && !generates(el, '::after')
+  }
+  // [element, path] in document order; with `units`, elements below a replaced unit's boundary are keyed by
+  // unit and ordinal, and wrappers there are left out (`wrappers: true`: kept, marked by a third item)
+  const walk = (root, { units = [], wrappers = false } = {}) => {
     const out = []
-    const visit = (el, path) => {
-      out.push([el, path])
+    const visit = (el, path, unit) => {
+      if (unit && isWrapper(el)) {
+        if (wrappers)
+          out.push([el, `${unit.at}/<${unit.du}>/~${el.localName}`, true])
+      } else out.push([el, path])
+      let inner = unit
+      if (!unit && units.length) {
+        const du = unitOf(el, units)
+        if (du) inner = { du, at: path, counts: {} }
+      }
       const counts = {}
       for (const c of el.children) {
         const tag = c.tagName.toLowerCase()
         counts[tag] = (counts[tag] || 0) + 1
-        if (!SKIP.has(tag)) visit(c, `${path}/${tag}[${counts[tag]}]`)
+        if (SKIP.has(tag)) continue
+        if (inner) {
+          if (!isWrapper(c)) inner.counts[tag] = (inner.counts[tag] || 0) + 1
+          visit(
+            c,
+            `${inner.at}/<${inner.du}>/${tag}[${inner.counts[tag]}]`,
+            inner
+          )
+        } else visit(c, `${path}/${tag}[${counts[tag]}]`, null)
       }
     }
     if (root) {
-      visit(root, pathOf(root))
+      visit(root, pathOf(root), null)
       return out
     }
     out.push([document.documentElement, 'html'])
-    if (document.body) visit(document.body, pathOf(document.body))
+    if (document.body) visit(document.body, pathOf(document.body), null)
     return out
   }
+  // the key of one element as walk(null, { units, wrappers: true }) writes it (motion events)
+  const keyOf = (el, units) => {
+    if (!el || el.nodeType !== 1) return null
+    if (units && units.length) {
+      let boundary = null
+      for (let e = el.parentElement; e; e = e.parentElement)
+        if (unitOf(e, units)) boundary = e
+      if (boundary) {
+        const du = unitOf(boundary, units)
+        const at = pathOf(boundary)
+        const tag = el.localName
+        if (isWrapper(el)) return `${at}/<${du}>/~${tag}`
+        let n = 0
+        for (const d of boundary.querySelectorAll(tag)) {
+          if (!isWrapper(d)) n += 1
+          if (d === el) break
+        }
+        return `${at}/<${du}>/${tag}[${n}]`
+      }
+    }
+    return pathOf(el)
+  }
+  // antd's hashed keyframes -> what they animate (OD-28(c)(b)); a map built once per census
+  const HASHED = /^css-[0-9a-z]+-([A-Za-z_][\w-]*)$/
+  const keyframesBody = (r) =>
+    [...r.cssRules].map((k) => `${k.keyText}{${k.style.cssText}}`).join('')
+  const digest = (str) => {
+    let x = 0x811c9dc5
+    for (let i = 0; i < str.length; i += 1) {
+      x ^= str.charCodeAt(i)
+      x = Math.imul(x, 0x01000193) >>> 0
+    }
+    return x.toString(16).padStart(8, '0')
+  }
+  const keyframesNames = (antdAttrs) => {
+    const isAntd = (n) =>
+      !!n &&
+      n.tagName === 'STYLE' &&
+      (antdAttrs || []).some((a) => n.hasAttribute(a))
+    const own = new Map()
+    const hashed = []
+    const visit = (rs, antd) => {
+      for (let i = 0; i < rs.length; i += 1) {
+        const r = rs[i]
+        if (r.constructor.name === 'CSSKeyframesRule') {
+          if (antd && HASHED.test(r.name)) hashed.push(r)
+          else if (!antd && !own.has(keyframesBody(r)))
+            own.set(keyframesBody(r), r.name)
+        } else if (r.cssRules) visit(r.cssRules, antd)
+      }
+    }
+    for (const s of [
+      ...document.styleSheets,
+      ...(document.adoptedStyleSheets || []),
+    ])
+      try {
+        visit(s.cssRules, isAntd(s.ownerNode))
+      } catch {
+        // cross-origin sheets hold no app keyframes
+      }
+    const map = new Map()
+    for (const r of hashed) {
+      const body = keyframesBody(r)
+      map.set(
+        r.name,
+        own.get(body) ||
+          `antd-keyframes(${HASHED.exec(r.name)[1]}:${digest(body)})`
+      )
+    }
+    return map
+  }
+  let animationNames = new Map()
+  const animationName = (v) =>
+    animationNames.size
+      ? v
+          .split(/,\s*/)
+          .map((n) => animationNames.get(n) || n)
+          .join(', ')
+      : v
   let origins = []
   const norm = (v) => {
     let s = v
@@ -72,7 +198,11 @@ export function installHelpers() {
       if (!exclude.has(cs[i])) names.push(cs[i])
     names.sort()
     const o = {}
-    for (const n of names) o[n] = norm(cs.getPropertyValue(n))
+    for (const n of names)
+      o[n] =
+        n === 'animation-name'
+          ? animationName(norm(cs.getPropertyValue(n)))
+          : norm(cs.getPropertyValue(n))
     return o
   }
   const pseudoContent = (el) => {
@@ -121,6 +251,12 @@ export function installHelpers() {
     SKIP,
     pathOf,
     walk,
+    keyOf,
+    isWrapper,
+    animationName,
+    setAnimationNames: (antdAttrs) => {
+      animationNames = keyframesNames(antdAttrs)
+    },
     norm,
     styleOf,
     pseudoContent,
@@ -136,15 +272,18 @@ export function installHelpers() {
 // T-805 c1: computed-style census. Distinct style objects become profiles (first appearance in document
 // order); each element line is `<path> <profile>` plus the `content` of ::before / ::after when it generates
 // one (not none / normal).
-export function styleCensus({ exclude, origins }) {
+// Replaced units (`units`, OD-28(c)(b)): keyed by unit and ordinal, wrappers left out, antd's hashed keyframes
+// named by what they animate (`antdAttrs`; see the head of this file).
+export function styleCensus({ exclude, origins, units = [], antdAttrs = [] }) {
   const h = window.__p106
   h.setOrigins(origins)
+  h.setAnimationNames(antdAttrs)
   const ex = new Set(exclude)
   const index = new Map()
   const profiles = []
   const weights = []
   const elements = []
-  for (const [el, path] of h.walk()) {
+  for (const [el, path] of h.walk(null, { units })) {
     const o = h.styleOf(el, ex)
     const key = JSON.stringify(o)
     let i = index.get(key)
@@ -293,11 +432,14 @@ export function forcedSnapshot({ i, exclude, origins, store }) {
 // T-805 c3: motion event recorder, installed before any page script (page.addInitScript): every
 // transitionrun and animationstart with the target's path, the property or animation name and the pseudo
 // element (and the target itself, see motionPhase). A run or start is what "motion happened" means here;
-// end/cancel counts depend on frame timing.
-export function installMotionRecorder() {
+// end/cancel counts depend on frame timing. With `units` (OD-28(c)(b)) the target is keyed as the census keys it
+// (window.__p106.keyOf, installHelpers runs first), at the time of the event.
+export function installMotionRecorder({ units = [] } = {}) {
   if (window.__p106motion) return
   const rec = { events: [] }
   window.__p106motion = rec
+  const keyed = (el) =>
+    units.length && window.__p106 ? window.__p106.keyOf(el, units) : null
   const pathOf = (el) => {
     if (!el || el.nodeType !== 1) return null
     if (el === document.documentElement) return 'html'
@@ -319,12 +461,11 @@ export function installMotionRecorder() {
       type,
       (e) => {
         rec.events.push({
-          line: [
-            type,
-            pathOf(e.target),
-            e.propertyName || e.animationName || '',
-            e.pseudoElement || '',
-          ].join(' '),
+          type,
+          path: keyed(e.target) || pathOf(e.target),
+          name: e.propertyName || e.animationName || '',
+          animation: !!e.animationName,
+          pseudo: e.pseudoElement || '',
           target: e.target,
         })
       },
@@ -341,16 +482,31 @@ export function installMotionRecorder() {
 // still in the document: an element that a load renders and removes again (the similar-works loader while
 // its request is answered) gets an animation frame or not depending on timing, an intermediate state (40 §5);
 // the loaders are censused with their requests held instead. The phases after a user action keep every event.
-export function motionPhase({ origins, initial = false }) {
+// Replaced units (`units`, `antdAttrs`, OD-28(c)(b)): keys, wrappers and antd's hashed keyframes as in the
+// head of this file; a wrapper's row is kept only where it differs from the base of the other elements.
+export function motionPhase({
+  origins,
+  initial = false,
+  units = [],
+  antdAttrs = [],
+}) {
   const h = window.__p106
   h.setOrigins(origins)
+  h.setAnimationNames(antdAttrs)
   const rec = window.__p106motion || { events: [] }
   const events = [
     ...new Set(
       rec.events
         .splice(0)
         .filter((e) => !initial || (e.target && e.target.isConnected))
-        .map((e) => e.line)
+        .map((e) =>
+          [
+            e.type,
+            e.path,
+            e.animation ? h.animationName(e.name) : e.name,
+            e.pseudo,
+          ].join(' ')
+        )
     ),
   ].sort()
   const running = document
@@ -360,8 +516,10 @@ export function motionPhase({ origins, initial = false }) {
       const t = a.effect.getTiming()
       return [
         a.constructor.name,
-        h.pathOf(a.effect.target) + (a.effect.pseudoElement || ''),
-        a.animationName || a.transitionProperty || '',
+        h.keyOf(a.effect.target, units) + (a.effect.pseudoElement || ''),
+        a.animationName
+          ? h.animationName(a.animationName)
+          : a.transitionProperty || '',
         `duration=${t.duration}`,
         `delay=${t.delay}`,
         `iterations=${t.iterations}`,
@@ -374,22 +532,37 @@ export function motionPhase({ origins, initial = false }) {
     .sort()
   const objects = []
   const paths = []
-  for (const [el, path] of h.walk()) {
+  const wrappers = []
+  for (const [el, path, wrapper] of h.walk(null, { units, wrappers: true })) {
     const cs = getComputedStyle(el)
     const o = {}
     const names = []
     for (let i = 0; i < cs.length; i += 1)
       if (/^(transition|animation)-/.test(cs[i])) names.push(cs[i])
     names.sort()
-    for (const n of names) o[n] = h.norm(cs.getPropertyValue(n))
-    objects.push(o)
-    paths.push(path)
+    for (const n of names)
+      o[n] =
+        n === 'animation-name'
+          ? h.animationName(h.norm(cs.getPropertyValue(n)))
+          : h.norm(cs.getPropertyValue(n))
+    if (wrapper) wrappers.push([path, o])
+    else {
+      objects.push(o)
+      paths.push(path)
+    }
   }
   const { base, deltas } = h.compress(objects)
   const styles = {}
   deltas.forEach((d, i) => {
     if (Object.keys(d).length) styles[paths[i]] = d
   })
+  for (const [path, o] of wrappers) {
+    const d = {}
+    for (const n of new Set([...Object.keys(o), ...Object.keys(base)]))
+      if ((n in o ? o[n] : null) !== (n in base ? base[n] : null))
+        d[n] = n in o ? o[n] : null
+    if (Object.keys(d).length) styles[path] = { ...(styles[path] || {}), ...d }
+  }
   return { events, running, base, styles }
 }
 
@@ -497,7 +670,9 @@ export const mediaMatches = (conditions) =>
 // class or property may appear. They are recorded on their own in `antd`: per sheet, the owning attribute and
 // each top-level rule (type, layer or keyframes names, selector, the properties that are not custom properties),
 // with the @keyframes names of every other sheet, so c5 can check that antd's rules stay in @layer antd.
-export function layerCensus({ antdAttrs = [] } = {}) {
+// Replaced units (`units`, OD-28(c)(b)): ant- class tokens below a unit's root or portal element are not counted
+// (class tokens may change there); everywhere else they still are.
+export function layerCensus({ antdAttrs = [], units = [] } = {}) {
   const isAntd = (n) =>
     !!n && n.tagName === 'STYLE' && antdAttrs.some((a) => n.hasAttribute(a))
   const counts = {
@@ -571,7 +746,18 @@ export function layerCensus({ antdAttrs = [] } = {}) {
         CSSINJS.map((a) => `style[${a}]`).join(', ')
       ),
     ].filter((n) => !isAntd(n)).length,
-    antClassElements: document.querySelectorAll('[class*="ant-"]').length,
+    antClassElements: [...document.querySelectorAll('[class*="ant-"]')].filter(
+      (el) => {
+        for (let e = el.parentElement; e; e = e.parentElement)
+          for (const u of units)
+            if (
+              e.matches(u.root) ||
+              (u.portals || []).some((sel) => e.matches(sel))
+            )
+              return false
+        return true
+      }
+    ).length,
     antCustomProperties: [...getComputedStyle(document.documentElement)].filter(
       (p) => p.startsWith('--ant')
     ).length,

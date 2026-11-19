@@ -32,6 +32,7 @@ import {
 import {
   RECORD,
   runAxe,
+  keyUnitTargets,
   summarise,
   baselinePath,
   writeBaseline,
@@ -52,6 +53,7 @@ import {
   csvTitle,
 } from '../lib/P0-17/locators.mjs'
 import path from 'node:path'
+import { REPLACED_UNITS } from '../fixtures/replaced-units.mjs'
 
 test.use({
   cookieState: 'essential',
@@ -104,7 +106,7 @@ const STATES = [
 
 // run axe on the page as it is, then write (record mode) or compare the state's baseline
 async function check(page, id, route, viewport) {
-  const results = await runAxe(page)
+  const results = await keyUnitTargets(page, await runAxe(page), REPLACED_UNITS)
   const summary = summarise(results, {
     id,
     route,
@@ -529,11 +531,14 @@ test.describe('T-803 c2 desktop', () => {
       await setFixedTime(page)
       await open(page, d.route, d.bar ? { bar: d.bar } : {})
       expect(await duplicateIds(page)).toEqual(d.ids)
-      const summary = summarise(await runAxe(page), {
-        id: d.id,
-        route: d.route,
-        viewport: '1440x900',
-      })
+      const summary = summarise(
+        await keyUnitTargets(page, await runAxe(page), REPLACED_UNITS),
+        {
+          id: d.id,
+          route: d.route,
+          viewport: '1440x900',
+        }
+      )
       // every duplicated id of the DOM is in the JSON with its count, whichever rule or outcome reports it
       const listed = (s) =>
         Object.fromEntries(s.duplicateIds.map((e) => [e.id, e.count]))
@@ -634,6 +639,58 @@ test.describe('T-803 c3', () => {
     expect(normaliseTarget('.a[role="button"][aria-haspopup="true"]')).toBe(
       normaliseTarget('.a[aria-haspopup="true"][role="button"]')
     )
+  })
+
+  test('T-803 c3 @P1 OD-28(c)(b) replaced-unit targets: keyed by unit, role and ordinal; outside a unit and with no unit listed unchanged', async ({
+    page,
+  }) => {
+    await page.setContent(
+      '<div id="outside" role="dialog"></div>' +
+        '<div data-p106-ka class="design"><div class="box" role="dialog"><svg class="close" role="img"></svg></div></div>' +
+        '<div data-p106-ka-2 class="antd"><div class="w" style="display: contents"><div class="ant-modal" role="dialog"><div style="display: contents"><svg class="ant-close" role="img"></svg></div></div></div><div class="second" role="dialog"></div></div>'
+    )
+    const units = [
+      { du: 'DU-KA', root: '[data-p106-ka]', portals: ['[data-p106-ka-2]'] },
+    ]
+    const results = (targets) => ({
+      main: {
+        violations: [
+          {
+            id: 'aria-dialog-name',
+            nodes: targets.map((t) => ({ target: [t] })),
+          },
+        ],
+        incomplete: [],
+      },
+      dup: { violations: [], incomplete: [] },
+    })
+    const keys = async (targets, u = units) =>
+      (
+        await keyUnitTargets(page, results(targets), u)
+      ).main.violations[0].nodes.map((n) => n.target[0])
+    expect(
+      await keys([
+        '.box',
+        '.ant-modal',
+        '.close',
+        '.ant-close',
+        '.second',
+        '#outside',
+        '.design',
+      ])
+    ).toEqual([
+      '<DU-KA> dialog#1',
+      '<DU-KA> dialog#1',
+      '<DU-KA> img#1',
+      '<DU-KA> img#1',
+      '<DU-KA> dialog#2',
+      '#outside',
+      '<DU-KA> root',
+    ])
+    expect(await keys(['.box', '.ant-modal'], [])).toEqual([
+      '.box',
+      '.ant-modal',
+    ])
   })
 
   test('T-803 c3 @P1 the baseline folder holds every state of c1 and no other', async () => {
