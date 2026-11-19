@@ -1138,6 +1138,7 @@
   step: W4c
   signedOffBy: 'SIGNED: owner, 2026-10-30 (jump 2 batch round 1, approved in the work session)'
   date: '2026-10-30'
+  withdrawn: 'superseded by AD-856 (7.2.DU-21: one more client chunk, 23 JS maps), 2026-11-19'
 - id: AD-103
   kind: product
   test: T-602
@@ -9406,5 +9407,16 @@
   reason: "T-016 c2, c4. Step 7.1.12 (DV8): no vendored unit renders the vendored Header (the barrels only re-export it), so the client build resolves lib/modules/header/header.js to the DU-09 port; otherwise its 34 KB services illustration ships twice and every route goes over OD-49 (T-007, about 5 KB over). The server keeps requiring the package as an external. vendor/ is unchanged; 7.F removes the package. Visitor effect: none."
   ref: [OD-31, OD-49]
   step: '7.1.12'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-856
+  kind: product
+  test: T-601
+  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([27, 8])` of the clause '.map 200 (S-9)')"
+  from: "[27, 8]"
+  to: "[23, 8]"
+  reason: "T-601 c5, S-9. Step 7.2.DU-21 (ProgressSpinner on antd Spin): webpack splits one more shared client chunk (antd Spin and its style hooks with the zustand modules /search shares with another route), so 23 client .js files carry a map; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect: T-801, T-802 0 px. Supersedes AD-102."
+  ref: [OD-39, S-9, OD-49, OD-31]
+  step: '7.2.DU-21'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'

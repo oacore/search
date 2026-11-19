@@ -9,14 +9,14 @@
       "href": "<stack>/static/search/_next/static/css/<hash>.css",
       "disabled": false,
       "media": "",
-      "topLevelRules": 1038,
+      "topLevelRules": 1039,
       "types": {
-        "CSSStyleRule": 1032,
+        "CSSStyleRule": 1095,
         "CSSMediaRule": 36,
-        "CSSKeyframesRule": 10,
-        "CSSKeyframeRule": 22,
-        "CSSFontFaceRule": 21,
-        "CSSSupportsRule": 1
+        "CSSSupportsRule": 2,
+        "CSSKeyframesRule": 14,
+        "CSSKeyframeRule": 26,
+        "CSSFontFaceRule": 21
       },
       "mediaRules": [
         {
@@ -27,21 +27,21 @@
           "children": [".leaflet-control"]
         },
         {
-          "at": "203",
+          "at": "204",
           "within": "",
           "condition": "(prefers-reduced-motion: reduce)",
           "rules": 1,
           "children": ["*, ::after, ::before"]
         },
         {
-          "at": "255",
+          "at": "256",
           "within": "",
           "condition": "(max-width: 80rem)",
           "rules": 1,
           "children": [":root"]
         },
         {
-          "at": "484",
+          "at": "485",
           "within": "",
           "condition": "(max-width: 767px)",
           "rules": 2,
@@ -51,14 +51,14 @@
           ]
         },
         {
-          "at": "501",
+          "at": "502",
           "within": "",
           "condition": "(max-width: 85rem)",
           "rules": 1,
           "children": [":root"]
         },
         {
-          "at": "524",
+          "at": "525",
           "within": "",
           "condition": "(max-width: 48rem)",
           "rules": 4,
@@ -70,7 +70,7 @@
           ]
         },
         {
-          "at": "525",
+          "at": "526",
           "within": "",
           "condition": "(max-width: 33rem)",
           "rules": 5,
@@ -83,21 +83,21 @@
           ]
         },
         {
-          "at": "526",
+          "at": "527",
           "within": "",
           "condition": "(max-width: 22.5rem)",
           "rules": 2,
           "children": [".footer-bottom-3E5D_", ".footer-logo-link-j8Agm"]
         },
         {
-          "at": "532",
+          "at": "533",
           "within": "",
           "condition": "(max-width: 950px)",
           "rules": 1,
           "children": [".cookies-popup-actions-qIUXY"]
         },
         {
-          "at": "843",
+          "at": "844",
           "within": "",
           "condition": "(max-width: 767px)",
           "rules": 2,
@@ -107,7 +107,7 @@
           ]
         },
         {
-          "at": "862",
+          "at": "863",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 2,
@@ -117,7 +117,7 @@
           ]
         },
         {
-          "at": "872",
+          "at": "873",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 2,
@@ -127,14 +127,14 @@
           ]
         },
         {
-          "at": "874",
+          "at": "875",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 1,
           "children": [".styles-menu-title-zh5md::after"]
         },
         {
-          "at": "880",
+          "at": "881",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 2,
@@ -144,7 +144,7 @@
           ]
         },
         {
-          "at": "895",
+          "at": "896",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 2,
@@ -154,14 +154,14 @@
           ]
         },
         {
-          "at": "897",
+          "at": "898",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-services-overview-item-9AF_0 img"]
         },
         {
-          "at": "903",
+          "at": "904",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 2,
@@ -171,21 +171,21 @@
           ]
         },
         {
-          "at": "904",
+          "at": "905",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-communities-menu-3a1Ao .styles-group-3_h4T a"]
         },
         {
-          "at": "912",
+          "at": "913",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 1,
           "children": [".styles-about-menu-3ZQZB .styles-menu-list-2qL0f"]
         },
         {
-          "at": "927",
+          "at": "928",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 3,
@@ -196,14 +196,14 @@
           ]
         },
         {
-          "at": "928",
+          "at": "929",
           "within": "",
           "condition": "(max-width: 93rem) and (min-width: 768px)",
           "rules": 1,
           "children": [".styles-select-3ZCU1"]
         },
         {
-          "at": "929",
+          "at": "930",
           "within": "",
           "condition": "(max-width: 35rem)",
           "rules": 2,
@@ -213,21 +213,21 @@
           ]
         },
         {
-          "at": "934",
+          "at": "935",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-peace-1CGQO, .styles-separator-3Hkfn"]
         },
         {
-          "at": "948",
+          "at": "949",
           "within": "",
           "condition": "(max-width: 93rem) and (min-width: 768px)",
           "rules": 1,
           "children": [".advanced-search-container-2LG3_"]
         },
         {
-          "at": "949",
+          "at": "950",
           "within": "",
           "condition": "(max-width: 767px)",
           "rules": 5,
@@ -240,21 +240,21 @@
           ]
         },
         {
-          "at": "953",
+          "at": "954",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-documentation-inner-wrapper-2Nx_p"]
         },
         {
-          "at": "960",
+          "at": "961",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-placement-2qJqA"]
         },
         {
-          "at": "975",
+          "at": "976",
           "within": "",
           "condition": "(max-width: 876px)",
           "rules": 3,
@@ -265,28 +265,28 @@
           ]
         },
         {
-          "at": "979",
+          "at": "980",
           "within": "",
           "condition": "(max-width: 780px)",
           "rules": 1,
           "children": [".styles-link-wrapper-39nB-"]
         },
         {
-          "at": "1002",
+          "at": "1003",
           "within": "",
           "condition": "(max-width: 876px)",
           "rules": 1,
           "children": [".styles-tutorial-wrapper-3RYh3"]
         },
         {
-          "at": "1003",
+          "at": "1004",
           "within": "",
           "condition": "(max-width: 780px)",
           "rules": 1,
           "children": [".styles-tutorial-wrapper-3RYh3"]
         },
         {
-          "at": "1006",
+          "at": "1007",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 2,
@@ -296,28 +296,28 @@
           ]
         },
         {
-          "at": "1009",
+          "at": "1010",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-sider-wrapper-23svF"]
         },
         {
-          "at": "1015",
+          "at": "1016",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-sider-item-3S136"]
         },
         {
-          "at": "1021",
+          "at": "1022",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-placeholder-1L-aO"]
         },
         {
-          "at": "1024",
+          "at": "1025",
           "within": "",
           "condition": "(max-width: 48rem)",
           "rules": 1,
