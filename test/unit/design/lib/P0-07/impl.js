@@ -74,7 +74,9 @@ const IMPLS = {
 // DU-02 Icon (components/common/icon, in place of Icon in every barrel and of
 // lib/elements/icon), DU-14 LoadingBar (components/common/loading-bar, in
 // place of LoadingBar in every barrel), DU-12 MetadataList
-// (components/common/metadata-list, in place of MetadataList in every barrel)
+// (components/common/metadata-list, in place of MetadataList in every barrel),
+// DU-22 ExpandableList (components/common/expandable-list, in place of
+// ExpandableList in every barrel)
 IMPLS.port = () => {
   const design = IMPLS.design()
   const classNamesNamespace = require('components/common/class-names/namespace')
@@ -83,11 +85,13 @@ IMPLS.port = () => {
   const Icon = iconModule.default
   const LoadingBar = require('components/common/loading-bar').default
   const MetadataList = require('components/common/metadata-list').default
+  const ExpandableList = require('components/common/expandable-list').default
   const root = {
     ...design.paths['@oacore/design'],
     Icon,
     LoadingBar,
     MetadataList,
+    ExpandableList,
   }
   return {
     ...design,
@@ -101,6 +105,7 @@ IMPLS.port = () => {
         Icon,
         LoadingBar,
         MetadataList,
+        ExpandableList,
       },
       '@oacore/design/lib/elements/icon': iconModule,
       '@oacore/design/lib/utils': {
@@ -109,7 +114,13 @@ IMPLS.port = () => {
       },
       '@oacore/design/lib/utils/class-names': classNamesModule,
     },
-    components: { ...design.components, Icon, LoadingBar, MetadataList },
+    components: {
+      ...design.components,
+      Icon,
+      LoadingBar,
+      MetadataList,
+      ExpandableList,
+    },
     classNamesNamespace,
     classNamesDefault: classNamesModule.default,
   }

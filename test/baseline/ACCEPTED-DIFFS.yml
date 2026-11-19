@@ -9303,3 +9303,15 @@
   step: '7.1.5'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+  withdrawn: 'superseded by AD-847, which adds the two components/common/expandable-list directives (7.1.6): 49 in 35, 2026-11-19'
+- id: AD-847
+  kind: product
+  test: T-001
+  key: "c1 inline directives: count and INLINE_DISABLES"
+  from: "47 directives in 34 application files (AD-846)"
+  to: "49 directives in 35 application files: AD-846's 47 in 34 plus the rows components/common/expandable-list/index.tsx @typescript-eslint/no-unused-vars 1 and react-hooks/rules-of-hooks 1"
+  reason: "T-001 c1. Step 7.1.6 (DV8, DU-22 ExpandableList port): the port keeps the package's useCallback after the early return (60 §6 row 9, Q-047, Q-074) and its unused catch binding; each is disabled inline on its line. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.6'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'

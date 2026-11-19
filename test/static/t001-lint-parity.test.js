@@ -180,7 +180,7 @@ const OLD_TO_NEW = {
     ],
   ],
 }
-// the 47 inline directives of the application files: (path, rule, count); a
+// the 49 inline directives of the application files: (path, rule, count); a
 // comment that names two rules (modules/dropdown/index.jsx) adds two rows
 const INLINE_DISABLES = [
   ['api/data-provider.js', 'camelcase', 2],
@@ -194,6 +194,16 @@ const INLINE_DISABLES = [
     1,
   ],
   ['components/common/class-names/index.tsx', 'react-hooks/rules-of-hooks', 1],
+  [
+    'components/common/expandable-list/index.tsx',
+    '@typescript-eslint/no-unused-vars',
+    1,
+  ],
+  [
+    'components/common/expandable-list/index.tsx',
+    'react-hooks/rules-of-hooks',
+    1,
+  ],
   ['components/common/icon/index.tsx', 'import/no-extraneous-dependencies', 1],
   ['components/common/icon/index.tsx', 'react/require-default-props', 1],
   [
@@ -601,14 +611,14 @@ describe('T-001 @P0 lint parity', () => {
     expect(report.outside).toEqual([])
   })
 
-  test('T-001 c1 @P0 47 inline eslint-disable directives in 34 application files', () => {
+  test('T-001 c1 @P0 49 inline eslint-disable directives in 35 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(47) // AD-846
+    expect(scan.comments).toBe(49) // AD-847
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    expect(report.disables.total).toBe(47) // AD-846
+    expect(report.disables.total).toBe(49) // AD-847
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(34) // AD-846
+    expect(report.disables.files).toBe(35) // AD-847
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })
