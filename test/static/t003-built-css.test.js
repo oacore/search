@@ -6,9 +6,25 @@
 // the reference; per page, the cascade order of the keys equals the reference
 // (global CSS import order, R-023). Reference and diff rules:
 // test/static/adapters/reference.js (B0 at 2.5, provisional before).
+// c6 (7.0 record §10 item 7): antd's CSS reaches the browsers of
+// .browserslistrc without @layer (scripts/antd-flatten.cjs, records/7.2.md).
+const path = require('path')
+
+const postcss = require('postcss')
+const browserslist = require('browserslist')
+const caniuse = require('caniuse-lite')
+
 const { buildDirs, openBuild, sha256 } = require('./adapters')
 const { keyCss } = require('./adapters/css')
 const { reference, diffEntries, summary } = require('./adapters/reference')
+const {
+  specificity,
+  splitList,
+  MARKER,
+} = require('../../scripts/antd-flatten.cjs')
+const extractedPaths = require('../../styles/global/antd/extract-paths.json')
+
+const ROOT = path.resolve(__dirname, '..', '..')
 
 const FEATURE_FAMILIES = ['prefers-*', 'hover', 'pointer', 'forced-colors']
 
@@ -166,5 +182,118 @@ describe('T-003 @P0 built CSS', () => {
       pick(a, ['media-'])
     )
     expect(summary(uncovered)).toEqual({ count: 0, first: [] })
+  })
+
+  test('T-003 c6 @P0 antd CSS without @layer: no @layer in the shipped CSS; antd rules only in the @supports (--antd-extract: 1) block, every selector :where-wrapped; no zero-specificity rule before it on any page; the .browserslistrc versions without cascade layers and without :where() are the recorded ones', () => {
+    const marker = MARKER.replace('@supports ', '').replace(/\s/g, '')
+    const ANTD = /\.(ant-|anticon|css-var-)|:where\(\.css-/
+    const inMarker = (node) => {
+      for (let p = node.parent; p; p = p.parent) {
+        if (
+          p.type === 'atrule' &&
+          p.name === 'supports' &&
+          p.params.replace(/\s/g, '') === marker
+        )
+          return true
+      }
+      return false
+    }
+    const layers = []
+    const misplaced = []
+    const unzeroed = []
+    const blocks = {}
+    const rulesOf = {}
+    for (const file of build.cssFiles()) {
+      const root = postcss.parse(file.css)
+      root.walkAtRules((at) => {
+        if (/^layer$/i.test(at.name))
+          layers.push(`${file.rel} @layer ${at.params}`)
+        if (at.name === 'supports' && at.params.replace(/\s/g, '') === marker)
+          blocks[file.rel] = (blocks[file.rel] || 0) + 1
+      })
+      rulesOf[file.rel] = []
+      root.walkRules((rule) => {
+        if (
+          rule.parent.type === 'atrule' &&
+          /keyframes$/i.test(rule.parent.name)
+        )
+          return
+        const antd = inMarker(rule)
+        rulesOf[file.rel].push({ antd, selectors: splitList(rule.selector) })
+        if (antd) {
+          splitList(rule.selector).forEach((sel) => {
+            if (!sel.startsWith(':where(') || specificity(sel)[0] !== 0)
+              unzeroed.push(`${file.rel} ${sel}`)
+          })
+        } else if (ANTD.test(rule.selector))
+          misplaced.push(`${file.rel} ${rule.selector}`)
+      })
+    }
+    expect(layers).toEqual([])
+    expect(misplaced).toEqual([])
+    expect(unzeroed).toEqual([])
+    // the block is in the _app CSS exactly when the extract names a style
+    const appCss = build
+      .pageFiles('/_app')
+      .filter((rel) => rel.endsWith('.css'))
+    const withBlock = Object.keys(blocks)
+    if (Object.keys(extractedPaths).length) {
+      expect(withBlock.length).toBe(1)
+      expect(appCss).toContain(withBlock[0])
+      expect(blocks[withBlock[0]]).toBe(1)
+    } else expect(withBlock).toEqual([])
+    // every page: what comes before antd's rules has a non-zero specificity,
+    // so it wins over them as it did over @layer antd
+    const before = []
+    if (withBlock.length) {
+      for (const page of build.pages()) {
+        const seq = build
+          .pageFiles(page)
+          .filter((rel) => rel.endsWith('.css'))
+          .flatMap((rel) => rulesOf[rel] || [])
+        const first = seq.findIndex((r) => r.antd)
+        expect(first).toBeGreaterThanOrEqual(0)
+        seq.slice(0, first).forEach((r) =>
+          r.selectors.forEach((sel) => {
+            const sp = specificity(sel)
+            if (!sp[0] && !sp[1] && !sp[2]) before.push(`${page} ${sel}`)
+          })
+        )
+      }
+    }
+    expect(before).toEqual([])
+    // the browser floors (caniuse-lite of the lock): without cascade layers
+    // the 9 of the 7.0 record (PR 5), now given antd's rules unlayered; without
+    // :where() (not "y": and_qq and bb 10 have only :is() or a prefixed form)
+    // the 7 that drop antd's rules, as they drop @layer today (records/7.2.md)
+    const list = browserslist(undefined, { path: ROOT })
+    const lacking = (id) => {
+      const data = caniuse.feature(require(`caniuse-lite/data/features/${id}`))
+      return list.filter((b) => {
+        const [name, version] = b.split(' ')
+        return !/^y/.test((data.stats[name] || {})[version] || '')
+      })
+    }
+    expect(list.length).toBe(35)
+    expect(lacking('css-cascade-layers')).toEqual([
+      'and_qq 14.9',
+      'baidu 13.52',
+      'bb 10',
+      'bb 7',
+      'ie_mob 11',
+      'ie_mob 10',
+      'kaios 3.0-3.1',
+      'kaios 2.5',
+      'op_mini all',
+    ])
+    expect(lacking('css-matches-pseudo')).toEqual([
+      'and_qq 14.9',
+      'bb 10',
+      'bb 7',
+      'ie_mob 11',
+      'ie_mob 10',
+      'kaios 2.5',
+      'op_mini all',
+    ])
   })
 })
