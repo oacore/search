@@ -310,6 +310,7 @@ async function fulfillCss(route, response, text) {
 // that follows can measure; parser-inserted ones through the observer (before the next script runs)
 const installCascade = async (page) => {
   if (!CASCADE) return
+  cssDeleted.n = 0
   await page.addInitScript((mode) => {
     const count = { n: 0 }
     window.__t802Cascade = count
@@ -627,14 +628,13 @@ test.describe('T-802 @P0 component visuals', () => {
     const groups = [1, 2, 3, 4]
     await installCascade(page)
     await routeAssets(page, p2Env)
-    await page.route(`${allow}/static/search/__t802-cascade.css`, (route) =>
-      CASCADE
-        ? route.fulfill({
-            contentType: 'text/css',
-            body: stripCss(rules(2)).css,
-          })
-        : route.fulfill({ contentType: 'text/css', body: rules(2) })
-    )
+    await page.route(`${allow}/static/search/__t802-cascade.css`, (route) => {
+      if (!CASCADE)
+        return route.fulfill({ contentType: 'text/css', body: rules(2) })
+      const { css, n } = stripCss(rules(2))
+      cssDeleted.n += n
+      return route.fulfill({ contentType: 'text/css', body: css })
+    })
     await page.route(`${allow}/__t802-cascade/`, (route) =>
       route.fulfill({
         contentType: 'text/html',
@@ -674,6 +674,14 @@ window.__t802Sync = [m(3), m(4)]
       loaded: [want, want, want, want],
     })
     await expectCascade(page)
+    // the rules each source lost: the linked file in the route, the three <style> in the page
+    if (CASCADE) {
+      const per = CASCADE === 'nowhere' ? 2 : 1
+      expect({
+        css: cssDeleted.n,
+        style: await page.evaluate(() => window.__t802Cascade.n),
+      }).toEqual({ css: per, style: 3 * per })
+    }
   })
 
   for (const c of CAPTURES.filter((x) => x.cookie === 'essential' && !x.edge))

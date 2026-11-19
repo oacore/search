@@ -27,7 +27,8 @@
 //       when no other sheet uses the name; c1 and c3 name them by the keyframes they hold (known answers below).
 //       Below a replaced unit's root or portal ant- class tokens are not counted (OD-28(c)(b)).
 //       Once styles/global/antd/extract-paths.json lists any path (7.2.p2), no antd component <style> is left
-//       at runtime on any shell (css-var sheets only) and no @layer antd block; before, the icon reset's.
+//       at runtime on any shell (css-var sheets only) and no @layer antd block; before, only the icon reset's
+//       two (its @layer antd block and @keyframes loadingCircle).
 // Baselines: JSON next to this spec (expectJsonBaseline; host baseline macOS arm64, owner notes §1). Pages are
 // settled first (fonts, images, quiet network; 40 §5); the fixed clock; cookie state `essential` unless the
 // state is the cookie popup.
@@ -904,7 +905,10 @@ test.describe('T-805 c5 phase 7 cascade probes and layer rules', () => {
           `${id} antd component <style> at runtime`
         ).toEqual([])
       else
-        expect(runtimeSheets[id], `${id} the icon reset only`).toHaveLength(1)
+        expect(
+          runtimeSheets[id].map((text) => text.split('{')[0]),
+          `${id} the icon reset and its keyframes only`
+        ).toEqual(['@layer antd', '@keyframes loadingCircle'])
     }
     await expectJsonBaseline('t805-c5-layers', { pages })
   })
