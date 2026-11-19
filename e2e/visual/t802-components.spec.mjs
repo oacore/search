@@ -13,13 +13,23 @@
 // (next.config.js), so the IMPL=design states du-09-bar-* run the port's code on the client and
 // IMPL=design equals the port there; DU-09's evidence is the frozen 7.0 captures (c2) and T-417 c1.
 // CASCADE (7.2, antd's CSS in old browsers; records/7.2.md): `nolayer` deletes every @layer block and
-// statement from the page's sheets before the shot, as the .browserslistrc versions without cascade layers
-// drop them; `nowhere` also deletes every style rule with a :where() selector, as the versions without
-// :where() drop it. Unset, nothing is deleted. Each antd unit is 0 px under both.
+// statement, as the .browserslistrc versions without cascade layers drop them; `nowhere` also deletes every
+// style rule with a :where() selector, as the versions without :where() drop it. Unset, nothing is deleted.
+// The rules go before the page uses them, so whatever antd measures or positions in script (popup
+// alignment, scroll lock, motion) runs without them as in those browsers: the CSS responses are rewritten
+// (routeAssets) and an init script strips every <style> synchronously when it is attached or its text set
+// (a MutationObserver covers the parser's). Before the shot a sweep of all sheets must find nothing left.
+// c4 is the known answer of the emulation (a probe page: a parser, a linked, an attached and a rewritten
+// <style>, each with a layered, a :where() and a plain rule). Each antd unit is 0 px under both.
+// Runtime sheets (80 per-PR item 1): once styles/global/antd/extract-paths.json lists any path, the page
+// holds no antd component <style> after a state is opened (only the css-var sheets, data-token-hash): an
+// extracted (unlayered) rule would beat a runtime one in @layer antd whatever the specificity.
 // The harness page path is not a gateway route, so pages load through the allow-all proxy; their assets
 // (assetPrefix /static/search) are fetched through the gateway, which maps /static/search/* to the app's
 // /* exactly as in production (kube/prod/httproute.yaml).
 import fs from 'node:fs'
+
+import postcss from 'postcss'
 
 import { test, expect, setFixedTime } from '../fixtures/guard.mjs'
 import { expectPixelExact } from '../fixtures/pixel-exact.mjs'
@@ -29,6 +39,14 @@ const IMPL = process.env.IMPL || 'design'
 const CASCADE = process.env.CASCADE || ''
 if (!['', 'nolayer', 'nowhere'].includes(CASCADE))
   throw new Error(`T-802: unknown CASCADE ${CASCADE}`)
+const EXTRACTED = Object.keys(
+  JSON.parse(
+    fs.readFileSync(
+      new URL('../../styles/global/antd/extract-paths.json', import.meta.url),
+      'utf8'
+    )
+  )
+).length
 const HEIGHTS = { 1440: 900, 375: 812 }
 const LONG_OPTION =
   'A very long suggestion that is much wider than the input of the select and has to wrap or overflow somewhere in the menu'
@@ -249,14 +267,121 @@ async function routeAssets(page, p2Env) {
       const response = await route.fetch({
         url: new URL(`${u.pathname}${u.search}`, p2Env.baseURL).href,
       })
+      if (
+        CASCADE &&
+        /^text\/css/.test(response.headers()['content-type'] || '')
+      ) {
+        await fulfillCss(route, response, await response.text())
+        return
+      }
       await route.fulfill({ response })
     }
   )
 }
 
+// CASCADE in a CSS text: the rules the old browser drops, removed (as the in-page strip below)
+const stripCss = (text) => {
+  const root = postcss.parse(text)
+  let n = 0
+  root.walkAtRules('layer', (rule) => {
+    rule.remove()
+    n += 1
+  })
+  if (CASCADE === 'nowhere')
+    root.walkRules((rule) => {
+      if (rule.selector.includes(':where(')) {
+        rule.remove()
+        n += 1
+      }
+    })
+  return { css: root.toString(), n }
+}
+const cssDeleted = { n: 0 }
+async function fulfillCss(route, response, text) {
+  const { css, n } = stripCss(text)
+  cssDeleted.n += n
+  const headers = { ...response.headers() }
+  delete headers['content-length']
+  delete headers['content-encoding']
+  await route.fulfill({ response, headers, body: css })
+}
+
+// CASCADE in the page: every <style> is stripped when attached or when its text is set, before any script
+// that follows can measure; parser-inserted ones through the observer (before the next script runs)
+const installCascade = async (page) => {
+  if (!CASCADE) return
+  await page.addInitScript((mode) => {
+    const count = { n: 0 }
+    window.__t802Cascade = count
+    const strip = (owner) => {
+      const rules = owner.cssRules
+      for (let i = rules.length - 1; i >= 0; i -= 1) {
+        const rule = rules[i]
+        const layer =
+          (typeof CSSLayerBlockRule !== 'undefined' &&
+            rule instanceof CSSLayerBlockRule) ||
+          (typeof CSSLayerStatementRule !== 'undefined' &&
+            rule instanceof CSSLayerStatementRule)
+        const where =
+          mode === 'nowhere' &&
+          rule instanceof CSSStyleRule &&
+          rule.selectorText.includes(':where(')
+        if (layer || where) {
+          owner.deleteRule(i)
+          count.n += 1
+        } else if (rule.cssRules) strip(rule)
+      }
+    }
+    const stripStyle = (el) => {
+      if (el instanceof HTMLStyleElement && el.sheet) strip(el.sheet)
+    }
+    const stripTree = (node) => {
+      if (!(node instanceof Node)) return
+      if (node instanceof HTMLStyleElement) stripStyle(node)
+      else if (node.querySelectorAll)
+        node.querySelectorAll('style').forEach(stripStyle)
+    }
+    const after = (proto, name) => {
+      const original = proto[name]
+      proto[name] = function wrapped(...args) {
+        const result = original.apply(this, args)
+        args.forEach(stripTree)
+        stripStyle(this)
+        return result
+      }
+    }
+    ;['appendChild', 'insertBefore', 'replaceChild'].forEach((n) =>
+      after(Node.prototype, n)
+    )
+    ;['append', 'prepend', 'before', 'after', 'replaceWith'].forEach((n) =>
+      after(Element.prototype, n)
+    )
+    const setter = (proto, name) => {
+      const d = Object.getOwnPropertyDescriptor(proto, name)
+      Object.defineProperty(proto, name, {
+        ...d,
+        set(value) {
+          d.set.call(this, value)
+          stripTree(this)
+        },
+      })
+    }
+    setter(Element.prototype, 'innerHTML')
+    setter(Node.prototype, 'textContent')
+    new MutationObserver((records) =>
+      records.forEach((r) => {
+        stripStyle(r.target.parentNode)
+        stripStyle(r.target)
+        r.addedNodes.forEach(stripTree)
+      })
+    ).observe(document, { childList: true, subtree: true, characterData: true })
+  }, CASCADE)
+}
+
 async function openState(page, p2Env, capture, width) {
   await page.setViewportSize({ width, height: HEIGHTS[width] })
   await setFixedTime(page)
+  await installCascade(page)
   await routeAssets(page, p2Env)
   const res = await page.goto(harnessURL(p2Env, capture.id))
   expect(res.status(), `${capture.id} status`).toBe(200)
@@ -404,15 +529,14 @@ const settleAnimations = async (page) => {
     .toBe(true)
 }
 
-// the rules an old browser of .browserslistrc would not have (CASCADE above); returns the count deleted
-const emulateCascade = async (page) => {
+// before the shot: a sweep of every sheet finds no rule an old browser of .browserslistrc would not have
+// (the load-time strip got them all); the counts of the load-time strip go to an annotation
+const expectCascade = async (page) => {
   if (!CASCADE) return
-  const deleted = await page.evaluate((mode) => {
+  const { left, style } = await page.evaluate((mode) => {
     let n = 0
-    const strip = (owner) => {
-      const rules = owner.cssRules
-      for (let i = rules.length - 1; i >= 0; i -= 1) {
-        const rule = rules[i]
+    const visit = (owner) => {
+      for (const rule of owner.cssRules) {
         const layer =
           (typeof CSSLayerBlockRule !== 'undefined' &&
             rule instanceof CSSLayerBlockRule) ||
@@ -422,19 +546,29 @@ const emulateCascade = async (page) => {
           mode === 'nowhere' &&
           rule instanceof CSSStyleRule &&
           rule.selectorText.includes(':where(')
-        if (layer || where) {
-          owner.deleteRule(i)
-          n += 1
-        } else if (rule.cssRules) strip(rule)
+        if (layer || where) n += 1
+        else if (rule.cssRules) visit(rule)
       }
     }
-    for (const sheet of document.styleSheets) strip(sheet)
-    return n
+    for (const sheet of document.styleSheets) visit(sheet)
+    return { left: n, style: window.__t802Cascade.n }
   }, CASCADE)
-  test
-    .info()
-    .annotations.push({ type: 'cascade', description: `${CASCADE} ${deleted}` })
-  await settleAnimations(page)
+  test.info().annotations.push({
+    type: 'cascade',
+    description: `${CASCADE} css ${cssDeleted.n} style ${style}`,
+  })
+  expect(left, `${CASCADE}: rules left after the load-time strip`).toBe(0)
+}
+
+// 80 per-PR item 1: with extracted paths, no antd component <style> at runtime (css-var sheets only)
+const expectNoRuntimeSheets = async (page) => {
+  if (!EXTRACTED) return
+  const sheets = await page.evaluate(() =>
+    [...document.querySelectorAll('style[data-css-hash]')]
+      .filter((s) => !s.hasAttribute('data-token-hash'))
+      .map((s) => s.textContent.trim().slice(0, 80))
+  )
+  expect(sheets, 'antd component <style> elements at runtime').toEqual([])
 }
 
 async function captureState(page, p2Env, c, width) {
@@ -443,10 +577,11 @@ async function captureState(page, p2Env, c, width) {
   const root = await openState(page, p2Env, c, width)
   await act(page, c)
   await settleAnimations(page)
-  await emulateCascade(page)
+  await expectCascade(page)
   const target = targetOf(page, root, c)
   if (target !== page) await expect(target).toBeVisible()
   await expectPixelExact(target, `${c.name}-${width}.png`, { fullPage: false })
+  await expectNoRuntimeSheets(page)
 }
 
 test.describe('T-802 @P0 component visuals', () => {
@@ -477,6 +612,70 @@ test.describe('T-802 @P0 component visuals', () => {
     expect(await viaGateway.text()).toBe('other service\n')
   })
 
+  // the emulation's known answer: per source of CSS a layered, a :where() and a plain rule set margin-left
+  // 11, 12 and 13 px; an old browser without layers keeps 12 and 13, one without :where() only 13. The
+  // attached and the rewritten <style> are read in the same script that adds them, as a layout effect would.
+  test(`T-802 c4 @P0 CASCADE=${
+    CASCADE || 'unset'
+  } emulation known answers: parser, linked, attached and rewritten <style>, read at once and after load`, async ({
+    page,
+    p2Env,
+  }) => {
+    const allow = new URL(p2Env.allowURL).origin
+    const rules = (g) =>
+      `@layer probe{#a${g}{margin-left:11px}}@supports (--antd-extract: 1){:where(#b${g}){margin-left:12px}}#c${g}{margin-left:13px}`
+    const groups = [1, 2, 3, 4]
+    await installCascade(page)
+    await routeAssets(page, p2Env)
+    await page.route(`${allow}/static/search/__t802-cascade.css`, (route) =>
+      CASCADE
+        ? route.fulfill({
+            contentType: 'text/css',
+            body: stripCss(rules(2)).css,
+          })
+        : route.fulfill({ contentType: 'text/css', body: rules(2) })
+    )
+    await page.route(`${allow}/__t802-cascade/`, (route) =>
+      route.fulfill({
+        contentType: 'text/html',
+        body: `<!doctype html><html><head><style>${rules(1)}</style>
+<link rel="stylesheet" href="/static/search/__t802-cascade.css"></head><body>
+${groups
+  .map((g) => ['a', 'b', 'c'].map((x) => `<div id="${x}${g}"></div>`).join(''))
+  .join('')}
+<script>
+const m = (g) => ['a', 'b', 'c'].map((x) => getComputedStyle(document.getElementById(x + g)).marginLeft)
+const s = document.createElement('style'); s.textContent = ${JSON.stringify(
+          rules(3)
+        )}; document.head.appendChild(s)
+const t = document.createElement('style'); document.head.insertBefore(t, document.head.firstChild)
+t.innerHTML = ${JSON.stringify(rules(4))}
+window.__t802Sync = [m(3), m(4)]
+</script></body></html>`,
+      })
+    )
+    await page.goto(`${allow}/__t802-cascade/`)
+    await page.waitForLoadState('load')
+    const want = {
+      '': ['11px', '12px', '13px'],
+      'nolayer': ['0px', '12px', '13px'],
+      'nowhere': ['0px', '0px', '13px'],
+    }[CASCADE]
+    const got = await page.evaluate(() => ({
+      sync: window.__t802Sync,
+      loaded: [1, 2, 3, 4].map((g) =>
+        ['a', 'b', 'c'].map(
+          (x) => getComputedStyle(document.getElementById(x + g)).marginLeft
+        )
+      ),
+    }))
+    expect(got).toEqual({
+      sync: [want, want],
+      loaded: [want, want, want, want],
+    })
+    await expectCascade(page)
+  })
+
   for (const c of CAPTURES.filter((x) => x.cookie === 'essential' && !x.edge))
     for (const width of c.widths)
       test(`T-802 c2 @P0 ${c.name} at ${width} px equals the package capture (IMPL=${IMPL})`, async ({
@@ -503,7 +702,7 @@ test.describe('T-802 @P0 component visuals', () => {
         const root = await openState(page, p2Env, c, width)
         await act(page, c)
         await settleAnimations(page)
-        await emulateCascade(page)
+        await expectCascade(page)
         const box = root.getByRole('combobox')
         await expect(box).toHaveValue(c.edge.value)
         await expect(box).toHaveAttribute(
@@ -516,6 +715,7 @@ test.describe('T-802 @P0 component visuals', () => {
         await expectPixelExact(page, `${c.name}-${width}.png`, {
           fullPage: false,
         })
+        await expectNoRuntimeSheets(page)
       })
 })
 

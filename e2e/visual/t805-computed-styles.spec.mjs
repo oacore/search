@@ -26,9 +26,13 @@
 //       (census.mjs layerProbes). antd's hashed keyframes (`css-<hash>-<name>`) may stand outside @layer antd
 //       when no other sheet uses the name; c1 and c3 name them by the keyframes they hold (known answers below).
 //       Below a replaced unit's root or portal ant- class tokens are not counted (OD-28(c)(b)).
+//       Once styles/global/antd/extract-paths.json lists any path (7.2.p2), no antd component <style> is left
+//       at runtime on any shell (css-var sheets only) and no @layer antd block; before, the icon reset's.
 // Baselines: JSON next to this spec (expectJsonBaseline; host baseline macOS arm64, owner notes §1). Pages are
 // settled first (fonts, images, quiet network; 40 §5); the fixed clock; cookie state `essential` unless the
 // state is the cookie popup.
+import fs from 'node:fs'
+
 import { test, expect } from '../fixtures/guard.mjs'
 import {
   TEST_TIMEOUT,
@@ -80,6 +84,15 @@ import {
 test.use({ cookieState: 'essential' })
 
 const M = [1920, 1440, 768, 767, 375]
+// the cache paths of the antd styles the app CSS carries (scripts/antd-extract.mjs, 7.2.p2)
+const EXTRACTED = Object.keys(
+  JSON.parse(
+    fs.readFileSync(
+      new URL('../../styles/global/antd/extract-paths.json', import.meta.url),
+      'utf8'
+    )
+  )
+).length
 const PSEUDO = ['hover', 'focus', 'focus-visible', 'active']
 
 // the five page shells of c2 and the six of c4 / c5
@@ -816,9 +829,16 @@ test.describe('T-805 c5 phase 7 cascade probes and layer rules', () => {
     await page.addInitScript(installHelpers)
     const pages = {}
     const antdSheets = {}
+    const runtimeSheets = {}
     for (const shell of SHELLS_C4) {
       const { tracker } = await openAt(page, shell.path, 1440)
       await settled(page, tracker)
+      // antd's component <style> elements the runtime injected (not the css-var sheets, data-token-hash)
+      runtimeSheets[shell.id] = await page.evaluate(() =>
+        [...document.querySelectorAll('style[data-css-hash]')]
+          .filter((st) => !st.hasAttribute('data-token-hash'))
+          .map((st) => st.textContent.trim().slice(0, 80))
+      )
       const { antd, ...census } = await page.evaluate(layerCensus, {
         antdAttrs: ANTD_STYLE_ATTRS,
         units: REPLACED_UNITS,
@@ -869,12 +889,22 @@ test.describe('T-805 c5 phase 7 cascade probes and layer rules', () => {
           .map((r) => ({ attr: s.attr, ...r }))
       )
       expect(outside, `${id} antd rules outside @layer antd`).toEqual([])
+      // with no extracted path the icon reset is the runtime's @layer antd block; once the app CSS carries
+      // antd styles (7.2.p2), the runtime injects no component <style> at all (80 per-PR item 1): an
+      // extracted, unlayered rule would beat a runtime rule in @layer antd whatever the specificity
       expect(
         a.sheets.some((s) =>
           s.rules.some((r) => r.type === 'CSSLayerBlockRule')
         ),
         `${id} antd's @layer antd block`
-      ).toBe(true)
+      ).toBe(!EXTRACTED)
+      if (EXTRACTED)
+        expect(
+          runtimeSheets[id],
+          `${id} antd component <style> at runtime`
+        ).toEqual([])
+      else
+        expect(runtimeSheets[id], `${id} the icon reset only`).toHaveLength(1)
     }
     await expectJsonBaseline('t805-c5-layers', { pages })
   })

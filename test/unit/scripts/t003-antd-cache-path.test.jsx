@@ -7,8 +7,11 @@
 // (custom properties only) are injected either way, as the theme's is today.
 // Here the paths come from a server render of the same providers in this
 // environment (the extract of scripts/antd-extract.mjs, which runs with
-// NODE_ENV=production, has the production hash class). Oracle: the counts of
-// antd <style> elements are written out per case.
+// NODE_ENV=production, has the production hash class). c5 also: the SSR
+// block leaves out the css-var sheets whose keys the extract lists
+// (extract-cssvar.json), and antd/lib (the extract) and antd/es (the app)
+// register the same cache keys. Oracle: the counts of antd <style> elements
+// and the expected strings are written out per case.
 import React from 'react'
 import { renderToString } from 'react-dom/server'
 import { render, cleanup } from '@testing-library/react'
@@ -18,7 +21,9 @@ import ConfigProvider from 'antd/es/config-provider'
 import Button from 'antd/es/button'
 
 import searchTheme, { searchWave } from '../../../styles/antd-theme'
-import withExtractedPaths from '../../../styles/antd-extract/cache-path'
+import withExtractedPaths, {
+  cssVarStyles,
+} from '../../../styles/antd-extract/cache-path'
 
 const { flatten } = require('../../../scripts/antd-flatten.cjs')
 
@@ -86,5 +91,37 @@ describe('T-003 @P0 antd styles from the CSS file', () => {
     reset(undefined, true)
     render(tree(createCache()))
     expect(componentStyles().length).toBeGreaterThanOrEqual(3)
+  })
+
+  test('T-003 c5 @P0 the SSR block without the extracted css-var sheets: all of them with no key, none of the listed ones; antd/lib and antd/es register the same cache keys', () => {
+    const rendered = () => {
+      const cache = createCache()
+      renderToString(tree(cache))
+      return cache
+    }
+    const keysOf = (cache) => [...cache.cache.keys()].sort()
+    const full = extractStyle(rendered(), { plain: true, types: ['cssVar'] })
+    expect(full).toMatch(/\.css-var-search\.ant-btn\{--ant-/)
+    expect(cssVarStyles(rendered(), [])).toBe(full)
+    const cssVars = keysOf(rendered()).filter((k) => k.startsWith('cssVar%'))
+    expect(cssVars.length).toBeGreaterThanOrEqual(1)
+    const without = cssVarStyles(rendered(), cssVars)
+    expect(without).not.toMatch(/--ant-/)
+    expect(without).toBe('.data-ant-cssinjs-cache-path{content:"";}')
+    // a listed key the page did not render changes nothing
+    expect(cssVarStyles(rendered(), ['cssVar%none'])).toBe(full)
+
+    // the extract renders antd/lib, the app antd/es: one key set
+    const LibConfig = require('antd/lib/config-provider').default
+    const LibButton = require('antd/lib/button').default
+    const lib = createCache()
+    renderToString(
+      <StyleProvider cache={lib} layer>
+        <LibConfig theme={searchTheme} wave={searchWave}>
+          <LibButton>x</LibButton>
+        </LibConfig>
+      </StyleProvider>
+    )
+    expect(keysOf(lib)).toEqual(keysOf(rendered()))
   })
 })

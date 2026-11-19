@@ -2,7 +2,8 @@
 // antd parts. A `<name>.server.<ext>` beside a module under components/
 // replaces it in the server build (utils/server-stubs.js, next.config.js);
 // the extensionless request and the request with the module's extension are
-// both aliased; a stub without exactly one module beside it is an error.
+// both aliased, and for an index module its directory (with and without the
+// trailing slash); a stub without exactly one module beside it is an error.
 // Oracle: the expected alias maps are written out per case.
 const fs = require('fs')
 const os = require('os')
@@ -29,12 +30,18 @@ describe('T-611 @P1 server stubs', () => {
       'b/select.tsx',
       'b/select.server.js',
       'c/plain.jsx',
+      'd/index.tsx',
+      'd/index.server.tsx',
     ])
     expect(serverStubAliases(dir)).toEqual({
       [`${dir}/a/modal$`]: `${dir}/a/modal.server.jsx`,
       [`${dir}/a/modal.jsx$`]: `${dir}/a/modal.server.jsx`,
       [`${dir}/b/select$`]: `${dir}/b/select.server.js`,
       [`${dir}/b/select.tsx$`]: `${dir}/b/select.server.js`,
+      [`${dir}/d/index$`]: `${dir}/d/index.server.tsx`,
+      [`${dir}/d/index.tsx$`]: `${dir}/d/index.server.tsx`,
+      [`${dir}/d$`]: `${dir}/d/index.server.tsx`,
+      [`${dir}/d/$`]: `${dir}/d/index.server.tsx`,
     })
     expect(() => serverStubAliases(tree(['x.server.js']))).toThrow(
       /server stub x\.server\.js: expected one module x\.\{js,jsx,ts,tsx\}, found 0/
