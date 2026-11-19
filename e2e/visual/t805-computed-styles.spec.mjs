@@ -180,14 +180,15 @@ test.describe('T-805 c1 computed-style census, engine subset', () => {
 // style, an --ant- custom property, a transform-origin no transform uses, with rcPortalDefault an empty
 // <body> div), censused with the unit listed. Equal with the unit listed, different without it; a 1 px
 // change, an inherited value set on a wrapper, a wrapper with its own text or ::before content, a
-// transform-origin a transform uses, and an added box all still differ. c3: wrappers keep a motion key.
+// transform-origin a transform uses, a second empty <body> div and an added box all still differ; keyOf keys
+// as walk does. c3: wrappers keep a motion key; an animation below a unit records its transform-origin.
 const KA_UNITS = [{ du: 'DU-KA', root: '[data-p106-ka]', portals: [] }]
 const KA_DESIGN =
   '<div data-p106-ka><div class="ka-box"><h2>Title</h2><button type="button">Close</button></div></div>'
 const kaAntd = ({ wrapper = '', box = '', h2 = '', inner = '' } = {}) =>
   `<div data-p106-ka class="p106-ka-root"><div class="p106-ka-a" style="display: contents; --ant-ka-token: 1px;${wrapper}"><div class="p106-ka-b" style="display: contents"><div class="ka-box p106-ka-c" style="transform-origin: 3px 4px;${box}"><h2 style="${h2}">Title</h2>${inner}<button type="button">Close</button></div></div></div></div>`
 
-function kaCensus({ html, exclude, units, css = '', emptyBodyDiv = false }) {
+function kaCensus({ html, exclude, units, css = '', emptyBodyDivs = 0 }) {
   const t = document.createElement('template')
   t.innerHTML = html
   const el = t.content.firstElementChild
@@ -195,8 +196,11 @@ function kaCensus({ html, exclude, units, css = '', emptyBodyDiv = false }) {
   style.textContent = css
   document.head.appendChild(style)
   document.body.appendChild(el)
-  const empty = document.createElement('div')
-  if (emptyBodyDiv) document.body.insertBefore(empty, el)
+  const empty = []
+  for (let i = 0; i < emptyBodyDivs; i += 1) {
+    empty.push(document.createElement('div'))
+    document.body.insertBefore(empty[i], el)
+  }
   const h = window.__p106
   const ex = new Set(exclude)
   const all = h.walk(null, { units })
@@ -210,13 +214,15 @@ function kaCensus({ html, exclude, units, css = '', emptyBodyDiv = false }) {
   out.push(
     all.map(([, path]) => path).filter((p) => /^body\[1\]\/[^/]+$/.test(p))
   )
-  empty.remove()
+  // the keys the motion recorder and running animations use (keyOf) for the boundary and an element below it
+  const keys = [el, el.querySelector('button')].map((e) => h.keyOf(e, units))
+  for (const e of empty) e.remove()
   const motion = []
   for (const [e, path, wrapper] of h.walk(null, { units, wrappers: true }))
     if (wrapper && el.contains(e)) motion.push(path)
   el.remove()
   style.remove()
-  return { census: JSON.stringify(out), wrappers: motion }
+  return { census: JSON.stringify(out), wrappers: motion, keys }
 }
 
 test.describe('T-805 c1 replaced-unit normaliser', () => {
@@ -231,8 +237,13 @@ test.describe('T-805 c1 replaced-unit normaliser', () => {
     await settled(page, tracker)
     const run = (
       html,
-      { units = KA_UNITS, css = '', emptyBodyDiv = false } = {}
-    ) => page.evaluate(kaCensus, { html, exclude, units, css, emptyBodyDiv })
+      {
+        units = KA_UNITS,
+        css = '',
+        emptyBodyDiv = false,
+        emptyBodyDivs = emptyBodyDiv ? 1 : 0,
+      } = {}
+    ) => page.evaluate(kaCensus, { html, exclude, units, css, emptyBodyDivs })
     const design = await run(KA_DESIGN)
     expect(design.census).toContain('/<DU-KA>/h2[1]')
     expect((await run(kaAntd())).census).toBe(design.census)
@@ -298,12 +309,24 @@ test.describe('T-805 c1 replaced-unit normaliser', () => {
     ).toBe((await run(kaAntd({ box: ' transform: scale(1.5);' }))).census)
     // an empty attribute-less <body> child: left out only for a unit entry with rcPortalDefault
     const rc = [{ ...KA_UNITS[0], rcPortalDefault: true }]
-    expect(
-      (await run(kaAntd(), { units: rc, emptyBodyDiv: true })).census
-    ).toBe((await run(KA_DESIGN, { units: rc })).census)
+    const rcDesign = await run(KA_DESIGN, { units: rc })
+    const rcAntd = await run(kaAntd(), { units: rc, emptyBodyDiv: true })
+    expect(rcAntd.census).toBe(rcDesign.census)
+    // keyOf (motion events, running animations) keys the boundary and its elements as walk does
+    expect(rcAntd.keys).toEqual(rcDesign.keys)
+    expect(rcAntd.keys[0]).toBe(
+      JSON.parse(rcDesign.census)
+        .at(-1)
+        .findLast((p) => p.startsWith('body[1]/div['))
+    )
+    expect(rcAntd.census).toContain(JSON.stringify(rcAntd.keys[1]))
     expect((await run(kaAntd(), { emptyBodyDiv: true })).census).not.toBe(
       design.census
     )
+    // only as many as the entries allow: a second empty <body> div is kept and differs
+    expect(
+      (await run(kaAntd(), { units: rc, emptyBodyDivs: 2 })).census
+    ).not.toBe(rcDesign.census)
     // an added element with a box
     expect((await run(kaAntd({ inner: '<div></div>' }))).census).not.toBe(
       design.census
@@ -313,6 +336,59 @@ test.describe('T-805 c1 replaced-unit normaliser', () => {
     expect(wrappers).toHaveLength(2)
     for (const k of wrappers)
       expect(k).toMatch(/^body\[1\]\/div\[\d+\]\/<DU-KA>\/~div$/)
+  })
+
+  test('T-805 c3 @P1 OD-28(c)(b) motion origin known answers: below a unit an animation records its transform-origin; the same keyframes from another origin differ', async ({
+    page,
+  }) => {
+    await page.emulateMedia({ reducedMotion: 'no-preference' })
+    await page.addInitScript(installHelpers)
+    await page.addInitScript(installMotionRecorder, { units: KA_UNITS })
+    const { tracker } = await openAt(page, '/outputs/update/', 1440)
+    await settled(page, tracker)
+    const css =
+      '@keyframes p106-ka-zoom { from { transform: scale(0.5); } to { transform: none; } } .ka-box { animation: p106-ka-zoom 40ms linear; }'
+    const run = async (html) => {
+      await page.evaluate(motionPhase, { origins: [], units: KA_UNITS })
+      await page.evaluate(
+        async ({ html, css }) => {
+          const style = document.createElement('style')
+          style.textContent = css
+          document.head.appendChild(style)
+          const t = document.createElement('template')
+          t.innerHTML = html
+          const el = t.content.firstElementChild
+          const done = new Promise((resolve) => {
+            el.addEventListener('animationend', resolve, { once: true })
+            setTimeout(resolve, 2000)
+          })
+          document.body.appendChild(el)
+          await done
+          el.remove()
+          style.remove()
+        },
+        { html, css }
+      )
+      const { events } = await page.evaluate(motionPhase, {
+        origins: [],
+        units: KA_UNITS,
+      })
+      return events.filter((e) => e.includes('<DU-KA>'))
+    }
+    const design = await run(KA_DESIGN)
+    expect(design).toHaveLength(1)
+    expect(design[0]).toMatch(
+      /^animationstart body\[1\]\/div\[\d+\]\/<DU-KA>\/div\[1\] p106-ka-zoom  origin=\S+px \S+px$/
+    )
+    // the antd-like form animates from the design's centre: equal
+    expect(await run(kaAntd({ box: ' transform-origin: 50% 50%;' }))).toEqual(
+      design
+    )
+    // the same keyframes from a 3px 4px origin (rc-dialog's mouse position): differ
+    const moved = await run(kaAntd())
+    expect(moved).toHaveLength(1)
+    expect(moved[0]).toMatch(/ origin=3px 4px$/)
+    expect(moved).not.toEqual(design)
   })
 
   test('T-805 c5 @P1 OD-28(c)(b) hashed antd keyframes known answers: named by the keyframes they hold, a different animation still differs', async ({
