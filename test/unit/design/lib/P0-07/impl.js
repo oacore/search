@@ -178,6 +178,30 @@ IMPLS.port = () => {
   }
 }
 
+// `antd` = the ports with the 7.2 antd units in place of theirs, through the
+// paths the app imports them from: DU-21 ProgressSpinner on antd Spin
+// (components/common/progress-spinner, in place of ProgressSpinner in every
+// barrel)
+IMPLS.antd = () => {
+  const port = IMPLS.port()
+  const ProgressSpinner = require('components/common/progress-spinner').default
+  const root = { ...port.paths['@oacore/design'], ProgressSpinner }
+  return {
+    ...port,
+    name: 'antd',
+    paths: {
+      ...port.paths,
+      '@oacore/design': root,
+      '@oacore/design/lib': root,
+      '@oacore/design/lib/elements': {
+        ...port.paths['@oacore/design/lib/elements'],
+        ProgressSpinner,
+      },
+    },
+    components: { ...port.components, ProgressSpinner },
+  }
+}
+
 const IMPL_NAMES = Object.keys(IMPLS)
 
 const implName = (env = process.env) => env.T417_IMPL || 'design'

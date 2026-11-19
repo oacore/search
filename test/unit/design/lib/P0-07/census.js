@@ -103,6 +103,31 @@ const compactList = (lines) =>
 // ---------- canonical DOM ----------
 const elementChildren = (node) => Array.from(node.children || [])
 
+// OD-28(c)(b) for the paths of c1-c4 (from the spike, 7.2.DU-21): while the
+// census of a unit listed in e2e/fixtures/replaced-units.json runs, wrapper
+// elements (div or span with no attribute but class, style and data-*) are no
+// path step and no node: an element's path counts its position among the
+// non-wrapper elements under its nearest non-wrapper ancestor, as the
+// serialisation below writes them. The same rule applies to the package
+// reference, so the paths of both trees line up when the elements that carry
+// behaviour do.
+let replacedMode = false
+const isWrapper = (el) =>
+  replacedMode &&
+  el.nodeType === 1 &&
+  (el.tagName === 'DIV' || el.tagName === 'SPAN') &&
+  Array.from(el.attributes).every(
+    (a) =>
+      a.name === 'class' || a.name === 'style' || a.name.startsWith('data-')
+  )
+const flatChildren = (node) =>
+  elementChildren(node).flatMap((c) => (isWrapper(c) ? flatChildren(c) : [c]))
+const flatParent = (el) => {
+  let p = el.parentElement
+  while (p && p !== document.body && isWrapper(p)) p = p.parentElement
+  return p
+}
+
 const pathOf = (node) => {
   if (!node || node === document.body) return 'body'
   if (node === document.documentElement) return 'html'
@@ -113,14 +138,20 @@ const pathOf = (node) => {
     const index = Array.from(parent.childNodes).indexOf(node)
     return `${pathOf(parent)}>#${index}`
   }
+  // a wrapper: its nearest non-wrapper ancestor, marked
+  if (isWrapper(node)) {
+    const p = flatParent(node)
+    return p ? `${pathOf(p)}>~${node.tagName.toLowerCase()}` : '(detached)'
+  }
   const parts = []
   let n = node
   while (n && n !== document.body) {
-    const parent = n.parentElement
+    const parent = replacedMode ? flatParent(n) : n.parentElement
     if (!parent) return `(detached)${parts.length ? `>${parts.join('>')}` : ''}`
-    parts.unshift(
-      `${elementChildren(parent).indexOf(n)}:${n.tagName.toLowerCase()}`
-    )
+    const siblings = replacedMode
+      ? flatChildren(parent)
+      : elementChildren(parent)
+    parts.unshift(`${siblings.indexOf(n)}:${n.tagName.toLowerCase()}`)
     n = parent
   }
   return parts.join('>')
@@ -178,7 +209,7 @@ const unitDom = (unit) =>
 
 const unitElements = () =>
   Array.from(document.body.querySelectorAll('*')).filter(
-    (el) => el !== document.body.firstElementChild
+    (el) => el !== document.body.firstElementChild && !isWrapper(el)
   )
 
 const describeNode = (n) => {
@@ -186,6 +217,8 @@ const describeNode = (n) => {
   if (n.nodeType === 8) return '#comment'
   if (n.nodeType !== 1) return `#node${n.nodeType}`
   const id = n.id ? `#${n.id}` : ''
+  // a replaced unit: class tokens may change (OD-28(c)(b))
+  if (replacedMode) return `${n.tagName.toLowerCase()}${id}`
   const cls = n.getAttribute('class')
     ? `.${n.getAttribute('class').trim().split(/\s+/).join('.')}`
     : ''
@@ -214,23 +247,35 @@ const runLength = (lines) => {
 
 const summarizeMutations = (records) =>
   runLength(
-    records.map((r) => {
-      const target = pathOf(r.target)
-      if (r.type === 'attributes') {
-        const value =
-          r.target.getAttribute && r.target.getAttribute(r.attributeName)
-        return `attr ${target} ${r.attributeName}=${
-          value == null ? '(removed)' : literal(value)
+    records
+      // a replaced unit: class, style and data-* may change (OD-28(c)(b))
+      .filter(
+        (r) =>
+          !(
+            replacedMode &&
+            r.type === 'attributes' &&
+            (r.attributeName === 'class' ||
+              r.attributeName === 'style' ||
+              r.attributeName.startsWith('data-'))
+          )
+      )
+      .map((r) => {
+        const target = pathOf(r.target)
+        if (r.type === 'attributes') {
+          const value =
+            r.target.getAttribute && r.target.getAttribute(r.attributeName)
+          return `attr ${target} ${r.attributeName}=${
+            value == null ? '(removed)' : literal(value)
+          }`
+        }
+        if (r.type === 'characterData')
+          return `text ${target} ${literal(r.target.data)}`
+        const added = Array.from(r.addedNodes).map(describeNode)
+        const removed = Array.from(r.removedNodes).map(describeNode)
+        return `child ${target}${added.length ? ` +[${added.join(', ')}]` : ''}${
+          removed.length ? ` -[${removed.join(', ')}]` : ''
         }`
-      }
-      if (r.type === 'characterData')
-        return `text ${target} ${literal(r.target.data)}`
-      const added = Array.from(r.addedNodes).map(describeNode)
-      const removed = Array.from(r.removedNodes).map(describeNode)
-      return `child ${target}${added.length ? ` +[${added.join(', ')}]` : ''}${
-        removed.length ? ` -[${removed.join(', ')}]` : ''
-      }`
-    })
+      })
   )
 
 const FORM_ELEMENTS = 'input,select,textarea,button,fieldset,form,output'
@@ -552,7 +597,9 @@ const elementAt = (path) => {
   let node = document.body
   for (const part of path.split('>')) {
     const [index, tag] = part.split(':')
-    node = elementChildren(node)[Number(index)]
+    node = (replacedMode ? flatChildren(node) : elementChildren(node))[
+      Number(index)
+    ]
     if (!node || node.tagName.toLowerCase() !== tag) return null
   }
   return node
@@ -685,7 +732,7 @@ const overlayCensus = async (unit, impl, opts) => {
 
 // the whole census of one unit, always in this order (states in their
 // declaration order: static part, then interactions; then the overlay)
-const unitCensus = async (unit, impl, opts) => {
+const unitCensusOf = async (unit, impl, opts) => {
   const states = {}
   for (const name of Object.keys(unit.states)) {
     // eslint-disable-next-line no-await-in-loop
@@ -703,6 +750,15 @@ const unitCensus = async (unit, impl, opts) => {
   }
   const overlay = unit.overlay ? await overlayCensus(unit, impl, opts) : null
   return { du: unit.du, name: unit.name, states, overlay }
+}
+
+const unitCensus = async (unit, impl, opts) => {
+  replacedMode = REPLACED_DUS.has(unit.du)
+  try {
+    return await unitCensusOf(unit, impl, opts)
+  } finally {
+    replacedMode = false
+  }
 }
 
 module.exports = {

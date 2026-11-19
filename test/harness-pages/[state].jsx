@@ -9,8 +9,8 @@
 // IMPL (server env, default `design`) selects the implementation of the
 // units: `design` = the installed @oacore/design package through the import
 // paths the app uses (findings/04 §1a). The copy (W0.5, W5), the ports (7.1)
-// and the antd units (7.2) add their entry to IMPLS; T-802 c2 then compares
-// their captures with the package captures (0 px).
+// and the antd units (7.2, IMPL=antd) add their entry to IMPLS; T-802 c2
+// then compares their captures with the package captures (0 px).
 //
 // Props: the styleguide examples (findings/04 §5) and the app's call shapes,
 // as in T-417 (test/unit/design/lib/P0-07/units.jsx). The page is
@@ -49,6 +49,7 @@ import PortMetadataList from 'components/common/metadata-list'
 import PortSearchResult from 'components/common/search-result'
 import PortSelect from 'components/common/select'
 import PortHeader from 'components/layout/header'
+import AntdProgressSpinner from 'components/common/progress-spinner'
 
 const DESIGN = {
   Button,
@@ -98,6 +99,10 @@ const IMPLS = {
     Header: PortHeader,
   },
 }
+// `antd` = the ports with the 7.2 antd units in place of theirs, through the
+// paths the app imports them from (DU-21 ProgressSpinner on Spin:
+// components/common/progress-spinner)
+IMPLS.antd = { ...IMPLS.port, ProgressSpinner: AntdProgressSpinner }
 
 // the 30 icon ids of T-418: the app's 20 and the rendered design units' 14
 const ICON_IDS = [

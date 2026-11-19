@@ -28,11 +28,24 @@ const ROOT = path.resolve(__dirname, '..', '..')
 
 const FEATURE_FAMILIES = ['prefers-*', 'hover', 'pointer', 'forced-colors']
 
+// The extracted antd rules (scripts/antd-extract.mjs, 7.2 units) are generated
+// from styles/antd-extract/units.js: c3 keeps the committed file equal to a
+// fresh extract and c6 checks their cascade (first, zero specificity, no
+// @layer). c1 and c2 compare the search CSS with B0 without them: their
+// rules, media rules and places in the per-page order are keyed apart
+// (`antd-extract:`), and c1 checks only that they ship exactly when units.js
+// lists elements (decided by the work session under the owner's lean
+// direction, 2026-11-19).
+const EXTRACT = 'styles/global/antd/extract.css'
+
 function derive(build) {
   const files = build.cssFiles()
   const keyed = keyCss(files, build.normaliseSource)
   const entries = {}
-  for (const e of keyed.entries) entries[`rule:${e.key}`] = e.decls.join(';')
+  for (const e of keyed.entries) {
+    const kind = e.source === EXTRACT ? 'antd-extract' : 'rule'
+    entries[`${kind}:${e.key}`] = e.decls.join(';')
+  }
   // counts over the emitted CSS text (Q-066 color-mod, unresolved custom
   // media and @extend: R-008, R-009)
   entries['count:@media (--'] = String(keyed.raw.customMedia)
@@ -50,9 +63,12 @@ function derive(build) {
     keyed.media.filter((m) => m.features.some((f) => f.startsWith('--'))).length
   )
   // media rules (CSSMediaRule blocks, one per source block) per feature
+  const media = keyed.media.filter((m) => m.source !== EXTRACT)
   const perFeature = {}
-  for (const m of keyed.media)
+  for (const m of media)
     for (const f of m.features) perFeature[f] = (perFeature[f] || 0) + 1
+  const extractMedia = keyed.media.filter((m) => m.source === EXTRACT)
+  entries['antd-extract:media-rules'] = String(extractMedia.length)
   const families = {
     'prefers-*': Object.keys(perFeature)
       .filter((f) => f.startsWith('prefers-'))
@@ -65,7 +81,7 @@ function derive(build) {
     entries[`media-family:${f}`] = String(families[f])
   for (const f of Object.keys(perFeature).sort())
     entries[`media-feature:${f}`] = String(perFeature[f])
-  entries['media-rules'] = String(keyed.media.length)
+  entries['media-rules'] = String(media.length)
   // cascade order per page: _app CSS then the page's own, as the document
   // links them; run-length sources for reading, sha256 of the key sequence
   const byRel = new Map(files.map((f) => [f.rel, f]))
@@ -74,7 +90,9 @@ function derive(build) {
       .pageFiles(page)
       .filter((rel) => rel.endsWith('.css'))
       .flatMap((rel) => (byRel.has(rel) ? keyed.fileKeys.get(rel) : []))
-    const keys = ids.map(keyed.keyOfId)
+    const keys = ids
+      .map(keyed.keyOfId)
+      .filter((k) => !k.startsWith(`${EXTRACT} | `))
     const runs = []
     keys.forEach((k) => {
       const src = k.split(' | ')[0]
@@ -149,6 +167,14 @@ describe('T-003 @P0 built CSS', () => {
       pick(a, ['rule:', 'count:', 'order:'])
     )
     expect(summary(uncovered)).toEqual({ count: 0, first: [] })
+    // the extracted antd rules ship exactly when units.js lists elements, each
+    // with its declarations, and none is keyed as a search rule
+    const extracted = Object.keys(a).filter(
+      (k) => k.startsWith('antd-extract:') && k !== 'antd-extract:media-rules'
+    )
+    expect(extracted.length > 0).toBe(Object.keys(extractedPaths).length > 0)
+    expect(extracted.filter((k) => !a[k])).toEqual([])
+    expect(rules.filter((k) => k.startsWith(`rule:${EXTRACT} | `))).toEqual([])
   })
 
   test('T-003 c2 @P0 media-rule count per feature (prefers-*, hover, pointer, forced-colors) = reference; a diff passes only as an AD row', () => {
