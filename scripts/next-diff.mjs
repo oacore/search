@@ -5,7 +5,8 @@
 // the file lists of the output traces (`*.nft.json`, Next 12) are compared sorted, server/pages-manifest.json
 // as JSON with its keys sorted, and server/functions-config-manifest.json as JSON with the keys of `functions`
 // sorted; for two different roots, webpack's duplicate-name suffix of a file in a source map's `sources` is
-// set apart; server/preview-props.json (random preview-mode keys, Next 16) is compared by its key names.
+// set apart; server/preview-props.json (random preview-mode keys, Next 16) is compared by its key names; for
+// two different roots the parameters of the client build manifest function are renamed by their position.
 //
 // Usage: node scripts/next-diff.mjs <nextDirA> <nextDirB> [--root-a <dir>] [--root-b <dir>] [--json] [--exclude <regex>]
 // Exit 0 when identical.
@@ -146,6 +147,59 @@ export function diffNext(
     const props = JSON.parse(buf.toString('latin1'))
     return Buffer.from(JSON.stringify(Object.keys(props).sort()), 'latin1')
   }
+  // Next's minifier names the parameters of the client build manifest
+  // (static/<BUILD_ID>/_buildManifest.js, `self.__BUILD_MANIFEST=function(
+  // s,a,t,...){return{...}}(...)`) by a character count in which two names can
+  // tie, and the tie goes another way in another build folder (7.2.DU-03:
+  // (s,a,t) in the build's folder, (s,t,a) in its -b twin's, also in the kept
+  // pair 42408f8fc24dacfd): for two different roots that one file's
+  // parameters are renamed by their position (p0, p1, ...) in the parameter
+  // list and in the function body, outside string literals, object keys and
+  // member names. The values, their order and the body are compared byte for
+  // byte as before (decided by the work session under the owner's lean
+  // direction, 2026-11-19; an acceptance change, 40 §8 rule 8)
+  const MANIFEST_FN = /^self\.__BUILD_MANIFEST=function\(([\w$,]*)\)\{/
+  const renameManifestParams = (rel, buf) => {
+    if (
+      !rel.endsWith('/_buildManifest.js') ||
+      !rootA ||
+      !rootB ||
+      rootA === rootB
+    )
+      return buf
+    const s = buf.toString('latin1')
+    const m = s.match(MANIFEST_FN)
+    if (!m) return buf
+    const names = new Map(
+      m[1]
+        .split(',')
+        .filter(Boolean)
+        .map((n, i) => [n, `p${i}`])
+    )
+    let out = `self.__BUILD_MANIFEST=function(${[...names.values()].join(',')}){`
+    let i = m[0].length
+    while (i < s.length) {
+      const c = s[i]
+      if (c === '"' || c === "'") {
+        let j = i + 1
+        while (j < s.length && s[j] !== c) j += s[j] === '\\' ? 2 : 1
+        out += s.slice(i, j + 1)
+        i = j + 1
+      } else if (/[A-Za-z_$]/.test(c)) {
+        let j = i + 1
+        while (j < s.length && /[\w$]/.test(s[j])) j++
+        const word = s.slice(i, j)
+        const member = s[i - 1] === '.'
+        const key = s[j] === ':' && /[{,]/.test(s[i - 1])
+        out += names.has(word) && !member && !key ? names.get(word) : word
+        i = j
+      } else {
+        out += c
+        i++
+      }
+    }
+    return Buffer.from(out, 'latin1')
+  }
   const content = (dir, rel, id, root) => {
     let buf = fs.readFileSync(path.join(dir, rel))
     let s = buf.toString('latin1')
@@ -154,11 +208,14 @@ export function diffNext(
       if (root) s = s.split(root).join('<ROOT>')
       buf = Buffer.from(s, 'latin1')
     }
-    return setSuffixApart(
+    return renameManifestParams(
       rel,
-      previewKeys(
+      setSuffixApart(
         rel,
-        sortFunctions(rel, sortManifest(rel, sortTrace(rel, buf)))
+        previewKeys(
+          rel,
+          sortFunctions(rel, sortManifest(rel, sortTrace(rel, buf)))
+        )
       )
     )
   }

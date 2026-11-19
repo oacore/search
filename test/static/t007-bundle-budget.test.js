@@ -62,25 +62,28 @@ const B0 = {
 }
 
 // the cap table of the last antd unit (OD-49 per unit): its build's measure
-// was: 7.2.DU-21 (build f5cc94e4bd0364cc, /search 1400826). 7.2.DU-13
-// (DataProviderLogo on Avatar): /data-providers/[id] +9836, /outputs/[id]
-// +9902, /works/[id] +9901 (Avatar and the shared antd style chunk those
-// routes did not load), /search +5617, /data-providers -368, the others +25
+// was: 7.2.DU-13 (build 1b36edc631276ecb, / 1376138, /search 1406443).
+// 7.2.DU-03 (Button on antd Button, in _app through the Header): the other
+// routes +22866 to +22894 (Button, its style hooks, Wave, the loading icon's
+// CSSMotion and LoadingOutlined, Space.Compact, ButtonGroup: antd code that
+// Button.js imports statically), /search +17048, /data-providers/[id] +17667,
+// /outputs/[id] +17671, /works/[id] +17670 (part of it was already in the
+// antd chunk those routes load)
 const UNIT = {
-  link: '7.2.DU-13',
-  build: '1b36edc631276ecb',
+  link: '7.2.DU-03',
+  build: 'ec77558d4ef5b220',
   routes: {
-    '/': { files: 5, gzip: 1376138 },
-    '/404': { files: 5, gzip: 1376732 },
-    '/_app': { files: 4, gzip: 1375869 },
-    '/_error': { files: 5, gzip: 1377023 },
-    '/data-providers': { files: 6, gzip: 1388978 },
-    '/data-providers/[id]': { files: 8, gzip: 1405345 },
-    '/error-card': { files: 5, gzip: 1376535 },
-    '/outputs/[id]': { files: 9, gzip: 1408415 },
-    '/outputs/update': { files: 6, gzip: 1381728 },
-    '/search': { files: 7, gzip: 1406443 },
-    '/works/[id]': { files: 9, gzip: 1408430 },
+    '/': { files: 5, gzip: 1399016 },
+    '/404': { files: 5, gzip: 1399598 },
+    '/_app': { files: 4, gzip: 1398747 },
+    '/_error': { files: 5, gzip: 1399901 },
+    '/data-providers': { files: 6, gzip: 1411866 },
+    '/data-providers/[id]': { files: 8, gzip: 1423012 },
+    '/error-card': { files: 5, gzip: 1399408 },
+    '/outputs/[id]': { files: 9, gzip: 1426086 },
+    '/outputs/update': { files: 6, gzip: 1404622 },
+    '/search': { files: 7, gzip: 1423491 },
+    '/works/[id]': { files: 9, gzip: 1426100 },
   },
 }
 

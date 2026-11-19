@@ -19,12 +19,14 @@
                   "RE"
                 "positories"
         <div class="styles-item-1WhX8 styles-toggle-container-3kw9N">
-          <button aria-controls="header-nav" aria-expanded="false" aria-label="Toggle navigation" class="button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL" type="button">
-            <svg aria-hidden="true" aria-label="Menu icon" class="icon-icon-35iz-" height="24" role="img" width="24">
-              <use href="/static/search/icons.svg#menu">
+          <unit DU-03>
+            <button aria-controls="header-nav" aria-expanded="false" aria-label="Toggle navigation" type="button">
+            <svg aria-hidden="true" aria-label="Menu icon" height="24" role="img" width="24">
+            <use href="/static/search/icons.svg#menu">
         <nav class="styles-item-1WhX8 styles-nav-1DaTS" id="header-nav">
           <div class="styles-menu-2MrzW styles-services-menu-3Y6g_">
-            <button aria-expanded="false" aria-haspopup="true" class="button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md" id="services-title" role="button">
+            <unit DU-03>
+              <button aria-expanded="false" aria-haspopup="true" id="services-title" role="button">
               "Services"
             <ul aria-labelledby="services-title" class="styles-menu-list-2qL0f">
               <li class="styles-item-34TYT styles-services-overview-item-9AF_0">
@@ -82,24 +84,26 @@
                     <a class="styles-item-link--QpIs" href="/services/consultancy">
                       "Consultancy services"
           <div class="styles-menu-2MrzW styles-communities-menu-3a1Ao">
-            <button aria-expanded="false" aria-haspopup="true" class="button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md" id="communities-title" role="button">
+            <unit DU-03>
+              <button aria-expanded="false" aria-haspopup="true" id="communities-title" role="button">
               "Support us"
             <ul aria-labelledby="communities-title" class="styles-menu-list-2qL0f">
               <li class="styles-group-3_h4T styles-support-menu-36qjb">
                 <h3 class="styles-group-title-1v3Na" id="membership-title">
                   "Support us"
                 <ul aria-labelledby="membership-title" class="styles-group-list-37aX1">
-                  <a class="button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB" href="/membership">
-                    <span>
-                      "Membership"
-                  <a class="button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB" href="/sponsorship">
-                    <span>
-                      "Sponsorship"
-                  <a class="button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB" href="/governance/research">
-                    <span>
-                      "Research partnership"
+                  <unit DU-03>
+                    <a href="/membership">
+                    "Membership"
+                  <unit DU-03>
+                    <a href="/sponsorship">
+                    "Sponsorship"
+                  <unit DU-03>
+                    <a href="/governance/research">
+                    "Research partnership"
           <div class="styles-menu-2MrzW styles-about-menu-3ZQZB">
-            <button aria-expanded="false" aria-haspopup="true" class="button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md" id="about-title" role="button">
+            <unit DU-03>
+              <button aria-expanded="false" aria-haspopup="true" id="about-title" role="button">
               "About"
             <ul aria-labelledby="about-title" class="styles-menu-list-2qL0f">
               <li class="styles-group-3_h4T">
@@ -171,9 +175,10 @@
                   <svg class="icon-icon-35iz-" height="24" role="img" width="24">
                     <use href="/static/search/icons.svg#magnify">
                 <span class="styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK">
-                  <button class="button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg" type="button">
-                    <svg class="icon-icon-35iz-" height="24" role="img" width="24">
-                      <use href="/static/search/icons.svg#window-close">
+                  <unit DU-03>
+                    <button type="button">
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#window-close">
                 <input :checked="false" :value="" aria-autocomplete="both" aria-controls="suggestion-results-data-providers-outputs-select" aria-expanded="false" aria-owns="suggestion-results" autocomplete="off" class="styles-control-12Pze" id="select-data-providers-outputs-select" placeholder="Search over 66686 research outputs in Open Research Online (The Open University)" role="combobox" type="text" value="">
                 <label class="styles-label-3Zc32" for="select-data-providers-outputs-select">
                   "Search"
@@ -470,7 +475,8 @@
                           <span itemprop="name">
                             "Barrett  Thomas J."
                       <li aria-setsize="9" class="expandable-list-show-more-2ndlc">
-                        <button class="button-button-3fr3r button-text-2Jjil" title="Show more">
+                        <unit DU-03>
+                          <button title="Show more">
                           "+"
                           <!--" "-->
                           "7"
@@ -622,7 +628,8 @@
                           <span itemprop="name">
                             "Bose  M."
                       <li aria-setsize="7" class="expandable-list-show-more-2ndlc">
-                        <button class="button-button-3fr3r button-text-2Jjil" title="Show more">
+                        <unit DU-03>
+                          <button title="Show more">
                           "+"
                           <!--" "-->
                           "5"
@@ -686,18 +693,22 @@
                   "66,686"
               <div class="styles_arrow-pagination">
                 <div>
-                  <a aria-disabled="true" aria-label="First" class="button-button-3fr3r button-text-2Jjil styles_arrow styles_disabled" href="/data-providers/86/?t=q093-hk&offset=0" title="Navigate to the first page">
-                    <svg class="icon-icon-35iz-" height="24" role="img" width="24">
-                      <use href="/static/search/icons.svg#chevron-double-left">
-                  <a aria-disabled="true" aria-label="Previous" class="button-button-3fr3r button-text-2Jjil styles_arrow styles_disabled" href="/data-providers/86/?t=q093-hk&offset=0" title="Navigate to the previous page">
-                    <svg class="icon-icon-35iz-" height="24" role="img" width="24">
-                      <use href="/static/search/icons.svg#chevron-left">
-                  <a aria-disabled="false" aria-label="Next" class="button-button-3fr3r button-text-2Jjil styles_arrow" href="/data-providers/86/?t=q093-hk&offset=10" title="Navigate to the next page">
-                    <svg class="icon-icon-35iz-" height="24" role="img" width="24">
-                      <use href="/static/search/icons.svg#chevron-right">
-                  <a aria-disabled="false" aria-label="Last" class="button-button-3fr3r button-text-2Jjil styles_arrow" href="/data-providers/86/?t=q093-hk&offset=66680" title="Navigate to the last page">
-                    <svg class="icon-icon-35iz-" height="24" role="img" width="24">
-                      <use href="/static/search/icons.svg#chevron-double-right">
+                  <unit DU-03>
+                    <a aria-disabled="true" aria-label="First" href="/data-providers/86/?t=q093-hk&offset=0" title="Navigate to the first page">
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-double-left">
+                  <unit DU-03>
+                    <a aria-disabled="true" aria-label="Previous" href="/data-providers/86/?t=q093-hk&offset=0" title="Navigate to the previous page">
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-left">
+                  <unit DU-03>
+                    <a aria-disabled="false" aria-label="Next" href="/data-providers/86/?t=q093-hk&offset=10" title="Navigate to the next page">
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-right">
+                  <unit DU-03>
+                    <a aria-disabled="false" aria-label="Last" href="/data-providers/86/?t=q093-hk&offset=66680" title="Navigate to the last page">
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-double-right">
           <div class="styles_sidebar" tag="aside">
             <div class="card-container-11P0y card-elevated-1Clhn styles_meta">
               <div class="styles_boxes">
@@ -741,7 +752,8 @@
                 <!--" "-->
                 "👇"
               <div class="styles_claim-card-actions">
-                <button class="button-button-3fr3r button-contained-pmIp- styles_claim-card-action">
+                <unit DU-03>
+                  <button>
                   "Become a member"
       <footer class="footer-footer-7joNV" id="footer">
         <div class="footer-container-1XrUr">

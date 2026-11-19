@@ -48,13 +48,9 @@
       "impact": "serious",
       "nodes": [
         { "target": [".card-dropdown_icon-copy"] },
-        {
-          "target": [
-            ".citation_cite-button > .icon-icon[role=\"img\"][width=\"24\"]"
-          ]
-        },
         { "target": [".styles_related-searches-icon"] },
-        { "target": [".thumbnail-card_icon"] }
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] }
       ]
     }
   ],
@@ -80,9 +76,7 @@
       "outcome": "incomplete",
       "id": "about-title",
       "count": 2,
-      "target": [
-        ".styles-about-menu > .styles-menu-title[aria-haspopup=\"true\"][role=\"button\"]"
-      ]
+      "target": ["<DU-03> button#1"]
     }
   ]
 }

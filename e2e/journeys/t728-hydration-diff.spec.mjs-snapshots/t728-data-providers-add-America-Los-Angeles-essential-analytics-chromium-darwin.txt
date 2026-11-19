@@ -10,9 +10,10 @@
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[1]/svg[1] <svg class="icon-icon-35iz-" height="24" role="img" width="24">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[1]/svg[1]/use[1] <use href="/static/search/icons.svg#magnify">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[2] <span class="styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[2]/button[1] <button class="button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg" type="button">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[2]/button[1]/svg[1] <svg class="icon-icon-35iz-" height="24" role="img" width="24">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[2]/button[1]/svg[1]/use[1] <use href="/static/search/icons.svg#window-close">
++ <DU-03> <unit DU-03>
++ <DU-03> <button type="button">
++ <DU-03> <svg height="24" role="img" width="24">
++ <DU-03> <use href="/static/search/icons.svg#window-close">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/input[1] <input :checked="false" :value="" aria-autocomplete="both" aria-controls="suggestion-results-app-bar-search" aria-expanded="true" aria-owns="suggestion-results" autocomplete="off" class="styles-control-12Pze" id="select-app-bar-search" placeholder="e.g. repository or journal name" role="combobox" type="text" value="">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/label[1] <label class="styles-label-3Zc32" for="select-app-bar-search">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/label[1] "Search data providers"
@@ -77,15 +78,15 @@
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[10]/span[1]/svg[1]/use[1] <use href="/static/search/icons.svg#magnify">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[10]/span[2] <span class="select-option-value-1vWUd">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[10]/span[2] "Refleksje. Pismo naukowe studentów i doktorantów WNPiD UAM"
-@@ -191 +266 @@
+@@ -195 +271 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1] <div class="styles-group-NqOA7 normal" id="data-provider-url">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1] <div class="styles-group-NqOA7 text-field-success-1OCQF normal" id="data-provider-url">
-@@ -193 +268 @@
+@@ -197 +273 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/input[1] <input :checked="false" :value="" aria-describedby="data-provider-url-message" aria-invalid="false" class="styles-control-12Pze" id="data-provider-url-control" name="dataProviderUrl" placeholder="For example, https://oro.open.ac.uk" required="" type="url" value="">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[1]/svg[1] <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[1]/svg[1]/use[1] <use href="/static/search/icons.svg#check">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/input[1] <input :checked="false" :value="https://created.example.org/" aria-describedby="data-provider-url-message" aria-invalid="false" class="styles-control-12Pze styles-focus-29vz3" id="data-provider-url-control" name="dataProviderUrl" placeholder="For example, https://oro.open.ac.uk" required="" type="url" value="https://created.example.org/">
-@@ -195 +272 @@
+@@ -199 +277 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] "It can be any resource, home page or an OAI-PMH endpoint"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] "We found "
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] "Example Repository"
@@ -98,10 +99,10 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2]/a[2] "harvested by CORE"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] " "
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] "badge on your website."
-@@ -199 +286 @@
-- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[2]/button[1] <button class="button-button-3fr3r button-contained-pmIp-" disabled="" type="submit">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[2]/button[1] <button class="button-button-3fr3r button-contained-pmIp-" type="submit">
-@@ -205 +292 @@
+@@ -204 +292 @@
+- <DU-03> <button disabled="" type="submit">
++ <DU-03> <button type="submit">
+@@ -211 +299 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1] <div class="styles_map leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" id="map" tabindex="0">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-tile-pane">
@@ -146,7 +147,7 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] <a href="https://www.openstreetmap.org/copyright">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] "OpenStreetMap"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1] " contributors"
-@@ -322 +453 @@
+@@ -329 +461 @@
 + html[1]/body[1]/script[2] <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-TEST000000">
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">

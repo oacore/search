@@ -66,7 +66,6 @@
       "id": "svg-img-alt",
       "impact": "serious",
       "nodes": [
-        { "target": [".citation_cite-button > svg[width=\"24\"]"] },
         {
           "target": [
             ".styles_card-item.card-dropdown_dropdown:nth-child(2) > .styles_header > .styles_content > .styles_oai-title.styles_subtitle.card-description > .card-dropdown_identifier.card-description > div:nth-child(2) > .card-dropdown_icon-copy[width=\"24\"]"
@@ -78,7 +77,8 @@
           ]
         },
         { "target": [".styles_related-searches-icon"] },
-        { "target": [".thumbnail-card_icon"] },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] },
         { "target": ["<DU-13> img#1"] },
         { "target": ["<DU-13> img#1"] },
         { "target": ["<DU-13> img#1"] }
@@ -107,9 +107,7 @@
       "outcome": "incomplete",
       "id": "about-title",
       "count": 2,
-      "target": [
-        ".styles-about-menu > .styles-menu-title[aria-haspopup=\"true\"][role=\"button\"]"
-      ]
+      "target": ["<DU-03> button#1"]
     }
   ]
 }
