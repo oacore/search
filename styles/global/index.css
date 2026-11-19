@@ -30,7 +30,7 @@
 @import "elements/histoslider/histoslider.css";
 @import "elements/footer/footer.css";
 @import "elements/cookies/cookies.css";
-@import "elements/math-markdown/math-markdown.css";
+@import "../../components/common/math-markdown/math-markdown.css";
 @import "elements/switch/switch.css";
 
 @import "modules/search-result/index.css";

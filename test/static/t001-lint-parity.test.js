@@ -180,7 +180,7 @@ const OLD_TO_NEW = {
     ],
   ],
 }
-// the 49 inline directives of the application files: (path, rule, count); a
+// the 55 inline directives of the application files: (path, rule, count); a
 // comment that names two rules (modules/dropdown/index.jsx) adds two rows
 const INLINE_DISABLES = [
   ['api/data-provider.js', 'camelcase', 2],
@@ -206,6 +206,37 @@ const INLINE_DISABLES = [
   ],
   ['components/common/icon/index.tsx', 'import/no-extraneous-dependencies', 1],
   ['components/common/icon/index.tsx', 'react/require-default-props', 1],
+  [
+    'components/common/math-markdown/index.tsx',
+    'import/no-extraneous-dependencies',
+    1,
+  ],
+  [
+    'components/common/math-markdown/index.tsx',
+    'react/require-default-props',
+    1,
+  ],
+  [
+    'components/common/math-markdown/utils/latexify.tsx',
+    '@typescript-eslint/no-unused-vars',
+    1,
+  ],
+  [
+    'components/common/math-markdown/utils/latexify.tsx',
+    'import/extensions',
+    1,
+  ],
+  [
+    'components/common/math-markdown/utils/latexify.tsx',
+    'import/no-extraneous-dependencies',
+    1,
+  ],
+  [
+    'components/common/math-markdown/utils/latexify.tsx',
+    'react/no-array-index-key',
+    1,
+  ],
+  ['components/common/math-markdown/utils/latexify.tsx', 'react/no-danger', 1],
   [
     'components/common/metadata-list/index.tsx',
     'import/no-extraneous-dependencies',
@@ -611,14 +642,14 @@ describe('T-001 @P0 lint parity', () => {
     expect(report.outside).toEqual([])
   })
 
-  test('T-001 c1 @P0 49 inline eslint-disable directives in 35 application files', () => {
+  test('T-001 c1 @P0 55 inline eslint-disable directives in 37 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(49) // AD-847
+    expect(scan.comments).toBe(55) // AD-848
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    expect(report.disables.total).toBe(49) // AD-847
+    expect(report.disables.total).toBe(55) // AD-848
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(35) // AD-847
+    expect(report.disables.files).toBe(37) // AD-848
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })
