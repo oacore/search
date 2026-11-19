@@ -11,8 +11,8 @@
       "media": "",
       "topLevelRules": 1040,
       "types": {
-        "CSSStyleRule": 1240,
-        "CSSMediaRule": 38,
+        "CSSStyleRule": 1120,
+        "CSSMediaRule": 36,
         "CSSSupportsRule": 2,
         "CSSKeyframesRule": 14,
         "CSSKeyframeRule": 26,
@@ -25,22 +25,6 @@
           "condition": "print",
           "rules": 1,
           "children": [".leaflet-control"]
-        },
-        {
-          "at": "149.23",
-          "within": "@supports (--antd-extract:1)",
-          "condition": "(prefers-reduced-motion: reduce)",
-          "rules": 1,
-          "children": [":where(:where(.css-pbsm9t).ant-btn)"]
-        },
-        {
-          "at": "149.52",
-          "within": "@supports (--antd-extract:1)",
-          "condition": "(prefers-reduced-motion: reduce)",
-          "rules": 1,
-          "children": [
-            ":where(:where(.css-pbsm9t).ant-btn)::after, :where(:where(.css-pbsm9t).ant-btn)::before"
-          ]
         },
         {
           "at": "204",

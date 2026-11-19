@@ -435,8 +435,8 @@
   "/html[1]/body[1]/div[2]#modal-root/div[1] class=\"modal-overlay-root-HYDcG\"",
   "/html[1]/body[1]/div[2]#modal-root/div[1]/div[2]/div[1] class=\"modal-overlay-1Ki3X\"",
   "/html[1]/body[1]/div[2]#modal-root/div[1]/div[2]/div[1]/div[1] class=\"modal-modal-210sN citation_close-button\"",
-  "<DU-03>/(app classes) class=\"\"",
-  "<DU-03>/button[20]",
-  "<DU-03>/use[5] href=\"/static/search/icons.svg#window-close\"",
+  "/html[1]/body[1]/div[2]#modal-root/div[1]/div[2]/div[1]/div[1]/button[1] class=\"button-button-3fr3r button-text-2Jjil modal-close-button-1qkbz\"",
+  "/html[1]/body[1]/div[2]#modal-root/div[1]/div[2]/div[1]/div[1]/button[1]/svg[1] class=\"icon-icon-35iz-\"",
+  "/html[1]/body[1]/div[2]#modal-root/div[1]/div[2]/div[1]/div[1]/button[1]/svg[1]/use[1] href=\"/static/search/icons.svg#window-close\"",
   "/html[1]/body[1]/div[2]#modal-root/div[1]/div[2]/div[1]/div[1]/h2[1] class=\"citation_cite-title\""
 ]

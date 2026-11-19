@@ -15,7 +15,8 @@
 //   control submits inside a form; antd's default is type="button");
 // - a link (`href`, or `tag="a"` without one) is one <a>, with the caller's
 //   tabIndex and aria-disabled only (antd adds tabindex="0" and
-//   aria-disabled).
+//   aria-disabled), and with `disabled` it keeps its href and onClick, as the
+//   design's <a href disabled> does (antd's disabled link has neither).
 // antd's text variant has no Wave (wave off, as in the design); the design's
 // variants are its class names.
 // prop-types comes with @oacore/design; 7.F declares it when the package leaves
@@ -76,6 +77,10 @@ const Button = forwardRef(
         danger: false,
         type: undefined,
         htmlType: type,
+        // a link is never disabled for antd (an explicit false also stops a
+        // DisabledContext): the design's <a> keeps its href and calls onClick
+        // with `disabled` set; the attribute comes with the caller's props
+        disabled: isLink ? false : restProps.disabled,
         // antd renders an <a> for any href but undefined
         href: isLink ? (href ?? null) : undefined,
         className: classNames

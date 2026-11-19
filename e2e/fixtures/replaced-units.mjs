@@ -13,8 +13,9 @@
 // the root is the design's logo box (one of its four size classes), the same element in both trees; below it
 // the Avatar root is a display: contents wrapper. T-417 applies the same rule below a DU-13 root that another
 // unit renders (SearchResult). DU-03 (Button on antd Button) is a self entry on the design's button class, which
-// the design element and antd's element both carry (every Button of the app, its ports and the vendored Modal's
-// close button, which stays the design's until DU-06): the element is the unit with what it holds.
+// the design element and antd's element both carry (every Button of the app and its ports): the element is the
+// unit with what it holds. The vendored Modal's close button (`modal-close-button`) is left out: it stays the
+// design's Button until DU-06, so it is compared in full.
 // plus `"rcPortalDefault": true` where the unit leaves @rc-component/portal's unused default container (an
 // empty, attribute-less <div> appended to <body>, also with getContainer={false}) in the page: T-805 then
 // leaves such <body> children out. The T-805 (c1, c3, c5) and T-803 normalisers read the same entries

@@ -2089,6 +2089,33 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       ).toHaveLength(2)
     })
 
+    test('T-417 c1 @P0 DU-03 disabled link: a Button link with disabled keeps its href and the disabled attribute, and a click reaches onClick', async () => {
+      const clicks = []
+      const onClick = (event) => {
+        clicks.push(event.currentTarget.getAttribute('href'))
+        event.preventDefault()
+      }
+      const view = await mount(
+        <p>
+          <I.Button href="/reader/1" disabled onClick={onClick}>
+            Read
+          </I.Button>
+          <I.Button tag="a" href="#next" disabled onClick={onClick}>
+            Next
+          </I.Button>
+        </p>
+      )
+      const links = [...view.container.querySelectorAll('a')]
+      expect(links.map((a) => a.getAttribute('href'))).toEqual([
+        '/reader/1',
+        '#next',
+      ])
+      expect(links.map((a) => a.hasAttribute('disabled'))).toEqual([true, true])
+      await act(async () => links.forEach((a) => a.click()))
+      expect(clicks).toEqual(['/reader/1', '#next'])
+      view.unmount()
+    })
+
     test('T-417 c1 @P0 row 9 Q-047: ExpandableList calls useCallback after its early return, so crossing 4 children on a mounted list crashes (React #310)', async () => {
       const items = (n) =>
         Array.from({ length: n }, (_, i) => (

@@ -13,7 +13,7 @@
     },
     {
       "du": "DU-03",
-      "root": ".button-button-3fr3r",
+      "root": ".button-button-3fr3r:not(.modal-close-button-1qkbz)",
       "self": true,
       "portals": []
     }
