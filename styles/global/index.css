@@ -16,7 +16,7 @@
 @import "pending/elements/card/card.css";
 @import "../../components/common/icon/icon.css";
 @import "elements/detail-list/detail-list.css";
-@import "elements/loading-bar/loading-bar.css";
+@import "../../components/common/loading-bar/loading-bar.css";
 @import "pending/elements/progress-spinner/styles.css";
 @import "elements/message/message.css";
 @import "pending/elements/link/link.css";

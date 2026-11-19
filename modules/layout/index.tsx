@@ -1,10 +1,12 @@
 import React from 'react'
-import { Footer, LoadingBar } from '@oacore/design'
+import { Footer } from '@oacore/design'
 
 import Container from './container'
 import AppBar from './app-bar'
 // import MaintenanceBanner from './maintenance-banner'
 import styles from './styles.module.css'
+
+import LoadingBar from 'components/common/loading-bar'
 
 const Layout = ({ children, loading, isSearchPage }: any) => (
   <Container>

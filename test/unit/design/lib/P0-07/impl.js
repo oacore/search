@@ -72,14 +72,16 @@ const IMPLS = {
 // the paths the app now imports them from: DU-01 classNames
 // (components/common/class-names/namespace and components/common/class-names),
 // DU-02 Icon (components/common/icon, in place of Icon in every barrel and of
-// lib/elements/icon)
+// lib/elements/icon), DU-14 LoadingBar (components/common/loading-bar, in
+// place of LoadingBar in every barrel)
 IMPLS.port = () => {
   const design = IMPLS.design()
   const classNamesNamespace = require('components/common/class-names/namespace')
   const classNamesModule = require('components/common/class-names')
   const iconModule = require('components/common/icon')
   const Icon = iconModule.default
-  const root = { ...design.paths['@oacore/design'], Icon }
+  const LoadingBar = require('components/common/loading-bar').default
+  const root = { ...design.paths['@oacore/design'], Icon, LoadingBar }
   return {
     ...design,
     name: 'port',
@@ -90,6 +92,7 @@ IMPLS.port = () => {
       '@oacore/design/lib/elements': {
         ...design.paths['@oacore/design/lib/elements'],
         Icon,
+        LoadingBar,
       },
       '@oacore/design/lib/elements/icon': iconModule,
       '@oacore/design/lib/utils': {
@@ -98,7 +101,7 @@ IMPLS.port = () => {
       },
       '@oacore/design/lib/utils/class-names': classNamesModule,
     },
-    components: { ...design.components, Icon },
+    components: { ...design.components, Icon, LoadingBar },
     classNamesNamespace,
     classNamesDefault: classNamesModule.default,
   }
