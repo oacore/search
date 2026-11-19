@@ -35,9 +35,14 @@ const logoClassNames: Record<string, string> = {
 // antd's :where() rules) the root's class makes it an inline flex box, a flex
 // item of the box holding the image as its only item, so it takes the
 // image's size and place (the DU-21 fallback rule,
-// components/common/progress-spinner/progress-spinner.css)
+// components/common/progress-spinner/progress-spinner.css). There it may
+// shrink as the image does in the design (min-width), and an image wider than
+// it overflows both sides, as it overflows the box (justify-content); with
+// display: contents neither applies.
 const ROOT: React.CSSProperties = {
   display: 'contents',
+  minWidth: 0,
+  justifyContent: 'center',
   color: 'inherit',
   fontSize: 'inherit',
   fontFamily: 'inherit',
