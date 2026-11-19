@@ -6,6 +6,9 @@
  * sanitize.css), so the SVG sits where it sits without the root (a flex item
  * of the loading box, or inline in a line). The other browsers keep display:
  * contents (the inline style wins).
+ * DU-13 (7.2.DU-13) gives its Avatar root the same class: there the root is a
+ * flex item of the logo box (blockified) whose only item is the image, so it
+ * takes the image's size and place.
  */
 .progress-spinner-box{
   display:-webkit-inline-box;

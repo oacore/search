@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react'
-import { DataProviderLogo } from '@oacore/design/lib/elements/logo'
 
 import arrowRight from './claim/images/modal/arrowRight.svg'
 import DataProviderOutputsSearch from './search'
@@ -18,6 +17,7 @@ import {
 } from '../../utils/data-providers-transform'
 
 import * as classNames from 'components/common/class-names/namespace'
+import DataProviderLogo from 'components/common/data-provider-logo'
 import Search from 'modules/search-layout'
 import useHydrated from 'hooks/use-hydrated'
 

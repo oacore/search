@@ -50,6 +50,7 @@ import PortSearchResult from 'components/common/search-result'
 import PortSelect from 'components/common/select'
 import PortHeader from 'components/layout/header'
 import AntdProgressSpinner from 'components/common/progress-spinner'
+import AntdDataProviderLogo from 'components/common/data-provider-logo'
 import filterStyles from 'modules/filters/styles.module.css'
 
 const DESIGN = {
@@ -102,8 +103,15 @@ const IMPLS = {
 }
 // `antd` = the ports with the 7.2 antd units in place of theirs, through the
 // paths the app imports them from (DU-21 ProgressSpinner on Spin:
-// components/common/progress-spinner)
-IMPLS.antd = { ...IMPLS.port, ProgressSpinner: AntdProgressSpinner }
+// components/common/progress-spinner, DU-13 DataProviderLogo on Avatar:
+// components/common/data-provider-logo). The SearchResult port renders the
+// DU-13 unit since 7.2.DU-13, so the du-16 logos are the antd unit in `port`
+// and `antd`
+IMPLS.antd = {
+  ...IMPLS.port,
+  ProgressSpinner: AntdProgressSpinner,
+  DataProviderLogo: AntdDataProviderLogo,
+}
 
 // the 30 icon ids of T-418: the app's 20 and the rendered design units' 14
 const ICON_IDS = [

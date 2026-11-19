@@ -1287,7 +1287,12 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     }
     const a = `https://api.core.ac.uk/data-providers/${PROVIDER_A.id}/logo`
     expect(requests.map((r) => r.url)).toEqual([a, missing, failing])
-    expect(view.container.querySelector('header').lastChild.outerHTML).toBe(
+    // DU-13 is antd (7.2.DU-13): its wrappers are OD-28(c)(b)
+    expect(
+      census.withoutUnitWrappers(
+        view.container.querySelector('header').lastChild
+      ).outerHTML
+    ).toBe(
       `<div class="group-group-2Ka5T"><div class="data-provider-sm-6ZNTy data-provider-circle-1YXHk"><img alt="${PROVIDER_A.name}" class="data-provider-image-2JFrU" src="${a}"></div></div>`
     )
     view.unmount()

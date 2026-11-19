@@ -5,6 +5,11 @@
       "root": "[class*=\"styles_loading-box__\"] > .ant-spin, [class*=\"styles_loading-box__\"] > svg.styles-spinner-3zm_K",
       "self": true,
       "portals": []
+    },
+    {
+      "du": "DU-13",
+      "root": ".data-provider-sm-6ZNTy, .data-provider-md-1r-YM, .data-provider-ml-3ZrV-, .data-provider-lg-1dRNT",
+      "portals": []
     }
   ]
 }

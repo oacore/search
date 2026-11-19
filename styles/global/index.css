@@ -27,7 +27,7 @@
 @import "pending/elements/link/link.css";
 @import "../../components/layout/logo/logo.css";
 @import "elements/logo/group.css";
-@import "pending/elements/logo/data-provider.css";
+@import "../../components/common/data-provider-logo/data-provider.css";
 @import "../../components/common/metadata-list/metadata-list.css";
 @import "../../components/common/expandable-list/expandable-list.css";
 @import "elements/carousel/carousel.css";

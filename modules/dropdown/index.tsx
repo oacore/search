@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { Button, Card, DataProviderLogo } from '@oacore/design/lib/elements'
+import { Button, Card } from '@oacore/design/lib/elements'
 import { Popover } from '@oacore/design/lib/modules'
 import LogRocket from 'logrocket'
 
@@ -8,6 +8,7 @@ import styles from './styles.module.css'
 import { capitalizeFirstLetter } from '../../utils/titleCase'
 
 import classNames from 'components/common/class-names'
+import DataProviderLogo from 'components/common/data-provider-logo'
 
 const DropDown = ({
   title,
