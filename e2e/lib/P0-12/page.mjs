@@ -4,7 +4,7 @@
 import { expect, guardContext } from '../../fixtures/guard.mjs'
 import { LOCALE } from '../../fixtures/constants.mjs'
 import { coverBrowserGaps } from './harness-gaps.mjs'
-import { moInitScript } from './dom.mjs'
+import { MO_ARG, moInitScript } from './dom.mjs'
 
 export const TIME_ZONES = ['UTC', 'America/Los_Angeles', 'Asia/Tokyo']
 
@@ -39,7 +39,7 @@ export async function guardedContext(
     baseURL: p2Env.baseURL,
   })
   await coverBrowserGaps(ctx, { p2Env, resolver, gaps })
-  if (mutations) await ctx.addInitScript(moInitScript)
+  if (mutations) await ctx.addInitScript(moInitScript, MO_ARG)
   return ctx
 }
 

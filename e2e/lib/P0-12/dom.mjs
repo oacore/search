@@ -185,26 +185,39 @@ export function serializeBodyInPage({ buildId, long, units = [] }) {
 // before any deferred script runs), and the parser's records still queued then are dropped. Parser insertions
 // of the remaining Next script elements and anything inside a Next-owned script are not app mutations and are
 // left out. window.__p012.lastMutationAt feeds the settle check.
-export function moInitScript() {
+// the replaced-unit roots for moInitScript (its argument: addInitScript(moInitScript, MO_ARG))
+export const MO_ARG = {
+  roots: REPLACED_UNITS.map((u) => ({ selector: u.root, self: !!u.self })),
+}
+export function moInitScript(arg) {
+  const roots = (arg && arg.roots) || []
   const s = (window.__p012 = {
     armed: false,
     records: [],
     lastMutationAt: 0,
     overflow: 0,
   })
-  // OD-28(c)(b) (7.2.DU-13): an antd wrapper (a div or span with an `ant-` class token and no attribute but
-  // class, style and data-*; antd elements exist only inside replaced units) is no path step: an element's
+  // OD-28(c)(b) (7.2.DU-13): an antd wrapper (a div or span with an `ant-` class token, an inline display:
+  // contents and no attribute but class, style and data-*, below a replaced-unit root of MO_ARG, or that root
+  // itself for a `self` entry) is no path step: an element's
   // index counts its tag among the non-wrapper children of its nearest non-wrapper ancestor, so the paths of
   // the design and the antd tree line up. A childList or characterData record on a wrapper is its nearest
   // non-wrapper ancestor's (the children it changes are that ancestor's in the design tree); an attribute
   // record on a wrapper (class, style or data-*) is not kept.
+  const inUnit = (el) =>
+    roots.some(({ selector, self }) => {
+      const from = self ? el : el.parentElement
+      return !!(from && from.closest(selector))
+    })
   const isWrapper = (el) =>
     (el.tagName === 'DIV' || el.tagName === 'SPAN') &&
+    el.style.display === 'contents' &&
     Array.from(el.classList).some((c) => c.startsWith('ant-')) &&
     Array.from(el.attributes).every(
       (a) =>
         a.name === 'class' || a.name === 'style' || a.name.startsWith('data-')
-    )
+    ) &&
+    inUnit(el)
   const flatKids = (p) =>
     Array.from(p.children).flatMap((c) => (isWrapper(c) ? flatKids(c) : [c]))
   const flatParent = (el) => {
