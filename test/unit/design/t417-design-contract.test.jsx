@@ -772,6 +772,138 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(Item.defaultProps).toBeUndefined()
   })
 
+  test('T-417 c1 @P0 MathMarkdown (DU-20): delimiters, KaTeX options, rejected math, breakLine, output fallback, statics', async () => {
+    const markup = (element) => ReactDOMServer.renderToStaticMarkup(element)
+    const box = (element) => {
+      const div = document.createElement('div')
+      div.innerHTML = markup(element)
+      return div.firstChild
+    }
+    const MM = I.MathMarkdown
+    // no string child: an empty span; other props never reach the span
+    expect(markup(<MM />)).toBe('<span></span>')
+    expect(markup(<MM>{5}</MM>)).toBe('<span></span>')
+    expect(markup(<MM>{['a', 'b']}</MM>)).toBe('<span></span>')
+    expect(markup(<MM>{''}</MM>)).toBe('<span></span>')
+    expect(
+      markup(
+        <MM className="c" id="i">
+          plain
+        </MM>
+      )
+    ).toBe('<span>plain</span>')
+    // $..$ and \(..\) inline, $$..$$ and \[..\] block; each formula in its own
+    // span after the text before it
+    const inline = box(<MM>{'a $x$ b \\(y\\) c'}</MM>)
+    expect(inline.childNodes).toHaveLength(5)
+    expect(inline.childNodes[0].textContent).toBe('a ')
+    expect(inline.childNodes[2].textContent).toBe(' b ')
+    expect(inline.childNodes[4].textContent).toBe(' c')
+    expect(inline.querySelectorAll(':scope > span > .katex')).toHaveLength(2)
+    expect(inline.querySelector('.katex-display')).toBeNull()
+    const block = box(<MM>{'$$x$$ and \\[y\\]'}</MM>)
+    expect(
+      block.querySelectorAll(':scope > span > .katex-display')
+    ).toHaveLength(2)
+    // a displayMode prop reaches every formula (the options are the
+    // formula's prototype)
+    expect(
+      box(<MM displayMode>{'$x$'}</MM>).querySelectorAll('.katex-display')
+    ).toHaveLength(1)
+    // output: html drops the MathML, mathml falls back to htmlAndMathml when
+    // the probe finds no MathML layout (jsdom), unless enforceOutput
+    const html = box(<MM output="html">{'$x$'}</MM>)
+    expect(html.querySelector('.katex-mathml')).toBeNull()
+    expect(html.querySelector('.katex-html')).not.toBeNull()
+    const before = document.body.innerHTML
+    const mathml = await mount(<MM output="mathml">{'$x$'}</MM>)
+    expect(document.body.innerHTML).toBe(
+      `${before}<div>${mathml.container.innerHTML}</div>`
+    )
+    expect(mathml.container.querySelector('.katex-mathml')).not.toBeNull()
+    expect(mathml.container.querySelector('.katex-html')).not.toBeNull()
+    mathml.unmount()
+    const enforced = box(
+      <MM output="mathml" enforceOutput>
+        {'$x$'}
+      </MM>
+    )
+    expect(enforced.querySelector('math')).not.toBeNull()
+    expect(enforced.querySelector('.katex-html')).toBeNull()
+    // rejected math: console.error and the raw string as HTML (throwOnError
+    // defaults to true); throwOnError false renders KaTeX's error span instead
+    const logs = expectConsole()
+    let rejected
+    try {
+      rejected = box(<MM>{'a $\\foo <i>x</i>$ b'}</MM>)
+    } finally {
+      logs.restore()
+    }
+    expect(logs.lines).toEqual(['error couldn`t convert string \\foo <i>x</i>'])
+    expect(rejected.innerHTML).toBe('a <span>\\foo <i>x</i></span> b')
+    const quiet = expectConsole()
+    let soft
+    try {
+      soft = box(<MM throwOnError={false}>{'$\\foo$'}</MM>)
+    } finally {
+      quiet.restore()
+    }
+    expect(quiet.lines).toEqual([])
+    expect(soft.querySelector('.katex')).not.toBeNull()
+    expect(soft.innerHTML).toContain('color:#cc0000')
+    expect(soft.textContent).toContain('\\foo')
+    // strict defaults to 'warn'
+    const warn = expectConsole()
+    try {
+      box(<MM>{'$é$'}</MM>)
+    } finally {
+      warn.restore()
+    }
+    expect(warn.lines).toHaveLength(1)
+    expect(warn.lines[0]).toMatch(
+      /^warn LaTeX-incompatible input and strict mode is set to 'warn'/
+    )
+    // breakLine: each blank line of a text part becomes a <br>
+    const lines = box(<MM breakLine>{'a\n\nb $x$ c\n\nd\ne'}</MM>)
+    expect(lines.childNodes[0].textContent).toBe('a')
+    expect(lines.childNodes[1].nodeName).toBe('BR')
+    expect(lines.childNodes[2].textContent).toBe('b ')
+    expect(lines.childNodes[3].nodeName).toBe('SPAN')
+    expect(lines.childNodes[4].textContent).toBe(' c')
+    expect(lines.childNodes[5].nodeName).toBe('BR')
+    expect(lines.childNodes[6].textContent).toBe('d\ne')
+    expect(lines.childNodes).toHaveLength(7)
+    expect(markup(<MM>{'a\n\nb'}</MM>)).toBe('<span>a\n\nb</span>')
+    // a ref is a prop under React 19: it goes to the KaTeX options, not the span
+    const ref = React.createRef()
+    const view = await mount(<MM ref={ref}>{'$x$'}</MM>)
+    expect(ref.current).toBeNull()
+    view.unmount()
+    // a plain function component; the statics in the package's order
+    expect(typeof MM).toBe('function')
+    expect(MM.name).toBe('MathMarkdown')
+    expect(Object.keys(MM)).toEqual(['displayName', 'propTypes'])
+    expect(MM.displayName).toBe('MathMarkdown')
+    expect(Object.keys(Reflect.get(MM, 'propTypes'))).toEqual([
+      'children',
+      'displayMode',
+      'leqno',
+      'fleqn',
+      'throwOnError',
+      'errorColor',
+      'minRuleThickness',
+      'colorIsTextColor',
+      'maxSize',
+      'maxExpand',
+      'strict',
+      'trust',
+      'output',
+      'enforceOutput',
+      'breakLine',
+    ])
+    expect(MM.defaultProps).toBeUndefined()
+  })
+
   test('T-417 c1 @P0 useCookie: absent cookies give the declared defaults, "true"/"false" become booleans, other values stay strings', async () => {
     const Probe = ({ name }) => (
       <output data-name={name}>{String(impl.useCookie(name))}</output>
