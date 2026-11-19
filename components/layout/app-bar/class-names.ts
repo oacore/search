@@ -1,4 +1,4 @@
-// the package's CSS-module names of the app bar's styles.css (compiled lib);
+// the package's CSS-module names of the app bar's stylesheet (compiled lib);
 // ./index.css is imported by styles/global/index.css at the place of the
 // package's file
 const appBarClassNames = {

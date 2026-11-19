@@ -4,8 +4,9 @@
 // rendered twice (Q-089), the hook order and the function names with their
 // displayName statics, then Header.useSearchBar. AppBar, Logo, Icon and the
 // search bar (DU-08 Select) are the ports; Button is the package's until it
-// leaves at 7.F. The frozen class names live in ./class-names.ts; ./styles.css
-// is imported by styles/global/index.css at the place of the package's file.
+// leaves at 7.F. The frozen class names live in ./class-names.ts; the
+// stylesheet beside it is imported by styles/global/index.css at the place of
+// the package's file.
 import React, { useCallback, useEffect, useState } from 'react'
 import { Button } from '@oacore/design'
 

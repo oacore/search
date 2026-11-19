@@ -1,8 +1,8 @@
-// the package's CSS-module names of the header's styles.css, with the dashed
-// and the camel-case keys of the compiled lib; ./styles.css is imported by
-// styles/global/index.css at the place of the package's file. The header
-// reads memberMenuText and communitiesMenuItem too: they are not in the
-// stylesheet, so those classes are undefined (kept)
+// the package's CSS-module names of the header's stylesheet, with the dashed
+// and the camel-case keys of the compiled lib; the stylesheet beside this
+// file is imported by styles/global/index.css at the place of the package's
+// file. The header reads memberMenuText and communitiesMenuItem too: they are
+// not in the stylesheet, so those classes are undefined (kept)
 const headerClassNames: Record<string, string> = {
   'container': 'styles-container-1KefU',
   'nav': 'styles-nav-1DaTS',
