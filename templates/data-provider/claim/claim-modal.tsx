@@ -1,10 +1,11 @@
 import React from 'react'
-import { Modal, Button, TextField } from '@oacore/design'
+import { Modal, TextField } from '@oacore/design'
 
 import useInput from '../hooks/use-input'
 import styles from './styles.module.css'
 
 import * as classNames from 'components/common/class-names/namespace'
+import Button from 'components/common/button'
 
 const ClaimModal = ({
   contactData,

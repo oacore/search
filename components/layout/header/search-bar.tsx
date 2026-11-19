@@ -10,7 +10,6 @@ import React, { useEffect, useState, useCallback, useRef } from 'react'
 // declares it when the package leaves
 // eslint-disable-next-line import/no-extraneous-dependencies
 import { throttle } from 'throttle-debounce'
-import { Button } from '@oacore/design'
 
 import headerClassNames from './class-names'
 import { HEADER_ACTIONS } from './context'
@@ -22,6 +21,7 @@ import * as classNames from 'components/common/class-names/namespace'
 import Icon from 'components/common/icon'
 import Select from 'components/common/select'
 import { useDesignContext } from 'components/layout/design-provider'
+import Button from 'components/common/button'
 
 export const useSearchBar = (config?: any, { isHidden = true } = {}) => {
   const [

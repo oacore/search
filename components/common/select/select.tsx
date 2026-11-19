@@ -2,7 +2,7 @@
 // eslint-disable-next-line import/no-extraneous-dependencies
 import PropTypes from 'prop-types'
 import React, { useEffect, useState, useCallback, useRef, memo } from 'react'
-import { Form, Button } from '@oacore/design'
+import { Form } from '@oacore/design'
 
 import AdvancedSearch from './advanced-search'
 import canUseDOM from './can-use-dom'
@@ -12,6 +12,7 @@ import useOptions from './hooks/use-options'
 
 import * as classNames from 'components/common/class-names/namespace'
 import Icon from 'components/common/icon'
+import Button from 'components/common/button'
 
 const Select: any = memo(
   ({

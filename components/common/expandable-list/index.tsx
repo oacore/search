@@ -2,13 +2,13 @@
 // expandable-list/expandable-list.jsx (bbc35a0; no vendor/CHANGES.md row).
 // The useCallback after the early return is kept (60 §6 row 9, Q-047, Q-074):
 // a mounted list that crosses 4 children crashes with React #310. The show-more
-// button is the package's Button until it leaves at 7.F
+// button is the DU-03 antd Button (7.2.DU-03)
 import React, { useState, useEffect, useRef, useCallback } from 'react'
-import { Button } from '@oacore/design'
 
 import expandableListClassNames from './class-names'
 
 import * as classNames from 'components/common/class-names/namespace'
+import Button from 'components/common/button'
 
 const ExpandableListItem = ({ children, ...htmlProps }: any) => (
   <li {...htmlProps}>{children}</li>

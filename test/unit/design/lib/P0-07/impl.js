@@ -181,18 +181,21 @@ IMPLS.port = () => {
 // `antd` = the ports with the 7.2 antd units in place of theirs, through the
 // paths the app imports them from: DU-21 ProgressSpinner on antd Spin
 // (components/common/progress-spinner, in place of ProgressSpinner in every
-// barrel) and DU-13 DataProviderLogo on antd Avatar
+// barrel), DU-13 DataProviderLogo on antd Avatar
 // (components/common/data-provider-logo, in place of DataProviderLogo in every
-// barrel and in lib/elements/logo)
+// barrel and in lib/elements/logo) and DU-03 Button on antd Button
+// (components/common/button, in place of Button in every barrel)
 IMPLS.antd = () => {
   const port = IMPLS.port()
   const ProgressSpinner = require('components/common/progress-spinner').default
   const DataProviderLogo =
     require('components/common/data-provider-logo').default
+  const Button = require('components/common/button').default
   const root = {
     ...port.paths['@oacore/design'],
     ProgressSpinner,
     DataProviderLogo,
+    Button,
   }
   return {
     ...port,
@@ -205,13 +208,19 @@ IMPLS.antd = () => {
         ...port.paths['@oacore/design/lib/elements'],
         ProgressSpinner,
         DataProviderLogo,
+        Button,
       },
       '@oacore/design/lib/elements/logo': {
         ...port.paths['@oacore/design/lib/elements/logo'],
         DataProviderLogo,
       },
     },
-    components: { ...port.components, ProgressSpinner, DataProviderLogo },
+    components: {
+      ...port.components,
+      ProgressSpinner,
+      DataProviderLogo,
+      Button,
+    },
   }
 }
 

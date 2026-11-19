@@ -8,7 +8,10 @@
 // indicator draws with the design CSS)
 // DU-13 DataProviderLogo: Avatar (its root and image rules; the box and the
 // image draw with the design CSS)
+// DU-03 Button: Button, text variant (its rules are scoped to antd's hash
+// class, which the unit's element does not keep; the design CSS draws it)
 module.exports = (h) => [
   h('spin', { key: 'du-21' }),
   h('avatar', { key: 'du-13' }),
+  h('button', { key: 'du-03', color: 'default', variant: 'text' }),
 ]

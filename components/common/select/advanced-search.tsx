@@ -1,15 +1,15 @@
 // DU-08 advanced search, ported from @oacore/design
 // src/modules/header/advanced-search.jsx (bbc35a0; no vendor/CHANGES.md row):
 // a memo of an anonymous function, the wrapper class undefined as in the lib.
-// Icon is the port; Button is the package's until it leaves at 7.F.
+// Icon is the port; Button is the DU-03 antd unit (7.2.DU-03).
 // ./advanced-search.css (the global ul reset, 60 §6 row 5, Q-068) is imported
 // by styles/global/index.css at the place of the package's file
 import React, { memo } from 'react'
-import { Button } from '@oacore/design'
 
 import { advancedSearchClassNames } from './class-names'
 
 import Icon from 'components/common/icon'
+import Button from 'components/common/button'
 
 const ACTION_BUTTONS_VALUES = ['doi', 'title', 'oai', 'issn']
 
