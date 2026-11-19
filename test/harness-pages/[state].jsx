@@ -50,6 +50,7 @@ import PortSearchResult from 'components/common/search-result'
 import PortSelect from 'components/common/select'
 import PortHeader from 'components/layout/header'
 import AntdProgressSpinner from 'components/common/progress-spinner'
+import filterStyles from 'modules/filters/styles.module.css'
 
 const DESIGN = {
   Button,
@@ -649,6 +650,18 @@ const STATES = {
     <I.ProgressSpinner value={50} max={100} className="extra">
       <title>Loading</title>
     </I.ProgressSpinner>
+  ),
+  // the app's call shape (modules/filters/loading-block.tsx Box): the spinner
+  // as a flex item of the loading box, beside its 'Loading' span
+  'du-21-loading-box': (I) => (
+    <div style={{ position: 'relative', height: '19rem' }}>
+      <div
+        className={`${filterStyles['filter-box']} ${filterStyles['loading-box']}`}
+      >
+        <I.ProgressSpinner />
+        <span>Loading</span>
+      </div>
+    </div>
   ),
   'du-22-four-items': (I) => (
     <I.ExpandableList aria-label="Fruit">

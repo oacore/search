@@ -12,6 +12,8 @@
 import React, { forwardRef } from 'react'
 import Spin from 'antd/es/spin'
 
+import styles from './styles.module.css'
+
 import * as classNames from 'components/common/class-names/namespace'
 
 // the package's CSS-module names (spinner and indeterminate)
@@ -61,7 +63,9 @@ const Indicator = ({ svg }: any) => {
 }
 
 // Spin's root: no box, the parent's inherited values (antd's reset sets
-// color, font and list-style there)
+// color, font and list-style there); where display: contents is not supported
+// the root's class makes it an inline flex box of the SVG's size
+// (styles.module.css)
 const ROOT = {
   display: 'contents',
   color: 'inherit',
@@ -79,6 +83,7 @@ const ProgressSpinner = forwardRef(
       delay={0}
       fullscreen={false}
       percent={undefined}
+      className={styles.root}
       style={ROOT}
       aria-live={undefined}
       aria-busy={undefined}

@@ -21,6 +21,11 @@
 // (a MutationObserver covers the parser's). Before the shot a sweep of all sheets must find nothing left.
 // c4 is the known answer of the emulation (a probe page: a parser, a linked, an attached and a rewritten
 // <style>, each with a layered, a :where() and a plain rule). Each antd unit is 0 px under both.
+// CONTENTS (7.2.DU-21, the .browserslistrc versions without display: contents: bb 7, bb 10, ie_mob 10 and 11):
+// `none` removes the inline display: contents of every antd root (`.ant-spin`) before the shot, as those
+// browsers drop it, so the unit's fallback (components/common/progress-spinner/styles.module.css) lays it out;
+// `bare` (the known negative) also removes the root's non-antd class tokens, so the root is a plain block box
+// and the shot must differ. Combine with CASCADE=nowhere for the browsers that also lack :where().
 // Runtime sheets (80 per-PR item 1): once styles/global/antd/extract-paths.json lists any path, the page
 // holds no antd component <style> after a state is opened (only the css-var sheets, data-token-hash): an
 // extracted (unlayered) rule would beat a runtime one in @layer antd whatever the specificity.
@@ -39,6 +44,9 @@ const IMPL = process.env.IMPL || 'design'
 const CASCADE = process.env.CASCADE || ''
 if (!['', 'nolayer', 'nowhere'].includes(CASCADE))
   throw new Error(`T-802: unknown CASCADE ${CASCADE}`)
+const CONTENTS = process.env.CONTENTS || ''
+if (!['', 'none', 'bare'].includes(CONTENTS))
+  throw new Error(`T-802: unknown CONTENTS ${CONTENTS}`)
 const EXTRACTED = Object.keys(
   JSON.parse(
     fs.readFileSync(
@@ -155,6 +163,7 @@ const CAPTURES = [
   C('du-21-indeterminate'),
   C('du-21-determinate'),
   C('du-21-value-of-max'),
+  C('du-21-loading-box'),
   C('du-22-four-items'),
   C('du-22-six-items'),
   C('du-22-six-items', { name: 'du-22-expanded', action: 'focus-more' }),
@@ -572,13 +581,39 @@ const expectNoRuntimeSheets = async (page) => {
   expect(sheets, 'antd component <style> elements at runtime').toEqual([])
 }
 
+// CONTENTS: the antd roots lose display: contents (and with `bare` their own class tokens); the count goes to
+// an annotation, and a DU-21 state of IMPL=antd must have had one
+const dropContents = async (page, c) => {
+  if (!CONTENTS) return
+  const n = await page.evaluate((mode) => {
+    let k = 0
+    for (const el of document.querySelectorAll('.ant-spin')) {
+      if (el.style.getPropertyValue('display') !== 'contents') continue
+      el.style.removeProperty('display')
+      if (mode === 'bare')
+        [...el.classList]
+          .filter((t) => !t.startsWith('ant-') && !t.startsWith('css-'))
+          .forEach((t) => el.classList.remove(t))
+      k += 1
+    }
+    return k
+  }, CONTENTS)
+  test.info().annotations.push({
+    type: 'contents',
+    description: `${CONTENTS} ${n}`,
+  })
+  if (IMPL === 'antd' && c.id.startsWith('du-21-'))
+    expect(n, `${CONTENTS}: antd roots without display: contents`).toBe(1)
+}
+
 async function captureState(page, p2Env, c, width) {
-  if (process.env.RECORD === '1' && IMPL !== 'design')
+  if (process.env.RECORD === '1' && (IMPL !== 'design' || CONTENTS))
     throw new Error('T-802: captures are recorded only with IMPL=design')
   const root = await openState(page, p2Env, c, width)
   await act(page, c)
   await settleAnimations(page)
   await expectCascade(page)
+  await dropContents(page, c)
   const target = targetOf(page, root, c)
   if (target !== page) await expect(target).toBeVisible()
   await expectPixelExact(target, `${c.name}-${width}.png`, { fullPage: false })
