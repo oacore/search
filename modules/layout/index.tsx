@@ -1,5 +1,4 @@
 import React from 'react'
-import { Footer } from '@oacore/design'
 
 import Container from './container'
 import AppBar from './app-bar'
@@ -7,6 +6,7 @@ import AppBar from './app-bar'
 import styles from './styles.module.css'
 
 import LoadingBar from 'components/common/loading-bar'
+import Footer from 'components/layout/footer'
 
 const Layout = ({ children, loading, isSearchPage }: any) => (
   <Container>

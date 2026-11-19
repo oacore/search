@@ -82,7 +82,8 @@ const IMPLS = {
 // every barrel), DU-16 SearchResult (components/common/search-result, in place
 // of SearchResult in every barrel), DU-17 Cookies, CookiesProvider and
 // useCookie (components/common/cookies, its cookies-provider and use-cookies,
-// in place of them in the root and lib/elements barrels)
+// in place of them in the root and lib/elements barrels), DU-18 Footer
+// (components/layout/footer, in place of Footer in every barrel)
 IMPLS.port = () => {
   const design = IMPLS.design()
   const classNamesNamespace = require('components/common/class-names/namespace')
@@ -99,6 +100,7 @@ IMPLS.port = () => {
   const CookiesProvider =
     require('components/common/cookies/cookies-provider').default
   const { useCookie } = require('components/common/cookies/use-cookies')
+  const Footer = require('components/layout/footer').default
   const root = {
     ...design.paths['@oacore/design'],
     Icon,
@@ -111,6 +113,7 @@ IMPLS.port = () => {
     Cookies,
     CookiesProvider,
     useCookie,
+    Footer,
   }
   return {
     ...design,
@@ -129,6 +132,7 @@ IMPLS.port = () => {
         Histoslider,
         Cookies,
         CookiesProvider,
+        Footer,
       },
       '@oacore/design/lib/modules': {
         ...design.paths['@oacore/design/lib/modules'],
@@ -152,6 +156,7 @@ IMPLS.port = () => {
       SearchResult,
       Cookies,
       CookiesProvider,
+      Footer,
     },
     useCookie,
     classNamesNamespace,

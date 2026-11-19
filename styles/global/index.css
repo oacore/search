@@ -28,7 +28,7 @@
 @import "elements/carousel/carousel.css";
 @import "pending/elements/fieldset/fieldset.css";
 @import "../../components/common/histoslider/histoslider.css";
-@import "elements/footer/footer.css";
+@import "../../components/layout/footer/footer.css";
 @import "../../components/common/cookies/cookies.css";
 @import "../../components/common/math-markdown/math-markdown.css";
 @import "elements/switch/switch.css";
