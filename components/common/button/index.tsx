@@ -92,13 +92,17 @@ const Button = forwardRef(
     // href, the caller's props), with antd's class names (less the hash),
     // click handler, disabled state, style and ref; the caller's children as
     // the design's element holds them (as arguments, an array of children
-    // would be a keyed list)
+    // would be a keyed list). The class name is a classNames instance, as in
+    // the design: a new object on every render, so React sets the class
+    // attribute again on each render, as it does for the design's element
     // eslint-disable-next-line react/no-children-prop
     return React.createElement(element.type, {
-      className: antd.className
-        .split(' ')
-        .filter((token: string) => token !== hashId)
-        .join(' '),
+      className: classNames.use(
+        antd.className
+          .split(' ')
+          .filter((token: string) => token !== hashId)
+          .join(' ')
+      ),
       href: isLink ? (antd.href ?? undefined) : href,
       ...restProps,
       onClick: antd.onClick,
