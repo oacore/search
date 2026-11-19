@@ -46,6 +46,7 @@ import PortIcon from 'components/common/icon'
 import PortLoadingBar from 'components/common/loading-bar'
 import PortMathMarkdown from 'components/common/math-markdown'
 import PortMetadataList from 'components/common/metadata-list'
+import PortSearchResult from 'components/common/search-result'
 
 const DESIGN = {
   Button,
@@ -75,7 +76,8 @@ const DESIGN = {
 // DU-12 MetadataList: components/common/metadata-list, DU-22 ExpandableList:
 // components/common/expandable-list, DU-20 MathMarkdown:
 // components/common/math-markdown, DU-19 Histoslider:
-// components/common/histoslider)
+// components/common/histoslider, DU-16 SearchResult:
+// components/common/search-result)
 const IMPLS = {
   design: DESIGN,
   port: {
@@ -86,6 +88,7 @@ const IMPLS = {
     ExpandableList: PortExpandableList,
     MathMarkdown: PortMathMarkdown,
     Histoslider: PortHistoslider,
+    SearchResult: PortSearchResult,
   },
 }
 

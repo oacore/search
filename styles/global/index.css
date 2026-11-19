@@ -33,7 +33,7 @@
 @import "../../components/common/math-markdown/math-markdown.css";
 @import "elements/switch/switch.css";
 
-@import "modules/search-result/index.css";
+@import "../../components/common/search-result/index.css";
 @import "modules/select/select.css";
 @import "pending/modules/popover/popover.css";
 @import "pending/modules/modal/modal.css";
