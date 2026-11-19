@@ -9269,6 +9269,7 @@
   step: '7.1.3'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+  withdrawn: 'superseded by AD-846, which adds the six components/common/metadata-list directives (7.1.5): 47 in 34, 2026-11-19'
 - id: AD-844
   kind: product
   test: T-016
@@ -9289,5 +9290,16 @@
   reason: "T-016 c2. Step 7.1.4 (DV8): modules/layout/index.tsx and templates/search/index.tsx import components/common/loading-bar, which joins its classes with components/common/class-names (it extends the vendored class until 7.F); four server bundles that did not hold that module now list its external. externals [] (AD-140) holds; the client still bundles the 108 design modules. Visitor effect: none."
   ref: [OD-31]
   step: '7.1.4'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-846
+  kind: product
+  test: T-001
+  key: "c1 inline directives: count and INLINE_DISABLES"
+  from: "41 directives in 32 application files (AD-843)"
+  to: "47 directives in 34 application files: AD-843's 41 in 32 plus the rows components/common/metadata-list/index.tsx import/no-extraneous-dependencies 1 and react/require-default-props 1, components/common/metadata-list/metadata-list-item.tsx import/no-extraneous-dependencies 1 and react/require-default-props 3"
+  reason: "T-001 c1. Step 7.1.5 (DV8, DU-12 MetadataList port): both port files import prop-types, which still comes with @oacore/design until 7.F declares it, and keep the design's optional prop types (className; itemProp, itemScope, itemType) without default props (the package has none, and defaultProps would add a static); each is disabled inline on its line. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.5'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
