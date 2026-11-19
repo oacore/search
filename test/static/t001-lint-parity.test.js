@@ -180,7 +180,7 @@ const OLD_TO_NEW = {
     ],
   ],
 }
-// the 63 inline directives of the application files: (path, rule, count); a
+// the 70 inline directives of the application files: (path, rule, count); a
 // comment that names two rules (modules/dropdown/index.jsx) adds two rows
 const INLINE_DISABLES = [
   ['api/data-provider.js', 'camelcase', 2],
@@ -283,6 +283,24 @@ const INLINE_DISABLES = [
     'components/common/metadata-list/metadata-list-item.tsx',
     'react/require-default-props',
     3,
+  ],
+  ['components/common/search-result/index.tsx', '@next/next/no-img-element', 1],
+  [
+    'components/common/search-result/index.tsx',
+    'import/no-extraneous-dependencies',
+    1,
+  ],
+  ['components/common/search-result/index.tsx', 'no-console', 1],
+  [
+    'components/common/search-result/index.tsx',
+    'react-hooks/rules-of-hooks',
+    2,
+  ],
+  ['components/common/search-result/index.tsx', 'react/no-array-index-key', 1],
+  [
+    'components/common/search-result/index.tsx',
+    'react/require-default-props',
+    1,
   ],
   ['hooks/use-analytics.js', 'no-console', 1],
   ['hooks/use-copy-to-clipboard.js', 'consistent-return', 1],
@@ -669,14 +687,14 @@ describe('T-001 @P0 lint parity', () => {
     expect(report.outside).toEqual([])
   })
 
-  test('T-001 c1 @P0 63 inline eslint-disable directives in 40 application files', () => {
+  test('T-001 c1 @P0 70 inline eslint-disable directives in 41 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(63) // AD-849
+    expect(scan.comments).toBe(70) // AD-850
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    expect(report.disables.total).toBe(63) // AD-849
+    expect(report.disables.total).toBe(70) // AD-850
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(40) // AD-849
+    expect(report.disables.files).toBe(41) // AD-850
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })

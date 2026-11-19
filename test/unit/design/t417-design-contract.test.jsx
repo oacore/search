@@ -1114,6 +1114,190 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(H.defaultProps).toBeUndefined()
   })
 
+  test('T-417 c1 @P0 SearchResult (DU-16): card markup, variants, className join, prop spread, links, recommended header, footnote, logos, failed logo fetch, ref and statics', async () => {
+    const markup = (element) => ReactDOMServer.renderToStaticMarkup(element)
+    const R = I.SearchResult
+    const card = 'card-container-11P0y card-elevated-1Clhn'
+    const container = 'styles-container-2Sli1'
+    const group = 'metadata-list-group-1lOSg'
+    const empty = 'metadata-list-empty-1hpLJ'
+    const item = (id, scope, label, value, extra = '') =>
+      `<div class="${group}${value ? '' : ` ${empty}`}"><dt id="${id}-${scope}-title">${label}</dt><dd aria-labelledby="${id}-${scope}-title"${extra}>${value}</dd></div>`
+    const caption = (text) =>
+      `<span class="styles-thumbnail-caption-2Qdvz">${text}</span>`
+    // no data: the defaults, a missing full text, empty items and caption
+    expect(markup(<R id="a" />)).toBe(
+      `<div class="${card} ${container} styles-full-text-missing-itR-a" id="work-a" itemScope="" itemType="https://schema.org/ScholarlyArticle"><header class="styles-header-13tcI"><h3 class="styles-title-1k6Ib" itemProp="name"></h3><div class="group-group-2Ka5T"></div></header><dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8"><div class="${group}"><dt id="a-author-title">Author</dt><dd aria-labelledby="a-author-title"><ol class="expandable-list-list-2znM0" aria-label="Author"></ol></dd></div>${item(
+        'a',
+        'venue',
+        'Publication venue',
+        ''
+      )}${item(
+        'a',
+        'publication-date',
+        'Publication date',
+        '',
+        ' itemProp="datePublished"'
+      )}${item(
+        'a',
+        'field',
+        'Field of study',
+        '',
+        ' itemProp="about"'
+      )}</dl><figure class="styles-thumbnail-1xurx"><a><img itemProp="image" alt="" loading="lazy"/>${caption(
+        ''
+      )}</a></figure><div class="styles-content-35LN7" itemProp="abstract"><span></span></div><div class="styles-footnote-2WLsl"></div></div>`
+    )
+    // the other props spread after the card's own (itemType is overridden);
+    // className joined after the variant and recommended classes; the
+    // recommended header; redirect links with searchId; only the first comma
+    // of a name is replaced; a date is stringified; a provider without a name
+    // has no footnote entry; the linked title goes through MathMarkdown
+    expect(
+      markup(
+        <R
+          id="b"
+          className="x y"
+          title="t"
+          itemType="over"
+          data-x="1"
+          searchId="s"
+          renderRedirectLink
+          useLogo={false}
+          data={{
+            workId: 7,
+            title: 'T',
+            author: [{ name: 'Doe, Jane, X' }],
+            fullTextLink: 'https://x.org/a',
+            metadataLink: '/m',
+            isRecommended: true,
+            publicationDate: 2020,
+            dataProviders: [{ id: 1, name: 'P1' }, { id: 2 }],
+          }}
+        >
+          abs
+        </R>
+      )
+    ).toBe(
+      `<div class="${card} ${container} styles-full-text-linked-1RAey styles-container-recommended-2a9gS x y" id="work-b" itemScope="" itemType="over" title="t" data-x="1"><div class="styles-text-upper-header-3Z0Zx">Recommended from our members</div><header class="styles-header-13tcI"><h3 class="styles-title-1k6Ib" itemProp="name"><a href="/m"><span>T</span></a></h3></header><dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8"><div class="${group}"><dt id="b-author-title">Author</dt><dd aria-labelledby="b-author-title"><ol class="expandable-list-list-2znM0" aria-label="Author"><li itemProp="author" itemScope="" itemType="https://schema.org/Person"><a href="/search?q=author:(Doe, Jane, X)&amp;t=s-7" class="styles-link-ezM5z"><span itemProp="name">Doe  Jane, X</span></a></li></ol></dd></div>${item(
+        'b',
+        'venue',
+        'Publication venue',
+        ''
+      )}${item(
+        'b',
+        'publication-date',
+        'Publication date',
+        '2020',
+        ' itemProp="datePublished"'
+      )}${item(
+        'b',
+        'field',
+        'Field of study',
+        '',
+        ' itemProp="about"'
+      )}</dl><figure class="styles-thumbnail-1xurx"><a href="https://x.org/a"><img itemProp="image" alt="" loading="lazy"/>${caption(
+        'Full text link'
+      )}</a></figure><div class="styles-content-35LN7" itemProp="abstract"><span>abs</span></div><div class="styles-footnote-2WLsl"><div itemProp="publisher" itemScope="" itemType="https://schema.org/Organization" class="styles-data-provider-DvgWY"><a href="/data-providers/1?t=s-7" class="styles-repository-link-xUkbI"><span itemProp="name">P1</span></a></div></div></div>`
+    )
+    const head = (element) => markup(element).match(/^<div class="([^"]*)"/)[1]
+    const fig = (element) =>
+      markup(element).match(/<figure[^>]*>(.*)<\/figure>/)[1]
+    // className as a classNames instance; an empty instance adds no space
+    expect(
+      head(<R id="c" className={impl.classNamesNamespace.use('z')} />)
+    ).toBe(`${card} ${container} styles-full-text-missing-itR-a z`)
+    expect(head(<R id="c" className={impl.classNamesNamespace.use()} />)).toBe(
+      `${card} ${container} styles-full-text-missing-itR-a`
+    )
+    // a link containing 'core' is hosted ("Get PDF"); no link with a title is
+    // "No full text"; isRecommended false adds nothing
+    const hosted = { title: 'H', fullTextLink: '//core.ac.uk/x' }
+    expect(head(<R id="d" data={hosted} />)).toBe(
+      `${card} ${container} styles-full-text-hosted-Zi-vo`
+    )
+    expect(fig(<R id="d" data={hosted} />)).toBe(
+      `<a href="//core.ac.uk/x"><img itemProp="image" alt="" loading="lazy"/>${caption(
+        'Get PDF'
+      )}</a>`
+    )
+    expect(fig(<R id="d" data={{ title: 'M', isRecommended: false }} />)).toBe(
+      `<a><img itemProp="image" alt="" loading="lazy"/>${caption(
+        'No full text'
+      )}</a>`
+    )
+    // no metadataLink: the title is plain text; renderRedirectLink without
+    // searchId (or searchId without renderRedirectLink) gives plain links
+    const plain = {
+      workId: 9,
+      title: 'Plain $x$',
+      author: [{ name: 'A, B' }],
+      dataProviders: [{ id: 3, name: 'P3' }],
+    }
+    for (const props of [{ renderRedirectLink: true }, { searchId: 's' }]) {
+      const html = markup(<R id="e" useLogo={false} {...props} data={plain} />)
+      expect(html).toMatch(
+        '<h3 class="styles-title-1k6Ib" itemProp="name">Plain $x$</h3>'
+      )
+      expect(html).toMatch('href="/search?q=author:(A, B)" class=')
+      expect(html).toMatch('href="/data-providers/3" class=')
+    }
+    // logos: one request per provider; a 404 and a failed fetch show no
+    // logo, the failure is logged with console.log
+    const { http, HttpResponse } = require('msw')
+    const missing = 'https://api.core.ac.uk/data-providers/4/logo'
+    const failing = 'https://api.core.ac.uk/data-providers/5/logo'
+    server.use(
+      http.get(missing, () => new HttpResponse(null, { status: 404 })),
+      http.get(failing, () => HttpResponse.error())
+    )
+    const logged = jest.spyOn(console, 'log').mockImplementation(() => {})
+    let view
+    try {
+      view = await mount(
+        <R
+          id="f"
+          data={{
+            title: 'L',
+            dataProviders: [
+              PROVIDER_A,
+              { id: 4, name: 'Missing' },
+              { id: 5, name: 'E' },
+            ],
+          }}
+        />
+      )
+      expect(logged).toHaveBeenCalledTimes(1)
+      expect(logged.mock.calls[0][0]).toBeInstanceOf(TypeError)
+    } finally {
+      logged.mockRestore()
+    }
+    const a = `https://api.core.ac.uk/data-providers/${PROVIDER_A.id}/logo`
+    expect(requests.map((r) => r.url)).toEqual([a, missing, failing])
+    expect(view.container.querySelector('header').lastChild.outerHTML).toBe(
+      `<div class="group-group-2Ka5T"><div class="data-provider-sm-6ZNTy data-provider-circle-1YXHk"><img alt="${PROVIDER_A.name}" class="data-provider-image-2JFrU" src="${a}"></div></div>`
+    )
+    view.unmount()
+    // a ref is spread with the other props into the Card
+    const ref = React.createRef()
+    view = await mount(<R id="g" ref={ref} useLogo={false} />)
+    expect(ref.current).toBe(view.container.firstChild)
+    view.unmount()
+    // a plain function; the statics in the package's order
+    expect(typeof R).toBe('function')
+    expect(R.name).toBe('SearchResult')
+    expect(R.displayName).toBe('SearchResult')
+    expect(Object.keys(R)).toEqual(['displayName', 'propTypes'])
+    expect(Object.keys(Reflect.get(R, 'propTypes'))).toEqual([
+      'id',
+      'searchId',
+      'useLogo',
+      'renderRedirectLink',
+      'data',
+    ])
+    expect(R.defaultProps).toBeUndefined()
+  })
+
   test('T-417 c1 @P0 useCookie: absent cookies give the declared defaults, "true"/"false" become booleans, other values stay strings', async () => {
     const Probe = ({ name }) => (
       <output data-name={name}>{String(impl.useCookie(name))}</output>

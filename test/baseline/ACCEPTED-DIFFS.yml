@@ -9339,3 +9339,26 @@
   step: '7.1.8'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+  withdrawn: 'superseded by AD-850, which adds the seven components/common/search-result directives (7.1.9): 70 in 41, 2026-11-19'
+- id: AD-850
+  kind: product
+  test: T-001
+  key: "c1 inline directives: count and INLINE_DISABLES"
+  from: "63 directives in 40 application files (AD-849)"
+  to: "70 directives in 41 application files: AD-849's 63 in 40 plus the rows components/common/search-result/index.tsx @next/next/no-img-element 1, import/no-extraneous-dependencies 1, no-console 1, react-hooks/rules-of-hooks 2, react/no-array-index-key 1 and react/require-default-props 1"
+  reason: "T-001 c1. Step 7.1.9 (DV8, DU-16 SearchResult port): the port keeps the logo hooks inside dataProviders.map (60 §6 row 10, Q-047, Q-090), the package's own no-console and react/no-array-index-key directives, its plain lazy img and its optional prop types without default props (defaultProps would add a static); prop-types comes with @oacore/design until 7.F. Each is disabled inline. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.9'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-851
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-16 port (7.1.9): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list that follows AD-845)"
+  from: "AD-845's list: 33 entries, none external commonjs @oacore/design/lib/elements/link"
+  to: "37 entries: AD-845's 33 plus 4 entries external commonjs @oacore/design/lib/elements/link; the other entries unchanged"
+  reason: "T-016 c2. Step 7.1.9 (DV8): components/common/search-result renders the vendored BaseLink, whose only export path is @oacore/design/lib/elements/link (the package's SearchResult reads it from the same file), until 7.F; the four server bundles that hold the port now list that external. externals [] (AD-140) holds; the client still bundles the 108 design modules. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.9'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'

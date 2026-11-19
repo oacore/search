@@ -1,10 +1,10 @@
 import React from 'react'
-import { SearchResult } from '@oacore/design'
 import { useRouter } from 'next/router'
 
 import styles from './styles.module.css'
 import { checkType } from '../../utils/data-providers-transform'
 
+import SearchResult from 'components/common/search-result'
 import { formatDate } from 'utils/helpers'
 import useDateTimeZone from 'hooks/use-date-time-zone'
 
