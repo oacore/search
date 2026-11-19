@@ -9321,8 +9321,8 @@
   test: T-001
   key: "c1 inline directives: count and INLINE_DISABLES"
   from: "49 directives in 35 application files (AD-847)"
-  to: "55 directives in 37 application files: AD-847's 49 in 35 plus the rows components/common/math-markdown/index.tsx import/no-extraneous-dependencies 1 and react/require-default-props 1, components/common/math-markdown/utils/latexify.tsx @typescript-eslint/no-unused-vars 1, import/no-extraneous-dependencies 1, react/no-array-index-key 1 and react/no-danger 1"
-  reason: "T-001 c1. Step 7.1.7 (DV8, DU-20 MathMarkdown port): the port keeps the package's two directives (react/no-array-index-key, react/no-danger) and its unused catch binding; prop-types and katex come with @oacore/design until 7.F; the defaults stay inside the component (CS-R19-3), not as defaultProps. Each is disabled inline. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
+  to: "55 directives in 37 application files: AD-847's 49 in 35 plus the rows components/common/math-markdown/index.tsx import/no-extraneous-dependencies 1 and react/require-default-props 1, components/common/math-markdown/utils/latexify.tsx @typescript-eslint/no-unused-vars 1, import/extensions 1 and import/no-extraneous-dependencies 1 (one comment), react/no-array-index-key 1 and react/no-danger 1"
+  reason: "T-001 c1. Step 7.1.7 (DV8, DU-20 MathMarkdown port): the port keeps the package's two directives (react/no-array-index-key, react/no-danger) and its unused catch binding; prop-types and katex come with @oacore/design until 7.F, and katex's CommonJS build is imported by its file name so the bundle keeps the one katex module the package requires; the defaults stay inside the component (CS-R19-3), not as defaultProps. Each is disabled inline. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
   ref: [OD-31]
   step: '7.1.7'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'

@@ -223,6 +223,11 @@ const INLINE_DISABLES = [
   ],
   [
     'components/common/math-markdown/utils/latexify.tsx',
+    'import/extensions',
+    1,
+  ],
+  [
+    'components/common/math-markdown/utils/latexify.tsx',
     'import/no-extraneous-dependencies',
     1,
   ],
