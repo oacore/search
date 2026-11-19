@@ -43,6 +43,7 @@ import { Popover } from '@oacore/design/lib/modules'
 import PortExpandableList from 'components/common/expandable-list'
 import PortIcon from 'components/common/icon'
 import PortLoadingBar from 'components/common/loading-bar'
+import PortMathMarkdown from 'components/common/math-markdown'
 import PortMetadataList from 'components/common/metadata-list'
 
 const DESIGN = {
@@ -71,7 +72,8 @@ const DESIGN = {
 // the paths the app now imports them from (DU-02 Icon:
 // components/common/icon, DU-14 LoadingBar: components/common/loading-bar,
 // DU-12 MetadataList: components/common/metadata-list, DU-22 ExpandableList:
-// components/common/expandable-list)
+// components/common/expandable-list, DU-20 MathMarkdown:
+// components/common/math-markdown)
 const IMPLS = {
   design: DESIGN,
   port: {
@@ -80,6 +82,7 @@ const IMPLS = {
     LoadingBar: PortLoadingBar,
     MetadataList: PortMetadataList,
     ExpandableList: PortExpandableList,
+    MathMarkdown: PortMathMarkdown,
   },
 }
 
