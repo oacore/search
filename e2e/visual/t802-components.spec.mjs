@@ -9,6 +9,9 @@
 //    IMPL=design (`npm run e2e:record -- --run <id> --provisional --project visual -g 'T-802'`; host
 //    baseline on this machine until B0);
 // c3 the DU-08 edge states: 0, 1, 11 options, a long option, an empty query (menu open, both widths).
+// DU-09 since 7.1.12: the client build resolves the vendored header.js to the port
+// (next.config.js), so the IMPL=design states du-09-bar-* run the port's code on the client and
+// IMPL=design equals the port there; DU-09's evidence is the frozen 7.0 captures (c2) and T-417 c1.
 // The harness page path is not a gateway route, so pages load through the allow-all proxy; their assets
 // (assetPrefix /static/search) are fetched through the gateway, which maps /static/search/* to the app's
 // /* exactly as in production (kube/prod/httproute.yaml).
