@@ -503,6 +503,9 @@ describe('T-016 @P0 vendored design', () => {
     // 7.2.DU-13 (DataProviderLogo on antd Avatar): templates/data-provider
     // imports components/common/data-provider-logo, so its server bundle no
     // longer lists @oacore/design/lib/elements/logo (AD-868)
+    // 7.2.DU-03 (Button on antd Button): pages/error-card imported only
+    // Button from @oacore/design/lib and now imports components/common/button,
+    // so its server bundle no longer lists that external (AD-872)
     expect([...server.bundled].sort()).toEqual(
       [
         'webpack://search/external commonjs "@oacore/design"',
@@ -515,7 +518,6 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design"',
-        'webpack://search/external commonjs "@oacore/design/lib"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib/elements"',
@@ -549,7 +551,7 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
         'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
       ].sort()
-    ) // AD-061, AD-201, AD-844, AD-845, AD-851, AD-853, AD-868
+    ) // AD-061, AD-201, AD-844, AD-845, AD-851, AD-853, AD-868, AD-872
     expect(server.externals).toEqual([]) // AD-140
   }, 300000)
 
