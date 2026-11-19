@@ -1323,6 +1323,113 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(await probe()).toEqual(['true', 'false', 'abc'])
   })
 
+  test('T-417 c1 @P0 Cookies (DU-17): popup markup, the two buttons and their cookie writes, useCookie re-renders, "false" and other strings, CookiesProvider identity and statics', async () => {
+    const writes = []
+    const setter = jest
+      .spyOn(document, 'cookie', 'set')
+      .mockImplementation(function set(value) {
+        writes.push(value)
+        Reflect.apply(
+          Object.getOwnPropertyDescriptor(Document.prototype, 'cookie').set,
+          this,
+          [value]
+        )
+      })
+    const Probe = ({ name }) => (
+      <output data-name={name}>{String(impl.useCookie(name))}</output>
+    )
+    const values = () =>
+      Array.from(document.querySelectorAll('output')).map(
+        (o) => `${o.dataset.name}=${o.textContent}`
+      )
+    const page = () => (
+      <I.CookiesProvider>
+        <Probe name="essential_cookies_allowed" />
+        <Probe name="analytics_cookies_allowed" />
+        <I.Cookies />
+      </I.CookiesProvider>
+    )
+    const popup = () => document.getElementById('cookies-popup')
+    const prevented = []
+    const onClick = (e) => prevented.push(e.defaultPrevented)
+    document.addEventListener('click', onClick)
+    try {
+      // the popup: a classNames instance as the root class, the vendored
+      // Link and Button, the agree button's id is the joined name list
+      let view = await mount(page())
+      expect(popup().outerHTML).toBe(
+        '<div class="cookies-popup-2NSSr" id="cookies-popup"><div class="cookies-popup-body-1VEen"><p>We use cookies to improve our website.</p><a href="/cookies" class="cookies-popup-link-o-JpP">Learn more</a></div><div class="cookies-popup-actions-qIUXY"><button class="button-button-3fr3r button-outlined-3dJXM cookies-popup-button-17h9a" id="essential_cookies_allowed">Essential cookies only</button><button class="button-button-3fr3r button-contained-pmIp- cookies-popup-button-17h9a" id="essential_cookies_allowed,analytics_cookies_allowed">I agree</button></div></div>'
+      )
+      expect(values()).toEqual([
+        'essential_cookies_allowed=false',
+        'analytics_cookies_allowed=false',
+      ])
+      expect(writes).toEqual([])
+      // essential only: both names removed (without a path: the current
+      // path's cookie only, an existing bug), then essential set for a year
+      // on /
+      let user = census.userSetup()
+      await user.click(screen.getByText('Essential cookies only'))
+      await settle()
+      expect(prevented).toEqual([true])
+      expect(writes).toEqual([
+        'essential_cookies_allowed=; Max-Age=0; Expires=Sun, 01 Feb 1970 00:00:01 GMT',
+        'analytics_cookies_allowed=; Max-Age=0; Expires=Sun, 01 Feb 1970 00:00:01 GMT',
+        'essential_cookies_allowed=true; Max-Age=31536000; Path=/',
+      ])
+      expect(popup()).toBeNull()
+      expect(values()).toEqual([
+        'essential_cookies_allowed=true',
+        'analytics_cookies_allowed=false',
+      ])
+      view.unmount()
+      // I agree: both removed, then both set
+      census.resetEnvironment()
+      writes.length = 0
+      prevented.length = 0
+      view = await mount(page())
+      expect(popup()).not.toBeNull()
+      user = census.userSetup()
+      await user.click(screen.getByText('I agree'))
+      await settle()
+      expect(prevented).toEqual([true])
+      expect(writes).toEqual([
+        'essential_cookies_allowed=; Max-Age=0; Expires=Sun, 01 Feb 1970 00:00:01 GMT',
+        'analytics_cookies_allowed=; Max-Age=0; Expires=Sun, 01 Feb 1970 00:00:01 GMT',
+        'essential_cookies_allowed=true; Max-Age=31536000; Path=/',
+        'analytics_cookies_allowed=true; Max-Age=31536000; Path=/',
+      ])
+      expect(popup()).toBeNull()
+      expect(values()).toEqual([
+        'essential_cookies_allowed=true',
+        'analytics_cookies_allowed=true',
+      ])
+      view.unmount()
+      // "false" is false (popup), any other string is truthy (no popup)
+      census.resetEnvironment()
+      document.cookie = 'essential_cookies_allowed=false; path=/'
+      view = await mount(page())
+      expect(popup()).not.toBeNull()
+      view.unmount()
+      census.resetEnvironment()
+      document.cookie = 'essential_cookies_allowed=abc; path=/'
+      view = await mount(page())
+      expect(popup()).toBeNull()
+      expect(values()[0]).toBe('essential_cookies_allowed=abc')
+      view.unmount()
+    } finally {
+      document.removeEventListener('click', onClick)
+      setter.mockRestore()
+    }
+    // CookiesProvider is react-cookie's own (one context with the vendored
+    // units); Cookies is a plain function without statics
+    expect(I.CookiesProvider).toBe(require('react-cookie').CookiesProvider)
+    expect(I.Cookies.name).toBe('Cookies')
+    expect(Object.keys(I.Cookies)).toEqual([])
+    expect(impl.useCookie.name).toBe('useCookie')
+    expect(Object.keys(impl.useCookie)).toEqual([])
+  })
+
   describe('T-417 c1 @P0 preserved behaviours (60 §6)', () => {
     const typeInto = async (user, input, text) => {
       await user.click(input)
