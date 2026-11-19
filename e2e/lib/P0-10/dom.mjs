@@ -73,13 +73,17 @@ export const liveHead = (page) => page.evaluate(headReader, null)
 // every attribute value (and <style> text) that contains "[object Object]".
 // Inside a replaced unit's root or portal (e2e/fixtures/replaced-units.mjs, OD-28(c)(b)) a row is keyed by the
 // unit and its tag's ordinal within the unit (`<DU-nn>/button[2]`), without class tokens, and only the census
-// tags and elements with behaviour attributes are kept: wrappers, nesting and classes may change there.
+// tags and elements with behaviour attributes are kept: wrappers, nesting and classes may change there. The
+// app's own class tokens passed into the unit (its CSS-module tokens `[name]_[local]__[hash]`) are still
+// censused: one `<DU-nn>/(app classes)` row per unit boundary with the sorted list of those tokens on the
+// boundary and every element below it, wherever the unit puts them (design, antd and `ant-` tokens left out).
 function censusReader({ source, units = [] }) {
   const doc =
     source == null
       ? document
       : new DOMParser().parseFromString(source, 'text/html')
   const BEHAVIOUR = ['type', 'form', 'disabled', 'href', 'target', 'rel']
+  const APP_MODULE = /^[A-Za-z0-9-]+_[A-Za-z0-9_-]+?__[A-Za-z0-9_-]{5}$/
   const TAGS = new Set(['button', 'a', 'input', 'form'])
   const rows = []
   const objectObject = []
@@ -101,6 +105,16 @@ function censusReader({ source, units = [] }) {
     if (entered) {
       unit = entered
       unitCounts[unit] = unitCounts[unit] || {}
+      const tokens = [el, ...el.querySelectorAll('[class]')]
+        .flatMap((e) => (e.getAttribute('class') || '').split(/\s+/))
+        .filter((t) => APP_MODULE.test(t))
+        .map((t) => t.replace(/__[A-Za-z0-9_-]{5}$/, ''))
+        .sort()
+      rows.push({
+        path: `<${unit}>/(app classes)`,
+        class: tokens.join(' '),
+        attrs: {},
+      })
     }
     // ordinals count the elements of one tag within the unit; rows come only from the census tags, img and
     // svg image/use, so added div/span wrappers move no ordinal

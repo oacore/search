@@ -4,6 +4,10 @@
 // order and behavioural attributes only: wrapper elements, nesting, class tokens, `style` and `data-*` may
 // change; behavioural attributes, roles (tags), text and order may not. A 7.2 step adds its unit:
 //   { "du": "DU-06", "root": "<CSS selector of the unit root>", "portals": ["<CSS selector>"] }
+// plus `"rcPortalDefault": true` where the unit leaves @rc-component/portal's unused default container (an
+// empty, attribute-less <div> appended to <body>, also with getContainer={false}) in the page: T-805 then
+// leaves such <body> children out. The T-805 (c1, c3, c5) and T-803 normalisers read the same entries
+// (40 §1 Styles row, §8).
 // Empty until the first unit is replaced. The list lives in replaced-units.json so that Jest (T-417) reads
 // the same entries.
 import fs from 'node:fs'

@@ -11,7 +11,11 @@
 // often it occurs and the first element that carries it. A violation is (rule id, impact, node targets); an
 // axe target is a CSS selector that can name a CSS-module class, whose hash suffix changes with the build, so
 // the selectors are keyed on the class names without it (the same normalisation as the class census of T-605:
-// `[name]_[local]`).
+// `[name]_[local]`). Replaced units (OD-28(c)(b), e2e/fixtures/replaced-units.mjs): a target element below a
+// unit's root or portal element (or the boundary itself) is keyed `<DU-nn> <role>#<n>` instead of its selector
+// (role = its role attribute, else its tag; n = its ordinal among the boundary's descendants of that role, not
+// counting role-less wrappers: display: contents, no text of their own, no ::before / ::after content), because
+// class tokens and nesting may change there; the rule, impact and number of nodes stay compared.
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -71,6 +75,68 @@ export async function runAxe(page) {
     .withRules(DUPLICATE_RULES)
     .analyze()
   return { main, dup }
+}
+
+// in-page: the unit key of each single-selector target inside a replaced unit, else null
+function unitKeysInPage({ targets, units }) {
+  const unitOf = (el) => {
+    for (const u of units)
+      if (el.matches(u.root) || (u.portals || []).some((s) => el.matches(s)))
+        return u.du
+    return null
+  }
+  const generates = (el, pe) => {
+    const c = getComputedStyle(el, pe).getPropertyValue('content')
+    return !!c && c !== 'none' && c !== 'normal'
+  }
+  const wrapper = (el) =>
+    !el.hasAttribute('role') &&
+    getComputedStyle(el).display === 'contents' &&
+    ![...el.childNodes].some((n) => n.nodeType === 3 && n.data.trim()) &&
+    !generates(el, '::before') &&
+    !generates(el, '::after')
+  const roleOf = (el) =>
+    (el.getAttribute('role') || '').trim().split(/\s+/)[0] || el.localName
+  return targets.map((t) => {
+    if (t.length !== 1 || typeof t[0] !== 'string') return null
+    let el
+    try {
+      el = document.querySelector(t[0])
+    } catch {
+      return null
+    }
+    if (!el) return null
+    let boundary = null
+    for (let e = el; e; e = e.parentElement) if (unitOf(e)) boundary = e
+    if (!boundary) return null
+    const du = unitOf(boundary)
+    if (el === boundary) return `<${du}> root`
+    const role = roleOf(el)
+    let n = 0
+    for (const d of boundary.querySelectorAll('*')) {
+      if (roleOf(d) === role && !wrapper(d)) n += 1
+      if (d === el) break
+    }
+    return `<${du}> ${role}#${n}`
+  })
+}
+
+// OD-28(c)(b): the targets of the nodes below a replaced unit keyed by unit, role and ordinal (in place); no
+// change while the list is empty
+export async function keyUnitTargets(page, results, units) {
+  if (!units.length) return results
+  const nodes = []
+  for (const r of [results.main, results.dup])
+    for (const outcome of ['violations', 'incomplete'])
+      for (const v of r[outcome]) nodes.push(...v.nodes)
+  const keys = await page.evaluate(unitKeysInPage, {
+    targets: nodes.map((n) => n.target),
+    units,
+  })
+  nodes.forEach((n, i) => {
+    if (keys[i]) n.target = [keys[i]]
+  })
+  return results
 }
 
 const nodeKey = (n) => n.target.join(' >>> ')
