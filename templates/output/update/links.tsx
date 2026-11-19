@@ -1,7 +1,8 @@
 import React from 'react'
-import { Link } from '@oacore/design/lib'
 
 import styles from './styles.module.css'
+
+import Link from 'components/common/link'
 
 const links = [
   {

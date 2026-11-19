@@ -1,5 +1,6 @@
-import { Link } from '@oacore/design'
 import React from 'react'
+
+import Link from 'components/common/link'
 
 const searchUrlFor = (id?: any) =>
   `https://core.ac.uk/search?q=repositories.id:(${id})`

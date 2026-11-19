@@ -1,13 +1,13 @@
 // DU-17 CookiesPopup, ported from @oacore/design src/elements/cookies/
-// popup.jsx (bbc35a0; no vendor/CHANGES.md row). Button is the DU-03 antd
-// unit (7.2.DU-03); Link is the package's until it leaves at 7.F
+// popup.jsx (bbc35a0; no vendor/CHANGES.md row). Button and Link are the
+// antd units (7.2.DU-03, 7.2.DU-05)
 import React from 'react'
-import { Link } from '@oacore/design'
 
 import cookiesClassNames from './class-names'
 
 import * as classNames from 'components/common/class-names/namespace'
 import Button from 'components/common/button'
+import Link from 'components/common/link'
 
 const CookiesPopup = ({ cookieItems, onSubmit, ...formProps }: any) => (
   <div

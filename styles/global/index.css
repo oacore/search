@@ -24,7 +24,7 @@
 @import "pending/elements/progress-spinner/styles.css";
 @import "../../components/common/progress-spinner/progress-spinner.css";
 @import "elements/message/message.css";
-@import "pending/elements/link/link.css";
+@import "../../components/common/link/link.css";
 @import "../../components/layout/logo/logo.css";
 @import "elements/logo/group.css";
 @import "../../components/common/data-provider-logo/data-provider.css";

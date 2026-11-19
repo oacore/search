@@ -1,5 +1,4 @@
 import React, { useEffect } from 'react'
-import { Link } from '@oacore/design/lib/elements'
 import { Popover } from '@oacore/design/lib/modules'
 import { useRouter } from 'next/router'
 import { useStore as useStoreApi } from 'zustand'
@@ -17,6 +16,7 @@ import imagePlaceholder from '../data-provider/images/Default.svg'
 import repoPlaceholder from '../data-provider/images/repoPlaceholder.svg'
 
 import Icon from 'components/common/icon'
+import Link from 'components/common/link'
 import LoadingBar from 'components/common/loading-bar'
 import classNames from 'components/common/class-names'
 import Button from 'components/common/button'
