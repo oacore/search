@@ -172,10 +172,11 @@ const pathOf = (node) => {
 
 // 7.2.DU-03: an element of a replaced unit rendered by another unit (antd's
 // Button in the Header, Select, ExpandableList and Cookies ports) keeps its
-// class tokens but antd's own (its prefix `ant-` and its css-var class; the
-// hash never reaches the element), as OD-28(c)(b) allows class tokens to
-// change there; the design's and the app's tokens stay compared
-const ANTD_CLASS_TOKEN = /^(ant-|css-var-)/
+// class tokens but antd's own (its prefix `ant-`, its css-var class and, since
+// 7.2.DU-05, whose Typography element keeps it, its hash class), as
+// OD-28(c)(b) allows class tokens to change there; the design's and the app's
+// tokens stay compared
+const ANTD_CLASS_TOKEN = /^(ant-|css-var-|css-dev-only-do-not-override-)/
 const withoutAntdTokens = (value) =>
   value
     .split(/\s+/)
