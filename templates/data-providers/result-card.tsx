@@ -1,10 +1,10 @@
 import React from 'react'
-import { Link } from '@oacore/design'
 import NextLink from 'next/link'
 
 import styles from './styles.module.css'
 
 import Icon from 'components/common/icon'
+import Link from 'components/common/link'
 import MetadataList from 'components/common/metadata-list'
 import Search from 'modules/search-layout'
 

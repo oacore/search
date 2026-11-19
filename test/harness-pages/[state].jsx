@@ -52,6 +52,7 @@ import PortHeader from 'components/layout/header'
 import AntdProgressSpinner from 'components/common/progress-spinner'
 import AntdDataProviderLogo from 'components/common/data-provider-logo'
 import AntdButton from 'components/common/button'
+import AntdLink from 'components/common/link'
 import filterStyles from 'modules/filters/styles.module.css'
 
 const DESIGN = {
@@ -106,7 +107,8 @@ const IMPLS = {
 // paths the app imports them from (DU-21 ProgressSpinner on Spin:
 // components/common/progress-spinner, DU-13 DataProviderLogo on Avatar:
 // components/common/data-provider-logo, DU-03 Button on antd Button:
-// components/common/button). The SearchResult port renders the DU-13 unit
+// components/common/button, DU-05 Link on antd Typography.Link:
+// components/common/link). The SearchResult port renders the DU-13 unit
 // since 7.2.DU-13, so the du-16 logos are the antd unit in `port` and `antd`;
 // the ports (Header, Select, ExpandableList, Cookies) render the DU-03 unit
 // since 7.2.DU-03
@@ -115,6 +117,7 @@ IMPLS.antd = {
   ProgressSpinner: AntdProgressSpinner,
   DataProviderLogo: AntdDataProviderLogo,
   Button: AntdButton,
+  Link: AntdLink,
 }
 
 // the 30 icon ids of T-418: the app's 20 and the rendered design units' 14

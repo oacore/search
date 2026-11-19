@@ -1,16 +1,14 @@
 // DU-18 Footer, ported from @oacore/design src/elements/footer/footer.jsx
 // (bbc35a0; no vendor/CHANGES.md row). The links stay hard-coded (D15).
-// Icon and MathMarkdown are the ports; Link and BaseLink are the package's
-// until they leave at 7.F. The function names and displayName statics are the
-// lib's.
+// Icon and MathMarkdown are the ports; Link and BaseLink are the antd unit
+// (7.2.DU-05). The function names and displayName statics are the lib's.
 import React from 'react'
-import { Link as LinkFoot } from '@oacore/design'
-import { BaseLink as Link } from '@oacore/design/lib/elements/link'
 
 import footerClassNames from './class-names'
 
 import * as classNames from 'components/common/class-names/namespace'
 import IconFoot from 'components/common/icon'
+import LinkFoot, { BaseLink as Link } from 'components/common/link'
 import MathMarkdown from 'components/common/math-markdown'
 
 const MenuListItem = ({

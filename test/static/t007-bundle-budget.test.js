@@ -69,21 +69,26 @@ const B0 = {
 // Button.js imports statically), /search +17048, /data-providers/[id] +17667,
 // /outputs/[id] +17671, /works/[id] +17670 (part of it was already in the
 // antd chunk those routes load)
+// was: 7.2.DU-03 (build 47e8b04d24a3421b, / 1399016, /search 1423491).
+// 7.2.DU-05 (Link and BaseLink on antd Typography, in _app through the
+// Footer): every route +3570 to +3589 over the DU03f build a079551671828cf2
+// (antd's Typography root, its style hook and useTypographySemantic; not
+// Typography.Link's Base)
 const UNIT = {
-  link: '7.2.DU-03',
-  build: '47e8b04d24a3421b',
+  link: '7.2.DU-05',
+  build: 'bc6c9338791eedc4',
   routes: {
-    '/': { files: 5, gzip: 1399016 },
-    '/404': { files: 5, gzip: 1399598 },
-    '/_app': { files: 4, gzip: 1398747 },
-    '/_error': { files: 5, gzip: 1399901 },
-    '/data-providers': { files: 6, gzip: 1411866 },
-    '/data-providers/[id]': { files: 8, gzip: 1423012 },
-    '/error-card': { files: 5, gzip: 1399408 },
-    '/outputs/[id]': { files: 9, gzip: 1426086 },
-    '/outputs/update': { files: 6, gzip: 1404622 },
-    '/search': { files: 7, gzip: 1423491 },
-    '/works/[id]': { files: 9, gzip: 1426100 },
+    '/': { files: 5, gzip: 1402600 },
+    '/404': { files: 5, gzip: 1403182 },
+    '/_app': { files: 4, gzip: 1402331 },
+    '/_error': { files: 5, gzip: 1403485 },
+    '/data-providers': { files: 6, gzip: 1415455 },
+    '/data-providers/[id]': { files: 8, gzip: 1426591 },
+    '/error-card': { files: 5, gzip: 1402992 },
+    '/outputs/[id]': { files: 9, gzip: 1429672 },
+    '/outputs/update': { files: 6, gzip: 1408223 },
+    '/search': { files: 7, gzip: 1427079 },
+    '/works/[id]': { files: 9, gzip: 1429686 },
   },
 }
 

@@ -1,10 +1,10 @@
 import React, { useState } from 'react'
-import { Link } from '@oacore/design'
 
 import styles from './styles.module.css'
 
 import * as classNames from 'components/common/class-names/namespace'
 import Button from 'components/common/button'
+import Link from 'components/common/link'
 
 const AuthorLink = ({ name }: any) => (
   <Link

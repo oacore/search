@@ -183,19 +183,24 @@ IMPLS.port = () => {
 // (components/common/progress-spinner, in place of ProgressSpinner in every
 // barrel), DU-13 DataProviderLogo on antd Avatar
 // (components/common/data-provider-logo, in place of DataProviderLogo in every
-// barrel and in lib/elements/logo) and DU-03 Button on antd Button
-// (components/common/button, in place of Button in every barrel)
+// barrel and in lib/elements/logo), DU-03 Button on antd Button
+// (components/common/button, in place of Button in every barrel) and DU-05
+// Link on antd Typography.Link (components/common/link, in place of Link in
+// every barrel and of lib/elements/link)
 IMPLS.antd = () => {
   const port = IMPLS.port()
   const ProgressSpinner = require('components/common/progress-spinner').default
   const DataProviderLogo =
     require('components/common/data-provider-logo').default
   const Button = require('components/common/button').default
+  const linkModule = require('components/common/link')
+  const Link = linkModule.default
   const root = {
     ...port.paths['@oacore/design'],
     ProgressSpinner,
     DataProviderLogo,
     Button,
+    Link,
   }
   return {
     ...port,
@@ -209,7 +214,9 @@ IMPLS.antd = () => {
         ProgressSpinner,
         DataProviderLogo,
         Button,
+        Link,
       },
+      '@oacore/design/lib/elements/link': linkModule,
       '@oacore/design/lib/elements/logo': {
         ...port.paths['@oacore/design/lib/elements/logo'],
         DataProviderLogo,
@@ -220,6 +227,7 @@ IMPLS.antd = () => {
       ProgressSpinner,
       DataProviderLogo,
       Button,
+      Link,
     },
   }
 }
