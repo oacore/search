@@ -177,16 +177,17 @@ test.describe('T-805 c1 computed-style census, engine subset', () => {
 
 // OD-28(c)(b) known answers on a settled page: a synthetic unit appended to <body> (the same place each time)
 // in a design form and in an antd-like form (display: contents wrappers, deeper nesting, other class tokens and
-// style), censused with the unit listed. Equal with the unit listed, different without it; a 1 px change, an
-// inherited value set on a wrapper, a wrapper with its own text or ::before content, and an added box all
-// still differ. c3: a wrapper that declares motion keeps its row.
+// style, an --ant- custom property, a transform-origin no transform uses, with rcPortalDefault an empty
+// <body> div), censused with the unit listed. Equal with the unit listed, different without it; a 1 px
+// change, an inherited value set on a wrapper, a wrapper with its own text or ::before content, a
+// transform-origin a transform uses, and an added box all still differ. c3: wrappers keep a motion key.
 const KA_UNITS = [{ du: 'DU-KA', root: '[data-p106-ka]', portals: [] }]
 const KA_DESIGN =
   '<div data-p106-ka><div class="ka-box"><h2>Title</h2><button type="button">Close</button></div></div>'
-const kaAntd = ({ wrapper = '', h2 = '', inner = '' } = {}) =>
-  `<div data-p106-ka class="p106-ka-root"><div class="p106-ka-a" style="display: contents;${wrapper}"><div class="p106-ka-b" style="display: contents"><div class="ka-box p106-ka-c"><h2 style="${h2}">Title</h2>${inner}<button type="button">Close</button></div></div></div></div>`
+const kaAntd = ({ wrapper = '', box = '', h2 = '', inner = '' } = {}) =>
+  `<div data-p106-ka class="p106-ka-root"><div class="p106-ka-a" style="display: contents; --ant-ka-token: 1px;${wrapper}"><div class="p106-ka-b" style="display: contents"><div class="ka-box p106-ka-c" style="transform-origin: 3px 4px;${box}"><h2 style="${h2}">Title</h2>${inner}<button type="button">Close</button></div></div></div></div>`
 
-function kaCensus({ html, exclude, units, css = '' }) {
+function kaCensus({ html, exclude, units, css = '', emptyBodyDiv = false }) {
   const t = document.createElement('template')
   t.innerHTML = html
   const el = t.content.firstElementChild
@@ -194,12 +195,22 @@ function kaCensus({ html, exclude, units, css = '' }) {
   style.textContent = css
   document.head.appendChild(style)
   document.body.appendChild(el)
+  const empty = document.createElement('div')
+  if (emptyBodyDiv) document.body.insertBefore(empty, el)
   const h = window.__p106
   const ex = new Set(exclude)
-  const out = h
-    .walk(null, { units })
+  const all = h.walk(null, { units })
+  const out = all
     .filter(([e]) => e === el || el.contains(e))
-    .map(([e, path]) => [path, h.styleOf(e, ex), h.pseudoContent(e)])
+    .map(([e, path]) => [
+      path,
+      h.styleOf(e, ex, null, path.includes('/<')),
+      h.pseudoContent(e),
+    ])
+  out.push(
+    all.map(([, path]) => path).filter((p) => /^body\[1\]\/[^/]+$/.test(p))
+  )
+  empty.remove()
   const motion = []
   for (const [e, path, wrapper] of h.walk(null, { units, wrappers: true }))
     if (wrapper && el.contains(e)) motion.push(path)
@@ -218,8 +229,10 @@ test.describe('T-805 c1 replaced-unit normaliser', () => {
     await page.addInitScript(installHelpers)
     const { tracker } = await openAt(page, '/outputs/update/', 1440)
     await settled(page, tracker)
-    const run = (html, { units = KA_UNITS, css = '' } = {}) =>
-      page.evaluate(kaCensus, { html, exclude, units, css })
+    const run = (
+      html,
+      { units = KA_UNITS, css = '', emptyBodyDiv = false } = {}
+    ) => page.evaluate(kaCensus, { html, exclude, units, css, emptyBodyDiv })
     const design = await run(KA_DESIGN)
     expect(design.census).toContain('/<DU-KA>/h2[1]')
     expect((await run(kaAntd())).census).toBe(design.census)
@@ -250,6 +263,47 @@ test.describe('T-805 c1 replaced-unit normaliser', () => {
         )
       ).census
     ).not.toBe(design.census)
+    // a transform-origin that a pure translation does not use is not compared; one that a scale uses is
+    expect(
+      (
+        await run(
+          KA_DESIGN.replace(
+            'class="ka-box"',
+            'class="ka-box" style="transform: translate(-50%, -50%)"'
+          )
+        )
+      ).census
+    ).toBe(
+      (await run(kaAntd({ box: ' transform: translate(-50%, -50%);' }))).census
+    )
+    expect(
+      (
+        await run(
+          KA_DESIGN.replace(
+            'class="ka-box"',
+            'class="ka-box" style="transform: scale(1.5)"'
+          )
+        )
+      ).census
+    ).not.toBe((await run(kaAntd({ box: ' transform: scale(1.5);' }))).census)
+    expect(
+      (
+        await run(
+          KA_DESIGN.replace(
+            'class="ka-box"',
+            'class="ka-box" style="transform: scale(1.5); transform-origin: 3px 4px"'
+          )
+        )
+      ).census
+    ).toBe((await run(kaAntd({ box: ' transform: scale(1.5);' }))).census)
+    // an empty attribute-less <body> child: left out only for a unit entry with rcPortalDefault
+    const rc = [{ ...KA_UNITS[0], rcPortalDefault: true }]
+    expect(
+      (await run(kaAntd(), { units: rc, emptyBodyDiv: true })).census
+    ).toBe((await run(KA_DESIGN, { units: rc })).census)
+    expect((await run(kaAntd(), { emptyBodyDiv: true })).census).not.toBe(
+      design.census
+    )
     // an added element with a box
     expect((await run(kaAntd({ inner: '<div></div>' }))).census).not.toBe(
       design.census

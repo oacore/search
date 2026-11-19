@@ -35,7 +35,7 @@ const walk = (dir) => {
 const PINNED_DOC_CONSTANTS = {
   t805: 'd4f5fa58f13465be33e010a65ff2217d92f25a35c3a65731f4f2662b0ef24f23',
   normalisations:
-    'b44b9a1298754869a3ec767c602f5ed7063e712853a78f2a7785d508a9210b23',
+    '68ebd8bb1620b569c0e18bdfef6d8519bf41de1915ff88acec16c74858d80650',
   adKeyRule: '6edfe76c66ed7ecb4ebe7e667a67ff8550230ececbf596119fb832a601ae08bd',
 }
 // seeded synthetic bootstrap of scripts/gate-stats.mjs (seed 20261020, 10,000

@@ -16,6 +16,9 @@
 //     inheritance is compared on its descendants. c1 leaves wrappers out; c3 keeps a wrapper whose
 //     transition-* / animation-* values differ from the base (and every motion event on one) under
 //     `<boundary path>/<DU-nn>/~<tag>`, so motion on a wrapper still fails;
+//   - below a boundary antd's --ant-* custom properties and a transform-origin that changes nothing (the
+//     element at most translates) are not compared (styleOf); a unit entry with `rcPortalDefault` also leaves out the empty,
+//     attribute-less <div> children of <body> (the unused default container of @rc-component/portal);
 //   - antd's hashed keyframes (`css-<hash>-<name>` in antd's own <style> elements, OD-28(c)(a)): an
 //     animation name that refers to one is replaced by the name of a non-antd @keyframes rule with the same
 //     keyframes (key text and declarations), else by `antd-keyframes(<name>:<digest of its keyframes>)`, so
@@ -67,6 +70,14 @@ export function installHelpers() {
       if (n.nodeType === 3 && n.data.trim()) return false
     return !generates(el, '::before') && !generates(el, '::after')
   }
+  // a unit entry with `rcPortalDefault`: an attribute-less, empty <div> child of <body> is that unit's unused
+  // default portal container (@rc-component/portal useDom appends one also for getContainer={false}); it holds
+  // nothing and is left out, its siblings keep their B0 ordinals
+  const rcPortal = (el, units) =>
+    el.localName === 'div' &&
+    el.attributes.length === 0 &&
+    el.childNodes.length === 0 &&
+    (units || []).some((u) => u.rcPortalDefault)
   // [element, path] in document order; with `units`, elements below a replaced unit's boundary are keyed by
   // unit and ordinal, and wrappers there are left out (`wrappers: true`: kept, marked by a third item)
   const walk = (root, { units = [], wrappers = false } = {}) => {
@@ -84,6 +95,8 @@ export function installHelpers() {
       const counts = {}
       for (const c of el.children) {
         const tag = c.tagName.toLowerCase()
+        // the empty container @rc-component/portal appends to <body> even when the unit renders inline
+        if (el === document.body && rcPortal(c, units)) continue
         counts[tag] = (counts[tag] || 0) + 1
         if (SKIP.has(tag)) continue
         if (inner) {
@@ -191,11 +204,29 @@ export function installHelpers() {
   }
   // every property name getComputedStyle enumerates for the element (longhands and custom properties) minus
   // the exclusions, sorted by name, with its value
-  const styleOf = (el, exclude, pseudo) => {
+  // `unit`: the element is below a replaced unit's boundary (OD-28(c)(b)): antd's --ant-* custom properties
+  // (its token variables; their used values show in the properties that read them) and a transform-origin
+  // that changes nothing are not compared. The origin changes nothing when the element only translates:
+  // rotate, scale and offset-path none and transform none or a pure translation (matrix(1, 0, 0, 1, x, y) or
+  // its matrix3d form), since origin * T * origin^-1 = T for a translation T.
+  const TRANSLATION =
+    /^(none|matrix\(1, 0, 0, 1, [^,]+, [^,]+\)|matrix3d\(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, [^,]+, [^,]+, [^,]+, 1\))$/
+  const styleOf = (el, exclude, pseudo, unit = false) => {
     const cs = getComputedStyle(el, pseudo || null)
+    const idle =
+      unit &&
+      ['rotate', 'scale', 'offset-path'].every(
+        (n) => cs.getPropertyValue(n) === 'none'
+      ) &&
+      TRANSLATION.test(cs.getPropertyValue('transform'))
     const names = []
     for (let i = 0; i < cs.length; i += 1)
-      if (!exclude.has(cs[i])) names.push(cs[i])
+      if (
+        !exclude.has(cs[i]) &&
+        !(unit && cs[i].startsWith('--ant-')) &&
+        !(idle && cs[i] === 'transform-origin')
+      )
+        names.push(cs[i])
     names.sort()
     const o = {}
     for (const n of names)
@@ -284,7 +315,7 @@ export function styleCensus({ exclude, origins, units = [], antdAttrs = [] }) {
   const weights = []
   const elements = []
   for (const [el, path] of h.walk(null, { units })) {
-    const o = h.styleOf(el, ex)
+    const o = h.styleOf(el, ex, null, path.includes('/<'))
     const key = JSON.stringify(o)
     let i = index.get(key)
     if (i === undefined) {
