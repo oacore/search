@@ -1,8 +1,9 @@
 import React from 'react'
-import { Button } from '@oacore/design/lib'
 
 import broken from '../../public/static/images/errorCard.svg'
 import styles from './styles.module.css'
+
+import Button from 'components/common/button'
 
 const ErrorCard = () => (
   <div className={styles['container-inner']}>

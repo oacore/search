@@ -170,9 +170,28 @@ const pathOf = (node) => {
   return parts.join('>')
 }
 
+// 7.2.DU-03: an element of a replaced unit rendered by another unit (antd's
+// Button in the Header, Select, ExpandableList and Cookies ports) keeps its
+// class tokens but antd's own (its prefix `ant-` and its css-var class; the
+// hash never reaches the element), as OD-28(c)(b) allows class tokens to
+// change there; the design's and the app's tokens stay compared
+const ANTD_CLASS_TOKEN = /^(ant-|css-var-)/
+const withoutAntdTokens = (value) =>
+  value
+    .split(/\s+/)
+    .filter((token) => token && !ANTD_CLASS_TOKEN.test(token))
+    .join(' ')
 const attrs = (el) =>
   Array.from(el.attributes)
-    .map((a) => `${a.name}=${literal(a.value)}`)
+    .filter(
+      (a) =>
+        !(a.name === 'class' && inNestedUnit(el) && !withoutAntdTokens(a.value))
+    )
+    .map((a) =>
+      a.name === 'class' && inNestedUnit(el)
+        ? `${a.name}=${literal(withoutAntdTokens(a.value))}`
+        : `${a.name}=${literal(a.value)}`
+    )
     .join(' ')
 
 const serialize = (node, depth = 0, out = []) => {
@@ -260,9 +279,25 @@ const runLength = (lines) => {
   return out
 }
 
+// 7.2.DU-03: antd's cssinjs sheets in <head> (a <style> with its cache
+// attributes) come and go with the first and last mounted element of an antd
+// component here, as jsdom has no extracted antd CSS; in the app the runtime
+// injects no component sheet (styles/global/antd/extract-paths.json, pinned by
+// T-805 c5 and T-802), so their records are framework details, not compared
+const ANTD_SHEET_ATTRS = ['data-token-hash', 'data-cache-path', 'data-css-hash']
+const isAntdSheet = (node) =>
+  node.nodeType === 1 &&
+  node.tagName === 'STYLE' &&
+  ANTD_SHEET_ATTRS.some((a) => node.hasAttribute(a))
+const isAntdSheetRecord = (r) =>
+  isAntdSheet(r.target) ||
+  (r.type === 'childList' &&
+    r.addedNodes.length + r.removedNodes.length > 0 &&
+    [...r.addedNodes, ...r.removedNodes].every(isAntdSheet))
 const summarizeMutations = (records) =>
   runLength(
     records
+      .filter((r) => !isAntdSheetRecord(r))
       // a replaced unit: class, style and data-* may change (OD-28(c)(b))
       .filter(
         (r) =>
@@ -783,15 +818,32 @@ const withoutUnitWrappers = (node) => {
   host.appendChild(copy)
   // the roots match in the document only: mark the wrappers there first
   const marks = Array.from(node.querySelectorAll('div,span')).map(isWrapper)
+  // and antd's class tokens of a nested unit's elements (7.2.DU-03)
+  const units = [node, ...node.querySelectorAll('*')].map(inNestedUnit)
+  ;[copy, ...copy.querySelectorAll('*')].forEach((el, i) => {
+    if (!units[i] || !el.hasAttribute('class')) return
+    const value = withoutAntdTokens(el.getAttribute('class'))
+    if (value) el.setAttribute('class', value)
+    else el.removeAttribute('class')
+  })
   Array.from(copy.querySelectorAll('div,span'))
     .filter((el, i) => marks[i])
     .forEach((el) => el.replaceWith(...Array.from(el.childNodes)))
   return host.firstChild
 }
 
+// the same for a markup string (renderToStaticMarkup): antd's class tokens
+// out of every class attribute; only an antd element carries them
+const markupWithoutAntdTokens = (html) =>
+  html.replace(/ class="([^"]*)"/g, (m, value) => {
+    const kept = withoutAntdTokens(value)
+    return kept ? ` class="${kept}"` : ''
+  })
+
 module.exports = {
   sha256,
   withoutUnitWrappers,
+  markupWithoutAntdTokens,
   installWindowGuards,
   attachNetwork,
   setLogs,

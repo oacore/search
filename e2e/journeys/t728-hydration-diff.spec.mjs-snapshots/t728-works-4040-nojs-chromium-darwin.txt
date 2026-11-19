@@ -19,12 +19,14 @@
                   "RE"
                 "positories"
         <div class="styles-item-1WhX8 styles-toggle-container-3kw9N">
-          <button aria-controls="header-nav" aria-expanded="false" aria-label="Toggle navigation" class="button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL" type="button">
-            <svg aria-hidden="true" aria-label="Menu icon" class="icon-icon-35iz-" height="24" role="img" width="24">
-              <use href="/static/search/icons.svg#menu">
+          <unit DU-03>
+            <button aria-controls="header-nav" aria-expanded="false" aria-label="Toggle navigation" type="button">
+            <svg aria-hidden="true" aria-label="Menu icon" height="24" role="img" width="24">
+            <use href="/static/search/icons.svg#menu">
         <nav class="styles-item-1WhX8 styles-nav-1DaTS" id="header-nav">
           <div class="styles-menu-2MrzW styles-services-menu-3Y6g_">
-            <button aria-expanded="false" aria-haspopup="true" class="button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md" id="services-title" role="button">
+            <unit DU-03>
+              <button aria-expanded="false" aria-haspopup="true" id="services-title" role="button">
               "Services"
             <ul aria-labelledby="services-title" class="styles-menu-list-2qL0f">
               <li class="styles-item-34TYT styles-services-overview-item-9AF_0">
@@ -82,24 +84,26 @@
                     <a class="styles-item-link--QpIs" href="/services/consultancy">
                       "Consultancy services"
           <div class="styles-menu-2MrzW styles-communities-menu-3a1Ao">
-            <button aria-expanded="false" aria-haspopup="true" class="button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md" id="communities-title" role="button">
+            <unit DU-03>
+              <button aria-expanded="false" aria-haspopup="true" id="communities-title" role="button">
               "Support us"
             <ul aria-labelledby="communities-title" class="styles-menu-list-2qL0f">
               <li class="styles-group-3_h4T styles-support-menu-36qjb">
                 <h3 class="styles-group-title-1v3Na" id="membership-title">
                   "Support us"
                 <ul aria-labelledby="membership-title" class="styles-group-list-37aX1">
-                  <a class="button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB" href="/membership">
-                    <span>
-                      "Membership"
-                  <a class="button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB" href="/sponsorship">
-                    <span>
-                      "Sponsorship"
-                  <a class="button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB" href="/governance/research">
-                    <span>
-                      "Research partnership"
+                  <unit DU-03>
+                    <a href="/membership">
+                    "Membership"
+                  <unit DU-03>
+                    <a href="/sponsorship">
+                    "Sponsorship"
+                  <unit DU-03>
+                    <a href="/governance/research">
+                    "Research partnership"
           <div class="styles-menu-2MrzW styles-about-menu-3ZQZB">
-            <button aria-expanded="false" aria-haspopup="true" class="button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md" id="about-title" role="button">
+            <unit DU-03>
+              <button aria-expanded="false" aria-haspopup="true" id="about-title" role="button">
               "About"
             <ul aria-labelledby="about-title" class="styles-menu-list-2qL0f">
               <li class="styles-group-3_h4T">
@@ -158,9 +162,11 @@
             <p>
               "The page you were looking for could not be found"
             <div class="styles_buttons">
-              <a class="button-button-3fr3r button-contained-pmIp-" href="/">
+              <unit DU-03>
+                <a href="/">
                 "Go to homepage"
-              <a class="button-button-3fr3r button-outlined-3dJXM" href="/contact">
+              <unit DU-03>
+                <a href="/contact">
                 "Contact us"
       <footer class="footer-footer-7joNV" id="footer">
         <div class="footer-container-1XrUr">

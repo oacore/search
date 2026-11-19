@@ -92,12 +92,13 @@ const ANTD_IMPORTS = {
   ],
 }
 // The design units ported in 7.1 (DU-02 to DU-21) and the antd units of 7.2
-// (DU-21 ProgressSpinner on Spin, DU-13 DataProviderLogo on Avatar) come from
-// components/, never from the package: the client resolves the vendored
-// header.js to the DU-09 port while the server requires the package as an
-// external, so a vendored import would render different modules and contexts
-// on the server and the client (60 §8 trap 9). The names are banned on every
-// package path, and the unit directories (default imports) are banned whole.
+// (DU-21 ProgressSpinner on Spin, DU-13 DataProviderLogo on Avatar, DU-03
+// Button on Button) come from components/, never from the package: the client
+// resolves the vendored header.js to the DU-09 port while the server requires
+// the package as an external, so a vendored import would render different
+// modules and contexts on the server and the client (60 §8 trap 9). The names
+// are banned on every package path, and the unit directories (default
+// imports) are banned whole.
 const DESIGN_PORTED_MESSAGE =
   'This design unit is ported (7.1) or on antd (7.2): import it from components/common or components/layout, never from @oacore/design.'
 const DESIGN_PORTED_NAMES = [
@@ -123,6 +124,7 @@ const DESIGN_PORTED_NAMES = [
   'SearchResult',
   'ProgressSpinner',
   'DataProviderLogo',
+  'Button',
 ]
 const DESIGN_PORTED_DIRS = [
   'modules/header',
@@ -140,6 +142,7 @@ const DESIGN_PORTED_DIRS = [
   'elements/progress-spinner',
   'elements/logo/logo',
   'elements/logo/data-provider',
+  'elements/button',
   'context',
   'hooks/use-cookies',
 ].map((dir) => `@oacore/design/lib/${dir}`)

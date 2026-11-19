@@ -1,5 +1,4 @@
 import React, { useCallback, useEffect, useLayoutEffect, useRef } from 'react'
-import { Button } from '@oacore/design'
 
 import en from '../../vendor/i18n-iso-countries/en.json'
 import styles from './styles.module.css'
@@ -10,6 +9,7 @@ import { formatNumber } from 'utils/format-number'
 import Search from 'modules/search-layout'
 import Map from 'modules/map'
 import Header from 'components/layout/header'
+import Button from 'components/common/button'
 
 const { countries }: any = en
 

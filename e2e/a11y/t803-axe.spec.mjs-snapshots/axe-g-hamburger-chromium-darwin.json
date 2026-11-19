@@ -40,9 +40,7 @@
       "outcome": "incomplete",
       "id": "about-title",
       "count": 2,
-      "target": [
-        ".styles-about-menu > .styles-menu-title[aria-haspopup=\"true\"][role=\"button\"]"
-      ]
+      "target": ["<DU-03> button#1"]
     }
   ]
 }

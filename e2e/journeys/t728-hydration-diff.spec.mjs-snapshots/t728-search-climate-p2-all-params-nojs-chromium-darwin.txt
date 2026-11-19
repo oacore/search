@@ -21,12 +21,14 @@
                   "RE"
                 "positories"
         <div class="styles-item-1WhX8 styles-toggle-container-3kw9N">
-          <button aria-controls="header-nav" aria-expanded="false" aria-label="Toggle navigation" class="button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL" type="button">
-            <svg aria-hidden="true" aria-label="Menu icon" class="icon-icon-35iz-" height="24" role="img" width="24">
-              <use href="/static/search/icons.svg#menu">
+          <unit DU-03>
+            <button aria-controls="header-nav" aria-expanded="false" aria-label="Toggle navigation" type="button">
+            <svg aria-hidden="true" aria-label="Menu icon" height="24" role="img" width="24">
+            <use href="/static/search/icons.svg#menu">
         <nav class="styles-item-1WhX8 styles-nav-1DaTS" id="header-nav">
           <div class="styles-menu-2MrzW styles-services-menu-3Y6g_">
-            <button aria-expanded="false" aria-haspopup="true" class="button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md" id="services-title" role="button">
+            <unit DU-03>
+              <button aria-expanded="false" aria-haspopup="true" id="services-title" role="button">
               "Services"
             <ul aria-labelledby="services-title" class="styles-menu-list-2qL0f">
               <li class="styles-item-34TYT styles-services-overview-item-9AF_0">
@@ -84,24 +86,26 @@
                     <a class="styles-item-link--QpIs" href="/services/consultancy">
                       "Consultancy services"
           <div class="styles-menu-2MrzW styles-communities-menu-3a1Ao">
-            <button aria-expanded="false" aria-haspopup="true" class="button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md" id="communities-title" role="button">
+            <unit DU-03>
+              <button aria-expanded="false" aria-haspopup="true" id="communities-title" role="button">
               "Support us"
             <ul aria-labelledby="communities-title" class="styles-menu-list-2qL0f">
               <li class="styles-group-3_h4T styles-support-menu-36qjb">
                 <h3 class="styles-group-title-1v3Na" id="membership-title">
                   "Support us"
                 <ul aria-labelledby="membership-title" class="styles-group-list-37aX1">
-                  <a class="button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB" href="/membership">
-                    <span>
-                      "Membership"
-                  <a class="button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB" href="/sponsorship">
-                    <span>
-                      "Sponsorship"
-                  <a class="button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB" href="/governance/research">
-                    <span>
-                      "Research partnership"
+                  <unit DU-03>
+                    <a href="/membership">
+                    "Membership"
+                  <unit DU-03>
+                    <a href="/sponsorship">
+                    "Sponsorship"
+                  <unit DU-03>
+                    <a href="/governance/research">
+                    "Research partnership"
           <div class="styles-menu-2MrzW styles-about-menu-3ZQZB">
-            <button aria-expanded="false" aria-haspopup="true" class="button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md" id="about-title" role="button">
+            <unit DU-03>
+              <button aria-expanded="false" aria-haspopup="true" id="about-title" role="button">
               "About"
             <ul aria-labelledby="about-title" class="styles-menu-list-2qL0f">
               <li class="styles-group-3_h4T">
@@ -155,7 +159,8 @@
       <main class="styles_main">
         <div>
           <div class="styles_container">
-            <button class="button-button-3fr3r button-text-2Jjil styles_button styles_toggle-button" type="button">
+            <unit DU-03>
+              <button type="button">
               "Filters"
             <ul class="styles_bar">
           <div class="styles_container styles_layout styles_search">
@@ -167,13 +172,15 @@
                   " research outputs found"
                 <div class="styles_action-buttons">
                   <div>
-                    <button class="button-button-3fr3r button-text-2Jjil styles_action-button" type="button">
-                      <svg class="icon-icon-35iz- styles_action-icon" height="24" role="img" width="24">
-                        <use href="/static/search/icons.svg#download">
+                    <unit DU-03>
+                      <button type="button">
+                      <svg height="24" role="img" width="24">
+                      <use href="/static/search/icons.svg#download">
                   <div>
-                    <button class="button-button-3fr3r button-text-2Jjil styles_action-button" type="button">
-                      <svg class="icon-icon-35iz- styles_action-icon" height="24" role="img" width="24">
-                        <use href="/static/search/icons.svg#share-variant">
+                    <unit DU-03>
+                      <button type="button">
+                      <svg height="24" role="img" width="24">
+                      <use href="/static/search/icons.svg#share-variant">
                 <span class="styles_solid">
               <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-80231700" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
                 <header class="styles-header-13tcI">
@@ -408,7 +415,8 @@
                             <span itemprop="name">
                               "Marques  C."
                         <li aria-setsize="8" class="expandable-list-show-more-2ndlc">
-                          <button class="button-button-3fr3r button-text-2Jjil" title="Show more">
+                          <unit DU-03>
+                            <button title="Show more">
                             "+"
                             <!--" "-->
                             "6"
@@ -608,7 +616,8 @@
                             <span itemprop="name">
                               "Flannigan  Mike"
                         <li aria-setsize="6" class="expandable-list-show-more-2ndlc">
-                          <button class="button-button-3fr3r button-text-2Jjil" title="Show more">
+                          <unit DU-03>
+                            <button title="Show more">
                             "+"
                             <!--" "-->
                             "4"
@@ -663,27 +672,33 @@
                         "Repositório Institucional da Universidade de Aveiro"
               <ul class="styles_pagination">
                 <li>
-                  <button class="button-button-3fr3r button-text-2Jjil styles_pagination-item">
-                    <svg class="icon-icon-35iz-" height="24" role="img" width="24">
-                      <use href="/static/search/icons.svg#chevron-left">
+                  <unit DU-03>
+                    <button>
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-left">
                 <li>
-                  <button class="button-button-3fr3r button-text-2Jjil styles_pagination-item">
+                  <unit DU-03>
+                    <button>
                     "1"
                 <li>
-                  <button class="button-button-3fr3r button-text-2Jjil styles_pagination-item styles_pagination-item-active">
+                  <unit DU-03>
+                    <button>
                     "2"
                 <li>
-                  <button class="button-button-3fr3r button-text-2Jjil styles_pagination-item">
+                  <unit DU-03>
+                    <button>
                     "3"
                 <li class="styles_pagination-dots">
                   "…"
                 <li>
-                  <button class="button-button-3fr3r button-text-2Jjil styles_pagination-item">
+                  <unit DU-03>
+                    <button>
                     "last"
                 <li>
-                  <button class="button-button-3fr3r button-text-2Jjil styles_pagination-item">
-                    <svg class="icon-icon-35iz-" height="24" role="img" width="24">
-                      <use href="/static/search/icons.svg#chevron-right">
+                  <unit DU-03>
+                    <button>
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-right">
             <div class="styles_sidebar" tag="aside">
               <a class="styles_logo" href="https://core.ac.uk/data-providers/86" rel="noopener noreferrer" target="_blank">
                 <div class="styles_member-info">

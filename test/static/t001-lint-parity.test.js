@@ -189,6 +189,13 @@ const INLINE_DISABLES = [
   ['api/sign-in.js', 'camelcase', 1],
   ['api/works.js', 'camelcase', 2],
   [
+    'components/common/button/index.tsx',
+    'import/no-extraneous-dependencies',
+    1,
+  ],
+  ['components/common/button/index.tsx', 'react/no-children-prop', 1],
+  ['components/common/button/index.tsx', 'react/require-default-props', 1],
+  [
     'components/common/class-names/index.tsx',
     'import/no-extraneous-dependencies',
     1,
@@ -750,14 +757,14 @@ describe('T-001 @P0 lint parity', () => {
     expect(report.outside).toEqual([])
   })
 
-  test('T-001 c1 @P0 89 inline eslint-disable directives in 52 application files', () => {
+  test('T-001 c1 @P0 92 inline eslint-disable directives in 53 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(89) // AD-869
+    expect(scan.comments).toBe(92) // AD-873
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    expect(report.disables.total).toBe(89) // AD-869
+    expect(report.disables.total).toBe(92) // AD-873
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(52) // AD-869
+    expect(report.disables.files).toBe(53) // AD-873
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })

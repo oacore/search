@@ -10,6 +10,12 @@
       "du": "DU-13",
       "root": ".data-provider-sm-6ZNTy, .data-provider-md-1r-YM, .data-provider-ml-3ZrV-, .data-provider-lg-1dRNT",
       "portals": []
+    },
+    {
+      "du": "DU-03",
+      "root": ".button-button-3fr3r",
+      "self": true,
+      "portals": []
     }
   ]
 }

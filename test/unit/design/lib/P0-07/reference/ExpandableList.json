@@ -131,7 +131,6 @@
           "0:div>0:ol>2:li>0:button": {
             "click,focus,Space,Esc,ArrowDown": {
               "m": [
-                "attr 0:div>0:ol>2:li>0:button class=\"button-button-3fr3r button-text-2Jjil\"",
                 "attr 0:div>0:ol>2:li class=\"expandable-list-show-more-2ndlc expandable-list-hide-2DCLG\"",
                 "attr 0:div>0:ol>3:li class=\"\"",
                 "attr 0:div>0:ol>4:li class=\"\"",
@@ -143,7 +142,6 @@
             },
             "dblclick": {
               "m": [
-                "attr 0:div>0:ol>2:li>0:button class=\"button-button-3fr3r button-text-2Jjil\"",
                 "attr 0:div>0:ol>2:li class=\"expandable-list-show-more-2ndlc expandable-list-hide-2DCLG\"",
                 "attr 0:div>0:ol>3:li class=\"\"",
                 "attr 0:div>0:ol>4:li class=\"\"",
@@ -155,7 +153,6 @@
             },
             "Enter": {
               "m": [
-                "attr 0:div>0:ol>2:li>0:button class=\"button-button-3fr3r button-text-2Jjil\"",
                 "attr 0:div>0:ol>2:li class=\"expandable-list-show-more-2ndlc expandable-list-hide-2DCLG\"",
                 "attr 0:div>0:ol>3:li class=\"\"",
                 "attr 0:div>0:ol>4:li class=\"\"",

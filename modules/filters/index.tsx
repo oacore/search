@@ -1,5 +1,4 @@
 import React, { useEffect } from 'react'
-import { Button } from '@oacore/design/lib/elements'
 import { useStore as useStoreApi } from 'zustand'
 import { useShallow } from 'zustand/react/shallow'
 
@@ -8,6 +7,7 @@ import FilterBarItem from './bar-item'
 import LoadingBlock from './loading-block'
 
 import * as classNames from 'components/common/class-names/namespace'
+import Button from 'components/common/button'
 import { observe, useStore } from 'store'
 
 // the fields the bar renders (an observer read these)

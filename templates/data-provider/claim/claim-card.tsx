@@ -1,6 +1,6 @@
 /* eslint-disable prefer-const */
 import React, { useState } from 'react'
-import { Card, Button } from '@oacore/design'
+import { Card } from '@oacore/design'
 
 import ClaimModal from './claim-modal'
 import ClaimModalEdit from './claim-modal-edit'
@@ -10,6 +10,7 @@ import fetchClaim from '../../../api/claim'
 import fetchDataProviderAccounts from '../../../api/data-provider-accounts'
 
 import * as classNames from 'components/common/class-names/namespace'
+import Button from 'components/common/button'
 
 export async function getClaim({ params: claimParams }: any) {
   const data: any = {}

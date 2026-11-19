@@ -46,9 +46,7 @@
       "outcome": "incomplete",
       "id": "about-title",
       "count": 2,
-      "target": [
-        ".styles-about-menu > .styles-menu-title[aria-haspopup=\"true\"]"
-      ]
+      "target": ["<DU-03> button#1"]
     },
     {
       "rule": "duplicate-id-aria",

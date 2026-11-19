@@ -1,9 +1,9 @@
 import React from 'react'
-import { Button } from '@oacore/design'
 
 import styles from './styles.module.css'
 
 import Loader from 'modules/loader'
+import Button from 'components/common/button'
 
 const Error404 = ({ error }: any) => {
   if (!error) return <Loader />

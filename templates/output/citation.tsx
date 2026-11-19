@@ -1,11 +1,12 @@
 import React, { useState, useCallback, useMemo, useRef } from 'react'
-import { Button, Modal } from '@oacore/design'
+import { Modal } from '@oacore/design'
 
 import bibtexParse from '../../vendor/bibtex-parse-js/bibtexParse'
 import styles from './citation.module.css'
 
 import Icon from 'components/common/icon'
 import * as classNames from 'components/common/class-names/namespace'
+import Button from 'components/common/button'
 
 const useModal = (initialState: any = false) => {
   const [isOpen, setOpen] = useState(initialState)

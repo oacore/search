@@ -14,19 +14,11 @@
       "id": "button-name",
       "impact": "critical",
       "nodes": [
-        { "target": [".select-clear-out-button"] },
-        { "target": [".styles_pagination-item-disabled"] },
-        {
-          "target": [
-            "div:nth-child(1) > .styles_action-button[type=\"button\"]"
-          ]
-        },
-        {
-          "target": [
-            "div:nth-child(2) > .styles_action-button[type=\"button\"]"
-          ]
-        },
-        { "target": ["li:nth-child(11) > .styles_pagination-item"] }
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] }
       ]
     },
     {
@@ -105,7 +97,6 @@
       "id": "svg-img-alt",
       "impact": "serious",
       "nodes": [
-        { "target": [".select-clear-out-button > svg[width=\"24\"]"] },
         { "target": [".sort_sort-box > svg[width=\"24\"]"] },
         {
           "target": [
@@ -637,23 +628,12 @@
             ".styles_filter-box-item[role=\"presentation\"]:nth-child(99) > svg[width=\"24\"]"
           ]
         },
-        { "target": [".styles_pagination-item-disabled > svg[width=\"24\"]"] },
         { "target": [".styles-prepend > svg[width=\"24\"]"] },
-        {
-          "target": [
-            "div:nth-child(1) > .styles_action-button[type=\"button\"] > .styles_action-icon[width=\"24\"]"
-          ]
-        },
-        {
-          "target": [
-            "div:nth-child(2) > .styles_action-button[type=\"button\"] > .styles_action-icon[width=\"24\"]"
-          ]
-        },
-        {
-          "target": [
-            "li:nth-child(11) > .styles_pagination-item > svg[width=\"24\"]"
-          ]
-        }
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] }
       ]
     }
   ],
@@ -663,9 +643,7 @@
       "outcome": "incomplete",
       "id": "about-title",
       "count": 2,
-      "target": [
-        ".styles-about-menu > .styles-menu-title[aria-haspopup=\"true\"][role=\"button\"]"
-      ]
+      "target": ["<DU-03> button#1"]
     }
   ]
 }

@@ -9576,6 +9576,7 @@
   step: '7.2.DU-13'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+  withdrawn: 'superseded by AD-873, which adds the three DU-03 unit directives (7.2.DU-03): 92 in 53, 2026-11-19'
 - id: AD-870
   kind: product
   test: T-601
@@ -9596,5 +9597,39 @@
   reason: "T-611 c2, R-048. Step 7.2.DU-13 (DataProviderLogo on antd Avatar, rendered on the server): the per-unit heap rule of docs/upgrade/records/7.2.md section 3.1 (three runs on the unit's tip, B0 = the largest over 1.1 when above B0). Build 1b36edc631276ecb read 219.8, 219.0 and 218.2 MiB in three plain sweeps (and 219.7 in the chromium tier), against the limit 218.9; 219.8 / 1.1 = 199.82, rounded up to 199.9 (+0.5 %, under the 5 % stop), so the limit moves to 219.89 MiB. The measurement method is unchanged. The heap retained after collection (83.2..84.6 MiB, limit 146.19) and the peak RSS are within their budgets. Visitor effect: none."
   ref: [OD-49, R-048, OD-31]
   step: '7.2.DU-13'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+  withdrawn: 'superseded by AD-874, the per-unit heap rule after 7.2.DU-03: 202.8, 2026-11-19'
+- id: AD-872
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-03 unit (7.2.DU-03): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list that follows AD-868)"
+  from: "AD-868's list: 43 entries, three of them external commonjs @oacore/design/lib"
+  to: "42 entries: AD-868's 43 with two external commonjs @oacore/design/lib entries; the other entries unchanged"
+  reason: "T-016 c2. Step 7.2.DU-03 (Button on antd Button): pages/error-card imported only Button from @oacore/design/lib and now imports components/common/button, so its server bundle no longer lists that external. externals [] (AD-140) holds. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-03'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-873
+  kind: product
+  test: T-001
+  key: "c1 inline directives: count and INLINE_DISABLES"
+  from: "89 directives in 52 application files (AD-869)"
+  to: "92 directives in 53 application files: AD-869's 89 in 52 plus one row each for components/common/button/index.tsx import/no-extraneous-dependencies, react/no-children-prop, react/require-default-props"
+  reason: "T-001 c1. Step 7.2.DU-03 (Button on antd Button): the unit imports prop-types (held, comes with @oacore/design until 7.F), keeps the package's prop types without default props, as the DU-13 unit does, and gives antd's element the caller's children as its children prop, so that an array of children stays the design's static list and is not a keyed list. Each is disabled inline. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-03'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-874
+  kind: product
+  test: T-611
+  key: "c2 MEMORY_B0.heapTotalMiB of e2e/http/t611-size-budgets.spec.mjs"
+  from: "199.9"
+  to: "202.8"
+  reason: "T-611 c2, R-048. Step 7.2.DU-03 (Button on antd Button, rendered on the server in the header of every page and in the pages' controls): the per-unit heap rule of docs/upgrade/records/7.2.md section 3.1 (three runs on the unit's tip, B0 = the largest over 1.1 when above B0). Build 47e8b04d24a3421b read 223.0, 222.0 and 223.0 MiB in three plain sweeps (222.2 in the chromium tier; 223.0 on the first build of the step), against the limit 219.89; 223.0 / 1.1 = 202.73, rounded up to 202.8 (+1.5 %, under the 5 % stop), so the limit moves to 223.08 MiB. The measurement method is unchanged. The heap retained after collection (86.3..87.7 MiB, limit 146.19) and the peak RSS (496.7..534.8 MiB, limit 863.5) are within their budgets. Server stubs do not apply: the Button renders on the server (section 3.1). Visitor effect: none."
+  ref: [OD-49, R-048, OD-31]
+  step: '7.2.DU-03'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'

@@ -12,45 +12,36 @@
   "states": {
     "variants": {
       "dom": [
-        "<div>",
+        "<unit DU-03>",
         "  <p>",
-        "    <button class=\"button-button-3fr3r button-contained-pmIp-\">",
-        "      \"Contained\"",
-        "    <button class=\"button-button-3fr3r button-outlined-3dJXM\">",
-        "      \"Outlined\"",
-        "    <button class=\"button-button-3fr3r button-text-2Jjil\">",
-        "      \"Text\""
+        "  <button>",
+        "  \"Contained\"",
+        "  <button>",
+        "  \"Outlined\"",
+        "  <button>",
+        "  \"Text\""
       ],
       "mount": {
-        "v": [
-          "0:div>0:p>0:button:valid",
-          "0:div>0:p>1:button:valid",
-          "0:div>0:p>2:button:valid"
-        ],
+        "v": ["0:p>0:button:valid", "0:p>1:button:valid", "0:p>2:button:valid"],
         "f": "body"
       },
-      "nodes": [
-        "0:div>0:p",
-        "0:div>0:p>0:button",
-        "0:div>0:p>1:button",
-        "0:div>0:p>2:button"
-      ],
+      "nodes": ["0:p", "0:p>0:button", "0:p>1:button", "0:p>2:button"],
       "interactions": {
-        "quiet": ["0:div>0:p"],
+        "quiet": ["0:p"],
         "active": {
-          "0:div>0:p>0:button": {
+          "0:p>0:button": {
             "click,dblclick,focus,Enter,Space,Esc,ArrowDown": {
-              "f": "0:div>0:p>0:button"
+              "f": "0:p>0:button"
             }
           },
-          "0:div>0:p>1:button": {
+          "0:p>1:button": {
             "click,dblclick,focus,Enter,Space,Esc,ArrowDown": {
-              "f": "0:div>0:p>1:button"
+              "f": "0:p>1:button"
             }
           },
-          "0:div>0:p>2:button": {
+          "0:p>2:button": {
             "click,dblclick,focus,Enter,Space,Esc,ArrowDown": {
-              "f": "0:div>0:p>2:button"
+              "f": "0:p>2:button"
             }
           }
         }
@@ -58,100 +49,92 @@
     },
     "as-link": {
       "dom": [
-        "<div>",
+        "<unit DU-03>",
         "  <p>",
-        "    <a class=\"button-button-3fr3r button-contained-pmIp-\" href=\"#next\">",
-        "      \"Next\"",
-        "    <a class=\"button-button-3fr3r button-text-2Jjil\" href=\"/search/\">",
-        "      \"Homepage\""
+        "  <a href=\"#next\">",
+        "  \"Next\"",
+        "  <a href=\"/search/\">",
+        "  \"Homepage\""
       ],
       "mount": { "f": "body" },
-      "nodes": ["0:div>0:p", "0:div>0:p>0:a", "0:div>0:p>1:a"],
+      "nodes": ["0:p", "0:p>0:a", "0:p>1:a"],
       "interactions": {
-        "quiet": ["0:div>0:p"],
+        "quiet": ["0:p"],
         "active": {
-          "0:div>0:p>0:a": {
+          "0:p>0:a": {
             "click,Enter": {
-              "f": "0:div>0:p>0:a",
+              "f": "0:p>0:a",
               "nav": ["navigate http://localhost/#next"]
             },
             "dblclick": {
-              "f": "0:div>0:p>0:a",
+              "f": "0:p>0:a",
               "nav": [
                 "navigate http://localhost/#next",
                 "navigate http://localhost/#next"
               ]
             },
-            "focus,Space,Esc,ArrowDown": { "f": "0:div>0:p>0:a" }
+            "focus,Space,Esc,ArrowDown": { "f": "0:p>0:a" }
           },
-          "0:div>0:p>1:a": {
+          "0:p>1:a": {
             "click,Enter": {
-              "f": "0:div>0:p>1:a",
+              "f": "0:p>1:a",
               "nav": ["navigate http://localhost/search/"]
             },
             "dblclick": {
-              "f": "0:div>0:p>1:a",
+              "f": "0:p>1:a",
               "nav": [
                 "navigate http://localhost/search/",
                 "navigate http://localhost/search/"
               ]
             },
-            "focus,Space,Esc,ArrowDown": { "f": "0:div>0:p>1:a" }
+            "focus,Space,Esc,ArrowDown": { "f": "0:p>1:a" }
           }
         }
       }
     },
     "disabled": {
-      "dom": [
-        "<div>",
-        "  <button class=\"button-button-3fr3r button-contained-pmIp-\" disabled=\"\">",
-        "    \"Contained\""
-      ],
-      "mount": { "v": ["0:div>0:button:valid"], "f": "body" },
-      "nodes": ["0:div>0:button"],
-      "interactions": { "quiet": ["0:div>0:button"], "active": {} }
+      "dom": ["<unit DU-03>", "  <button disabled=\"\">", "  \"Contained\""],
+      "mount": { "v": ["0:button:valid"], "f": "body" },
+      "nodes": ["0:button"],
+      "interactions": { "quiet": ["0:button"], "active": {} }
     },
     "in-form": {
       "dom": [
-        "<div>",
+        "<unit DU-03>",
         "  <form action=\"/search/\" aria-label=\"button form\">",
-        "    <input required=\"\" aria-label=\"query\" name=\"q\">",
-        "    <button class=\"button-button-3fr3r button-contained-pmIp-\">",
-        "      \"Search\""
+        "  <input required=\"\" aria-label=\"query\" name=\"q\">",
+        "  <button>",
+        "  \"Search\""
       ],
       "mount": {
         "v": [
-          "0:div>0:form:invalid",
-          "0:div>0:form>0:input:invalid",
-          "0:div>0:form>1:button:valid"
+          "0:form:invalid",
+          "0:form>0:input:invalid",
+          "0:form>1:button:valid"
         ],
         "f": "body"
       },
-      "nodes": [
-        "0:div>0:form",
-        "0:div>0:form>0:input",
-        "0:div>0:form>1:button"
-      ],
+      "nodes": ["0:form", "0:form>0:input", "0:form>1:button"],
       "interactions": {
-        "quiet": ["0:div>0:form"],
+        "quiet": ["0:form"],
         "active": {
-          "0:div>0:form>0:input": {
+          "0:form>0:input": {
             "click,dblclick,focus,Enter,Esc,ArrowDown": {
-              "f": "0:div>0:form>0:input"
+              "f": "0:form>0:input"
             },
             "Space": {
-              "m": ["attr 0:div>0:form>0:input name=\"q\" x2"],
-              "f": "0:div>0:form>0:input",
+              "m": ["attr 0:form>0:input name=\"q\" x2"],
+              "f": "0:form>0:input",
               "v": [
-                "0:div>0:form:valid",
-                "0:div>0:form>0:input:valid",
-                "0:div>0:form>1:button:valid"
+                "0:form:valid",
+                "0:form>0:input:valid",
+                "0:form>1:button:valid"
               ]
             }
           },
-          "0:div>0:form>1:button": {
+          "0:form>1:button": {
             "click,dblclick,focus,Enter,Space,Esc,ArrowDown": {
-              "f": "0:div>0:form>1:button"
+              "f": "0:form>1:button"
             }
           }
         }

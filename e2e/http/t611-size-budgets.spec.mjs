@@ -82,11 +82,14 @@ const BUDGET = [
 // 5 of three earlier builds), read from their app logs, 2026-10-29 to 2026-10-31: 195.56-198.06, median 196.56,
 // 198.06 rounded up; the limit moves from 198 to 218.9. Per unit (docs/upgrade/records/7.2.md section 3.1):
 // three runs on the unit's tip, B0 = the largest over 1.1 when above B0. 7.2.DU-13 (build 1b36edc631276ecb):
-// 219.8, 219.0, 218.2 MiB, 219.8 / 1.1 = 199.82, rounded up to 199.9 (+0.5 %); the limit moves to 219.89
+// 219.8, 219.0, 218.2 MiB, 219.8 / 1.1 = 199.82, rounded up to 199.9 (+0.5 %); the limit moves to 219.89.
+// 7.2.DU-03 (Button on antd Button, rendered on the server in every page's header; build 47e8b04d24a3421b):
+// 223.0, 222.0, 223.0 MiB (222.2 in the chromium tier), 223.0 / 1.1 = 202.73, rounded up to 202.8 (+1.5 %);
+// the limit moves to 223.08
 const MEMORY_B0 = {
   peakRssMiB: 785, // AD-151
   heapUsedAfterGcMiB: 132.9,
-  heapTotalMiB: 199.9, // AD-871 (7.2.DU-13; AD-152 before)
+  heapTotalMiB: 202.8, // AD-874 (7.2.DU-03; AD-871, AD-152 before)
 }
 const SWEEP_ROUNDS = 3
 

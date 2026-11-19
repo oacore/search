@@ -102,14 +102,11 @@
         "              \"Support us\"",
         "            <ul class=\"styles-group-list-37aX1\" aria-labelledby=\"membership-title\">",
         "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/membership\">",
-        "                <span>",
-        "                  \"Membership\"",
+        "                \"Membership\"",
         "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/sponsorship\">",
-        "                <span>",
-        "                  \"Sponsorship\"",
+        "                \"Sponsorship\"",
         "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/governance/research\">",
-        "                <span>",
-        "                  \"Research partnership\"",
+        "                \"Research partnership\"",
         "      <div class=\"styles-menu-2MrzW styles-about-menu-3ZQZB\">",
         "        <button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\" role=\"button\" id=\"about-title\" aria-haspopup=\"true\" aria-expanded=\"false\">",
         "          \"About\"",
@@ -238,11 +235,8 @@
         "0:div>0:header>2:nav>1:div>1:ul>0:li>0:h3",
         "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul",
         "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>0:a",
-        "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>0:a>0:span",
         "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>1:a",
-        "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>1:a>0:span",
         "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>2:a",
-        "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>2:a>0:span",
         "0:div>0:header>2:nav>2:div",
         "0:div>0:header>2:nav>2:div>0:button",
         "0:div>0:header>2:nav>2:div>1:ul",
@@ -477,34 +471,34 @@
           "0:div>0:header>1:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 50,
-                "sha256": "d4db1c3a72be4447548a68b0558c8934fea03aae7e53cccc1017a6584697b345",
+                "count": 42,
+                "sha256": "c981c8f531f03a439b60755b1373564546223760f938d58f933f483ac1916b1a",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div>0:button aria-expanded=\"true\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>1:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 100,
-                "sha256": "8e46f75d92caff623531359c2e2f3816ad3dcad7a485cae8101eff1d61301ff8",
+                "count": 84,
+                "sha256": "7b7b00e37f4c82b0214c2c736938e1a4b02cbe9a686916be1d124ceaee8202d8",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div>0:button aria-expanded=\"false\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>1:div>0:button"
@@ -514,34 +508,34 @@
           "0:div>0:header>1:div>0:button>0:svg": {
             "click": {
               "m": {
-                "count": 50,
-                "sha256": "d4db1c3a72be4447548a68b0558c8934fea03aae7e53cccc1017a6584697b345",
+                "count": 42,
+                "sha256": "c981c8f531f03a439b60755b1373564546223760f938d58f933f483ac1916b1a",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div>0:button aria-expanded=\"true\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>1:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 100,
-                "sha256": "8e46f75d92caff623531359c2e2f3816ad3dcad7a485cae8101eff1d61301ff8",
+                "count": 84,
+                "sha256": "7b7b00e37f4c82b0214c2c736938e1a4b02cbe9a686916be1d124ceaee8202d8",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div>0:button aria-expanded=\"false\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>1:div>0:button"
@@ -550,34 +544,34 @@
           "0:div>0:header>1:div>0:button>0:svg>0:use": {
             "click": {
               "m": {
-                "count": 50,
-                "sha256": "d4db1c3a72be4447548a68b0558c8934fea03aae7e53cccc1017a6584697b345",
+                "count": 42,
+                "sha256": "c981c8f531f03a439b60755b1373564546223760f938d58f933f483ac1916b1a",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div>0:button aria-expanded=\"true\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>1:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 100,
-                "sha256": "8e46f75d92caff623531359c2e2f3816ad3dcad7a485cae8101eff1d61301ff8",
+                "count": 84,
+                "sha256": "7b7b00e37f4c82b0214c2c736938e1a4b02cbe9a686916be1d124ceaee8202d8",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div>0:button aria-expanded=\"false\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>1:div>0:button"
@@ -586,34 +580,34 @@
           "0:div>0:header>2:nav>0:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 50,
-                "sha256": "dff3a64270d8ffb3fa419dadaa6cab8c66bd3f74167e90d07ff973b366dffdd1",
+                "count": 42,
+                "sha256": "7336421f69bff4e2bf919d359c19988408013bca4a8f00218e1cc54defd6a522",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>0:button aria-expanded=\"true\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>2:nav>0:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 100,
-                "sha256": "85e6437d7f42ad39767a0fea7eb0fbab3941c23980123519618c1991e7c35914",
+                "count": 84,
+                "sha256": "2b7c2c3c80e0a38c315abd50e2e14ac19e4e0e32f7667734e13c9540640ef032",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>0:button aria-expanded=\"false\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>2:nav>0:div>0:button"
@@ -824,34 +818,34 @@
           "0:div>0:header>2:nav>1:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 50,
-                "sha256": "b016d08389ae21330311989a53496f1439ed976abb021a86d7d2118f27344b52",
+                "count": 42,
+                "sha256": "543f9b39cfdd1d105526650d53f619eade601c8464a417bf0f04ede3c4b968c7",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>2:li>1:ul>0:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>2:nav>1:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 100,
-                "sha256": "78588d921fff368e27810f6b5a98c08fd75a8b6251d57d9b499563fdf46df1c3",
+                "count": 84,
+                "sha256": "5242fc1b30b48040c438a2fd4b77fa51e35bfa03bb1d613f64ec231e87cf6d41",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>2:li>1:ul>0:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>2:nav>1:div>0:button"
@@ -876,19 +870,6 @@
               "f": "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>0:a"
             }
           },
-          "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>0:a>0:span": {
-            "click": {
-              "f": "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>0:a",
-              "nav": ["navigate http://localhost/membership"]
-            },
-            "dblclick": {
-              "f": "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>0:a",
-              "nav": [
-                "navigate http://localhost/membership",
-                "navigate http://localhost/membership"
-              ]
-            }
-          },
           "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>1:a": {
             "click,Enter": {
               "f": "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>1:a",
@@ -903,19 +884,6 @@
             },
             "focus,Space,Esc,ArrowDown": {
               "f": "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>1:a"
-            }
-          },
-          "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>1:a>0:span": {
-            "click": {
-              "f": "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>1:a",
-              "nav": ["navigate http://localhost/sponsorship"]
-            },
-            "dblclick": {
-              "f": "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>1:a",
-              "nav": [
-                "navigate http://localhost/sponsorship",
-                "navigate http://localhost/sponsorship"
-              ]
             }
           },
           "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>2:a": {
@@ -934,50 +902,37 @@
               "f": "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>2:a"
             }
           },
-          "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>2:a>0:span": {
-            "click": {
-              "f": "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>2:a",
-              "nav": ["navigate http://localhost/governance/research"]
-            },
-            "dblclick": {
-              "f": "0:div>0:header>2:nav>1:div>1:ul>0:li>1:ul>2:a",
-              "nav": [
-                "navigate http://localhost/governance/research",
-                "navigate http://localhost/governance/research"
-              ]
-            }
-          },
           "0:div>0:header>2:nav>2:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 50,
-                "sha256": "e2c2e7c729451a2b2e1a217102a1fc82d9fece259c0c7e94287440647decb19d",
+                "count": 42,
+                "sha256": "df4598756afe42d6499b4c510b5802f99b65c89e5effcd78d6c753fb6e3c0c6d",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>2:li>1:ul>0:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>2:nav>2:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 100,
-                "sha256": "23def549ece25beefd7791edd37d86c080ac13e52fd29655b88850049aea2a3b",
+                "count": 84,
+                "sha256": "cbd28cc5208c7270324676f18a5e0abb8b9cbfcfe01817d00e152ca35404a6d7",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
                   "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
-                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\""
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\"",
+                  "attr 0:div>0:header>2:nav>0:div>1:ul>2:li>1:ul>0:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>2:nav>2:div>0:button"
@@ -1277,14 +1232,11 @@
         "              \"Support us\"",
         "            <ul class=\"styles-group-list-37aX1\" aria-labelledby=\"membership-title\">",
         "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/membership\">",
-        "                <span>",
-        "                  \"Membership\"",
+        "                \"Membership\"",
         "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/sponsorship\">",
-        "                <span>",
-        "                  \"Sponsorship\"",
+        "                \"Sponsorship\"",
         "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/governance/research\">",
-        "                <span>",
-        "                  \"Research partnership\"",
+        "                \"Research partnership\"",
         "      <div class=\"styles-menu-2MrzW styles-about-menu-3ZQZB\">",
         "        <button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\" role=\"button\" id=\"about-title\" aria-haspopup=\"true\" aria-expanded=\"false\">",
         "          \"About\"",
@@ -1418,11 +1370,8 @@
         "0:div>0:header>3:nav>1:div>1:ul>0:li>0:h3",
         "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul",
         "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a",
-        "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a>0:span",
         "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a",
-        "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a>0:span",
         "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a",
-        "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a>0:span",
         "0:div>0:header>3:nav>2:div",
         "0:div>0:header>3:nav>2:div>0:button",
         "0:div>0:header>3:nav>2:div>1:ul",
@@ -1658,17 +1607,17 @@
           "0:div>0:header>1:div>0:button": {
             "click,dblclick,Enter,Space": {
               "m": {
-                "count": 21,
-                "sha256": "a3ebe116277f7b8b15ade0da840cc81fbac56ee7127d25b2ac1dc6c71099be11",
+                "count": 19,
+                "sha256": "5c8324d2a803dde349c12a0384ff0cf931697943360b27d08e81e2ee0a475028",
                 "head": [
                   "child 0:div>0:header -[div.styles-item-1WhX8.styles-search-bar-item-dB35D.styles-search-bar-item-icon-28R_6]",
                   "child 0:div>0:header +[div.styles-item-1WhX8.styles-search-bar-item-dB35D]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>1:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>1:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>2:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>2:input aria-expanded=\"true\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>2:input name=(removed)"
                 ]
               },
               "v": [
@@ -1685,17 +1634,17 @@
           "0:div>0:header>1:div>0:button>0:svg": {
             "click,dblclick": {
               "m": {
-                "count": 21,
-                "sha256": "a3ebe116277f7b8b15ade0da840cc81fbac56ee7127d25b2ac1dc6c71099be11",
+                "count": 19,
+                "sha256": "5c8324d2a803dde349c12a0384ff0cf931697943360b27d08e81e2ee0a475028",
                 "head": [
                   "child 0:div>0:header -[div.styles-item-1WhX8.styles-search-bar-item-dB35D.styles-search-bar-item-icon-28R_6]",
                   "child 0:div>0:header +[div.styles-item-1WhX8.styles-search-bar-item-dB35D]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>1:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>1:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>2:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>2:input aria-expanded=\"true\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>2:input name=(removed)"
                 ]
               },
               "v": [
@@ -1711,17 +1660,17 @@
           "0:div>0:header>1:div>0:button>0:svg>0:use": {
             "click,dblclick": {
               "m": {
-                "count": 21,
-                "sha256": "a3ebe116277f7b8b15ade0da840cc81fbac56ee7127d25b2ac1dc6c71099be11",
+                "count": 19,
+                "sha256": "5c8324d2a803dde349c12a0384ff0cf931697943360b27d08e81e2ee0a475028",
                 "head": [
                   "child 0:div>0:header -[div.styles-item-1WhX8.styles-search-bar-item-dB35D.styles-search-bar-item-icon-28R_6]",
                   "child 0:div>0:header +[div.styles-item-1WhX8.styles-search-bar-item-dB35D]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>1:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>1:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>2:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>2:input aria-expanded=\"true\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>2:input name=(removed)"
                 ]
               },
               "v": [
@@ -1737,34 +1686,34 @@
           "0:div>0:header>2:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 53,
-                "sha256": "57ee44371c3d87cdc4796ebc253415678783ec66155c458a7d399a99b963eea8",
+                "count": 43,
+                "sha256": "ffc6346cbcb743eee6e3c84792fa5324ce6b676537aac86249327468f080588a",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div>0:button aria-expanded=\"true\"",
-                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\""
+                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 106,
-                "sha256": "e6b86d9040a7a2895c50a9d320e08558af28952363ae5237f1e1cb5988156ea0",
+                "count": 86,
+                "sha256": "f3bbac80b68eb75a4acc22aec02366758a283a41e936cc2a28a70f47bddcb0fd",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div>0:button aria-expanded=\"false\"",
-                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\""
+                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
@@ -1774,34 +1723,34 @@
           "0:div>0:header>2:div>0:button>0:svg": {
             "click": {
               "m": {
-                "count": 53,
-                "sha256": "57ee44371c3d87cdc4796ebc253415678783ec66155c458a7d399a99b963eea8",
+                "count": 43,
+                "sha256": "ffc6346cbcb743eee6e3c84792fa5324ce6b676537aac86249327468f080588a",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div>0:button aria-expanded=\"true\"",
-                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\""
+                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 106,
-                "sha256": "e6b86d9040a7a2895c50a9d320e08558af28952363ae5237f1e1cb5988156ea0",
+                "count": 86,
+                "sha256": "f3bbac80b68eb75a4acc22aec02366758a283a41e936cc2a28a70f47bddcb0fd",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div>0:button aria-expanded=\"false\"",
-                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\""
+                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
@@ -1810,34 +1759,34 @@
           "0:div>0:header>2:div>0:button>0:svg>0:use": {
             "click": {
               "m": {
-                "count": 53,
-                "sha256": "57ee44371c3d87cdc4796ebc253415678783ec66155c458a7d399a99b963eea8",
+                "count": 43,
+                "sha256": "ffc6346cbcb743eee6e3c84792fa5324ce6b676537aac86249327468f080588a",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div>0:button aria-expanded=\"true\"",
-                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\""
+                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 106,
-                "sha256": "e6b86d9040a7a2895c50a9d320e08558af28952363ae5237f1e1cb5988156ea0",
+                "count": 86,
+                "sha256": "f3bbac80b68eb75a4acc22aec02366758a283a41e936cc2a28a70f47bddcb0fd",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div>0:button aria-expanded=\"false\"",
-                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\""
+                  "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
@@ -1846,34 +1795,34 @@
           "0:div>0:header>3:nav>0:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 53,
-                "sha256": "82e6948b0ee7c88c00a93aaaca415ee49167924286825c85061a7619f26e7976",
+                "count": 43,
+                "sha256": "9283228b2d4610fc2f5e40440b61ea6978b17e117532feb9e73ce78746afb4a6",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>3:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\""
+                  "attr 0:div>0:header>3:nav>0:div>0:button aria-expanded=\"true\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>3:nav>0:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 106,
-                "sha256": "258f8b1366012eabac90b7003379326085815803f1e0b2559693b8867e004f7f",
+                "count": 86,
+                "sha256": "5160eebcff5dd9173bec3024c3890418244a9c2013f6413975025e866cd944e3",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>3:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\""
+                  "attr 0:div>0:header>3:nav>0:div>0:button aria-expanded=\"false\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\""
                 ]
               },
               "f": "0:div>0:header>3:nav>0:div>0:button"
@@ -2084,34 +2033,34 @@
           "0:div>0:header>3:nav>1:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 53,
-                "sha256": "1239058db53ef85104db0a5a40b2ec68b1b18d6100cb14ae98a451e157ee4d08",
+                "count": 43,
+                "sha256": "32fc005a8ca25172717619f9f82272a8950a5b6d435b35f1b79820f3a9ff55d6",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>3:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\""
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>3:nav>1:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 106,
-                "sha256": "7aba0d4639500d9ffa2e46a45374b8f12be909c13c896859dc5f79989422d460",
+                "count": 86,
+                "sha256": "46a58bfdb7bc082ad511d2f0525ac7658c2655fb5c0f2238c1a26b71637231da",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>3:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\""
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>3:nav>1:div>0:button"
@@ -2136,19 +2085,6 @@
               "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a"
             }
           },
-          "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a>0:span": {
-            "click": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a",
-              "nav": ["navigate http://localhost/membership"]
-            },
-            "dblclick": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a",
-              "nav": [
-                "navigate http://localhost/membership",
-                "navigate http://localhost/membership"
-              ]
-            }
-          },
           "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a": {
             "click,Enter": {
               "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a",
@@ -2163,19 +2099,6 @@
             },
             "focus,Space,Esc,ArrowDown": {
               "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a"
-            }
-          },
-          "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a>0:span": {
-            "click": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a",
-              "nav": ["navigate http://localhost/sponsorship"]
-            },
-            "dblclick": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a",
-              "nav": [
-                "navigate http://localhost/sponsorship",
-                "navigate http://localhost/sponsorship"
-              ]
             }
           },
           "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a": {
@@ -2194,50 +2117,37 @@
               "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a"
             }
           },
-          "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a>0:span": {
-            "click": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a",
-              "nav": ["navigate http://localhost/governance/research"]
-            },
-            "dblclick": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a",
-              "nav": [
-                "navigate http://localhost/governance/research",
-                "navigate http://localhost/governance/research"
-              ]
-            }
-          },
           "0:div>0:header>3:nav>2:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 53,
-                "sha256": "397f690356654120937a4485aaa88b9d5af6e64ea6805e91ab81bda50b415ca1",
+                "count": 43,
+                "sha256": "7a685eae0cb280beb32c28eb9cf80a4ab3cc053c985847126ed00eff783b5c0b",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>3:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\""
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>3:nav>2:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 106,
-                "sha256": "62a3a0bbf0a3d7dde1a8c29b0c64465d618745aebec6019c51811ed401e0b71b",
+                "count": 86,
+                "sha256": "832dbd02b9ebf2a125f0c4dbc11f0eaedd1f1a89bc906f3445c581a627532916",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-                  "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL\"",
                   "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6\"",
-                  "attr 0:div>0:header>2:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>2:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
                   "attr 0:div>0:header>2:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-                  "attr 0:div>0:header>3:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\""
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+                  "attr 0:div>0:header>3:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
                 ]
               },
               "f": "0:div>0:header>3:nav>2:div>0:button"
@@ -2573,14 +2483,11 @@
         "              \"Support us\"",
         "            <ul class=\"styles-group-list-37aX1\" aria-labelledby=\"membership-title\">",
         "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/membership\">",
-        "                <span>",
-        "                  \"Membership\"",
+        "                \"Membership\"",
         "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/sponsorship\">",
-        "                <span>",
-        "                  \"Sponsorship\"",
+        "                \"Sponsorship\"",
         "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/governance/research\">",
-        "                <span>",
-        "                  \"Research partnership\"",
+        "                \"Research partnership\"",
         "      <div class=\"styles-menu-2MrzW styles-about-menu-3ZQZB\">",
         "        <button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\" role=\"button\" id=\"about-title\" aria-haspopup=\"true\" aria-expanded=\"false\">",
         "          \"About\"",
@@ -2745,11 +2652,8 @@
         "0:div>0:header>3:nav>1:div>1:ul>0:li>0:h3",
         "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul",
         "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a",
-        "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a>0:span",
         "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a",
-        "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a>0:span",
         "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a",
-        "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a>0:span",
         "0:div>0:header>3:nav>2:div",
         "0:div>0:header>3:nav>2:div>0:button",
         "0:div>0:header>3:nav>2:div>1:ul",
@@ -2994,16 +2898,16 @@
           "0:div>0:header>1:div>0:div>1:div>1:span": {
             "click": {
               "m": {
-                "count": 22,
-                "sha256": "cb98e816326895824183dc5cf1f2728594f47faf7fc7ca813c14577737c54311",
+                "count": 20,
+                "sha256": "c073cf740df076c3c2a6df8c0b9178fe5e5f5f9a0a78297ba3d182dd1077ea04",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3023,16 +2927,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 44,
-                "sha256": "8244d48c3dc81c93c0d3bafcd2de62a0bd40c14221007c074887e3bb9ab9f16a",
+                "count": 40,
+                "sha256": "de4fb50c9c78d14ecc9cc7e8439c6af6511b4e6fe124ff584012f0376afd6e26",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               }
@@ -3041,16 +2945,16 @@
           "0:div>0:header>1:div>0:div>1:div>1:span>0:p": {
             "click": {
               "m": {
-                "count": 22,
-                "sha256": "cb98e816326895824183dc5cf1f2728594f47faf7fc7ca813c14577737c54311",
+                "count": 20,
+                "sha256": "c073cf740df076c3c2a6df8c0b9178fe5e5f5f9a0a78297ba3d182dd1077ea04",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3070,16 +2974,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 44,
-                "sha256": "8244d48c3dc81c93c0d3bafcd2de62a0bd40c14221007c074887e3bb9ab9f16a",
+                "count": 40,
+                "sha256": "de4fb50c9c78d14ecc9cc7e8439c6af6511b4e6fe124ff584012f0376afd6e26",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               }
@@ -3088,17 +2992,17 @@
           "0:div>0:header>1:div>0:div>1:div>2:span>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 23,
-                "sha256": "46b10be05a191a69a7af52a287cba98c8a2d701666a818804ccd2cedb759aaf6",
+                "count": 21,
+                "sha256": "e8397d226625050cced8b67d8fc7b1f4fa85fc27a99496556b979a75a414dae0",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"4 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input name=(removed)"
                 ]
               },
               "f": "0:div>0:header>1:div>0:div>1:div>4:input",
@@ -3114,17 +3018,17 @@
             },
             "dblclick": {
               "m": {
-                "count": 73,
-                "sha256": "ae20c6a7915e15a7f1d78963b9d7c1db9ac82199dbe5e5c4709e047b76668129",
+                "count": 63,
+                "sha256": "8e822e6accfe9e1c57ebc5317d837e450ba2c4430a2301725f0b929db20d8408",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"4 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input name=(removed)"
                 ]
               },
               "f": "0:div>0:header>1:div>0:div>1:div>4:input",
@@ -3145,17 +3049,17 @@
           "0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg": {
             "click": {
               "m": {
-                "count": 23,
-                "sha256": "46b10be05a191a69a7af52a287cba98c8a2d701666a818804ccd2cedb759aaf6",
+                "count": 21,
+                "sha256": "e8397d226625050cced8b67d8fc7b1f4fa85fc27a99496556b979a75a414dae0",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"4 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input name=(removed)"
                 ]
               },
               "f": "0:div>0:header>1:div>0:div>1:div>4:input",
@@ -3171,17 +3075,17 @@
             },
             "dblclick": {
               "m": {
-                "count": 73,
-                "sha256": "ae20c6a7915e15a7f1d78963b9d7c1db9ac82199dbe5e5c4709e047b76668129",
+                "count": 63,
+                "sha256": "8e822e6accfe9e1c57ebc5317d837e450ba2c4430a2301725f0b929db20d8408",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"4 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input name=(removed)"
                 ]
               },
               "f": "0:div>0:header>1:div>0:div>1:div>4:input",
@@ -3199,17 +3103,17 @@
           "0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg>0:use": {
             "click": {
               "m": {
-                "count": 23,
-                "sha256": "46b10be05a191a69a7af52a287cba98c8a2d701666a818804ccd2cedb759aaf6",
+                "count": 21,
+                "sha256": "e8397d226625050cced8b67d8fc7b1f4fa85fc27a99496556b979a75a414dae0",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"4 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input name=(removed)"
                 ]
               },
               "f": "0:div>0:header>1:div>0:div>1:div>4:input",
@@ -3225,17 +3129,17 @@
             },
             "dblclick": {
               "m": {
-                "count": 73,
-                "sha256": "ae20c6a7915e15a7f1d78963b9d7c1db9ac82199dbe5e5c4709e047b76668129",
+                "count": 63,
+                "sha256": "8e822e6accfe9e1c57ebc5317d837e450ba2c4430a2301725f0b929db20d8408",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"4 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input name=(removed)"
                 ]
               },
               "f": "0:div>0:header>1:div>0:div>1:div>4:input",
@@ -3253,17 +3157,17 @@
           "0:div>0:header>1:div>0:div>1:div>3:input": {
             "click,dblclick,focus": {
               "m": {
-                "count": 23,
-                "sha256": "46b10be05a191a69a7af52a287cba98c8a2d701666a818804ccd2cedb759aaf6",
+                "count": 21,
+                "sha256": "e8397d226625050cced8b67d8fc7b1f4fa85fc27a99496556b979a75a414dae0",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"4 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input name=(removed)"
                 ]
               },
               "f": "0:div>0:header>1:div>0:div>1:div>4:input",
@@ -3279,34 +3183,34 @@
             },
             "Enter,Esc": {
               "m": {
-                "count": 70,
-                "sha256": "93465407381442f0e674f335fc29442b0fb676d334e1cff4354c2ee1dddb2578",
+                "count": 62,
+                "sha256": "69d19953904db43c745596b6929dc3a691d01e5183027939909ba4a1f1c3e3e2",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"4 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
               "c": ["onQueryChanged(\"\")"]
             },
             "Space": {
               "m": {
-                "count": 77,
-                "sha256": "0447275f8bd6eb1f07d7b7e8a79a51d282c9d6d54dd69bfe55da68bb86e3ee79",
+                "count": 67,
+                "sha256": "d3865c80eb4d47b7631d94826bc3ef8beddb7ea4b483c4013810827835789ddd",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"3 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input name=(removed)"
                 ]
               },
               "f": "0:div>0:header>1:div>0:div>1:div>4:input",
@@ -3322,17 +3226,17 @@
             },
             "ArrowDown": {
               "m": {
-                "count": 75,
-                "sha256": "8601d78b919c27c7703cccf8c9917d40096c046d589c5efaffef032b99986bbf",
+                "count": 65,
+                "sha256": "10cc115aaee33c47d56e475739a8004046d64d18465f467d978c2242e059ccb3",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"4 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input name=(removed)"
                 ]
               },
               "f": "0:div>0:header>1:div>0:div>1:div>4:input",
@@ -3353,17 +3257,17 @@
           "0:div>0:header>1:div>0:div>1:div>4:label": {
             "click": {
               "m": {
-                "count": 23,
-                "sha256": "46b10be05a191a69a7af52a287cba98c8a2d701666a818804ccd2cedb759aaf6",
+                "count": 21,
+                "sha256": "e8397d226625050cced8b67d8fc7b1f4fa85fc27a99496556b979a75a414dae0",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"4 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input name=(removed)"
                 ]
               },
               "f": "0:div>0:header>1:div>0:div>1:div>4:input",
@@ -3379,17 +3283,17 @@
             },
             "dblclick": {
               "m": {
-                "count": 69,
-                "sha256": "c5bceed57218e2f27b8d484038e24d416537f8f80b085e11b36c2d1e0b94eb16",
+                "count": 63,
+                "sha256": "dd29e86cd5ed1597327c11d01450f1d9ec94bcf309543a055e4880f9c5484282",
                 "head": [
                   "child 0:div>0:header>1:div>0:div>0:div +[#text\"4 suggestions found, to navigate use up \"]",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]"
+                  "child 0:div>0:header>1:div>0:div>1:div +[span.styles-addon-fHX-H.styles-append-2Bs2q.select-append-icon-3UXMK]",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>4:input name=(removed)"
                 ]
               },
               "f": "0:div>0:header>1:div>0:div>1:div>4:input",
@@ -3407,16 +3311,16 @@
           "0:div>0:header>1:div>0:div>2:ul>0:li": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "7065faf96d31c71fcf8309e42fdc14998411ee2b5d695bfb45171d7926c54d82",
+                "count": 59,
+                "sha256": "cb331881fcb305eefcdbcab33fac2534890ab222e405445fc9984eddea812b7f",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3425,16 +3329,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "447567c04431cf047a8d7803355eff159574842917b29b7238a8e6923fbc70ad",
+                "count": 97,
+                "sha256": "7df831ceede2b37d70eb86837e0f77e7a69f0a1daedbefae6d3d7933c804abe9",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3448,16 +3352,16 @@
           "0:div>0:header>1:div>0:div>2:ul>0:li>0:span": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "7065faf96d31c71fcf8309e42fdc14998411ee2b5d695bfb45171d7926c54d82",
+                "count": 59,
+                "sha256": "cb331881fcb305eefcdbcab33fac2534890ab222e405445fc9984eddea812b7f",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3466,16 +3370,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "447567c04431cf047a8d7803355eff159574842917b29b7238a8e6923fbc70ad",
+                "count": 97,
+                "sha256": "7df831ceede2b37d70eb86837e0f77e7a69f0a1daedbefae6d3d7933c804abe9",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3486,16 +3390,16 @@
           "0:div>0:header>1:div>0:div>2:ul>0:li>0:span>0:svg": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "7065faf96d31c71fcf8309e42fdc14998411ee2b5d695bfb45171d7926c54d82",
+                "count": 59,
+                "sha256": "cb331881fcb305eefcdbcab33fac2534890ab222e405445fc9984eddea812b7f",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3504,16 +3408,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "447567c04431cf047a8d7803355eff159574842917b29b7238a8e6923fbc70ad",
+                "count": 97,
+                "sha256": "7df831ceede2b37d70eb86837e0f77e7a69f0a1daedbefae6d3d7933c804abe9",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3524,16 +3428,16 @@
           "0:div>0:header>1:div>0:div>2:ul>0:li>0:span>0:svg>0:use": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "7065faf96d31c71fcf8309e42fdc14998411ee2b5d695bfb45171d7926c54d82",
+                "count": 59,
+                "sha256": "cb331881fcb305eefcdbcab33fac2534890ab222e405445fc9984eddea812b7f",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3542,16 +3446,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "447567c04431cf047a8d7803355eff159574842917b29b7238a8e6923fbc70ad",
+                "count": 97,
+                "sha256": "7df831ceede2b37d70eb86837e0f77e7a69f0a1daedbefae6d3d7933c804abe9",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3562,16 +3466,16 @@
           "0:div>0:header>1:div>0:div>2:ul>0:li>1:span": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "7065faf96d31c71fcf8309e42fdc14998411ee2b5d695bfb45171d7926c54d82",
+                "count": 59,
+                "sha256": "cb331881fcb305eefcdbcab33fac2534890ab222e405445fc9984eddea812b7f",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3580,16 +3484,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "447567c04431cf047a8d7803355eff159574842917b29b7238a8e6923fbc70ad",
+                "count": 97,
+                "sha256": "7df831ceede2b37d70eb86837e0f77e7a69f0a1daedbefae6d3d7933c804abe9",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3600,16 +3504,16 @@
           "0:div>0:header>1:div>0:div>2:ul>1:li": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "47f95999402b86d9a91a4e6a0c96e924383026a44a452d703272f8e0f94fe190",
+                "count": 59,
+                "sha256": "87f13db3454af02149c57d2d56ee3d60e7151a3a1a6a1439c16388b7b2cba31d",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3618,16 +3522,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "6ef31782f88cc8c5bdbd29dd041a680e035cf7956f7342d076d5de6004821f28",
+                "count": 97,
+                "sha256": "71d71e05b6738d1b0e4b6cfb4a47e354e5512881d05a437fa05ecc6acbcd105d",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3641,16 +3545,16 @@
           "0:div>0:header>1:div>0:div>2:ul>1:li>0:span": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "47f95999402b86d9a91a4e6a0c96e924383026a44a452d703272f8e0f94fe190",
+                "count": 59,
+                "sha256": "87f13db3454af02149c57d2d56ee3d60e7151a3a1a6a1439c16388b7b2cba31d",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3659,16 +3563,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "6ef31782f88cc8c5bdbd29dd041a680e035cf7956f7342d076d5de6004821f28",
+                "count": 97,
+                "sha256": "71d71e05b6738d1b0e4b6cfb4a47e354e5512881d05a437fa05ecc6acbcd105d",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3679,16 +3583,16 @@
           "0:div>0:header>1:div>0:div>2:ul>1:li>0:span>0:svg": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "47f95999402b86d9a91a4e6a0c96e924383026a44a452d703272f8e0f94fe190",
+                "count": 59,
+                "sha256": "87f13db3454af02149c57d2d56ee3d60e7151a3a1a6a1439c16388b7b2cba31d",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3697,16 +3601,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "6ef31782f88cc8c5bdbd29dd041a680e035cf7956f7342d076d5de6004821f28",
+                "count": 97,
+                "sha256": "71d71e05b6738d1b0e4b6cfb4a47e354e5512881d05a437fa05ecc6acbcd105d",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3717,16 +3621,16 @@
           "0:div>0:header>1:div>0:div>2:ul>1:li>0:span>0:svg>0:use": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "47f95999402b86d9a91a4e6a0c96e924383026a44a452d703272f8e0f94fe190",
+                "count": 59,
+                "sha256": "87f13db3454af02149c57d2d56ee3d60e7151a3a1a6a1439c16388b7b2cba31d",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3735,16 +3639,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "6ef31782f88cc8c5bdbd29dd041a680e035cf7956f7342d076d5de6004821f28",
+                "count": 97,
+                "sha256": "71d71e05b6738d1b0e4b6cfb4a47e354e5512881d05a437fa05ecc6acbcd105d",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3755,16 +3659,16 @@
           "0:div>0:header>1:div>0:div>2:ul>1:li>1:span": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "47f95999402b86d9a91a4e6a0c96e924383026a44a452d703272f8e0f94fe190",
+                "count": 59,
+                "sha256": "87f13db3454af02149c57d2d56ee3d60e7151a3a1a6a1439c16388b7b2cba31d",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3773,16 +3677,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "6ef31782f88cc8c5bdbd29dd041a680e035cf7956f7342d076d5de6004821f28",
+                "count": 97,
+                "sha256": "71d71e05b6738d1b0e4b6cfb4a47e354e5512881d05a437fa05ecc6acbcd105d",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3793,16 +3697,16 @@
           "0:div>0:header>1:div>0:div>2:ul>2:li": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "74f481411566ca7f30baac113b11305392c7bfac4d3db70ded82b06ac40756ab",
+                "count": 59,
+                "sha256": "15ea6ba14996744a30afbcff5fc8fd2426bedc1ea93a10a13cf466737dc9a5ae",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3811,16 +3715,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "9a8259f66730558bc6fcc26e133915dd242c539ed80aefb85ae3f2505300191a",
+                "count": 97,
+                "sha256": "5ffc6b8d026f6ee31a9ad538c6bfa38e6b7c08f923a5f57f571d1d355b2d1301",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3834,16 +3738,16 @@
           "0:div>0:header>1:div>0:div>2:ul>2:li>0:span": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "74f481411566ca7f30baac113b11305392c7bfac4d3db70ded82b06ac40756ab",
+                "count": 59,
+                "sha256": "15ea6ba14996744a30afbcff5fc8fd2426bedc1ea93a10a13cf466737dc9a5ae",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3852,16 +3756,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "9a8259f66730558bc6fcc26e133915dd242c539ed80aefb85ae3f2505300191a",
+                "count": 97,
+                "sha256": "5ffc6b8d026f6ee31a9ad538c6bfa38e6b7c08f923a5f57f571d1d355b2d1301",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3872,16 +3776,16 @@
           "0:div>0:header>1:div>0:div>2:ul>2:li>0:span>0:svg": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "74f481411566ca7f30baac113b11305392c7bfac4d3db70ded82b06ac40756ab",
+                "count": 59,
+                "sha256": "15ea6ba14996744a30afbcff5fc8fd2426bedc1ea93a10a13cf466737dc9a5ae",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3890,16 +3794,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "9a8259f66730558bc6fcc26e133915dd242c539ed80aefb85ae3f2505300191a",
+                "count": 97,
+                "sha256": "5ffc6b8d026f6ee31a9ad538c6bfa38e6b7c08f923a5f57f571d1d355b2d1301",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3910,16 +3814,16 @@
           "0:div>0:header>1:div>0:div>2:ul>2:li>0:span>0:svg>0:use": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "74f481411566ca7f30baac113b11305392c7bfac4d3db70ded82b06ac40756ab",
+                "count": 59,
+                "sha256": "15ea6ba14996744a30afbcff5fc8fd2426bedc1ea93a10a13cf466737dc9a5ae",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3928,16 +3832,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "9a8259f66730558bc6fcc26e133915dd242c539ed80aefb85ae3f2505300191a",
+                "count": 97,
+                "sha256": "5ffc6b8d026f6ee31a9ad538c6bfa38e6b7c08f923a5f57f571d1d355b2d1301",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3948,16 +3852,16 @@
           "0:div>0:header>1:div>0:div>2:ul>2:li>1:span": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "74f481411566ca7f30baac113b11305392c7bfac4d3db70ded82b06ac40756ab",
+                "count": 59,
+                "sha256": "15ea6ba14996744a30afbcff5fc8fd2426bedc1ea93a10a13cf466737dc9a5ae",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3966,16 +3870,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "9a8259f66730558bc6fcc26e133915dd242c539ed80aefb85ae3f2505300191a",
+                "count": 97,
+                "sha256": "5ffc6b8d026f6ee31a9ad538c6bfa38e6b7c08f923a5f57f571d1d355b2d1301",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -3986,16 +3890,16 @@
           "0:div>0:header>1:div>0:div>2:ul>3:li": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "c602557a72e482635dfa6f6256aa9d95c3480a493430aebd1ad201fe5e4725d6",
+                "count": 59,
+                "sha256": "c84e4d647c56e10bd5c416a91911cdeb77386edc06487457bdddc7f9a427fff8",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -4004,16 +3908,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "a0afd575e5a524c9076363971ff7ddeefc395fd8be75829849bc7b2c6e93f3ff",
+                "count": 97,
+                "sha256": "65875b8788491ad5959b21faf391d80e75c236e3254ba9cd4c4f577c02f92849",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -4027,16 +3931,16 @@
           "0:div>0:header>1:div>0:div>2:ul>3:li>0:span": {
             "click": {
               "m": {
-                "count": 65,
-                "sha256": "c602557a72e482635dfa6f6256aa9d95c3480a493430aebd1ad201fe5e4725d6",
+                "count": 59,
+                "sha256": "c84e4d647c56e10bd5c416a91911cdeb77386edc06487457bdddc7f9a427fff8",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -4045,16 +3949,16 @@
             },
             "dblclick": {
               "m": {
-                "count": 107,
-                "sha256": "a0afd575e5a524c9076363971ff7ddeefc395fd8be75829849bc7b2c6e93f3ff",
+                "count": 97,
+                "sha256": "65875b8788491ad5959b21faf391d80e75c236e3254ba9cd4c4f577c02f92849",
                 "head": [
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg select-show-3H16k\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze styles-focus-29vz3\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)"
                 ]
               },
@@ -4065,34 +3969,34 @@
           "0:div>0:header>2:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 72,
-                "sha256": "f70aa50e0090e4a07e6345e503ce69d672ff7ea8c7c8317a5b7f3da383083b29",
+                "count": 62,
+                "sha256": "59c1d109b97b766e063aa634c50fdb195300821c9422f3cbbe0c9ee13eeffed5",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 144,
-                "sha256": "aedbc17571ef0e3ca1bd707bfa51f57e14703c13c319f2c7c95d32677a30c6ea",
+                "count": 124,
+                "sha256": "aa7764b0374998211f60a3b00f6558d1573bf6fb25ad46260a8c7f0f8d475d6a",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
@@ -4102,34 +4006,34 @@
           "0:div>0:header>2:div>0:button>0:svg": {
             "click": {
               "m": {
-                "count": 72,
-                "sha256": "f70aa50e0090e4a07e6345e503ce69d672ff7ea8c7c8317a5b7f3da383083b29",
+                "count": 62,
+                "sha256": "59c1d109b97b766e063aa634c50fdb195300821c9422f3cbbe0c9ee13eeffed5",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 144,
-                "sha256": "aedbc17571ef0e3ca1bd707bfa51f57e14703c13c319f2c7c95d32677a30c6ea",
+                "count": 124,
+                "sha256": "aa7764b0374998211f60a3b00f6558d1573bf6fb25ad46260a8c7f0f8d475d6a",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
@@ -4138,34 +4042,34 @@
           "0:div>0:header>2:div>0:button>0:svg>0:use": {
             "click": {
               "m": {
-                "count": 72,
-                "sha256": "f70aa50e0090e4a07e6345e503ce69d672ff7ea8c7c8317a5b7f3da383083b29",
+                "count": 62,
+                "sha256": "59c1d109b97b766e063aa634c50fdb195300821c9422f3cbbe0c9ee13eeffed5",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 144,
-                "sha256": "aedbc17571ef0e3ca1bd707bfa51f57e14703c13c319f2c7c95d32677a30c6ea",
+                "count": 124,
+                "sha256": "aa7764b0374998211f60a3b00f6558d1573bf6fb25ad46260a8c7f0f8d475d6a",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>2:div>0:button"
@@ -4174,34 +4078,34 @@
           "0:div>0:header>3:nav>0:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 72,
-                "sha256": "7143a19257636a14d987e8b1205cc142a6879603f75d59f8ab8742876a0f1350",
+                "count": 62,
+                "sha256": "c019175bfa7179f2b031254b3483bad532a48de3e7921557973c2ab89cec1459",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>3:nav>0:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 144,
-                "sha256": "781ab04e36a05bccd92ff9501b7517c373f9788ee424e353dd3c78188484c0b2",
+                "count": 124,
+                "sha256": "b0f4cc81028df7f29a7e94bf90eca70f5b1bc221a7ba3eb0fc256c3f84ceb95e",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>3:nav>0:div>0:button"
@@ -4412,34 +4316,34 @@
           "0:div>0:header>3:nav>1:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 72,
-                "sha256": "356d561472e9be01a67ddc00dfaa63d40c10157881564fdc28fcb72435054347",
+                "count": 62,
+                "sha256": "9204d8be7c327d6b2706f292bcb01b97a8110997855c12747dde8915f91142e5",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>3:nav>1:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 144,
-                "sha256": "a316278a9511477583a43b8cf5e4abd6c00afe51e9abc53a54d46b2c726752a4",
+                "count": 124,
+                "sha256": "0b739800bd31ede82ca4ef1f5325eae539f79600b25d0938b7f08100fede8574",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>3:nav>1:div>0:button"
@@ -4464,19 +4368,6 @@
               "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a"
             }
           },
-          "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a>0:span": {
-            "click": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a",
-              "nav": ["navigate http://localhost/membership"]
-            },
-            "dblclick": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>0:a",
-              "nav": [
-                "navigate http://localhost/membership",
-                "navigate http://localhost/membership"
-              ]
-            }
-          },
           "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a": {
             "click,Enter": {
               "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a",
@@ -4491,19 +4382,6 @@
             },
             "focus,Space,Esc,ArrowDown": {
               "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a"
-            }
-          },
-          "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a>0:span": {
-            "click": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a",
-              "nav": ["navigate http://localhost/sponsorship"]
-            },
-            "dblclick": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>1:a",
-              "nav": [
-                "navigate http://localhost/sponsorship",
-                "navigate http://localhost/sponsorship"
-              ]
             }
           },
           "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a": {
@@ -4522,50 +4400,37 @@
               "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a"
             }
           },
-          "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a>0:span": {
-            "click": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a",
-              "nav": ["navigate http://localhost/governance/research"]
-            },
-            "dblclick": {
-              "f": "0:div>0:header>3:nav>1:div>1:ul>0:li>1:ul>2:a",
-              "nav": [
-                "navigate http://localhost/governance/research",
-                "navigate http://localhost/governance/research"
-              ]
-            }
-          },
           "0:div>0:header>3:nav>2:div>0:button": {
             "click,Enter,Space": {
               "m": {
-                "count": 72,
-                "sha256": "8dbb2c59c3cd93a19446dfda277c8f214fed77ed9cdf460240015d5411fc77e5",
+                "count": 62,
+                "sha256": "96195bde1554eca2378a7897f809bce2651f6b635b12ec0dc05bc17aa3b7a0a7",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>3:nav>2:div>0:button"
             },
             "dblclick": {
               "m": {
-                "count": 144,
-                "sha256": "fde3f3f698934952340c18ae180755082deb181079d81711c36b7cca3a33bfcc",
+                "count": 124,
+                "sha256": "1a103fd02e3bb63ed044a2fd7fbac14ef48f9c79f3e966007fdc9c5a018959c2",
                 "head": [
                   "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span>0:svg class=\"icon-icon-35iz-\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>0:span class=\"styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>1:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-text-3PQA-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button>0:svg class=\"icon-icon-35iz-\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>2:span>0:button class=\"button-button-3fr3r button-text-2Jjil select-clear-out-button-1XORg\"",
                   "attr 0:div>0:header>1:div>0:div>1:div>2:span class=\"styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK\"",
-                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\""
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input class=\"styles-control-12Pze\"",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input name=(removed)",
+                  "attr 0:div>0:header>1:div>0:div>1:div>3:input type=\"text\""
                 ]
               },
               "f": "0:div>0:header>3:nav>2:div>0:button"
@@ -4775,17 +4640,17 @@
     "state": "no-search-bar",
     "open": {
       "m": {
-        "count": 50,
-        "sha256": "dff3a64270d8ffb3fa419dadaa6cab8c66bd3f74167e90d07ff973b366dffdd1",
+        "count": 42,
+        "sha256": "7336421f69bff4e2bf919d359c19988408013bca4a8f00218e1cc54defd6a522",
         "head": [
           "attr 0:div>0:header>0:div class=\"styles-item-1WhX8 styles-logo-container-261sh\"",
-          "attr 0:div>0:header>1:div>0:button>0:svg class=\"icon-icon-35iz-\"",
-          "attr 0:div>0:header>1:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-toggle-button-3MDvL\"",
           "attr 0:div>0:header>1:div class=\"styles-item-1WhX8 styles-toggle-container-3kw9N\"",
-          "attr 0:div>0:header>2:nav>0:div>0:button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\"",
           "attr 0:div>0:header>2:nav>0:div>0:button aria-expanded=\"true\"",
           "attr 0:div>0:header>2:nav>0:div>1:ul>0:li class=\"styles-item-34TYT styles-services-overview-item-9AF_0\"",
-          "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\""
+          "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>0:li class=\"styles-item-34TYT\"",
+          "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>1:li class=\"styles-item-34TYT\"",
+          "attr 0:div>0:header>2:nav>0:div>1:ul>1:li>1:ul>2:li class=\"styles-item-34TYT\"",
+          "attr 0:div>0:header>2:nav>0:div>1:ul>1:li class=\"styles-group-3_h4T\""
         ]
       },
       "f": "0:div>0:header>2:nav>0:div>0:button"
@@ -4881,14 +4746,11 @@
       "              \"Support us\"",
       "            <ul class=\"styles-group-list-37aX1\" aria-labelledby=\"membership-title\">",
       "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/membership\">",
-      "                <span>",
-      "                  \"Membership\"",
+      "                \"Membership\"",
       "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/sponsorship\">",
-      "                <span>",
-      "                  \"Sponsorship\"",
+      "                \"Sponsorship\"",
       "              <a class=\"button-button-3fr3r button-contained-pmIp- styles-member-menu-item-tvwnB\" href=\"/governance/research\">",
-      "                <span>",
-      "                  \"Research partnership\"",
+      "                \"Research partnership\"",
       "      <div class=\"styles-menu-2MrzW styles-about-menu-3ZQZB\">",
       "        <button class=\"button-button-3fr3r button-text-2Jjil styles-menu-title-zh5md\" role=\"button\" id=\"about-title\" aria-haspopup=\"true\" aria-expanded=\"false\">",
       "          \"About\"",

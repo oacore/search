@@ -1,5 +1,5 @@
 import React, { useRef } from 'react'
-import { Card, Button } from '@oacore/design'
+import { Card } from '@oacore/design'
 
 import ReportTypeModal from './report-type-modal'
 import ReportFormModal from './report-form-modal'
@@ -9,6 +9,7 @@ import { useReportController } from '../hooks'
 import { KeptDiv, KeptP } from '../kept-element'
 
 import { observe } from 'store'
+import Button from 'components/common/button'
 
 export const REPORT_CARD_CLASS = styles['report-card']
 

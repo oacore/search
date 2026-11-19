@@ -3,16 +3,17 @@
 ## no-JS -> settled hydrated DOM
 @@ -22 +22 @@
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2] <div class="styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/button[1] <button class="button-button-3fr3r button-text-2Jjil styles-search-bar-item-icon-button-fqoOL">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/button[1]/svg[1] <svg aria-label="Search icon" class="icon-icon-35iz-" height="24" role="img" width="24">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/button[1]/svg[1]/use[1] <use href="/static/search/icons.svg#magnify">
-@@ -233 +237 @@
++ <DU-03> <unit DU-03>
++ <DU-03> <button>
++ <DU-03> <svg aria-label="Search icon" height="24" role="img" width="24">
++ <DU-03> <use href="/static/search/icons.svg#magnify">
+@@ -238 +243 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[2]/dd[1] "14 March 2023"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[2]/dd[1] "13 March 2023"
-@@ -244 +248 @@
+@@ -249 +254 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[4]/dd[1]/ol[1]/li[1] <li id="doi" itemprop="doi" itemtype="doi">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[4]/dd[1]/ol[1]/li[1] "DOI: 10.1111/REGO.12518"
-@@ -261 +267 @@
+@@ -266 +273 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-19211324" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1] <header class="styles-header-13tcI">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
@@ -195,10 +196,11 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1]/span[1] <span itemprop="name">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1]/span[1] "Broad  K."
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[3] <li aria-setsize="14" class="expandable-list-show-more-2ndlc">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/button[1] <button class="button-button-3fr3r button-text-2Jjil" title="Show more">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/button[1] "+"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/button[1] "12"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/button[1] " more"
++ <DU-03> <unit DU-03>
++ <DU-03> <button title="Show more">
++ <DU-03> "+"
++ <DU-03> "12"
++ <DU-03> " more"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[4] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[4]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Breuer, N.E)">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[4]/a[1]/span[1] <span itemprop="name">
@@ -286,16 +288,16 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1] <a href="//core.ac.uk/search?q=climate" rel="noreferrer" target="_blank">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1] "climate"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/span[1] <span>
-@@ -312 +591 @@
+@@ -321 +602 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/span[1] "25/05/2023"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/span[1] "24/05/2023"
-@@ -346 +625 @@
+@@ -358 +639 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[2]/div[2]/span[1] "25/05/2023"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[2]/div[2]/span[1] "24/05/2023"
-@@ -372 +651 @@
+@@ -387 +668 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[3]/div[2]/span[1] "24/10/2023"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[3]/div[2]/span[1] "23/10/2023"
-@@ -471 +750 @@
+@@ -486 +767 @@
 + html[1]/body[1]/div[1]/div[2] <div class="cookies-popup-2NSSr" id="cookies-popup">
 + html[1]/body[1]/div[1]/div[2]/div[1] <div class="cookies-popup-body-1VEen">
 + html[1]/body[1]/div[1]/div[2]/div[1]/p[1] <p>
@@ -303,11 +305,13 @@
 + html[1]/body[1]/div[1]/div[2]/div[1]/a[1] <a class="cookies-popup-link-o-JpP" href="/cookies">
 + html[1]/body[1]/div[1]/div[2]/div[1]/a[1] "Learn more"
 + html[1]/body[1]/div[1]/div[2]/div[2] <div class="cookies-popup-actions-qIUXY">
-+ html[1]/body[1]/div[1]/div[2]/div[2]/button[1] <button class="button-button-3fr3r button-outlined-3dJXM cookies-popup-button-17h9a" id="essential_cookies_allowed">
-+ html[1]/body[1]/div[1]/div[2]/div[2]/button[1] "Essential cookies only"
-+ html[1]/body[1]/div[1]/div[2]/div[2]/button[2] <button class="button-button-3fr3r button-contained-pmIp- cookies-popup-button-17h9a" id="essential_cookies_allowed,analytics_cookies_allowed">
-+ html[1]/body[1]/div[1]/div[2]/div[2]/button[2] "I agree"
-@@ -472 +762 @@
++ <DU-03> <unit DU-03>
++ <DU-03> <button id="essential_cookies_allowed">
++ <DU-03> "Essential cookies only"
++ <DU-03> <unit DU-03>
++ <DU-03> <button id="essential_cookies_allowed,analytics_cookies_allowed">
++ <DU-03> "I agree"
+@@ -487 +781 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
 ## MutationObserver (from the first Next chunk script)

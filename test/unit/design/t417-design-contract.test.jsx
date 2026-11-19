@@ -723,8 +723,11 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     // 5 children: 2 shown with aria-setsize, the show-more item with the
     // package Button, the rest hidden (their own className after the hide
     // class)
-    const five = markup(
-      <I.ExpandableList>{items(5, { className: 'k' })}</I.ExpandableList>
+    // (DU-03 is antd since 7.2.DU-03: its class tokens are OD-28(c)(b))
+    const five = census.markupWithoutAntdTokens(
+      markup(
+        <I.ExpandableList>{items(5, { className: 'k' })}</I.ExpandableList>
+      )
     )
     expect(five).toBe(
       `<ol class="${list}"><li class="k" aria-setsize="5">i0</li><li class="k" aria-setsize="5">i1</li><li aria-setsize="5" class="${showMore}"><button class="button-button-3fr3r button-text-2Jjil" title="Show more">+3\u00a0more</button></li><li class="${hide} k" aria-setsize="5">i2</li><li class="${hide} k" aria-setsize="5">i3</li><li class="${hide} k" aria-setsize="5">i4</li></ol>`
@@ -752,7 +755,7 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       more.click()
     })
     await settle()
-    expect(view.container.innerHTML).toBe(
+    expect(census.withoutUnitWrappers(view.container).innerHTML).toBe(
       `<ol class="${list}"><li aria-setsize="6">i0</li><li aria-setsize="6">i1</li><li aria-setsize="6" class="${showMore} ${hide}"><button class="button-button-3fr3r button-text-2Jjil" title="Show more">+4&nbsp;more</button></li><li aria-setsize="6" class="">i2</li><li aria-setsize="6" class="">i3</li><li aria-setsize="6" class="">i4</li><li aria-setsize="6" class="">i5</li></ol>`
     )
     expect(document.activeElement).toBe(document.body)
@@ -1375,7 +1378,8 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       // the popup: a classNames instance as the root class, the vendored
       // Link and Button, the agree button's id is the joined name list
       let view = await mount(page())
-      expect(popup().outerHTML).toBe(
+      // DU-03 is antd (7.2.DU-03): its class tokens are OD-28(c)(b)
+      expect(census.withoutUnitWrappers(popup()).outerHTML).toBe(
         '<div class="cookies-popup-2NSSr" id="cookies-popup"><div class="cookies-popup-body-1VEen"><p>We use cookies to improve our website.</p><a href="/cookies" class="cookies-popup-link-o-JpP">Learn more</a></div><div class="cookies-popup-actions-qIUXY"><button class="button-button-3fr3r button-outlined-3dJXM cookies-popup-button-17h9a" id="essential_cookies_allowed">Essential cookies only</button><button class="button-button-3fr3r button-contained-pmIp- cookies-popup-button-17h9a" id="essential_cookies_allowed,analytics_cookies_allowed">I agree</button></div></div>'
       )
       expect(values()).toEqual([

@@ -1,6 +1,6 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
 import React, { useEffect, useRef, useState } from 'react'
-import { Button, Card } from '@oacore/design/lib/elements'
+import { Card } from '@oacore/design/lib/elements'
 import { useRouter } from 'next/router'
 
 import SimilarWorks from './similar-works'
@@ -18,6 +18,7 @@ import useRepairedSidebar from './repaired-sidebar'
 
 import Icon from 'components/common/icon'
 import MathMarkdown from 'components/common/math-markdown'
+import Button from 'components/common/button'
 import { getAssetsPath } from 'utils/helpers'
 import Search from 'modules/search-layout'
 import useHydrated from 'hooks/use-hydrated'
