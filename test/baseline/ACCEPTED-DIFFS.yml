@@ -9374,3 +9374,14 @@
   step: '7.1.10'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+- id: AD-853
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-18 port (7.1.11): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list that follows AD-851)"
+  from: "AD-851's list: 37 entries, 4 of them external commonjs @oacore/design/lib/elements/link"
+  to: "44 entries: AD-851's 37 plus 7 entries external commonjs @oacore/design/lib/elements/link; the other entries unchanged"
+  reason: "T-016 c2. Step 7.1.11 (DV8): modules/layout/index.tsx renders components/layout/footer, which renders the vendored BaseLink from @oacore/design/lib/elements/link (the package's Footer reads it from the same file) until 7.F; seven more server bundles that hold the layout now list that external. externals [] (AD-140) holds; the client still bundles the 108 design modules. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.11'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'

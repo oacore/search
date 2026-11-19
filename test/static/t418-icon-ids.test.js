@@ -162,6 +162,22 @@ describe('T-418 @P0 icon ids', () => {
     // documentation, as in lib/elements/icon/icon.js, not an icon
     expect([...found.alert]).toEqual(['components/common/icon/index.tsx'])
     delete found.alert
+    // 7.1.11 (DU-18 port): the footer's ids moved with lib/elements/footer/
+    // footer.js into components/layout/footer/index.tsx; they stay design
+    // ids (DESIGN_IDS), found in the port and nowhere else in the app
+    const FOOTER = 'components/layout/footer/index.tsx'
+    const footerIds = Object.keys(found).filter((id) => found[id].has(FOOTER))
+    expect(footerIds.sort()).toEqual(
+      Object.keys(DESIGN_IDS)
+        .filter((id) =>
+          DESIGN_IDS[id].includes('lib/elements/footer/footer.js')
+        )
+        .sort()
+    )
+    for (const id of footerIds) {
+      expect([...found[id]]).toEqual([FOOTER])
+      delete found[id]
+    }
     expect(Object.keys(found).sort()).toEqual(APP_IDS)
     expect(APP_IDS).toHaveLength(20)
     // the three ids search uses that only the design config supplies

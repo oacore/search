@@ -489,6 +489,9 @@ describe('T-016 @P0 vendored design', () => {
     // 7.1.9 (DU-16 port): components/common/search-result imports the
     // vendored BaseLink from @oacore/design/lib/elements/link (its only
     // export path) until 7.F: four server bundles list that external (AD-851)
+    // 7.1.11 (DU-18 port): modules/layout/index.tsx renders
+    // components/layout/footer, which imports the vendored BaseLink from the
+    // same path: seven more server bundles list that external (AD-853)
     expect([...server.bundled].sort()).toEqual(
       [
         'webpack://search/external commonjs "@oacore/design"',
@@ -528,8 +531,15 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
         'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
         'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
+        'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
+        'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
+        'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
+        'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
+        'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
+        'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
+        'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
       ].sort()
-    ) // AD-061, AD-201, AD-844, AD-845, AD-851
+    ) // AD-061, AD-201, AD-844, AD-845, AD-851, AD-853
     expect(server.externals).toEqual([]) // AD-140
   }, 300000)
 

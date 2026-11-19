@@ -1430,6 +1430,96 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(Object.keys(impl.useCookie)).toEqual([])
   })
 
+  test('T-417 c1 @P0 Footer (DU-18): the hard-coded markup and links (D15), className join, ignored props, ref and statics', async () => {
+    const markup = (element) => ReactDOMServer.renderToStaticMarkup(element)
+    // everything after the root tag: the logos section, the three menus
+    // (their ul class is "undefined ", the paragraph and the card content
+    // have no class: existing bugs, kept), the card, the social links and
+    // the bottom links
+    const BODY = [
+      '<div class="footer-container-1XrUr"><div class="footer-section-logos-1',
+      '_Ejr"><div class="footer-logos-28CCb"><a href="https://core.ac.uk"><sv',
+      'g class="icon-icon-35iz- footer-footer-main-logo-1jMdX" role="img" ari',
+      'a-label="core logo" width="24" height="24"><use href="/static/search/i',
+      'cons.svg#coreLogo"></use></svg></a></div><p>CORE (COnnecting REpositor',
+      'ies) is a not-for-profit service supported by <a href="https://core.ac',
+      '.uk/governance/supporters#membership-list"><span>CORE Members.</span><',
+      '/a></p></div><menu class="footer-menu-2JIRS"><div><h6 class="footer-me',
+      'nu-title-2NNki">Product</h6><ul class="undefined "><li class="footer-i',
+      'tem-1F33t"><a href="/services">Services</a></li><li class="footer-item',
+      '-1F33t"><a href="/membership">Membership</a></li><li class="footer-ite',
+      'm-1F33t"><a href="/sponsorship">Sponsorship</a></li><li class="footer-',
+      'item-1F33t"><a href="/innovations/labs">Labs</a></li></ul></div><div><',
+      'h6 class="footer-menu-title-2NNki">Organisation</h6><ul class="undefin',
+      'ed "><li class="footer-item-1F33t"><a href="/about">About us</a></li><',
+      'li class="footer-item-1F33t"><a href="/about#our-mission">Governance</',
+      'a></li><li class="footer-item-1F33t"><a href="/about#team">Team</a></l',
+      'i><li class="footer-item-1F33t"><a href="/benefits">Data providers</a>',
+      '</li></ul></div><div><h6 class="footer-menu-title-2NNki">Support</h6><',
+      'ul class="undefined "><li class="footer-item-1F33t"><a href="/terms">T',
+      'erms</a></li><li class="footer-item-1F33t"><a href="/faq">FAQs</a></li',
+      '><li class="footer-item-1F33t"><a href="https://blog.core.ac.uk/">Blog',
+      '</a></li><li class="footer-item-1F33t"><a href="/about#contact">Contac',
+      't us</a></li></ul></div></menu><div class="footer-section-card-3esBH">',
+      '<div class="footer-card-1yZdd"><div><h6 class="footer-card-title-3Uaog',
+      '">Writing about CORE?</h6><p class="footer-card-desc-30YMW">Discover o',
+      'ur <a href="/about/research-outputs">research outputs</a> and cite our',
+      ' work.</p> </div><svg class="icon-icon-35iz- footer-card-img-o-6kR" ro',
+      'le="img" aria-label="writing" width="24" height="24"><use href="/stati',
+      'c/search/icons.svg#writing"></use></svg></div><div class="footer-conta',
+      'ct-wrapper-17ZHP"><span class="footer-contact-2b5lt">Follow us:</span>',
+      '<div class="footer-footer-icons-2NPaF"><a href="https://twitter.com/oa',
+      'core" target="_blank"><svg class="icon-icon-35iz- footer-footer-icon-2',
+      'g_ak" role="img" aria-label="twitter" width="24" height="24"><use href',
+      '="/static/search/icons.svg#twitter"></use></svg></a><a href="https://w',
+      'ww.linkedin.com/company/coreoa" target="_blank"><svg class="icon-icon-',
+      '35iz- footer-footer-icon-2g_ak" role="img" aria-label="linkedin" width',
+      '="24" height="24"><use href="/static/search/icons.svg#linkedin"></use>',
+      '</svg></a><a href="https://github.com/oacore" target="_blank"><svg cla',
+      'ss="icon-icon-35iz- footer-footer-icon-2g_ak" role="img" aria-label="g',
+      'ithub" width="24" height="24"><use href="/static/search/icons.svg#gith',
+      'ub"></use></svg></a></div></div></div></div><div class="footer-bottom-',
+      '3E5D_"><a href="/accessibility" class="footer-bottom-link-PaLMR">Acces',
+      'sibility</a><a href="/cookies" class="footer-bottom-link-PaLMR">Cookie',
+      's</a><a href="/privacy" class="footer-bottom-link-PaLMR">Privacy</a></',
+      'div></footer>',
+    ].join('')
+    const root = (cls) => `<footer class="${cls}" id="footer">${BODY}`
+    const footer = 'footer-footer-7joNV'
+    expect(markup(<I.Footer />)).toBe(root(footer))
+    // className is joined after the root class, also as a classNames
+    // instance; an empty instance adds no trailing space
+    expect(markup(<I.Footer className="x y" />)).toBe(root(`${footer} x y`))
+    expect(
+      markup(<I.Footer className={impl.classNamesNamespace.use('z')} />)
+    ).toBe(root(`${footer} z`))
+    expect(
+      markup(<I.Footer className={impl.classNamesNamespace.use()} />)
+    ).toBe(root(footer))
+    // every other prop is dropped, children too
+    expect(
+      markup(
+        <I.Footer id="other" role="none" data-x="1" style={{ color: 'red' }}>
+          text
+        </I.Footer>
+      )
+    ).toBe(root(footer))
+    // the client render gives the same markup and logs nothing; a ref does
+    // not reach the element
+    const ref = React.createRef()
+    const view = await mount(<I.Footer ref={ref} />)
+    expect(ref.current).toBeNull()
+    expect(view.container.innerHTML).toBe(root(footer))
+    expect(requests).toEqual([])
+    view.unmount()
+    // a plain function component with displayName only
+    expect(typeof I.Footer).toBe('function')
+    expect(I.Footer.name).toBe('Footer')
+    expect(I.Footer.displayName).toBe('Footer')
+    expect(Object.keys(I.Footer)).toEqual(['displayName'])
+    expect(I.Footer.defaultProps).toBeUndefined()
+  })
+
   describe('T-417 c1 @P0 preserved behaviours (60 §6)', () => {
     const typeInto = async (user, input, text) => {
       await user.click(input)
