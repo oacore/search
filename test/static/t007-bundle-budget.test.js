@@ -71,7 +71,7 @@ const B0 = {
 // antd chunk those routes load)
 const UNIT = {
   link: '7.2.DU-03',
-  build: 'ec77558d4ef5b220',
+  build: '47e8b04d24a3421b',
   routes: {
     '/': { files: 5, gzip: 1399016 },
     '/404': { files: 5, gzip: 1399598 },
