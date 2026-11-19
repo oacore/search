@@ -9,9 +9,9 @@
       "href": "<stack>/static/search/_next/static/css/<hash>.css",
       "disabled": false,
       "media": "",
-      "topLevelRules": 1039,
+      "topLevelRules": 1040,
       "types": {
-        "CSSStyleRule": 1095,
+        "CSSStyleRule": 1096,
         "CSSMediaRule": 36,
         "CSSSupportsRule": 2,
         "CSSKeyframesRule": 14,
@@ -41,7 +41,7 @@
           "children": [":root"]
         },
         {
-          "at": "485",
+          "at": "486",
           "within": "",
           "condition": "(max-width: 767px)",
           "rules": 2,
@@ -51,14 +51,14 @@
           ]
         },
         {
-          "at": "502",
+          "at": "503",
           "within": "",
           "condition": "(max-width: 85rem)",
           "rules": 1,
           "children": [":root"]
         },
         {
-          "at": "525",
+          "at": "526",
           "within": "",
           "condition": "(max-width: 48rem)",
           "rules": 4,
@@ -70,7 +70,7 @@
           ]
         },
         {
-          "at": "526",
+          "at": "527",
           "within": "",
           "condition": "(max-width: 33rem)",
           "rules": 5,
@@ -83,21 +83,21 @@
           ]
         },
         {
-          "at": "527",
+          "at": "528",
           "within": "",
           "condition": "(max-width: 22.5rem)",
           "rules": 2,
           "children": [".footer-bottom-3E5D_", ".footer-logo-link-j8Agm"]
         },
         {
-          "at": "533",
+          "at": "534",
           "within": "",
           "condition": "(max-width: 950px)",
           "rules": 1,
           "children": [".cookies-popup-actions-qIUXY"]
         },
         {
-          "at": "844",
+          "at": "845",
           "within": "",
           "condition": "(max-width: 767px)",
           "rules": 2,
@@ -107,7 +107,7 @@
           ]
         },
         {
-          "at": "863",
+          "at": "864",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 2,
@@ -117,7 +117,7 @@
           ]
         },
         {
-          "at": "873",
+          "at": "874",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 2,
@@ -127,14 +127,14 @@
           ]
         },
         {
-          "at": "875",
+          "at": "876",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 1,
           "children": [".styles-menu-title-zh5md::after"]
         },
         {
-          "at": "881",
+          "at": "882",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 2,
@@ -144,7 +144,7 @@
           ]
         },
         {
-          "at": "896",
+          "at": "897",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 2,
@@ -154,14 +154,14 @@
           ]
         },
         {
-          "at": "898",
+          "at": "899",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-services-overview-item-9AF_0 img"]
         },
         {
-          "at": "904",
+          "at": "905",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 2,
@@ -171,21 +171,21 @@
           ]
         },
         {
-          "at": "905",
+          "at": "906",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-communities-menu-3a1Ao .styles-group-3_h4T a"]
         },
         {
-          "at": "913",
+          "at": "914",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 1,
           "children": [".styles-about-menu-3ZQZB .styles-menu-list-2qL0f"]
         },
         {
-          "at": "928",
+          "at": "929",
           "within": "",
           "condition": "(min-width: 768px)",
           "rules": 3,
@@ -196,14 +196,14 @@
           ]
         },
         {
-          "at": "929",
+          "at": "930",
           "within": "",
           "condition": "(max-width: 93rem) and (min-width: 768px)",
           "rules": 1,
           "children": [".styles-select-3ZCU1"]
         },
         {
-          "at": "930",
+          "at": "931",
           "within": "",
           "condition": "(max-width: 35rem)",
           "rules": 2,
@@ -213,21 +213,21 @@
           ]
         },
         {
-          "at": "935",
+          "at": "936",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-peace-1CGQO, .styles-separator-3Hkfn"]
         },
         {
-          "at": "949",
+          "at": "950",
           "within": "",
           "condition": "(max-width: 93rem) and (min-width: 768px)",
           "rules": 1,
           "children": [".advanced-search-container-2LG3_"]
         },
         {
-          "at": "950",
+          "at": "951",
           "within": "",
           "condition": "(max-width: 767px)",
           "rules": 5,
@@ -240,21 +240,21 @@
           ]
         },
         {
-          "at": "954",
+          "at": "955",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-documentation-inner-wrapper-2Nx_p"]
         },
         {
-          "at": "961",
+          "at": "962",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-placement-2qJqA"]
         },
         {
-          "at": "976",
+          "at": "977",
           "within": "",
           "condition": "(max-width: 876px)",
           "rules": 3,
@@ -265,28 +265,28 @@
           ]
         },
         {
-          "at": "980",
+          "at": "981",
           "within": "",
           "condition": "(max-width: 780px)",
           "rules": 1,
           "children": [".styles-link-wrapper-39nB-"]
         },
         {
-          "at": "1003",
+          "at": "1004",
           "within": "",
           "condition": "(max-width: 876px)",
           "rules": 1,
           "children": [".styles-tutorial-wrapper-3RYh3"]
         },
         {
-          "at": "1004",
+          "at": "1005",
           "within": "",
           "condition": "(max-width: 780px)",
           "rules": 1,
           "children": [".styles-tutorial-wrapper-3RYh3"]
         },
         {
-          "at": "1007",
+          "at": "1008",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 2,
@@ -296,28 +296,28 @@
           ]
         },
         {
-          "at": "1010",
+          "at": "1011",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-sider-wrapper-23svF"]
         },
         {
-          "at": "1016",
+          "at": "1017",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-sider-item-3S136"]
         },
         {
-          "at": "1022",
+          "at": "1023",
           "within": "",
           "condition": "(max-width: 768px)",
           "rules": 1,
           "children": [".styles-placeholder-1L-aO"]
         },
         {
-          "at": "1025",
+          "at": "1026",
           "within": "",
           "condition": "(max-width: 48rem)",
           "rules": 1,
