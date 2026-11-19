@@ -306,7 +306,7 @@
           "transition-duration": "0.15s",
           "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
         },
-        "body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/<DU-03>/button[1]": {
+        "body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/button[1]": {
           "transition-duration": "0.15s",
           "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
         }
