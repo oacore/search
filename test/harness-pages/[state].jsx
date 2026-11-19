@@ -41,6 +41,7 @@ import {
 import { Popover } from '@oacore/design/lib/modules'
 
 import PortExpandableList from 'components/common/expandable-list'
+import PortHistoslider from 'components/common/histoslider'
 import PortIcon from 'components/common/icon'
 import PortLoadingBar from 'components/common/loading-bar'
 import PortMathMarkdown from 'components/common/math-markdown'
@@ -73,7 +74,8 @@ const DESIGN = {
 // components/common/icon, DU-14 LoadingBar: components/common/loading-bar,
 // DU-12 MetadataList: components/common/metadata-list, DU-22 ExpandableList:
 // components/common/expandable-list, DU-20 MathMarkdown:
-// components/common/math-markdown)
+// components/common/math-markdown, DU-19 Histoslider:
+// components/common/histoslider)
 const IMPLS = {
   design: DESIGN,
   port: {
@@ -83,6 +85,7 @@ const IMPLS = {
     MetadataList: PortMetadataList,
     ExpandableList: PortExpandableList,
     MathMarkdown: PortMathMarkdown,
+    Histoslider: PortHistoslider,
   },
 }
 
