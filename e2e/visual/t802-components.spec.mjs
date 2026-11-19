@@ -23,7 +23,7 @@
 // <style>, each with a layered, a :where() and a plain rule). Each antd unit is 0 px under both.
 // CONTENTS (7.2.DU-21, the .browserslistrc versions without display: contents: bb 7, bb 10, ie_mob 10 and 11):
 // `none` removes the inline display: contents of every antd root (`.ant-spin`) before the shot, as those
-// browsers drop it, so the unit's fallback (components/common/progress-spinner/styles.module.css) lays it out;
+// browsers drop it, so the unit's fallback (components/common/progress-spinner/progress-spinner.css) lays it out;
 // `bare` (the known negative) also removes the root's non-antd class tokens, so the root is a plain block box
 // and the shot must differ. Combine with CASCADE=nowhere for the browsers that also lack :where().
 // Runtime sheets (80 per-PR item 1): once styles/global/antd/extract-paths.json lists any path, the page
