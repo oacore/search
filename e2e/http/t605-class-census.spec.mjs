@@ -165,6 +165,35 @@ test.describe('T-605 replaced-unit class tokens', () => {
       ).some((l) => l.includes('(app classes)'))
     ).toBe(false)
   })
+
+  // a `self` entry (DU-21, e2e/fixtures/replaced-units.json): only the spinner is the unit; the loading box
+  // and its 'Loading' span stay censused as outside any unit, and another parent of a design spinner is no unit
+  test('T-605 c1 @P0 OD-28(c)(b) DU-21 self root: the spinner only, in the loading box only (known answers)', async ({
+    page,
+  }) => {
+    const at = async (html) => {
+      await page.setContent(`<div id="page">${html}</div>`)
+      return censusLines((await liveCensus(page)).rows)
+    }
+    const svg =
+      '<svg class="styles-spinner-3zm_K styles-indeterminate-24wOy" viewBox="0 0 24 24"><circle r="9"></circle></svg>'
+    const spin = `<div class="ant-spin ant-spin-spinning css-var-search" style="display: contents">${svg}</div>`
+    const box = (unit, span = '') =>
+      `<div class="styles_filter-box__AAAAA styles_loading-box__BBBBB">${unit}<span${span}>Loading</span></div>`
+    const design = await at(box(svg))
+    expect(design).toContain('<DU-21>/(app classes) class=""')
+    expect(await at(box(spin))).toEqual(design)
+    // the sibling span and the box are outside the unit: a class change there differs
+    expect(await at(box(spin, ' class="x"'))).not.toEqual(design)
+    expect(
+      await at(box(spin).replace('styles_filter-box__AAAAA ', ''))
+    ).not.toEqual(design)
+    // a design spinner under another parent (the TextField progress addon) is not the unit
+    const other = (unit) => `<div class="styles_addon__CCCCC">${unit}</div>`
+    const otherDesign = await at(other(svg))
+    expect(otherDesign.some((l) => l.includes('<DU-21>'))).toBe(false)
+    expect(await at(other(spin))).not.toEqual(otherDesign)
+  })
 })
 
 test.describe('T-605 @P0 class census', () => {
