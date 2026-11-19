@@ -180,7 +180,7 @@ const OLD_TO_NEW = {
     ],
   ],
 }
-// the 72 inline directives of the application files: (path, rule, count); a
+// the 86 inline directives of the application files: (path, rule, count); a
 // comment that names two rules (modules/dropdown/index.jsx) adds two rows
 const INLINE_DISABLES = [
   ['api/data-provider.js', 'camelcase', 2],
@@ -312,6 +312,44 @@ const INLINE_DISABLES = [
     'react/require-default-props',
     1,
   ],
+  ['components/common/select/hooks/use-options.ts', 'prefer-destructuring', 1],
+  [
+    'components/common/select/option.tsx',
+    '@typescript-eslint/no-unused-vars',
+    1,
+  ],
+  [
+    'components/common/select/option.tsx',
+    'import/no-extraneous-dependencies',
+    1,
+  ],
+  ['components/common/select/option.tsx', 'react/require-default-props', 1],
+  [
+    'components/common/select/select.tsx',
+    'import/no-extraneous-dependencies',
+    1,
+  ],
+  ['components/common/select/select.tsx', 'react/require-default-props', 1],
+  ['components/layout/app-bar/bar.tsx', 'import/no-extraneous-dependencies', 1],
+  ['components/layout/app-bar/bar.tsx', 'react/require-default-props', 1],
+  [
+    'components/layout/header/hooks/use-outside-click.ts',
+    'consistent-return',
+    1,
+  ],
+  ['components/layout/header/hooks/use-window-size.ts', 'consistent-return', 1],
+  ['components/layout/header/index.tsx', '@next/next/no-img-element', 1],
+  [
+    'components/layout/header/index.tsx',
+    '@typescript-eslint/no-unused-vars',
+    1,
+  ],
+  [
+    'components/layout/header/search-bar.tsx',
+    'import/no-extraneous-dependencies',
+    1,
+  ],
+  ['components/layout/header/search-bar.tsx', 'react-hooks/rules-of-hooks', 1],
   ['hooks/use-analytics.js', 'no-console', 1],
   ['hooks/use-copy-to-clipboard.js', 'consistent-return', 1],
   ['hooks/use-outside-click.js', 'consistent-return', 1],
@@ -697,14 +735,14 @@ describe('T-001 @P0 lint parity', () => {
     expect(report.outside).toEqual([])
   })
 
-  test('T-001 c1 @P0 72 inline eslint-disable directives in 43 application files', () => {
+  test('T-001 c1 @P0 86 inline eslint-disable directives in 51 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(72) // AD-852
+    expect(scan.comments).toBe(86) // AD-854
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    expect(report.disables.total).toBe(72) // AD-852
+    expect(report.disables.total).toBe(86) // AD-854
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(43) // AD-852
+    expect(report.disables.files).toBe(51) // AD-854
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })

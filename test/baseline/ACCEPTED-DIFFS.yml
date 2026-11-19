@@ -9374,6 +9374,7 @@
   step: '7.1.10'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+  withdrawn: 'superseded by AD-854, which adds the fourteen DU-08, DU-09 and DU-10 port directives (7.1.12): 86 in 51, 2026-11-19'
 - id: AD-853
   kind: product
   test: T-016
@@ -9383,5 +9384,16 @@
   reason: "T-016 c2. Step 7.1.11 (DV8): modules/layout/index.tsx renders components/layout/footer, which renders the vendored BaseLink from @oacore/design/lib/elements/link (the package's Footer reads it from the same file) until 7.F; seven more server bundles that hold the layout now list that external. externals [] (AD-140) holds; the client still bundles the 108 design modules. Visitor effect: none."
   ref: [OD-31]
   step: '7.1.11'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-854
+  kind: product
+  test: T-001
+  key: "c1 inline directives: count and INLINE_DISABLES"
+  from: "72 directives in 43 application files (AD-852)"
+  to: "86 directives in 51 application files: AD-852's 72 in 43 plus one row each for components/common/select/hooks/use-options.ts prefer-destructuring; components/common/select/option.tsx @typescript-eslint/no-unused-vars, import/no-extraneous-dependencies, react/require-default-props; components/common/select/select.tsx import/no-extraneous-dependencies, react/require-default-props; components/layout/app-bar/bar.tsx import/no-extraneous-dependencies, react/require-default-props; components/layout/header/hooks/use-outside-click.ts consistent-return; components/layout/header/hooks/use-window-size.ts consistent-return; components/layout/header/index.tsx @next/next/no-img-element, @typescript-eslint/no-unused-vars; components/layout/header/search-bar.tsx import/no-extraneous-dependencies, react-hooks/rules-of-hooks"
+  reason: "T-001 c1. Step 7.1.12 (DV8, DU-08 Select, DU-09 Header, DU-10 DesignProvider ported together): the ports keep the package's own directives (prefer-destructuring, consistent-return), the props taken out of the spread, the plain img, useOutsideClick called only while isHidden (60 §6 row 3, Q-047) and the optional prop types without default props; prop-types and throttle-debounce (held, DV8) come with @oacore/design until 7.F. Each is disabled inline. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.12'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
