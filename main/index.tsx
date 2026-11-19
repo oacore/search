@@ -1,9 +1,9 @@
 import React, { useEffect, useLayoutEffect, useState } from 'react'
-import { DesignProvider } from '@oacore/design'
 
 import Head from './head'
 
 import CookiesPopup from 'components/common/cookies'
+import { DesignProvider } from 'components/layout/design-provider'
 import Layout from 'modules/layout'
 import { useInitStore, StoreProvider } from 'store'
 import useAnalytics from 'hooks/use-analytics'

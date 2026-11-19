@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
-import { Select } from '@oacore/design'
+
+import Select from 'components/common/select'
 
 const DataProviderOutputsSearch = ({
   initQuery = '',

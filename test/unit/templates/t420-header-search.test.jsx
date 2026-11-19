@@ -18,7 +18,6 @@
 // so the tests that depend on the snapshot make `useRouter` return one.
 import React from 'react'
 import nextRouter, { setRouter } from 'next/router'
-import { DesignProvider } from '@oacore/design'
 
 import {
   render,
@@ -32,6 +31,9 @@ import Layout from '../../../modules/layout'
 import SearchPage from '../../../pages/search/index'
 import WorkPage from '../../../pages/works/[id]'
 import OutputPage from '../../../pages/outputs/[id]'
+// the app's provider (main/index.tsx): the DU-10 port, one context with the
+// ported header (60 §8 trap 9)
+import { DesignProvider } from '../../../components/layout/design-provider'
 
 jest.setTimeout(30000)
 

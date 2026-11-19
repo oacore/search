@@ -1863,6 +1863,20 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       expect(css('modules/index.css')).toMatch(
         /@import url\("header\/advanced-search\.css"\);/
       )
+      // the app's owned copy beside the DU-08 port keeps the rule, and the
+      // owned global stylesheet imports it (7.1, 60 §8 trap 10)
+      const owned = fs.readFileSync(
+        path.join(ROOT, 'components/common/select/advanced-search.css'),
+        'utf8'
+      )
+      expect(owned).toMatch(
+        /(^|\n)ul\{\n {2}padding:0;\n {2}margin:0;\n {2}list-style:none;\n\}/
+      )
+      expect(
+        fs.readFileSync(path.join(ROOT, 'styles/global/index.css'), 'utf8')
+      ).toMatch(
+        /@import "\.\.\/\.\.\/components\/common\/select\/advanced-search\.css";/
+      )
     })
 
     test('T-417 c1 @P0 row 6 Q-085 Q-068: modal z 1030 under the header z 10000, mount = open, focus lock with return, body overflow hidden then unset, Esc only with focus inside, aria-label twice, the first-render onClose', async () => {
