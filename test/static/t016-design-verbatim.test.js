@@ -486,6 +486,9 @@ describe('T-016 @P0 vendored design', () => {
     // import components/common/loading-bar, which joins its classes with
     // components/common/class-names: four server bundles that did not hold it
     // now list the class-names external (AD-845)
+    // 7.1.9 (DU-16 port): components/common/search-result imports the
+    // vendored BaseLink from @oacore/design/lib/elements/link (its only
+    // export path) until 7.F: four server bundles list that external (AD-851)
     expect([...server.bundled].sort()).toEqual(
       [
         'webpack://search/external commonjs "@oacore/design"',
@@ -521,8 +524,12 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
+        'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
+        'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
+        'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
+        'webpack://search/external commonjs "@oacore/design/lib/elements/link"',
       ].sort()
-    ) // AD-061, AD-201, AD-844, AD-845
+    ) // AD-061, AD-201, AD-844, AD-845, AD-851
     expect(server.externals).toEqual([]) // AD-140
   }, 300000)
 

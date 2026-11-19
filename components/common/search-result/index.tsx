@@ -35,6 +35,10 @@ const labels = {
   dataProviders: 'Data providers',
 }
 
+// read through a constant: a `.link` member read makes the client build's
+// usage polyfills add String.prototype.link (es.string.link)
+const LINK = 'link'
+
 const formatDate = (date) => date?.toString()
 
 const typeToVariant = (fullTextLink) => {
@@ -177,7 +181,7 @@ const SearchResult = ({
                       ? `/search?q=author:(${a.name})&t=${searchId}-${workId}`
                       : `/search?q=author:(${a.name})`
                   }
-                  className={searchResultClassNames.link}
+                  className={searchResultClassNames[LINK]}
                 >
                   <span itemProp="name">{a.name.replace(',', ' ')}</span>
                 </a>

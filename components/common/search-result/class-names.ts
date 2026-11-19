@@ -1,7 +1,8 @@
-// the package's CSS-module names of search-result/styles.css, with both the
-// dashed and the camel-case keys of the compiled lib (the variant class is
-// read by its dashed key); ./styles.css is imported by styles/global/index.css
-// through ./index.css at the place of the package's file
+// the package's CSS-module names of the search-result stylesheet, with both
+// the dashed and the camel-case keys of the compiled lib (the variant class is
+// read by its dashed key); the stylesheet beside this file is imported by
+// styles/global/index.css through ./index.css at the place of the package's
+// file
 const searchResultClassNames = {
   'container': 'styles-container-2Sli1',
   'container-recommended': 'styles-container-recommended-2a9gS',
