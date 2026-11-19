@@ -16,6 +16,11 @@
 // the design element and antd's element both carry (every Button of the app and its ports): the element is the
 // unit with what it holds. The vendored Modal's close button (`modal-close-button`) is left out: it stays the
 // design's Button until DU-06, so it is compared in full.
+// DU-05 (Link and BaseLink on antd Typography) is a self entry: antd's element carries `ant-typography-link`;
+// the design's <a> has no class of its own, so the design side is every classless <a> plus the app classes the
+// callers pass to a Link (the Cookies and Footer ports, SearchResult's repository link, authors-box,
+// data-providers result card, output card-dropdown and update links, the search logos). An <a> matched by the
+// design side is the same element with the same classes in both trees, so it opens the unit in both.
 // plus `"rcPortalDefault": true` where the unit leaves @rc-component/portal's unused default container (an
 // empty, attribute-less <div> appended to <body>, also with getContainer={false}) in the page: T-805 then
 // leaves such <body> children out. The T-805 (c1, c3, c5) and T-803 normalisers read the same entries
