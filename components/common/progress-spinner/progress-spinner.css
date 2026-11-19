@@ -2,12 +2,14 @@
  * DU-21 (7.2.DU-21): the browsers of .browserslistrc without display: contents
  * (bb 7, bb 10, ie_mob 10, ie_mob 11) drop the inline display: contents of the
  * Spin root, which is then a box. As an inline flex box whose only item is the
- * SVG it takes the SVG's size and baseline, so the SVG sits where it sits
- * without the root (a flex item of the loading box, or inline in a line). The
- * other browsers keep display: contents (the inline style wins).
+ * SVG it takes the SVG's size, and it takes the SVG's vertical-align (middle,
+ * sanitize.css), so the SVG sits where it sits without the root (a flex item
+ * of the loading box, or inline in a line). The other browsers keep display:
+ * contents (the inline style wins).
  */
 .progress-spinner-box{
   display:-webkit-inline-box;
   display:-ms-inline-flexbox;
   display:inline-flex;
+  vertical-align:middle;
 }
