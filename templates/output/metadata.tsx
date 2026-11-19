@@ -1,8 +1,8 @@
 import React from 'react'
-import { ExpandableList } from '@oacore/design'
 
 import styles from './styles.module.css'
 
+import ExpandableList from 'components/common/expandable-list'
 import MetadataList from 'components/common/metadata-list'
 import { formatDate } from 'utils/helpers'
 import useDateTimeZone from 'hooks/use-date-time-zone'

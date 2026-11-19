@@ -673,6 +673,105 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(Item.defaultProps).toBeUndefined()
   })
 
+  test('T-417 c1 @P0 ExpandableList: list markup, className join, prop spread, show-more item and button, hidden items, expansion, focus, ref and statics (DU-22)', async () => {
+    const markup = (element) => ReactDOMServer.renderToStaticMarkup(element)
+    const list = 'expandable-list-list-2znM0'
+    const showMore = 'expandable-list-show-more-2ndlc'
+    const hide = 'expandable-list-hide-2DCLG'
+    const { Item } = I.ExpandableList
+    const items = (n, props = {}) =>
+      Array.from({ length: n }, (_, i) => (
+        <Item key={i} {...props}>{`i${i}`}</Item>
+      ))
+    // up to 4 children: an ol with the frozen class, children as given
+    expect(markup(<I.ExpandableList />)).toBe(`<ol class="${list}"></ol>`)
+    expect(markup(<I.ExpandableList>{items(4)}</I.ExpandableList>)).toBe(
+      `<ol class="${list}"><li>i0</li><li>i1</li><li>i2</li><li>i3</li></ol>`
+    )
+    // className joined after (string or classNames instance), other props
+    // spread on the ol, item props spread on the li
+    expect(
+      markup(
+        <I.ExpandableList className="a b" id="x" aria-label="L" data-x="1">
+          <Item className="c" title="t">
+            v
+          </Item>
+        </I.ExpandableList>
+      )
+    ).toBe(
+      `<ol class="${list} a b" id="x" aria-label="L" data-x="1"><li class="c" title="t">v</li></ol>`
+    )
+    expect(
+      markup(<I.ExpandableList className={impl.classNamesNamespace.use('z')} />)
+    ).toBe(`<ol class="${list} z"></ol>`)
+    expect(
+      markup(<I.ExpandableList className={impl.classNamesNamespace.use()} />)
+    ).toBe(`<ol class="${list}"></ol>`)
+    // 5 children: 2 shown with aria-setsize, the show-more item with the
+    // package Button, the rest hidden (their own className after the hide
+    // class)
+    const five = markup(
+      <I.ExpandableList>{items(5, { className: 'k' })}</I.ExpandableList>
+    )
+    expect(five).toBe(
+      `<ol class="${list}"><li class="k" aria-setsize="5">i0</li><li class="k" aria-setsize="5">i1</li><li aria-setsize="5" class="${showMore}"><button class="button-button-3fr3r button-text-2Jjil" title="Show more">+3\u00a0more</button></li><li class="${hide} k" aria-setsize="5">i2</li><li class="${hide} k" aria-setsize="5">i3</li><li class="${hide} k" aria-setsize="5">i4</li></ol>`
+    )
+    // non-element children above 4 throw in cloneElement
+    const logs = expectConsole()
+    try {
+      expect(() =>
+        markup(<I.ExpandableList>{['a', 'b', 'c', 'd', 'e']}</I.ExpandableList>)
+      ).toThrow()
+    } finally {
+      logs.restore()
+    }
+    // a click expands; text-only items cannot take the focus and the error is
+    // swallowed; the show-more item gets the hide class; the hidden items keep
+    // only their own className (class="" when none)
+    const ref = React.createRef()
+    const view = await mount(
+      <I.ExpandableList ref={ref}>{items(6)}</I.ExpandableList>
+    )
+    expect(ref.current).toBe(view.container.firstChild)
+    const more = screen.getByTitle('Show more')
+    expect(more.textContent).toBe('+4 more')
+    await act(async () => {
+      more.click()
+    })
+    await settle()
+    expect(view.container.innerHTML).toBe(
+      `<ol class="${list}"><li aria-setsize="6">i0</li><li aria-setsize="6">i1</li><li aria-setsize="6" class="${showMore} ${hide}"><button class="button-button-3fr3r button-text-2Jjil" title="Show more">+4&nbsp;more</button></li><li aria-setsize="6" class="">i2</li><li aria-setsize="6" class="">i3</li><li aria-setsize="6" class="">i4</li><li aria-setsize="6" class="">i5</li></ol>`
+    )
+    expect(document.activeElement).toBe(document.body)
+    // a second click changes nothing
+    const before = view.container.innerHTML
+    await act(async () => {
+      more.click()
+    })
+    expect(view.container.innerHTML).toBe(before)
+    view.unmount()
+    // an item ref reaches the li (spread with the other props)
+    const itemRef = React.createRef()
+    const one = await mount(
+      <I.ExpandableList>
+        <Item ref={itemRef}>v</Item>
+      </I.ExpandableList>
+    )
+    expect(itemRef.current).toBe(one.container.firstChild.firstChild)
+    one.unmount()
+    // plain function components; the statics in the package's order
+    expect(typeof I.ExpandableList).toBe('function')
+    expect(I.ExpandableList.name).toBe('ExpandableList')
+    expect(Object.keys(I.ExpandableList)).toEqual(['displayName', 'Item'])
+    expect(Reflect.get(I.ExpandableList, 'propTypes')).toBeUndefined()
+    expect(I.ExpandableList.defaultProps).toBeUndefined()
+    expect(typeof Item).toBe('function')
+    expect(Item.name).toBe('ExpandableListItem')
+    expect(Object.keys(Item)).toEqual(['displayName'])
+    expect(Reflect.get(Item, 'propTypes')).toBeUndefined()
+    expect(Item.defaultProps).toBeUndefined()
+  })
+
   test('T-417 c1 @P0 useCookie: absent cookies give the declared defaults, "true"/"false" become booleans, other values stay strings', async () => {
     const Probe = ({ name }) => (
       <output data-name={name}>{String(impl.useCookie(name))}</output>
