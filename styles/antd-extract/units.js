@@ -12,9 +12,9 @@
 // antd's hash class, which the unit's element does not keep, so none can
 // match; the design CSS draws it): the runtime injects none of its rules and
 // the CSS holds none
-// DU-05 Link and BaseLink: Typography.Link, paths only (its element keeps no
-// antd class token, so none of its rules can match; the design's `a` rules
-// draw it)
+// DU-05 Link and BaseLink: Typography with component "a" (Typography.Link's
+// root), paths only (its element keeps no antd class token, so none of its
+// rules can match; the design's `a` rules draw it)
 module.exports = (h) => [
   h('spin', { key: 'du-21' }),
   h('avatar', { key: 'du-13' }),
@@ -24,5 +24,10 @@ module.exports = (h) => [
     variant: 'text',
     pathOnly: true,
   }),
-  h('typography/Link', { key: 'du-05', pathOnly: true }),
+  h('typography', {
+    key: 'du-05',
+    component: 'a',
+    className: 'ant-typography-link',
+    pathOnly: true,
+  }),
 ]
