@@ -1,5 +1,4 @@
 import React, { useEffect } from 'react'
-import { Histoslider } from '@oacore/design/lib/elements'
 
 import styles from '../styles.module.css'
 import FilterItem from '../filter-item'
@@ -7,6 +6,7 @@ import CustomRange from './custom-range'
 import YearSelects from './selects'
 import useYearFilterController from './hooks/use-year-filter-controller'
 
+import Histoslider from 'components/common/histoslider'
 import { observe } from 'store'
 
 const YearFilter = observe(() => {

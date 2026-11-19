@@ -9327,3 +9327,15 @@
   step: '7.1.7'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+  withdrawn: 'superseded by AD-849, which adds the eight components/common/histoslider directives (7.1.8): 63 in 40, 2026-11-19'
+- id: AD-849
+  kind: product
+  test: T-001
+  key: "c1 inline directives: count and INLINE_DISABLES"
+  from: "55 directives in 37 application files (AD-848)"
+  to: "63 directives in 40 application files: AD-848's 55 in 37 plus the rows components/common/histoslider/index.tsx import/no-extraneous-dependencies 3, react/no-unused-prop-types 1 and react/require-default-props 1, components/common/histoslider/histogram.tsx import/no-extraneous-dependencies 1 and react/require-default-props 1, components/common/histoslider/slider.tsx import/no-extraneous-dependencies 1 and react/require-default-props 1"
+  reason: "T-001 c1. Step 7.1.8 (DV8, DU-19 Histoslider port): d3-array 1, d3-scale 1 and prop-types come with @oacore/design until 7.F; the defaults stay inside the component (CS-R19-2), not as defaultProps, so the props are read from their merge; Histogram and Slider declare no defaults, as in the package. Each is disabled inline. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.8'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'

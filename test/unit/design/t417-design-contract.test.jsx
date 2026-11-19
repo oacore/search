@@ -905,6 +905,215 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(MM.defaultProps).toBeUndefined()
   })
 
+  test('T-417 c1 @P0 Histoslider (DU-19): markup, className join, defaults, bar colours, data sorted in place, clicks, reset, drag, hover info, labels, listener, ref and statics', async () => {
+    const markup = (element) => ReactDOMServer.renderToStaticMarkup(element)
+    const H = I.Histoslider
+    const root = 'histoslider-histoslider-e1hL_'
+    const bars = 'histoslider-histograms-jkdFi'
+    const item = 'histoslider-histogram-item-2QAoA'
+    const range = 'histoslider-range-gykSf'
+    const dots = 'histoslider-range-dots-1a0Ci'
+    // three yearly buckets on a 300 px inner width: 100 px each
+    const buckets = () => [
+      { x0: 2010, x: 2011, y: 3 },
+      { x0: 2011, x: 2012, y: 5 },
+      { x0: 2012, x: 2013, y: 2 },
+    ]
+    const bar = (x0, h, fill) =>
+      `<g transform="translate(${(x0 - 2010) * 100 + 1} 0)"><rect fill="#E0E0E0" width="98" height="${h}" rx="2" ry="2" x="0"></rect><rect fill="${fill}" style="cursor:pointer" width="98" height="${h}" x="0" class="${item}"></rect></g>`
+    const handle = (x) =>
+      `<g tabindex="0" transform="translate(${x}, 0)" style="outline:none"><circle style="fill:#b75400;stroke:#b75400" r="9" cx="0" cy="12.5" stroke-width="1"></circle><circle style="fill:#b75400;stroke:#b75400" r="9" cx="0" cy="12" stroke-width="1" class="${dots}"></circle></g>`
+    // the full markup with the defaults and no selection: the extent is the
+    // selection, every bucket is covered
+    expect(
+      markup(
+        <H
+          data={buckets()}
+          width={340}
+          selectFunc={() => {}}
+          id="x"
+          ref={null}
+        />
+      )
+    ).toBe(
+      `<div style="width:340px;padding:20px" class="${root}"><svg width="300" height="140" class="${bars}"><g transform="translate(0, 140)"><g transform="scale(1,-1)">${bar(2010, 84, '#EF8237')}${bar(2011, 140, '#EF8237')}${bar(2012, 56, '#EF8237')}</g></g></svg><div class="${range}"><svg style="overflow:visible;margin-bottom:0" height="20" width="300"><rect height="4" fill="#E0E0E0" x="0" y="10" width="300"></rect><rect height="4" fill="#b75400" x="0" y="10" width="300"></rect>${handle(0)}${handle(300)}</svg></div></div>`
+    )
+    // className joined after (string, classNames instance, empty instance)
+    const cls = (className) =>
+      markup(
+        <H data={buckets()} selectFunc={() => {}} className={className} />
+      ).match(/^<div [^>]*class="([^"]*)"/)[1]
+    expect(cls('a b')).toBe(`${root} a b`)
+    expect(cls(impl.classNamesNamespace.use('z'))).toBe(`${root} z`)
+    expect(cls(impl.classNamesNamespace.use())).toBe(root)
+    // a bucket is coloured only when the selection covers it whole; the range
+    // bar starts at the lower end; the labels show selection[0] and
+    // selection[1] - 1
+    const partial = markup(
+      <H
+        data={buckets()}
+        width={340}
+        selection={[2013, 2010.5]}
+        selectedBarColor="#111"
+        unselectedColor="#222"
+        rangeColor="#333"
+        barPadding={0}
+        barBorderRadius={4}
+        sliderHeight={30}
+        showLabels
+        selectFunc={() => {}}
+      />
+    )
+    expect(partial).toContain(
+      '<svg width="300" height="130" class="histoslider-histograms-jkdFi">'
+    )
+    expect(partial.match(/<rect fill="#[0-9]+" style/g)).toEqual([
+      '<rect fill="#222" style',
+      '<rect fill="#111" style',
+      '<rect fill="#111" style',
+    ])
+    expect(partial).toContain('rx="4" ry="4"')
+    expect(partial).toContain(
+      `<div class="${range}"><div class="histoslider-label-left-2oGjf">2013</div><div class="histoslider-label-right-1uA2E">2009.5</div><svg style="overflow:visible;margin-bottom:4rem" height="30" width="300"><rect height="4" fill="#222" x="0" y="10" width="300"></rect><rect height="4" fill="#333" x="50" y="10" width="250"></rect>`
+    )
+    expect(partial).toContain('<g tabindex="0" transform="translate(300, 0)"')
+    expect(partial).toContain('<g tabindex="0" transform="translate(50, 0)"')
+    // the scale clamps: a selection outside the data draws at the ends
+    expect(
+      markup(
+        <H
+          data={buckets()}
+          width={340}
+          selection={[1990, 2050]}
+          selectFunc={() => {}}
+        />
+      )
+    ).toContain(`${handle(0)}${handle(300)}`)
+    // the caller's data array is sorted in place
+    const unsorted = [buckets()[2], buckets()[0], buckets()[1]]
+    markup(<H data={unsorted} selectFunc={() => {}} />)
+    expect(unsorted.map((d) => d.x0)).toEqual([2010, 2011, 2012])
+    // interactions: a bucket click selects it, a double click resets to
+    // [first x0, last x0 + 1], on the bars and on the slider
+    const calls = []
+    const added = jest.spyOn(window, 'addEventListener')
+    const removed = jest.spyOn(window, 'removeEventListener')
+    const ref = React.createRef()
+    const view = await mount(
+      <H
+        data={buckets()}
+        width={340}
+        selection={[2011, 2013]}
+        showLabels
+        ref={ref}
+        selectFunc={(s) => calls.push(s)}
+      />
+    )
+    expect(ref.current).toBeNull()
+    const ups = added.mock.calls.filter((c) => c[0] === 'mouseup')
+    expect(ups).toHaveLength(1)
+    expect(ups[0][2]).toBe(false)
+    const [histogram, slider] = view.container.querySelectorAll('svg')
+    const items = histogram.querySelectorAll(`.${item}`)
+    const fire = async (target, type, offsetX, init = {}) => {
+      const event = new MouseEvent(type, { bubbles: true, ...init })
+      if (offsetX !== undefined)
+        Object.defineProperty(event, 'offsetX', { value: offsetX })
+      await act(async () => {
+        target.dispatchEvent(event)
+      })
+    }
+    await fire(items[0], 'click')
+    await fire(items[2], 'click')
+    await fire(items[1], 'dblclick')
+    await fire(slider, 'dblclick')
+    expect(calls.splice(0)).toEqual([
+      [2010, 2011],
+      [2012, 2013],
+      [2010, 2013],
+      [2010, 2013],
+    ])
+    // hover: the info box with the year and the count; leaving removes it
+    await fire(items[1], 'mouseover')
+    const info = view.container.querySelector('.histoslider-info-3X3gT')
+    expect(info.outerHTML).toBe(
+      '<div style="display: block;" class="histoslider-info-3X3gT"><span>2011</span><div class="histoslider-info-box-TwKDC">Articles - <span> 5</span></div></div>'
+    )
+    await fire(items[1], 'mouseout', undefined, {
+      relatedTarget: document.body,
+    })
+    expect(view.container.querySelector('.histoslider-info-3X3gT')).toBeNull()
+    // a press on the slider moves the nearer end (unrounded), then a move
+    // drags the other index (rounded); window mouseup ends the drag
+    await fire(slider, 'mousedown', 50)
+    await fire(slider, 'mousemove', 160)
+    await fire(window, 'mouseup')
+    await fire(slider, 'mousemove', 230)
+    expect(calls.splice(0)).toEqual([
+      [2010.5, 2013],
+      [2011, 2012],
+    ])
+    await fire(slider, 'mousedown', 280)
+    await fire(slider, 'mousemove', 30)
+    await fire(window, 'mouseup')
+    expect(calls.splice(0)).toEqual([
+      [2011, 2012.8],
+      [2010, 2013],
+    ])
+    // a press on a handle's top circle drags that handle only; the lower
+    // circle passes the press on to the slider
+    const handles = slider.querySelectorAll('g')
+    await fire(handles[1].querySelectorAll('circle')[1], 'mousedown', 0)
+    await fire(slider, 'mousemove', 130)
+    await fire(window, 'mouseup')
+    await fire(handles[0].querySelectorAll('circle')[0], 'mousedown', 20)
+    await fire(window, 'mouseup')
+    expect(calls.splice(0)).toEqual([
+      [2011, 2011],
+      [2010.2, 2013],
+    ])
+    // the listener goes on unmount (the first render's function)
+    view.unmount()
+    const downs = removed.mock.calls.filter((c) => c[0] === 'mouseup')
+    expect(downs).toHaveLength(1)
+    expect(downs[0][1]).toBe(ups[0][1])
+    added.mockRestore()
+    removed.mockRestore()
+    // without showLabels no labels and no info box on hover
+    const quiet = await mount(<H data={buckets()} selectFunc={() => {}} />)
+    await fire(quiet.container.querySelector(`.${item}`), 'mouseover')
+    expect(quiet.container.querySelector('.histoslider-info-3X3gT')).toBeNull()
+    expect(
+      quiet.container.querySelector('.histoslider-label-left-2oGjf')
+    ).toBeNull()
+    quiet.unmount()
+    // a plain function; the statics in the package's order
+    expect(typeof H).toBe('function')
+    expect(H.name).toBe('Histoslider')
+    expect(Object.keys(H)).toEqual(['displayName', 'propTypes'])
+    expect(H.displayName).toBe('Histoslider')
+    expect(Object.keys(Reflect.get(H, 'propTypes'))).toEqual([
+      'data',
+      'selectFunc',
+      'selectedBarColor',
+      'unselectedColor',
+      'rangeColor',
+      'width',
+      'height',
+      'selection',
+      'barBorderRadius',
+      'barPadding',
+      'padding',
+      'showOnDrag',
+      'sliderHeight',
+      'handleLabelFormat',
+      'formatLabelFunction',
+      'disableHistogram',
+      'showLabels',
+    ])
+    expect(H.defaultProps).toBeUndefined()
+  })
+
   test('T-417 c1 @P0 useCookie: absent cookies give the declared defaults, "true"/"false" become booleans, other values stay strings', async () => {
     const Probe = ({ name }) => (
       <output data-name={name}>{String(impl.useCookie(name))}</output>

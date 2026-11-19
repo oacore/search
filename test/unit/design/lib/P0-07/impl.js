@@ -77,7 +77,9 @@ const IMPLS = {
 // (components/common/metadata-list, in place of MetadataList in every barrel),
 // DU-22 ExpandableList (components/common/expandable-list, in place of
 // ExpandableList in every barrel), DU-20 MathMarkdown
-// (components/common/math-markdown, in place of MathMarkdown in every barrel)
+// (components/common/math-markdown, in place of MathMarkdown in every barrel),
+// DU-19 Histoslider (components/common/histoslider, in place of Histoslider in
+// every barrel)
 IMPLS.port = () => {
   const design = IMPLS.design()
   const classNamesNamespace = require('components/common/class-names/namespace')
@@ -88,6 +90,7 @@ IMPLS.port = () => {
   const MetadataList = require('components/common/metadata-list').default
   const ExpandableList = require('components/common/expandable-list').default
   const MathMarkdown = require('components/common/math-markdown').default
+  const Histoslider = require('components/common/histoslider').default
   const root = {
     ...design.paths['@oacore/design'],
     Icon,
@@ -95,6 +98,7 @@ IMPLS.port = () => {
     MetadataList,
     ExpandableList,
     MathMarkdown,
+    Histoslider,
   }
   return {
     ...design,
@@ -110,6 +114,7 @@ IMPLS.port = () => {
         MetadataList,
         ExpandableList,
         MathMarkdown,
+        Histoslider,
       },
       '@oacore/design/lib/elements/icon': iconModule,
       '@oacore/design/lib/utils': {
@@ -125,6 +130,7 @@ IMPLS.port = () => {
       MetadataList,
       ExpandableList,
       MathMarkdown,
+      Histoslider,
     },
     classNamesNamespace,
     classNamesDefault: classNamesModule.default,
