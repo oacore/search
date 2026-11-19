@@ -16,9 +16,12 @@
 //     inheritance is compared on its descendants. c1 leaves wrappers out; c3 keeps a wrapper whose
 //     transition-* / animation-* values differ from the base (and every motion event on one) under
 //     `<boundary path>/<DU-nn>/~<tag>`, so motion on a wrapper still fails;
-//   - below a boundary antd's --ant-* custom properties and a transform-origin that changes nothing (the
-//     element at most translates) are not compared (styleOf); a unit entry with `rcPortalDefault` also leaves out the empty,
-//     attribute-less <div> children of <body> (the unused default container of @rc-component/portal);
+//   - below a boundary antd's --ant-* custom properties and a transform-origin that changes nothing on the
+//     settled element (it at most translates) are not compared (styleOf); c3 records the transform-origin of
+//     every motion event and running animation below a boundary instead, so a motion from another origin fails;
+//   - a unit entry with `rcPortalDefault` (true = 1, or a count) leaves out that many empty, attribute-less
+//     <div> children of <body>, the last ones (the unused default container of @rc-component/portal), in
+//     every key (walk, keyOf, pathOf with `units`); one more such <div> is kept and still differs from B0;
 //   - antd's hashed keyframes (`css-<hash>-<name>` in antd's own <style> elements, OD-28(c)(a)): an
 //     animation name that refers to one is replaced by the name of a non-antd @keyframes rule with the same
 //     keyframes (key text and declarations), else by `antd-keyframes(<name>:<digest of its keyframes>)`, so
@@ -37,9 +40,11 @@ export function installHelpers() {
     'title',
     'base',
   ])
-  const pathOf = (el) => {
+  // with `units`, the rc-portal containers of rcPortalDefault (rcSkips) are not counted among <body>'s children
+  const pathOf = (el, units) => {
     if (!el || el.nodeType !== 1) return null
     if (el === document.documentElement) return 'html'
+    const skip = rcSkips(units)
     const parts = []
     for (
       let e = el;
@@ -48,7 +53,7 @@ export function installHelpers() {
     ) {
       let i = 1
       for (let s = e.previousElementSibling; s; s = s.previousElementSibling)
-        if (s.tagName === e.tagName) i += 1
+        if (s.tagName === e.tagName && !skip.has(s)) i += 1
       parts.unshift(`${e.tagName.toLowerCase()}[${i}]`)
     }
     return parts.join('/')
@@ -72,16 +77,26 @@ export function installHelpers() {
   }
   // a unit entry with `rcPortalDefault`: an attribute-less, empty <div> child of <body> is that unit's unused
   // default portal container (@rc-component/portal useDom appends one also for getContainer={false}); it holds
-  // nothing and is left out, its siblings keep their B0 ordinals
-  const rcPortal = (el, units) =>
-    el.localName === 'div' &&
-    el.attributes.length === 0 &&
-    el.childNodes.length === 0 &&
-    (units || []).some((u) => u.rcPortalDefault)
+  // nothing and is left out, its siblings keep their B0 ordinals. Only as many as the entries allow (true = 1,
+  // or a number), the last ones in <body>; any further such <div> is kept and compared
+  const rcSkips = (units) => {
+    let n = 0
+    for (const u of units || [])
+      n += u.rcPortalDefault === true ? 1 : Number(u.rcPortalDefault) || 0
+    if (!n || !document.body) return new Set()
+    const empty = [...document.body.children].filter(
+      (c) =>
+        c.localName === 'div' &&
+        c.attributes.length === 0 &&
+        c.childNodes.length === 0
+    )
+    return new Set(empty.slice(-n))
+  }
   // [element, path] in document order; with `units`, elements below a replaced unit's boundary are keyed by
   // unit and ordinal, and wrappers there are left out (`wrappers: true`: kept, marked by a third item)
   const walk = (root, { units = [], wrappers = false } = {}) => {
     const out = []
+    const skip = rcSkips(units)
     const visit = (el, path, unit) => {
       if (unit && isWrapper(el)) {
         if (wrappers)
@@ -96,7 +111,7 @@ export function installHelpers() {
       for (const c of el.children) {
         const tag = c.tagName.toLowerCase()
         // the empty container @rc-component/portal appends to <body> even when the unit renders inline
-        if (el === document.body && rcPortal(c, units)) continue
+        if (skip.has(c)) continue
         counts[tag] = (counts[tag] || 0) + 1
         if (SKIP.has(tag)) continue
         if (inner) {
@@ -110,11 +125,11 @@ export function installHelpers() {
       }
     }
     if (root) {
-      visit(root, pathOf(root), null)
+      visit(root, pathOf(root, units), null)
       return out
     }
     out.push([document.documentElement, 'html'])
-    if (document.body) visit(document.body, pathOf(document.body), null)
+    if (document.body) visit(document.body, pathOf(document.body, units), null)
     return out
   }
   // the key of one element as walk(null, { units, wrappers: true }) writes it (motion events)
@@ -126,7 +141,7 @@ export function installHelpers() {
         if (unitOf(e, units)) boundary = e
       if (boundary) {
         const du = unitOf(boundary, units)
-        const at = pathOf(boundary)
+        const at = pathOf(boundary, units)
         const tag = el.localName
         if (isWrapper(el)) return `${at}/<${du}>/~${tag}`
         let n = 0
@@ -137,7 +152,7 @@ export function installHelpers() {
         return `${at}/<${du}>/${tag}[${n}]`
       }
     }
-    return pathOf(el)
+    return pathOf(el, units)
   }
   // antd's hashed keyframes -> what they animate (OD-28(c)(b)); a map built once per census
   const HASHED = /^css-[0-9a-z]+-([A-Za-z_][\w-]*)$/
@@ -464,7 +479,9 @@ export function forcedSnapshot({ i, exclude, origins, store }) {
 // transitionrun and animationstart with the target's path, the property or animation name and the pseudo
 // element (and the target itself, see motionPhase). A run or start is what "motion happened" means here;
 // end/cancel counts depend on frame timing. With `units` (OD-28(c)(b)) the target is keyed as the census keys it
-// (window.__p106.keyOf, installHelpers runs first), at the time of the event.
+// (window.__p106.keyOf, installHelpers runs first), at the time of the event; for a target below a unit's
+// boundary an animation, or a transition of transform, scale or rotate, also records the target's computed
+// transform-origin at that time (c1 does not compare it on a settled element that only translates).
 export function installMotionRecorder({ units = [] } = {}) {
   if (window.__p106motion) return
   const rec = { events: [] }
@@ -491,12 +508,24 @@ export function installMotionRecorder({ units = [] } = {}) {
     document.addEventListener(
       type,
       (e) => {
+        const path = keyed(e.target) || pathOf(e.target)
+        const origin =
+          !!path &&
+          path.includes('/<') &&
+          (!!e.animationName ||
+            ['transform', 'scale', 'rotate'].includes(e.propertyName))
+            ? getComputedStyle(
+                e.target,
+                e.pseudoElement || null
+              ).getPropertyValue('transform-origin')
+            : ''
         rec.events.push({
           type,
-          path: keyed(e.target) || pathOf(e.target),
+          path,
           name: e.propertyName || e.animationName || '',
           animation: !!e.animationName,
           pseudo: e.pseudoElement || '',
+          origin,
           target: e.target,
         })
       },
@@ -530,13 +559,14 @@ export function motionPhase({
       rec.events
         .splice(0)
         .filter((e) => !initial || (e.target && e.target.isConnected))
-        .map((e) =>
-          [
-            e.type,
-            e.path,
-            e.animation ? h.animationName(e.name) : e.name,
-            e.pseudo,
-          ].join(' ')
+        .map(
+          (e) =>
+            [
+              e.type,
+              e.path,
+              e.animation ? h.animationName(e.name) : e.name,
+              e.pseudo,
+            ].join(' ') + (e.origin ? ` origin=${h.norm(e.origin)}` : '')
         )
     ),
   ].sort()
@@ -545,9 +575,22 @@ export function motionPhase({
     .filter((a) => a.playState === 'running' || a.playState === 'paused')
     .map((a) => {
       const t = a.effect.getTiming()
+      const key = h.keyOf(a.effect.target, units)
+      // below a unit's boundary: the origin the animation runs from (OD-28(c)(b))
+      const origin =
+        key && key.includes('/<')
+          ? [
+              `origin=${h.norm(
+                getComputedStyle(
+                  a.effect.target,
+                  a.effect.pseudoElement || null
+                ).getPropertyValue('transform-origin')
+              )}`,
+            ]
+          : []
       return [
         a.constructor.name,
-        h.keyOf(a.effect.target, units) + (a.effect.pseudoElement || ''),
+        key + (a.effect.pseudoElement || ''),
         a.animationName
           ? h.animationName(a.animationName)
           : a.transitionProperty || '',
@@ -558,6 +601,7 @@ export function motionPhase({
         `fill=${t.fill}`,
         `direction=${t.direction}`,
         a.playState,
+        ...origin,
       ].join(' ')
     })
     .sort()

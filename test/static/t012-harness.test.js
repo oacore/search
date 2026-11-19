@@ -31,11 +31,12 @@ const walk = (dir) => {
 // cache-map probe in the T-728 MutationObserver log and antd's <style>
 // elements in the T-805 census (OD-28(c)(a), 7.0 PR 4; was 1485a7ba…) and for
 // the OD-28(c)(b) replaced-unit normalisers of T-805, T-803, T-605 and T-728
-// (7.2.p1, decided 2026-11-19; was 58063f1f…)
+// (7.2.p1, decided 2026-11-19; was 58063f1f…) and for their review fixes
+// (origin in c3, bounded rcPortalDefault, 2026-11-19; was 68ebd8bb…)
 const PINNED_DOC_CONSTANTS = {
   t805: 'd4f5fa58f13465be33e010a65ff2217d92f25a35c3a65731f4f2662b0ef24f23',
   normalisations:
-    '68ebd8bb1620b569c0e18bdfef6d8519bf41de1915ff88acec16c74858d80650',
+    'a50a924cdd04fd17896770616e6e750239655a89742e8ec14b2197b78684ce40',
   adKeyRule: '6edfe76c66ed7ecb4ebe7e667a67ff8550230ececbf596119fb832a601ae08bd',
 }
 // seeded synthetic bootstrap of scripts/gate-stats.mjs (seed 20261020, 10,000
