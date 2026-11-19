@@ -11,7 +11,7 @@
 // (docs/upgrade/findings/baselines/) were the reference until W1: the step
 // from them to the new tables is a literal table here too.
 // c1: the application files, the bulk suppressions, the CSS and the Prettier
-// state equal the baseline (less what the format-only commit resolved), 39
+// state equal the baseline (less what the format-only commit resolved), 41
 // inline `eslint-disable` directives; an ESLint difference passes only as a
 // T-001 row of test/baseline/ACCEPTED-DIFFS.yml (42 §8, default deny).
 // c2: the harness files (test/**, e2e/**, jest.config.js) are lint clean
@@ -180,7 +180,7 @@ const OLD_TO_NEW = {
     ],
   ],
 }
-// the 39 inline directives of the application files: (path, rule, count); a
+// the 41 inline directives of the application files: (path, rule, count); a
 // comment that names two rules (modules/dropdown/index.jsx) adds two rows
 const INLINE_DISABLES = [
   ['api/data-provider.js', 'camelcase', 2],
@@ -194,6 +194,8 @@ const INLINE_DISABLES = [
     1,
   ],
   ['components/common/class-names/index.tsx', 'react-hooks/rules-of-hooks', 1],
+  ['components/common/icon/index.tsx', 'import/no-extraneous-dependencies', 1],
+  ['components/common/icon/index.tsx', 'react/require-default-props', 1],
   ['hooks/use-analytics.js', 'no-console', 1],
   ['hooks/use-copy-to-clipboard.js', 'consistent-return', 1],
   ['hooks/use-outside-click.js', 'consistent-return', 1],
@@ -579,14 +581,14 @@ describe('T-001 @P0 lint parity', () => {
     expect(report.outside).toEqual([])
   })
 
-  test('T-001 c1 @P0 39 inline eslint-disable directives in 31 application files', () => {
+  test('T-001 c1 @P0 41 inline eslint-disable directives in 32 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(39) // AD-841
+    expect(scan.comments).toBe(41) // AD-843
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    expect(report.disables.total).toBe(39) // AD-841
+    expect(report.disables.total).toBe(41) // AD-843
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(31) // AD-841
+    expect(report.disables.files).toBe(32) // AD-843
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })

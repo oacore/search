@@ -479,6 +479,9 @@ describe('T-016 @P0 vendored design', () => {
     // components/common/class-names, which requires the vendored class (its
     // base until 7.F): the five lib/utils entries go, one class-names entry
     // comes (AD-842)
+    // 7.1.3 (DU-02 port): modules/filters/filter-item.tsx imported only Icon
+    // from @oacore/design/lib and now imports components/common/icon: one
+    // lib entry goes (AD-844)
     expect([...server.bundled].sort()).toEqual(
       [
         'webpack://search/external commonjs "@oacore/design"',
@@ -488,7 +491,6 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib/elements/logo"',
         'webpack://search/external commonjs "@oacore/design"',
-        'webpack://search/external commonjs "@oacore/design/lib"',
         'webpack://search/external commonjs "@oacore/design/lib/elements"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
@@ -512,7 +514,7 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/modules"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
       ].sort()
-    ) // AD-061, AD-201
+    ) // AD-061, AD-201, AD-844
     expect(server.externals).toEqual([]) // AD-140
   }, 300000)
 

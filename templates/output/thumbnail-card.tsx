@@ -1,10 +1,11 @@
 import React from 'react'
 import { Card } from '@oacore/design'
-import { Button, Icon } from '@oacore/design/lib/elements'
+import { Button } from '@oacore/design/lib/elements'
 
 import styles from './thumbnail-card.module.css'
 import CardDropdown from './card-dropdown'
 
+import Icon from 'components/common/icon'
 import * as classNames from 'components/common/class-names/namespace'
 
 const DISABLED_STATUS = 'disabled'

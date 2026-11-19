@@ -382,6 +382,100 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     ).toBe(`${button} p q`)
   })
 
+  test('T-417 c1 @P0 Icon: sprite URLs from the generated config, attribute order, children, ref and statics (DU-02, 60 §6 row 16, R-022)', async () => {
+    const markup = (element) => ReactDOMServer.renderToStaticMarkup(element)
+    const svg = (attrs, href) =>
+      `<svg ${attrs}>${
+        href === undefined ? '<use></use>' : `<use href="${href}"></use>`
+      }</svg>`
+    const base = 'class="icon-icon-35iz-" role="img" width="24" height="24"'
+    // a sprite reference gets iconsPublicPath of the generated config; any
+    // other value is used as it is; no src gives no href
+    expect(markup(<I.Icon src="#check" />)).toBe(
+      svg(base, '/static/search/icons.svg#check')
+    )
+    expect(markup(<I.Icon src="/static/search/images/logo.svg" />)).toBe(
+      svg(base, '/static/search/images/logo.svg')
+    )
+    expect(markup(<I.Icon src="check" />)).toBe(svg(base, 'check'))
+    expect(markup(<I.Icon />)).toBe(svg(base))
+    expect(markup(<I.Icon src={{ toString: () => '#menu' }} />)).toBe(
+      svg(base, '/static/search/icons.svg#menu')
+    )
+    // alt is the aria-label; the rest props come after role, aria-label,
+    // width and height, so they override them
+    expect(markup(<I.Icon src="#a" alt="A" />)).toBe(
+      svg(
+        'class="icon-icon-35iz-" role="img" aria-label="A" width="24" height="24"',
+        '/static/search/icons.svg#a'
+      )
+    )
+    expect(
+      markup(
+        <I.Icon
+          src="#a"
+          alt="A"
+          role="presentation"
+          aria-label="B"
+          width="16"
+          height="16"
+          fill="red"
+          data-x="1"
+          aria-hidden
+        />
+      )
+    ).toBe(
+      svg(
+        'class="icon-icon-35iz-" role="presentation" aria-label="B" width="16" height="16" fill="red" data-x="1" aria-hidden="true"',
+        '/static/search/icons.svg#a'
+      )
+    )
+    // className is joined after the icon class, also as a classNames instance
+    expect(markup(<I.Icon src="#a" className="x y" />)).toBe(
+      svg(
+        'class="icon-icon-35iz- x y" role="img" width="24" height="24"',
+        '/static/search/icons.svg#a'
+      )
+    )
+    expect(
+      markup(<I.Icon src="#a" className={impl.classNamesNamespace.use('z')} />)
+    ).toBe(
+      svg(
+        'class="icon-icon-35iz- z" role="img" width="24" height="24"',
+        '/static/search/icons.svg#a'
+      )
+    )
+    expect(
+      markup(<I.Icon src="#a" className={impl.classNamesNamespace.use()} />)
+    ).toBe(svg(base, '/static/search/icons.svg#a'))
+    // children are replaced by the <use>
+    expect(
+      markup(
+        <I.Icon src="#a">
+          <title>t</title>
+        </I.Icon>
+      )
+    ).toBe(svg(base, '/static/search/icons.svg#a'))
+    // a ref reaches the <svg> (React 19 passes it as a prop)
+    const ref = React.createRef()
+    const view = await mount(<I.Icon src="#a" ref={ref} />)
+    expect(ref.current).toBe(view.container.firstChild)
+    expect(ref.current.tagName).toBe('svg')
+    view.unmount()
+    // a plain function component with these statics
+    expect(typeof I.Icon).toBe('function')
+    expect(I.Icon.name).toBe('Icon')
+    expect(I.Icon.displayName).toBe('Icon')
+    expect(Object.keys(I.Icon)).toEqual(['displayName', 'propTypes'])
+    // the values: the name and the keys of the prop types
+    expect(
+      Object.values(I.Icon).map((v) =>
+        typeof v === 'string' ? v : Object.keys(v)
+      )
+    ).toEqual(['Icon', ['src', 'alt']])
+    expect(I.Icon.defaultProps).toBeUndefined()
+  })
+
   test('T-417 c1 @P0 useCookie: absent cookies give the declared defaults, "true"/"false" become booleans, other values stay strings', async () => {
     const Probe = ({ name }) => (
       <output data-name={name}>{String(impl.useCookie(name))}</output>

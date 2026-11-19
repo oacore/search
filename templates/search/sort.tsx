@@ -1,8 +1,8 @@
 import React, { useRef, useState, useEffect } from 'react'
-import { Icon } from '@oacore/design/lib/elements'
 
 import styles from './sort.module.css'
 
+import Icon from 'components/common/icon'
 import classNames from 'components/common/class-names'
 import useOutsideClick from 'hooks/use-outside-click'
 import FilterItem from 'modules/filters/filter-item'

@@ -1,11 +1,11 @@
 import React, { useRef, useState } from 'react'
-import { Icon } from '@oacore/design'
 import { useStore as useStoreApi } from 'zustand'
 import { useShallow } from 'zustand/react/shallow'
 
 import styles from './styles.module.css'
 import setFilterBox from './utils/set-filter-box'
 
+import Icon from 'components/common/icon'
 import * as classNames from 'components/common/class-names/namespace'
 import useOutsideClick from 'hooks/use-outside-click'
 import { observe, useStore } from 'store'

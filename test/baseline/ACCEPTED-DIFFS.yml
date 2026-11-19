@@ -9246,6 +9246,7 @@
   step: '7.1.2'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+  withdrawn: 'superseded by AD-843, which adds the two components/common/icon/index.tsx directives (7.1.3): 41 in 32, 2026-11-19'
 - id: AD-842
   kind: product
   test: T-016
@@ -9255,5 +9256,27 @@
   reason: "T-016 c2. Step 7.1.2 (DV8): the 37 app imports of classNames point at components/common/class-names, which the server bundles and which requires the vendored class it extends until 7.F, so the server maps list the class-names external once more and lib/utils no longer. externals [] (AD-140) holds. Visitor effect: none."
   ref: [OD-31]
   step: '7.1.2'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-843
+  kind: product
+  test: T-001
+  key: "c1 inline directives: count and INLINE_DISABLES"
+  from: "39 directives in 31 application files (AD-841)"
+  to: "41 directives in 32 application files: AD-841's 39 in 31 plus the rows components/common/icon/index.tsx import/no-extraneous-dependencies 1 and react/require-default-props 1"
+  reason: "T-001 c1. Step 7.1.3 (DV8, DU-02 Icon port): the port imports prop-types, which still comes with @oacore/design until 7.F declares it, and keeps the design's optional alt prop type without a default (the package has none, and a default would add a static); both are disabled inline on their line. ESLint and Stylelint findings stay 18 + 12. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.3'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-844
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-02 port (7.1.3): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list beside AD-061, AD-201, AD-842)"
+  from: "AD-842's list: 4 entries external commonjs @oacore/design/lib among 30"
+  to: "3 entries external commonjs @oacore/design/lib among 29; the other entries unchanged"
+  reason: "T-016 c2. Step 7.1.3 (DV8): modules/filters/filter-item.tsx imported only Icon from @oacore/design/lib; it now imports components/common/icon, so its server map no longer lists that external. externals [] (AD-140) holds; the client still bundles the 108 design modules. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.1.3'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'

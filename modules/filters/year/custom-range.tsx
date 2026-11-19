@@ -1,8 +1,8 @@
 import React from 'react'
-import { Icon } from '@oacore/design/lib/elements'
 
 import styles from '../styles.module.css'
 
+import Icon from 'components/common/icon'
 import classNames from 'components/common/class-names'
 
 const CustomRange = ({ count }: any) => (

@@ -1,11 +1,12 @@
 import React, { useEffect } from 'react'
-import { Icon, SearchResult } from '@oacore/design'
+import { SearchResult } from '@oacore/design'
 import { useStore as useStoreApi } from 'zustand'
 import { useShallow } from 'zustand/react/shallow'
 
 import styles from './styles.module.css'
 import { checkType } from '../../utils/data-providers-transform'
 
+import Icon from 'components/common/icon'
 import { observe, useStore } from 'store'
 import { formatDate } from 'utils/helpers'
 import Loader from 'modules/loader'
