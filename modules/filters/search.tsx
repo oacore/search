@@ -1,10 +1,10 @@
 import React, { useState } from 'react'
-import { TextField } from '@oacore/design/lib'
 import { useStore as useStoreApi } from 'zustand'
 import { useShallow } from 'zustand/react/shallow'
 
 import styles from './styles.module.css'
 
+import TextField from 'components/common/form/text-field'
 import { useStore, observe } from 'store'
 
 const Search = observe(() => {
