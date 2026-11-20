@@ -24,8 +24,15 @@ const NextAnchor = forwardRef(
       },
       ref
     )
+    const { className } = props
     return React.createElement('a', {
       ...props,
+      // an object class name (a classNames instance) is a new object on each
+      // render, as when next/link re-rendered its legacy child, so React sets
+      // the class attribute again on each render of this element
+      ...(className != null && typeof className === 'object'
+        ? { className: { toString: () => String(className) } }
+        : {}),
       ...(passHref ? { href: link.props.href } : {}),
       ref: link.props.ref,
       onClick: link.props.onClick,
