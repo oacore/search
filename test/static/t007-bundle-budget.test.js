@@ -105,12 +105,12 @@ const B0 = {
 // still import it (SearchResult, the report form's Fieldset), and antd's
 // Input (@rc-component/input) joins _app. /search +9018,
 // /data-providers/[id] +13144 (the barrel back in a route chunk, antd's
-// Input), /outputs/[id] +33382, /works/[id] +33384, /outputs/update +33166
+// Input), /outputs/[id] +33407, /works/[id] +33409, /outputs/update +33191
 // (also antd's Form: @rc-component/form, which Form.js imports whole with
 // its Field, List and the async validator, and scroll-into-view-if-needed)
 const UNIT = {
   link: '7.2.DU-07',
-  build: '9232be12fb6b2d9e',
+  build: 'dd52ec3ee9418957',
   routes: {
     '/': { files: 5, gzip: 1315819 },
     '/404': { files: 5, gzip: 1316403 },
@@ -119,10 +119,10 @@ const UNIT = {
     '/data-providers': { files: 7, gzip: 1334548 },
     '/data-providers/[id]': { files: 11, gzip: 1462045 },
     '/error-card': { files: 5, gzip: 1316212 },
-    '/outputs/[id]': { files: 15, gzip: 1506634 },
-    '/outputs/update': { files: 10, gzip: 1463834 },
+    '/outputs/[id]': { files: 15, gzip: 1506659 },
+    '/outputs/update': { files: 10, gzip: 1463859 },
     '/search': { files: 12, gzip: 1479601 },
-    '/works/[id]': { files: 15, gzip: 1506650 },
+    '/works/[id]': { files: 15, gzip: 1506675 },
   },
 }
 
