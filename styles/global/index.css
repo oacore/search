@@ -14,14 +14,14 @@
 
 @import "../../components/layout/app-bar/index.css";
 @import "pending/elements/button/index.css";
-@import "pending/elements/forms/index.css";
+@import "../../components/common/form/index.css";
 @import "elements/label.css";
 @import "elements/table/index.css";
 @import "pending/elements/card/card.css";
 @import "../../components/common/icon/icon.css";
 @import "elements/detail-list/detail-list.css";
 @import "../../components/common/loading-bar/loading-bar.css";
-@import "pending/elements/progress-spinner/styles.css";
+@import "../../components/common/progress-spinner/styles.css";
 @import "../../components/common/progress-spinner/progress-spinner.css";
 @import "elements/message/message.css";
 @import "../../components/common/link/link.css";

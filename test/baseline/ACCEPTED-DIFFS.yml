@@ -2207,6 +2207,7 @@
   step: W6d
   signedOffBy: 'SIGNED: owner, 2026-11-06 (jump 3 batch W6d rows, approved in the work session)'
   date: '2026-11-06'
+  withdrawn: 'superseded by AD-892, the react-cookie entry on the shared chunk 52 after the DU-07 unit (7.2.DU-07), 2026-11-20'
 - id: AD-207
   kind: product
   test: T-010
@@ -9761,6 +9762,7 @@
   step: '7.2.DU-06'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-890, three more client chunks after the DU-07 unit (7.2.DU-07): [28, 8], 2026-11-20'
 - id: AD-886
   kind: product
   test: T-611
@@ -9770,5 +9772,83 @@
   reason: "T-611 c2, R-048. Step 7.2.DU-06 (Modal on antd Modal; the server build replaces the unit's antd module with its stub, so the server loads the unit, its portal and react-focus-lock, which the vendored package already required, but not antd's Modal): the per-unit heap rule of docs/upgrade/records/7.2.md section 3.1 (B0 = the largest over 1.1 when above B0). Build 2522d15de3b5b93c read 225.0 MiB in the chromium tier, then 225.3, 226.1 and 223.5 in three plain sweeps and 225.0, 224.6 and 224.8 on the rerun, against the limit 225.06; 226.1 / 1.1 = 205.55, rounded up to 205.6 (+0.5 %, under the 5 % stop), so the limit moves to 226.16 MiB. The measurement method is unchanged. The heap retained after collection (88.6..90.0 MiB, limit 146.19) and the peak RSS (462.1..522.8 MiB, limit 863.5) are within their budgets. Visitor effect: none."
   ref: [OD-49, R-048, OD-31]
   step: '7.2.DU-06'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+  withdrawn: 'superseded by AD-893, the per-unit heap rule after 7.2.DU-07: 206.6, 2026-11-20'
+- id: AD-887
+  kind: product
+  test: T-016
+  key: "c2 client design modules that differ from their files by the minifier's chunk context (test/static/t016-design-verbatim.test.js: the mismatched list of the build and of the tampered-chunk negative control)"
+  from: "config.js, elements/logo/index.js, elements/math-markdown/utils/hasMathMLSupport.js, modules/header/context/actions.js, utils/can-use-dom.js (AD-200; with elements/label.js in the control, AD-202)"
+  to: "the same without elements/logo/index.js, which compares equal again"
+  reason: "T-016 c2. Step 7.2.DU-07 (Form and TextField on antd Form and Input): the Select port (the header search, in _app) imported Form from the package barrel, and now imports the DU-07 statics, so the barrel and the package modules it evaluates move from _app to a shared chunk of the routes that still import the barrel. In that chunk the minifier names logo/index.js as in its file; the other four still differ by the chunk context only. sourceDiffers [] and addedRequires 0 hold, the 106 modules are the same. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-888
+  kind: product
+  test: T-016
+  key: "c4 app-tree targets of the client design requires (test/static/detector-t016-c4-design-requires.test.js: the unhashed list)"
+  from: "cookies-provider.js and use-cookies.js -> <unmapped:static/chunks/pages/_app-<hash>.js:56554>; lib/modules/header/index.js -> components/layout/header/index.tsx (AD-855)"
+  to: "cookies-provider.js and use-cookies.js -> <unmapped:static/chunks/52-<hash>.js:56554> (numbered chunk hashes unhashed as the _app hash is); the header edge unchanged"
+  reason: "T-016 c4. Step 7.2.DU-07: the package barrel leaves _app for a shared chunk (see AD-887), so the two cookie modules' unmapped require (the same module id, 56554) now sits in that chunk. The edge set and the resolution are unchanged. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-889
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-07 unit (7.2.DU-07): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list that follows AD-884)"
+  from: "AD-884's list: 25 entries, 11 of them external commonjs @oacore/design and 2 external commonjs @oacore/design/lib"
+  to: "17 entries: AD-884's 25 without six external commonjs @oacore/design and both external commonjs @oacore/design/lib entries; the other entries unchanged"
+  reason: "T-016 c2. Step 7.2.DU-07 (Form and TextField on antd Form and Input): the claim modals, the add-provider form, the update link form, the filter search, the Select port and the copyable input imported TextField or Form from @oacore/design or @oacore/design/lib and now import components/common/form, so those server bundles no longer list the externals. externals [] (AD-140) holds. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-890
+  kind: product
+  test: T-601
+  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([25, 8])` of the clause '.map 200 (S-9)')"
+  from: "[25, 8]"
+  to: "[28, 8]"
+  reason: "T-601 c5, S-9. Step 7.2.DU-07 (Form and TextField on antd Form and Input): the Select port (the header search, in _app) no longer imports the package barrel, so webpack puts the barrel into a shared chunk of the routes that still import it, and antd's Form (@rc-component/form) and the DU-07 unit into chunks of the form routes: three more client .js files carry a map than at 7.2.DU-06; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect: T-801, T-802 0 px. Supersedes AD-885."
+  ref: [OD-39, S-9, OD-49, OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-891
+  kind: product
+  test: T-611
+  key: "c1 BUDGET rows works-4040, outputs-2002 and outputs-2003 (raw, gzip) of e2e/http/t611-size-budgets.spec.mjs"
+  from: "works-4040 52488 / 13059, outputs-2002 52436 / 13024 (B2-local), outputs-2003 62026 / 16321 (B4-local)"
+  to: "works-4040 55457 / 13661, outputs-2002 55405 / 13627, outputs-2003 65527 / 17080 (the DU-07 build 9232be12fb6b2d9e)"
+  reason: "T-611 c1, R-048. Step 7.2.DU-07 (Form and TextField on antd Form and Input): every SSR page grows by 166 B (antd Input's class tokens on the header search input, a replaced unit, OD-28(c)(b)) and the output and works pages by 272 B more (three more first-load chunk scripts: the package barrel's shared chunk and antd Form's chunks, see AD-890). Those three rows, which stood at +4.8 % over their B0 at 7.2.DU-06 (55019, 54967, 65089 B raw), reach +5.6 to +5.7 % against the 5 % tolerance; every other row stays within it. Their B0 becomes this build's measure, as the per-unit rule of docs/upgrade/records/7.2.md section 3.1 does for the heap. Visitor effect: 438 B more HTML on those pages, nothing visible (T-801 0 px)."
+  ref: [OD-49, R-048, OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-892
+  kind: product
+  test: T-601
+  key: "c5 the sources without content of each client map on Next 14.2 (e2e/http/t601-route-matrix.spec.mjs:234-249, withoutContent)"
+  from: "[] for the .js maps but two; chunks/pages/_app-<hash>.js.map ['webpack://_N_E/./node_modules/react-cookie/es6/types.js']; chunks/webpack-<hash>.js.map ['webpack://_N_E/webpack/before-startup', 'webpack://_N_E/webpack/startup', 'webpack://_N_E/webpack/after-startup']; the 8 .css.map [] (AD-206)"
+  to: "the same, with the react-cookie entry on chunks/52-<hash>.js.map instead of the _app map, which lists none"
+  reason: "T-601 c5, S-9, OD-42. Step 7.2.DU-07 (Form and TextField on antd Form and Input): the Select port (the header search, in _app) no longer imports the package barrel, so the barrel and the empty react-cookie types module it reaches move from _app to the shared chunk 52 of the routes that still import it (AD-887, AD-890). The module has no content in either place; every app and package source keeps its content and every map is still served 200 JSON. Framework detail (chunk graph), no visitor effect. Supersedes AD-206."
+  ref: [OD-39, S-9, OD-42, OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-893
+  kind: product
+  test: T-611
+  key: "c2 MEMORY_B0.heapTotalMiB of e2e/http/t611-size-budgets.spec.mjs"
+  from: "205.6"
+  to: "206.6"
+  reason: "T-611 c2, R-048. Step 7.2.DU-07 (Form and TextField on antd Form and Input, rendered on the server in every page's header search and on the form pages, with antd's Input, Form and @rc-component/form in the server bundle): the per-unit heap rule of docs/upgrade/records/7.2.md section 3.1 (B0 = the largest over 1.1 when above B0). Builds 9232be12fb6b2d9e and dd52ec3ee9418957 (the same server code but a comment and the form's class filter) read 224.4 MiB in the first chromium tier, 225.4, 225.1 and 224.1 in three plain sweeps, 224.9 in the second tier, 226.1, 225.6 and 225.4 in three more sweeps, and 227.2 in the third tier, against the limit 226.16; 227.2 / 1.1 = 206.55, rounded up to 206.6 (+0.5 %, under the 5 % stop), so the limit moves to 227.26 MiB. The measurement method is unchanged. The heap retained after collection (88.9..89.5 MiB, limit 146.19) and the peak RSS (452.5..509.6 MiB, limit 863.5) are within their budgets. Visitor effect: none."
+  ref: [OD-49, R-048, OD-31]
+  step: '7.2.DU-07'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'

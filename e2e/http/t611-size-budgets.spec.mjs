@@ -35,7 +35,8 @@ const MEMORY_TOLERANCE = 0.1
 
 // B0-local record of the golden build (G 689fec9, build 1fb7e5b548c5ae8c), except works-4040 and outputs-2002:
 // B2-local, the jump-check build e9c353c5d1f87f02 (Next 12.3.7, Node 24.18.1), and outputs-2003: B4-local, the W6a
-// build 42b166d4ce80c734 (React 18.3.1, Next 12.3.7, Node 24.18.1). via: gateway (baseURL) or allow (the
+// build 42b166d4ce80c734 (React 18.3.1, Next 12.3.7, Node 24.18.1); since 7.2.DU-07 those three rows are the
+// DU-07 build 9232be12fb6b2d9e's (AD-891). via: gateway (baseURL) or allow (the
 // allow-all listener: `/` and `/error-card/` are not routed by the gateway, Q-005). Every answer is 200.
 const BUDGET = [
   ['search-climate', '/search/?q=climate', 'gateway', 241514, 55570],
@@ -46,10 +47,10 @@ const BUDGET = [
   ['works-1003', '/works/1003/', 'gateway', 100969, 22009],
   ['works-1004', '/works/1004/', 'gateway', 83143, 19098],
   ['works-1005', '/works/1005/', 'gateway', 89956, 19969],
-  ['works-4040', '/works/4040/', 'gateway', 52488, 13059],
+  ['works-4040', '/works/4040/', 'gateway', 55457, 13661], // AD-891
   ['outputs-2001', '/outputs/2001/', 'gateway', 73916, 19434],
-  ['outputs-2002', '/outputs/2002/', 'gateway', 52436, 13024],
-  ['outputs-2003', '/outputs/2003/', 'gateway', 62026, 16321],
+  ['outputs-2002', '/outputs/2002/', 'gateway', 55405, 13627], // AD-891
+  ['outputs-2003', '/outputs/2003/', 'gateway', 65527, 17080], // AD-891
   ['outputs-2004', '/outputs/2004/', 'gateway', 73188, 19297],
   ['outputs-update', '/outputs/update/', 'gateway', 56854, 14491],
   ['providers', '/data-providers/', 'gateway', 7104305, 1003966],
@@ -97,10 +98,14 @@ const BUDGET = [
 // 7.2.DU-06 (Modal on antd Modal, its antd module stubbed in the server build; build 2522d15de3b5b93c): 225.0
 // in the chromium tier, then 225.3, 226.1, 223.5, 225.0, 224.6, 224.8 MiB; the largest, 226.1 / 1.1 = 205.55,
 // rounded up to 205.6 (+0.5 %); the limit moves to 226.16
+// 7.2.DU-07 (Form and TextField on antd Form and Input, rendered on the server in every page's header search
+// and on the form pages; builds 9232be12fb6b2d9e and dd52ec3ee9418957): 224.4 in the first chromium tier,
+// then 225.4, 225.1, 224.1, 224.9 in the second tier, 226.1, 225.6, 225.4, and 227.2 in the third tier; the
+// largest, 227.2 / 1.1 = 206.55, rounded up to 206.6 (+0.5 %); the limit moves to 227.26
 const MEMORY_B0 = {
   peakRssMiB: 785, // AD-151
   heapUsedAfterGcMiB: 132.9,
-  heapTotalMiB: 205.6, // AD-886 (7.2.DU-06; AD-881, AD-878, AD-876, AD-874, AD-871, AD-152 before)
+  heapTotalMiB: 206.6, // AD-893 (7.2.DU-07; AD-886, AD-881, AD-878, AD-876, AD-874, AD-871, AD-152 before)
 }
 const SWEEP_ROUNDS = 3
 

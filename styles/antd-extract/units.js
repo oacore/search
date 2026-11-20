@@ -25,6 +25,10 @@
 // the CSS holds none; its root, wrapper, panel, container and body are
 // display: contents wrappers around the design's dialog, which the design CSS
 // draws
+// DU-07 Form, TextField and Form.Control: Form and Input, paths only: the
+// runtime injects none of their rules and the CSS holds none; the form and
+// the control keep antd's class tokens but not its hash class, and the
+// design CSS draws them
 module.exports = (h) => [
   h('spin', { key: 'du-21' }),
   h('avatar', { key: 'du-13' }),
@@ -54,4 +58,6 @@ module.exports = (h) => [
     },
     'x'
   ),
+  h('form', { key: 'du-07', component: false, pathOnly: true }, 'x'),
+  h('input', { key: 'du-07-input', pathOnly: true }),
 ]

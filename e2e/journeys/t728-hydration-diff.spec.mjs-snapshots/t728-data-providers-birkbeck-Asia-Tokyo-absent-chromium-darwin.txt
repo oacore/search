@@ -5,18 +5,15 @@
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2] <div class="styles-item-1WhX8 styles-search-bar-item-dB35D">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1] <div class="select-select-wrapper-3xVb5 styles-select-3ZCU1">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[1] <div aria-live="assertive" class="sr-only">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2] <div class="styles-group-NqOA7 select-pure-2Pasv">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[1] <span class="styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[1]/svg[1] <svg class="icon-icon-35iz-" height="24" role="img" width="24">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[1]/svg[1]/use[1] <use href="/static/search/icons.svg#magnify">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[2] <span class="styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK">
-+ <DU-03> <unit DU-03>
-+ <DU-03> <button type="button">
-+ <DU-03> <svg height="24" role="img" width="24">
-+ <DU-03> <use href="/static/search/icons.svg#window-close">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/input[1] <input :checked="false" :value="" aria-autocomplete="both" aria-controls="suggestion-results-app-bar-search" aria-expanded="true" aria-owns="suggestion-results" autocomplete="off" class="styles-control-12Pze" id="select-app-bar-search" placeholder="e.g. repository or journal name" role="combobox" type="text" value="">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/label[1] <label class="styles-label-3Zc32" for="select-app-bar-search">
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/label[1] "Search data providers"
++ <DU-07> <unit DU-07>
++ <DU-07> <svg height="24" role="img" width="24">
++ <DU-07> <use href="/static/search/icons.svg#magnify">
++ <DU-07> <button type="button">
++ <DU-07> <svg height="24" role="img" width="24">
++ <DU-07> <use href="/static/search/icons.svg#window-close">
++ <DU-07> <input :checked="false" :value="" aria-autocomplete="both" aria-controls="suggestion-results-app-bar-search" aria-expanded="true" aria-owns="suggestion-results" autocomplete="off" id="select-app-bar-search" placeholder="e.g. repository or journal name" role="combobox" type="text" value="">
++ <DU-07> <label for="select-app-bar-search">
++ <DU-07> "Search data providers"
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1] <ul class="select-select-menu-EjIta" id="suggestion-results-app-bar-search" role="listbox">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[1] <li aria-selected="false" class="select-option-1DSs2" data-select-id="22159" id="suggestion-result-app-bar-search-22159" role="option" tabindex="-1" value="Akademik Platform Helal Yaşam Dergisi">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[1]/span[1] <span class="select-option-icon-2R8pK">
@@ -78,7 +75,7 @@
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[10]/span[1]/svg[1]/use[1] <use href="/static/search/icons.svg#magnify">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[10]/span[2] <span class="select-option-value-1vWUd">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[10]/span[2] "Refleksje. Pismo naukowe studentów i doktorantów WNPiD UAM"
-@@ -220 +296 @@
+@@ -220 +293 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1] <div class="styles_map leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" id="map" tabindex="0">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-tile-pane">
@@ -124,7 +121,7 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] <a href="https://www.openstreetmap.org/copyright">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] "OpenStreetMap"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1] " contributors"
-@@ -357 +478 @@
+@@ -357 +475 @@
 + html[1]/body[1]/div[1]/div[2] <div class="cookies-popup-2NSSr" id="cookies-popup">
 + html[1]/body[1]/div[1]/div[2]/div[1] <div class="cookies-popup-body-1VEen">
 + html[1]/body[1]/div[1]/div[2]/div[1]/p[1] <p>
@@ -139,7 +136,7 @@
 + <DU-03> <unit DU-03>
 + <DU-03> <button id="essential_cookies_allowed,analytics_cookies_allowed">
 + <DU-03> "I agree"
-@@ -358 +493 @@
+@@ -358 +490 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
 + html[1]/body[1]/next-route-announcer[1]/p[1] "Data providers search"
@@ -147,6 +144,7 @@
 + html[1]/body[1]/script[3] <script next-owned="chunk">
 + html[1]/body[1]/script[4] <script next-owned="chunk">
 + html[1]/body[1]/script[5] <script next-owned="chunk">
++ html[1]/body[1]/script[6] <script next-owned="chunk">
 ## MutationObserver (from the first Next chunk script)
 * attributes html[1]/body[1]/div[1]/div[1]/div[1] @class
 * attributes html[1]/body[1]/div[1]/div[1]/footer[1] @class

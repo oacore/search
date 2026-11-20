@@ -1,5 +1,5 @@
 import React from 'react'
-import { Form, TextField, Fieldset } from '@oacore/design'
+import { Fieldset } from '@oacore/design'
 
 import { ROLES } from '../utils/dummy-data'
 import styles from './styles.module.css'
@@ -9,6 +9,7 @@ import { observe } from 'store'
 import useInput from 'hooks/use-input'
 import Button from 'components/common/button'
 import Modal from 'components/common/modal'
+import Form, { TextField } from 'components/common/form'
 
 const selectReporter = (state?: any) => ({
   role: state.role,

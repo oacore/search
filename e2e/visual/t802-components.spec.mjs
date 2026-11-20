@@ -24,7 +24,7 @@
 // CONTENTS (7.2.DU-21, the .browserslistrc versions without display: contents: bb 7, bb 10, ie_mob 10 and 11):
 // `none` removes the inline display: contents of every antd root (`.ant-spin`, and `.ant-avatar` from 7.2.DU-13,
 // the popover's root, container and content from 7.2.DU-11, the modal's root, wrapper, panel, container and body
-// from 7.2.DU-06)
+// from 7.2.DU-06, the DU-21 spinner in the TextField's progress addon from 7.2.DU-07)
 // before the shot, as those browsers drop it, so the unit's fallback (components/common/progress-spinner/
 // progress-spinner.css, shared by DU-21 and DU-13) lays it out;
 // `bare` (the known negative) also removes the root's non-antd class tokens, so the root is a plain block box
@@ -588,7 +588,8 @@ const expectNoRuntimeSheets = async (page) => {
 
 // CONTENTS: the antd roots lose display: contents (and with `bare` their own class tokens); the count goes to
 // an annotation, and a DU-21 state of IMPL=antd must have had one, a DU-13 state at least one, a DU-11 state
-// the open popover's three, a DU-06 state the open modal's five (root, wrapper, panel, container, body)
+// the open popover's three, a DU-06 state the open modal's five (root, wrapper, panel, container, body), the
+// DU-07 status state the progress addon's spinner
 const dropContents = async (page, c) => {
   if (!CONTENTS) return
   const n = await page.evaluate((mode) => {
@@ -621,6 +622,8 @@ const dropContents = async (page, c) => {
     expect(n, `${CONTENTS}: antd roots without display: contents`).toBe(3)
   if (IMPL === 'antd' && c.id.startsWith('du-06-'))
     expect(n, `${CONTENTS}: antd roots without display: contents`).toBe(5)
+  if (IMPL === 'antd' && c.id === 'du-07-text-field-status')
+    expect(n, `${CONTENTS}: antd roots without display: contents`).toBe(1)
 }
 
 async function captureState(page, p2Env, c, width) {

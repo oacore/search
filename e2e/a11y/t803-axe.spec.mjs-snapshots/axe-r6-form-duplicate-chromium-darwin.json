@@ -13,14 +13,14 @@
     {
       "id": "aria-valid-attr-value",
       "impact": "critical",
-      "nodes": [{ "target": ["#select-app-bar-search"] }]
+      "nodes": [{ "target": ["<DU-07> combobox#1"] }]
     },
     {
       "id": "color-contrast",
       "impact": "serious",
       "nodes": [
         { "target": ["<DU-05> span#1"] },
-        { "target": ["label[for=\"select-app-bar-search\"]"] }
+        { "target": ["<DU-07> label#1"] }
       ]
     },
     {
@@ -36,7 +36,7 @@
     {
       "id": "link-in-text-block",
       "impact": "serious",
-      "nodes": [{ "target": ["<DU-05> a#1"] }, { "target": ["<DU-05> a#1"] }]
+      "nodes": [{ "target": ["<DU-07> a#1"] }, { "target": ["<DU-07> a#2"] }]
     },
     {
       "id": "page-has-heading-one",
@@ -54,7 +54,7 @@
     {
       "id": "svg-img-alt",
       "impact": "serious",
-      "nodes": [{ "target": [".styles-prepend > svg[width=\"24\"]"] }]
+      "nodes": [{ "target": ["<DU-07> img#1"] }]
     }
   ],
   "duplicateIds": [

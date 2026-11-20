@@ -95,21 +95,34 @@ const B0 = {
 // do not render; react-focus-lock stays the one copy in _app), every other
 // route +3149 to +3150 (_app's antd modules keep more exports, with the same
 // module list)
+// was: 7.2.DU-06 (build 2522d15de3b5b93c, / 1405990, /search 1470583).
+// 7.2.DU-07 (Form, TextField and statics on antd Form and Input): over the
+// DU-06 build, /, /404, /_app, /_error, /error-card -90171, /data-providers
+// -85086: the Select port (the header search, in _app) imported Form from
+// the package barrel, which kept the whole vendored package (Tippy, Popper,
+// the markdown and d3 modules, react-focus-lock) in _app; it now imports the
+// DU-07 statics, so the barrel moves to a shared chunk of the routes that
+// still import it (SearchResult, the report form's Fieldset), and antd's
+// Input (@rc-component/input) joins _app. /search +9018,
+// /data-providers/[id] +13144 (the barrel back in a route chunk, antd's
+// Input), /outputs/[id] +33407, /works/[id] +33409, /outputs/update +33191
+// (also antd's Form: @rc-component/form, which Form.js imports whole with
+// its Field, List and the async validator, and scroll-into-view-if-needed)
 const UNIT = {
-  link: '7.2.DU-06',
-  build: '2522d15de3b5b93c',
+  link: '7.2.DU-07',
+  build: 'dd52ec3ee9418957',
   routes: {
-    '/': { files: 5, gzip: 1405990 },
-    '/404': { files: 5, gzip: 1406574 },
-    '/_app': { files: 4, gzip: 1405721 },
-    '/_error': { files: 5, gzip: 1406875 },
-    '/data-providers': { files: 6, gzip: 1419634 },
-    '/data-providers/[id]': { files: 9, gzip: 1448901 },
-    '/error-card': { files: 5, gzip: 1406383 },
-    '/outputs/[id]': { files: 12, gzip: 1473252 },
-    '/outputs/update': { files: 7, gzip: 1430668 },
-    '/search': { files: 10, gzip: 1470583 },
-    '/works/[id]': { files: 12, gzip: 1473266 },
+    '/': { files: 5, gzip: 1315819 },
+    '/404': { files: 5, gzip: 1316403 },
+    '/_app': { files: 4, gzip: 1315550 },
+    '/_error': { files: 5, gzip: 1316704 },
+    '/data-providers': { files: 7, gzip: 1334548 },
+    '/data-providers/[id]': { files: 11, gzip: 1462045 },
+    '/error-card': { files: 5, gzip: 1316212 },
+    '/outputs/[id]': { files: 15, gzip: 1506659 },
+    '/outputs/update': { files: 10, gzip: 1463859 },
+    '/search': { files: 12, gzip: 1479601 },
+    '/works/[id]': { files: 15, gzip: 1506675 },
   },
 }
 

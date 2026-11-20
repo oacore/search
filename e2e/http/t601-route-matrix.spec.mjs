@@ -204,7 +204,7 @@ test.describe('T-601 @P0 route/status matrix', () => {
     expect([
       maps.filter((m) => m.endsWith('.js.map')).length,
       maps.filter((m) => m.endsWith('.css.map')).length,
-    ]).toEqual([25, 8]) // AD-885
+    ]).toEqual([28, 8]) // AD-890
     const rows = []
     for (const m of maps) {
       const asset = `/static/search/_next/static/${m.slice(0, -'.map'.length)}`
@@ -245,8 +245,10 @@ test.describe('T-601 @P0 route/status matrix', () => {
     // AD-199: on Next 13.5 every .js map lists the SWC minifier's output `<anon>` without content, the _app map
     // also the empty module react-cookie/es6/types.js and the webpack runtime map its three startup entries
     // AD-206: on Next 14.2 no map lists <anon>; the other entries stay as above
+    // AD-892 (supersedes AD-206): since 7.2.DU-07 the empty react-cookie module sits with the package barrel in the shared chunk 52
+    // (the Select port no longer imports the barrel, so it left _app)
     const withoutContent = (m) =>
-      /^chunks\/pages\/_app-[0-9a-f]{16}\.js\.map$/.test(m)
+      /^chunks\/52-[0-9a-f]{16}\.js\.map$/.test(m)
         ? ['webpack://_N_E/./node_modules/react-cookie/es6/types.js']
         : /^chunks\/webpack-[0-9a-f]{16}\.js\.map$/.test(m)
           ? [

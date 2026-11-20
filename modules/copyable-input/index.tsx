@@ -1,11 +1,11 @@
 import React, { useRef, useCallback, useReducer } from 'react'
-import { Form } from '@oacore/design'
 
 import styles from './styles.module.css'
 
 import Icon from 'components/common/icon'
 import Button from 'components/common/button'
 import Popover from 'components/common/popover'
+import * as Form from 'components/common/form/parts'
 
 const initialTooltipState = {
   isTooltipShown: false,

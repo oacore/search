@@ -1331,7 +1331,7 @@
       "row-rule-color": "rgba(0, 0, 0, 0.87)",
       "text-decoration-color": "rgba(0, 0, 0, 0.87)",
       "text-emphasis-color": "rgba(0, 0, 0, 0.87)",
-      "transform-origin": "23px 20px",
+      "transform-origin": null,
       "width": "46px"
     },
     {
@@ -1376,7 +1376,7 @@
       "row-rule-color": "rgba(0, 0, 0, 0.87)",
       "text-decoration-color": "rgba(0, 0, 0, 0.87)",
       "text-emphasis-color": "rgba(0, 0, 0, 0.87)",
-      "transform-origin": "12px 12px",
+      "transform-origin": null,
       "vertical-align": "middle",
       "width": "24px"
     },
@@ -1411,7 +1411,7 @@
       "row-rule-color": "rgba(0, 0, 0, 0.87)",
       "text-decoration-color": "rgba(0, 0, 0, 0.87)",
       "text-emphasis-color": "rgba(0, 0, 0, 0.87)",
-      "transform-origin": "0px 0px"
+      "transform-origin": null
     },
     {
       "--app-bar-padding-x": "0",
@@ -1457,7 +1457,7 @@
       "row-rule-color": "rgba(0, 0, 0, 0.87)",
       "text-decoration-color": "rgba(0, 0, 0, 0.87)",
       "text-emphasis-color": "rgba(0, 0, 0, 0.87)",
-      "transform-origin": "8px 20px",
+      "transform-origin": null,
       "width": "16px"
     },
     {
@@ -1614,7 +1614,7 @@
       "row-rule-color": "rgba(0, 0, 0, 0.87)",
       "text-decoration-color": "rgba(0, 0, 0, 0.87)",
       "text-emphasis-color": "rgba(0, 0, 0, 0.87)",
-      "transform-origin": "71.5px 20px",
+      "transform-origin": null,
       "width": "143px"
     },
     {
@@ -1688,7 +1688,7 @@
       "text-overflow": "ellipsis",
       "text-wrap-mode": "nowrap",
       "top": "0px",
-      "transform-origin": "0px 14px",
+      "transform-origin": null,
       "transition-property": "none",
       "width": "189px",
       "z-index": "100"
@@ -7189,15 +7189,15 @@
     "body[1]/div[1]/div[1]/header[1]/div[2]/div[1] 15",
     "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[1] 16",
     "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2] 17",
-    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[1] 18",
-    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[1]/svg[1] 19",
-    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[1]/svg[1]/use[1] 20",
-    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[2] 21",
-    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[2]/<DU-03>/button[1] 22",
-    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[2]/<DU-03>/svg[1] 23",
-    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[2]/<DU-03>/use[1] 24",
-    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/input[1] 25",
-    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/label[1] 26 ::before=\"\"",
+    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/span[1] 18",
+    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/svg[1] 19",
+    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/use[1] 20",
+    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/span[2] 21",
+    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/button[1] 22",
+    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/svg[2] 23",
+    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/use[2] 24",
+    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/input[1] 25",
+    "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/label[1] 26 ::before=\"\"",
     "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1] 27",
     "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[1] 28",
     "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[1]/span[1] 29",

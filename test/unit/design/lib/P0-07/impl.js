@@ -189,8 +189,10 @@ IMPLS.port = () => {
 // every barrel and of lib/elements/link) and DU-04 Card on antd Card.Grid
 // (components/common/card, in place of Card in every barrel), DU-11
 // Popover on antd Popover (components/common/popover, in place of Popover in
-// every barrel) and DU-06 Modal on antd Modal (components/common/modal, in
-// place of Modal in every barrel)
+// every barrel), DU-06 Modal on antd Modal (components/common/modal, in
+// place of Modal in every barrel) and DU-07 Form and TextField on antd Form
+// and Input (components/common/form, in place of Form and TextField in every
+// barrel)
 IMPLS.antd = () => {
   const port = IMPLS.port()
   const ProgressSpinner = require('components/common/progress-spinner').default
@@ -202,6 +204,9 @@ IMPLS.antd = () => {
   const Card = require('components/common/card').default
   const Popover = require('components/common/popover').default
   const Modal = require('components/common/modal').default
+  const formModule = require('components/common/form')
+  const Form = formModule.default
+  const { TextField } = formModule
   const root = {
     ...port.paths['@oacore/design'],
     ProgressSpinner,
@@ -211,6 +216,8 @@ IMPLS.antd = () => {
     Card,
     Popover,
     Modal,
+    Form,
+    TextField,
   }
   return {
     ...port,
@@ -226,6 +233,8 @@ IMPLS.antd = () => {
         Button,
         Link,
         Card,
+        Form,
+        TextField,
       },
       '@oacore/design/lib/modules': {
         ...port.paths['@oacore/design/lib/modules'],
@@ -247,6 +256,8 @@ IMPLS.antd = () => {
       Card,
       Popover,
       Modal,
+      Form,
+      TextField,
     },
   }
 }

@@ -214,21 +214,23 @@ export function moInitScript(arg) {
   // index counts its tag among the non-wrapper children of its nearest non-wrapper ancestor, so the paths of
   // the design and the antd tree line up. A childList or characterData record on a wrapper is its nearest
   // non-wrapper ancestor's (the children it changes are that ancestor's in the design tree); an attribute
-  // record on a wrapper (class, style or data-*) is not kept.
+  // record on a wrapper (class, style or data-*) is not kept. 7.2.DU-07: in a childList record on an element
+  // in a unit, an added or removed wrapper (a removed one is detached, so it is told by its own attributes) is
+  // written as the nodes it holds (the DU-21 spinner's root in the TextField's progress addon).
   const inUnit = (el) =>
     roots.some(({ selector, self }) => {
       const from = self ? el : el.parentElement
       return !!(from && from.closest(selector))
     })
-  const isWrapper = (el) =>
+  const wrapperShape = (el) =>
     (el.tagName === 'DIV' || el.tagName === 'SPAN') &&
     el.style.display === 'contents' &&
     Array.from(el.classList).some((c) => c.startsWith('ant-')) &&
     Array.from(el.attributes).every(
       (a) =>
         a.name === 'class' || a.name === 'style' || a.name.startsWith('data-')
-    ) &&
-    inUnit(el)
+    )
+  const isWrapper = (el) => wrapperShape(el) && inUnit(el)
   const flatKids = (p) =>
     Array.from(p.children).flatMap((c) => (isWrapper(c) ? flatKids(c) : [c]))
   const flatParent = (el) => {
@@ -323,12 +325,21 @@ export function moInitScript(arg) {
         s.overflow++
         continue
       }
+      const unitTarget =
+        m.type === 'childList' &&
+        m.target.nodeType === 1 &&
+        (inUnit(m.target) ||
+          roots.some(({ selector }) => m.target.matches(selector)))
+      const sigs = (n) =>
+        unitTarget && n.nodeType === 1 && wrapperShape(n)
+          ? Array.from(n.childNodes).flatMap(sigs)
+          : [sig(n)]
       s.records.push({
         type: m.type,
         target: pathOf(m.target),
         attribute: m.attributeName || null,
-        added: added.map(sig),
-        removed: removed.map(sig),
+        added: added.flatMap(sigs),
+        removed: removed.flatMap(sigs),
       })
     }
   })
