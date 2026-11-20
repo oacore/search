@@ -157,6 +157,7 @@
 + html[1]/body[1]/script[4] <script next-owned="chunk">
 + html[1]/body[1]/script[5] <script next-owned="chunk">
 + html[1]/body[1]/script[6] <script next-owned="chunk">
++ html[1]/body[1]/script[7] <script next-owned="chunk">
 ## MutationObserver (from the first Next chunk script)
 * attributes html[1]/body[1]/div[1]/div[1]/div[1] @class
 * attributes html[1]/body[1]/div[1]/div[1]/footer[1] @class
