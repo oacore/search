@@ -9656,6 +9656,7 @@
   step: '7.2.DU-05'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+  withdrawn: 'superseded by AD-878, the per-unit heap rule after 7.2.DU-04: 203.8, 2026-11-19'
 - id: AD-877
   kind: product
   test: T-016
@@ -9664,6 +9665,17 @@
   to: "28 entries: AD-875's 31 with one external commonjs @oacore/design/lib/elements entry left of four; the other entries unchanged"
   reason: "T-016 c2. Step 7.2.DU-04 (Card on antd Card.Grid): templates/output (index, card-dropdown, other-versions) and templates/data-provider/meta-box imported only Card from @oacore/design/lib/elements and now import components/common/card, so their server bundles no longer list that external. externals [] (AD-140) holds. Visitor effect: none."
   ref: [OD-31]
+  step: '7.2.DU-04'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-878
+  kind: product
+  test: T-611
+  key: "c2 MEMORY_B0.heapTotalMiB of e2e/http/t611-size-budgets.spec.mjs"
+  from: "203.6"
+  to: "203.8"
+  reason: "T-611 c2, R-048. Step 7.2.DU-04 (Card on antd Card.Grid, rendered on the server on the output, provider, providers and search pages): the per-unit heap rule of docs/upgrade/records/7.2.md section 3.1 (B0 = the largest over 1.1 when above B0). Build 6d5e8de688763e28 read 224.1, 221.8 and 224.1 MiB in three plain sweeps, then 222.1, 223.6 and 222.8 on the rerun (222.6 in the chromium tier), against the limit 223.96; 224.1 / 1.1 = 203.73, rounded up to 203.8 (+0.1 %, under the 5 % stop), so the limit moves to 224.18 MiB. The measurement method is unchanged. The heap retained after collection (86.7..88.1 MiB, limit 146.19) and the peak RSS (500.8..548.1 MiB, limit 863.5) are within their budgets. Server stubs do not apply: the card renders on the server. Visitor effect: none."
+  ref: [OD-49, R-048, OD-31]
   step: '7.2.DU-04'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
