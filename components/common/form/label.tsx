@@ -6,7 +6,7 @@ import React, { forwardRef } from 'react'
 
 import * as classNames from 'components/common/class-names/namespace'
 
-// the package's CSS-module name (forms/styles.css)
+// the package's CSS-module name (the forms CSS beside this file)
 const labelClassNames = {
   label: 'styles-label-3Zc32',
 }

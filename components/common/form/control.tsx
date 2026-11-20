@@ -30,7 +30,7 @@ import useToken from 'antd/es/theme/useToken'
 
 import * as classNames from 'components/common/class-names/namespace'
 
-// the package's CSS-module names (forms/styles.css)
+// the package's CSS-module names (the forms CSS beside this file)
 const controlClassNames = {
   control: 'styles-control-12Pze',
   focus: 'styles-focus-29vz3',

@@ -5,7 +5,7 @@ import React, { forwardRef } from 'react'
 
 import * as classNames from 'components/common/class-names/namespace'
 
-// the package's CSS-module names (forms/styles.css)
+// the package's CSS-module names (the forms CSS beside this file)
 const addonClassNames: any = {
   addon: 'styles-addon-fHX-H',
   prepend: 'styles-prepend-3yZWC',

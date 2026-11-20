@@ -3,7 +3,7 @@
 // Spin is the root, with antd's own prefix; its element has no box (display:
 // contents) and passes every inherited value of its parent through, so only
 // the indicator draws. The indicator is the owned SVG of the design, with the
-// design's class names (styled by the frozen design CSS, ./styles.css, which
+// design's class names (styled by the frozen design CSS beside this file, which
 // left styles/global/pending/ when the TextField became the DU-07 unit, whose
 // progress addon renders this unit): determinate
 // (value / max as a stroke dash array) and indeterminate (no value). The rest
