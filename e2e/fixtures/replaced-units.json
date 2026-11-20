@@ -38,6 +38,17 @@
       "du": "DU-06",
       "root": ".modal-overlay-root-HYDcG",
       "portals": []
+    },
+    {
+      "du": "DU-07",
+      "root": ".styles-group-NqOA7",
+      "portals": []
+    },
+    {
+      "du": "DU-07",
+      "root": "form.ant-form, form[class*=\"styles_update-link__\"], form[class*=\"styles_modal-reporter-form__\"], form[aria-label=\"controls\"]",
+      "selfOnly": true,
+      "portals": []
     }
   ]
 }

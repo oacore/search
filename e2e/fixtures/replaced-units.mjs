@@ -8,8 +8,8 @@
 // antd's root, whose tags may differ), not a container: the element is inside the unit with what it holds, its
 // siblings and parent are not (T-805 keys it under its parent, T-803 counts it among the unit's elements; T-605
 // and T-728 open the unit at the boundary as for every root). DU-21 is scoped to its one app consumer, the
-// loading box of modules/filters/loading-block.tsx, so another parent of a design ProgressSpinner (the vendored
-// TextField's progress addon, DU-07) is not matched. DU-13 (DataProviderLogo on Avatar) is a container entry:
+// loading box of modules/filters/loading-block.tsx, so another parent of a ProgressSpinner (the TextField's
+// progress addon, inside the DU-07 group since 7.2.DU-07) is not matched. DU-13 (DataProviderLogo on Avatar) is a container entry:
 // the root is the design's logo box (one of its four size classes), the same element in both trees; below it
 // the Avatar root is a display: contents wrapper. T-417 applies the same rule below a DU-13 root that another
 // unit renders (SearchResult). DU-03 (Button on antd Button) is a self entry on the design's button class, which
@@ -38,6 +38,13 @@
 // full; below it the focus lock, the overlay and the dialog are the design's elements and antd's root, wrapper,
 // panel, container and body are display: contents wrappers between the overlay and the dialog. The unit leaves
 // no rc-portal default container in <body> (no `rcPortalDefault`).
+// DU-07 (Form, TextField and Form's statics on antd Form and Input) has two entries. A container entry on the
+// control group `.styles-group-NqOA7` (every TextField, every Form.Group: the Select port, the copyable input),
+// the design's own element in both trees, compared in full; below it the control is antd's Input element with
+// antd's class tokens, the addons, label and helper are the design's, and the progress addon holds the DU-21
+// spinner (its display: contents root is a wrapper). A selfOnly entry on the form element (antd's `ant-form`;
+// on the design side the app's two design forms, update link and report, and the harness form): only antd's
+// tokens of the form element are left out, what it holds is compared in full (but the groups).
 // plus `"rcPortalDefault": true` where the unit leaves @rc-component/portal's unused default container (an
 // empty, attribute-less <div> appended to <body>, also with getContainer={false}) in the page: T-805 then
 // leaves such <body> children out. The T-805 (c1, c3, c5) and T-803 normalisers read the same entries

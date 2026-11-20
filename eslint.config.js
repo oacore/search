@@ -94,7 +94,8 @@ const ANTD_IMPORTS = {
 // The design units ported in 7.1 (DU-02 to DU-21) and the antd units of 7.2
 // (DU-21 ProgressSpinner on Spin, DU-13 DataProviderLogo on Avatar, DU-03
 // Button on Button, DU-05 Link and BaseLink on Typography.Link, DU-04 Card
-// on Card.Grid, DU-11 Popover on Popover, DU-06 Modal on Modal) come from
+// on Card.Grid, DU-11 Popover on Popover, DU-06 Modal on Modal, DU-07 Form
+// and TextField on Form and Input) come from
 // components/, never from the package: the client
 // resolves the vendored header.js to the DU-09 port while the server requires
 // the package as an external, so a vendored import would render different
@@ -133,6 +134,8 @@ const DESIGN_PORTED_NAMES = [
   'Card',
   'Popover',
   'Modal',
+  'Form',
+  'TextField',
 ]
 const DESIGN_PORTED_DIRS = [
   'modules/header',
@@ -155,6 +158,7 @@ const DESIGN_PORTED_DIRS = [
   'elements/card',
   'modules/popover',
   'modules/modal',
+  'elements/forms',
   'context',
   'hooks/use-cookies',
 ].map((dir) => `@oacore/design/lib/${dir}`)
