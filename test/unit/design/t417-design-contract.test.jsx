@@ -2132,6 +2132,43 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       view.unmount()
     })
 
+    test('T-417 c1 @P0 DU-07 change event: TextField and Form.Control pass onChange the browser event, whose target is the live element', async () => {
+      const seen = []
+      const onChange = (event) => {
+        seen.push([
+          event.target,
+          event.currentTarget,
+          event.target.value,
+          event.target.form ? event.target.form.id : null,
+        ])
+      }
+      const view = await mount(
+        <form id="f">
+          <I.TextField id="a" name="a" label="A" value="" onChange={onChange} />
+          <I.Form.Control id="b" name="b" value="" onChange={onChange} />
+        </form>
+      )
+      const setValue = Object.getOwnPropertyDescriptor(
+        window.HTMLInputElement.prototype,
+        'value'
+      ).set
+      const inputs = [...view.container.querySelectorAll('input')]
+      expect(inputs).toHaveLength(2)
+      await act(async () =>
+        inputs.forEach((input) => {
+          setValue.call(input, 'x')
+          input.dispatchEvent(new window.Event('input', { bubbles: true }))
+        })
+      )
+      expect(seen).toHaveLength(2)
+      seen.forEach(([target, currentTarget, value, form], i) => {
+        expect(target === inputs[i]).toBe(true)
+        expect(currentTarget === inputs[i]).toBe(true)
+        expect([value, form]).toEqual(['x', 'f'])
+      })
+      view.unmount()
+    })
+
     test('T-417 c1 @P0 row 9 Q-047: ExpandableList calls useCallback after its early return, so crossing 4 children on a mounted list crashes (React #310)', async () => {
       const items = (n) =>
         Array.from({ length: n }, (_, i) => (
