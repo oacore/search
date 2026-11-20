@@ -9797,6 +9797,7 @@
   step: '7.2.DU-07'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-896, the shared barrel chunk numbered 1 after the DU-15 unit (7.2.DU-15), 2026-11-20'
 - id: AD-889
   kind: product
   test: T-016
@@ -9862,5 +9863,27 @@
   reason: "T-611 c1, R-048. Step 7.2.DU-07 (Form and TextField on antd Form and Input): every SSR page grows by 166 B (antd Input's class tokens on the header search input, a replaced unit, OD-28(c)(b)) and the output and works pages by 272 B more (three more first-load chunk scripts, see AD-890). Those three rows stood at +4.8 % at 7.2.DU-06 and read 55457, 55405 and 65527 B raw (+5.6 to +5.7 %) against the 5 % tolerance; their gzip (+4.6 %) and every other row stay within it. The per-unit size rule of docs/upgrade/records/7.2.md section 3.1 (raw or gzip B0 = the measure over 1.05, rounded up, when over the tolerance): 55457 / 1.05 = 52816.2, 55405 / 1.05 = 52766.7, 65527 / 1.05 = 62406.7, so the B0s rise by +0.63 %, +0.63 % and +0.61 % (under the 5 % stop per unit and since 7.2) and the limits equal the measures. The measurement method is unchanged. Visitor effect: 438 B more HTML on those pages, nothing visible (T-801 0 px). Supersedes AD-891."
   ref: [OD-49, R-048, OD-31]
   step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-895
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-15 unit (7.2.DU-15): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list that follows AD-889)"
+  from: "AD-889's list: 17 entries, 5 of them external commonjs @oacore/design and 1 external commonjs @oacore/design/lib/elements"
+  to: "15 entries: AD-889's 17 without one external commonjs @oacore/design and the external commonjs @oacore/design/lib/elements entry; the other entries unchanged"
+  reason: "T-016 c2. Step 7.2.DU-15 (Fieldset on antd Radio.Group): the report form imported Fieldset from @oacore/design and the CSV download modal from @oacore/design/lib/elements; both now import components/common/fieldset, so those server bundles no longer list the externals. externals [] (AD-140) holds. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-15'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-896
+  kind: product
+  test: T-016
+  key: "c4 app-tree targets of the client design requires (test/static/detector-t016-c4-design-requires.test.js: the unhashed list)"
+  from: "cookies-provider.js and use-cookies.js -> <unmapped:static/chunks/52-<hash>.js:56554> (AD-888); the header edge unchanged"
+  to: "cookies-provider.js and use-cookies.js -> <unmapped:static/chunks/1-<hash>.js:56554>; the header edge unchanged"
+  reason: "T-016 c4. Step 7.2.DU-15: the report form no longer imports the package barrel (Fieldset now comes from components/common/fieldset), so the barrel's shared chunk, now loaded by the SearchResult port's routes only, is numbered 1. The two cookie modules' unmapped require (the same module id, 56554) sits in it. The edge set and the resolution are unchanged. Supersedes AD-888. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-15'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
