@@ -12,42 +12,32 @@
   "states": {
     "text": {
       "dom": [
-        "<div>",
-        "  <div class=\"styles-group-NqOA7 normal\" id=\"du-text\">",
-        "    <input class=\"styles-control-12Pze\" id=\"du-text-control\" aria-invalid=\"false\" aria-describedby=\"du-text-message\" placeholder=\"e.g. John Doe\" name=\"name\">",
-        "    <span id=\"du-text-helper\" class=\"text-field-helper-2vqOg\">",
-        "    <label class=\"styles-label-3Zc32\" for=\"du-text-control\">",
-        "      \"Full name\""
+        "<unit DU-07>",
+        "  <div id=\"du-text\">",
+        "  <input id=\"du-text-control\" aria-invalid=\"false\" aria-describedby=\"du-text-message\" placeholder=\"e.g. John Doe\" name=\"name\">",
+        "  <span id=\"du-text-helper\">",
+        "  <label for=\"du-text-control\">",
+        "  \"Full name\""
       ],
-      "mount": { "v": ["0:div>0:div>0:input:valid"], "f": "body" },
-      "nodes": [
-        "0:div>0:div",
-        "0:div>0:div>0:input",
-        "0:div>0:div>1:span",
-        "0:div>0:div>2:label"
-      ],
+      "mount": { "v": ["0:div>0:input:valid"], "f": "body" },
+      "nodes": ["0:div", "0:div>0:input", "0:div>1:span", "0:div>2:label"],
       "interactions": {
-        "quiet": ["0:div>0:div", "0:div>0:div>1:span"],
+        "quiet": ["0:div", "0:div>1:span"],
         "active": {
-          "0:div>0:div>0:input": {
+          "0:div>0:input": {
             "click,dblclick,focus,Enter,Esc,ArrowDown": {
-              "f": "0:div>0:div>0:input"
+              "f": "0:div>0:input"
             },
             "Space": {
-              "m": ["attr 0:div>0:div>0:input name=\"name\" x2"],
-              "f": "0:div>0:div>0:input"
+              "m": ["attr 0:div>0:input name=\"name\" x2"],
+              "f": "0:div>0:input"
             }
           },
-          "0:div>0:div>2:label": {
-            "click": { "f": "0:div>0:div>0:input" },
+          "0:div>2:label": {
+            "click": { "f": "0:div>0:input" },
             "dblclick": {
-              "m": [
-                "attr 0:div>0:div>0:input class=\"styles-control-12Pze text-field-touched-2sKii\"",
-                "attr 0:div>0:div>0:input name=\"name\" x2",
-                "attr 0:div>0:div>2:label class=\"styles-label-3Zc32\"",
-                "attr 0:div>0:div class=\"styles-group-NqOA7 normal text-field-touched-2sKii\""
-              ],
-              "f": "0:div>0:div>0:input"
+              "m": ["attr 0:div>0:input name=\"name\" x2"],
+              "f": "0:div>0:input"
             }
           }
         }
@@ -55,49 +45,41 @@
     },
     "password-helper": {
       "dom": [
-        "<div>",
-        "  <div class=\"styles-group-NqOA7 normal\" id=\"du-password\">",
-        "    <input class=\"styles-control-12Pze\" id=\"du-password-control\" aria-invalid=\"false\" aria-describedby=\"du-password-message\" placeholder=\"Something secure\" minlength=\"8\" type=\"password\" name=\"password\">",
-        "    <span id=\"du-password-helper\" class=\"text-field-helper-2vqOg\">",
-        "      \"Should be at least 8 characters length.\"",
-        "    <label class=\"styles-label-3Zc32\" for=\"du-password-control\">",
-        "      \"Password\""
+        "<unit DU-07>",
+        "  <div id=\"du-password\">",
+        "  <input id=\"du-password-control\" aria-invalid=\"false\" aria-describedby=\"du-password-message\" placeholder=\"Something secure\" minlength=\"8\" type=\"password\" name=\"password\">",
+        "  <span id=\"du-password-helper\">",
+        "  \"Should be at least 8 characters length.\"",
+        "  <label for=\"du-password-control\">",
+        "  \"Password\""
       ],
-      "mount": { "v": ["0:div>0:div>0:input:valid"], "f": "body" },
-      "nodes": [
-        "0:div>0:div",
-        "0:div>0:div>0:input",
-        "0:div>0:div>1:span",
-        "0:div>0:div>2:label"
-      ],
+      "mount": { "v": ["0:div>0:input:valid"], "f": "body" },
+      "nodes": ["0:div", "0:div>0:input", "0:div>1:span", "0:div>2:label"],
       "interactions": {
-        "quiet": ["0:div>0:div", "0:div>0:div>1:span"],
+        "quiet": ["0:div", "0:div>1:span"],
         "active": {
-          "0:div>0:div>0:input": {
+          "0:div>0:input": {
             "click,dblclick,focus,Enter,Esc,ArrowDown": {
-              "f": "0:div>0:div>0:input"
+              "f": "0:div>0:input"
             },
             "Space": {
               "m": [
-                "attr 0:div>0:div>0:input name=\"password\"",
-                "attr 0:div>0:div>0:input type=\"password\"",
-                "attr 0:div>0:div>0:input name=\"password\""
+                "attr 0:div>0:input name=\"password\"",
+                "attr 0:div>0:input type=\"password\"",
+                "attr 0:div>0:input name=\"password\""
               ],
-              "f": "0:div>0:div>0:input"
+              "f": "0:div>0:input"
             }
           },
-          "0:div>0:div>2:label": {
-            "click": { "f": "0:div>0:div>0:input" },
+          "0:div>2:label": {
+            "click": { "f": "0:div>0:input" },
             "dblclick": {
               "m": [
-                "attr 0:div>0:div>0:input class=\"styles-control-12Pze text-field-touched-2sKii\"",
-                "attr 0:div>0:div>0:input name=\"password\"",
-                "attr 0:div>0:div>0:input type=\"password\"",
-                "attr 0:div>0:div>0:input name=\"password\"",
-                "attr 0:div>0:div>2:label class=\"styles-label-3Zc32\"",
-                "attr 0:div>0:div class=\"styles-group-NqOA7 normal text-field-touched-2sKii\""
+                "attr 0:div>0:input name=\"password\"",
+                "attr 0:div>0:input type=\"password\"",
+                "attr 0:div>0:input name=\"password\""
               ],
-              "f": "0:div>0:div>0:input"
+              "f": "0:div>0:input"
             }
           }
         }
@@ -105,42 +87,32 @@
     },
     "pure-small": {
       "dom": [
-        "<div>",
-        "  <div class=\"styles-group-NqOA7 text-field-pure-mkoEg text-field-small-3whyF\" id=\"du-pure\">",
-        "    <input class=\"styles-control-12Pze\" id=\"du-pure-control\" aria-invalid=\"false\" aria-describedby=\"du-pure-message\" placeholder=\"Name\" name=\"name\">",
-        "    <span id=\"du-pure-helper\" class=\"text-field-helper-2vqOg\">",
-        "    <label class=\"styles-label-3Zc32\" for=\"du-pure-control\">",
-        "      \"Name\""
+        "<unit DU-07>",
+        "  <div id=\"du-pure\">",
+        "  <input id=\"du-pure-control\" aria-invalid=\"false\" aria-describedby=\"du-pure-message\" placeholder=\"Name\" name=\"name\">",
+        "  <span id=\"du-pure-helper\">",
+        "  <label for=\"du-pure-control\">",
+        "  \"Name\""
       ],
-      "mount": { "v": ["0:div>0:div>0:input:valid"], "f": "body" },
-      "nodes": [
-        "0:div>0:div",
-        "0:div>0:div>0:input",
-        "0:div>0:div>1:span",
-        "0:div>0:div>2:label"
-      ],
+      "mount": { "v": ["0:div>0:input:valid"], "f": "body" },
+      "nodes": ["0:div", "0:div>0:input", "0:div>1:span", "0:div>2:label"],
       "interactions": {
-        "quiet": ["0:div>0:div", "0:div>0:div>1:span"],
+        "quiet": ["0:div", "0:div>1:span"],
         "active": {
-          "0:div>0:div>0:input": {
+          "0:div>0:input": {
             "click,dblclick,focus,Enter,Esc,ArrowDown": {
-              "f": "0:div>0:div>0:input"
+              "f": "0:div>0:input"
             },
             "Space": {
-              "m": ["attr 0:div>0:div>0:input name=\"name\" x2"],
-              "f": "0:div>0:div>0:input"
+              "m": ["attr 0:div>0:input name=\"name\" x2"],
+              "f": "0:div>0:input"
             }
           },
-          "0:div>0:div>2:label": {
-            "click": { "f": "0:div>0:div>0:input" },
+          "0:div>2:label": {
+            "click": { "f": "0:div>0:input" },
             "dblclick": {
-              "m": [
-                "attr 0:div>0:div>0:input class=\"styles-control-12Pze text-field-touched-2sKii\"",
-                "attr 0:div>0:div>0:input name=\"name\" x2",
-                "attr 0:div>0:div>2:label class=\"styles-label-3Zc32\"",
-                "attr 0:div>0:div class=\"styles-group-NqOA7 text-field-pure-mkoEg text-field-small-3whyF text-field-touched-2sKii\""
-              ],
-              "f": "0:div>0:div>0:input"
+              "m": ["attr 0:div>0:input name=\"name\" x2"],
+              "f": "0:div>0:input"
             }
           }
         }
@@ -148,42 +120,32 @@
     },
     "focus-large": {
       "dom": [
-        "<div>",
-        "  <div class=\"styles-group-NqOA7 focus text-field-large-245JZ\" id=\"du-focus\">",
-        "    <input class=\"styles-control-12Pze styles-focus-29vz3\" id=\"du-focus-control\" aria-invalid=\"false\" aria-describedby=\"du-focus-message\" name=\"name\">",
-        "    <span id=\"du-focus-helper\" class=\"text-field-helper-2vqOg\">",
-        "    <label class=\"styles-label-3Zc32\" for=\"du-focus-control\">",
-        "      \"Name\""
+        "<unit DU-07>",
+        "  <div id=\"du-focus\">",
+        "  <input id=\"du-focus-control\" aria-invalid=\"false\" aria-describedby=\"du-focus-message\" name=\"name\">",
+        "  <span id=\"du-focus-helper\">",
+        "  <label for=\"du-focus-control\">",
+        "  \"Name\""
       ],
-      "mount": { "v": ["0:div>0:div>0:input:valid"], "f": "body" },
-      "nodes": [
-        "0:div>0:div",
-        "0:div>0:div>0:input",
-        "0:div>0:div>1:span",
-        "0:div>0:div>2:label"
-      ],
+      "mount": { "v": ["0:div>0:input:valid"], "f": "body" },
+      "nodes": ["0:div", "0:div>0:input", "0:div>1:span", "0:div>2:label"],
       "interactions": {
-        "quiet": ["0:div>0:div", "0:div>0:div>1:span"],
+        "quiet": ["0:div", "0:div>1:span"],
         "active": {
-          "0:div>0:div>0:input": {
+          "0:div>0:input": {
             "click,dblclick,focus,Enter,Esc,ArrowDown": {
-              "f": "0:div>0:div>0:input"
+              "f": "0:div>0:input"
             },
             "Space": {
-              "m": ["attr 0:div>0:div>0:input name=\"name\" x2"],
-              "f": "0:div>0:div>0:input"
+              "m": ["attr 0:div>0:input name=\"name\" x2"],
+              "f": "0:div>0:input"
             }
           },
-          "0:div>0:div>2:label": {
-            "click": { "f": "0:div>0:div>0:input" },
+          "0:div>2:label": {
+            "click": { "f": "0:div>0:input" },
             "dblclick": {
-              "m": [
-                "attr 0:div>0:div>0:input class=\"styles-control-12Pze styles-focus-29vz3 text-field-touched-2sKii\"",
-                "attr 0:div>0:div>0:input name=\"name\" x2",
-                "attr 0:div>0:div>2:label class=\"styles-label-3Zc32\"",
-                "attr 0:div>0:div class=\"styles-group-NqOA7 focus text-field-large-245JZ text-field-touched-2sKii\""
-              ],
-              "f": "0:div>0:div>0:input"
+              "m": ["attr 0:div>0:input name=\"name\" x2"],
+              "f": "0:div>0:input"
             }
           }
         }
@@ -191,57 +153,47 @@
     },
     "progress": {
       "dom": [
-        "<div>",
-        "  <div class=\"styles-group-NqOA7 progress normal\" id=\"du-progress\">",
-        "    <span class=\"styles-addon-fHX-H styles-append-2Bs2q\">",
-        "      <svg class=\"styles-spinner-3zm_K styles-indeterminate-24wOy\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">",
-        "        <circle stroke-width=\"2\" stroke-linecap=\"butt\" cx=\"12\" cy=\"12\" r=\"9\">",
-        "    <input class=\"styles-control-12Pze\" id=\"du-progress-control\" aria-invalid=\"false\" aria-describedby=\"du-progress-message\" value=\"john\" name=\"user-name\">",
-        "    <span id=\"du-progress-helper\" class=\"text-field-helper-2vqOg\">",
-        "      \"Checking username availability\"",
-        "    <label class=\"styles-label-3Zc32\" for=\"du-progress-control\">",
-        "      \"User name\""
+        "<unit DU-07>",
+        "  <div id=\"du-progress\">",
+        "  <svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">",
+        "  <circle stroke-width=\"2\" stroke-linecap=\"butt\" cx=\"12\" cy=\"12\" r=\"9\">",
+        "  <input id=\"du-progress-control\" aria-invalid=\"false\" aria-describedby=\"du-progress-message\" value=\"john\" name=\"user-name\">",
+        "  <span id=\"du-progress-helper\">",
+        "  \"Checking username availability\"",
+        "  <label for=\"du-progress-control\">",
+        "  \"User name\""
       ],
-      "mount": { "v": ["0:div>0:div>1:input:valid"], "f": "body" },
+      "mount": { "v": ["0:div>1:input:valid"], "f": "body" },
       "nodes": [
-        "0:div>0:div",
-        "0:div>0:div>0:span",
-        "0:div>0:div>0:span>0:svg",
-        "0:div>0:div>0:span>0:svg>0:circle",
-        "0:div>0:div>1:input",
-        "0:div>0:div>2:span",
-        "0:div>0:div>3:label"
+        "0:div",
+        "0:div>0:svg",
+        "0:div>0:svg>0:circle",
+        "0:div>1:input",
+        "0:div>2:span",
+        "0:div>3:label"
       ],
       "interactions": {
         "quiet": [
-          "0:div>0:div",
-          "0:div>0:div>0:span",
-          "0:div>0:div>0:span>0:svg",
-          "0:div>0:div>0:span>0:svg>0:circle",
-          "0:div>0:div>2:span"
+          "0:div",
+          "0:div>0:svg",
+          "0:div>0:svg>0:circle",
+          "0:div>2:span"
         ],
         "active": {
-          "0:div>0:div>1:input": {
+          "0:div>1:input": {
             "click,dblclick,focus,Enter,Esc,ArrowDown": {
-              "f": "0:div>0:div>1:input"
+              "f": "0:div>1:input"
             },
             "Space": {
-              "m": ["attr 0:div>0:div>1:input name=\"user-name\" x2"],
-              "f": "0:div>0:div>1:input"
+              "m": ["attr 0:div>1:input name=\"user-name\" x2"],
+              "f": "0:div>1:input"
             }
           },
-          "0:div>0:div>3:label": {
-            "click": { "f": "0:div>0:div>1:input" },
+          "0:div>3:label": {
+            "click": { "f": "0:div>1:input" },
             "dblclick": {
-              "m": [
-                "attr 0:div>0:div>0:span>0:svg class=\"styles-spinner-3zm_K styles-indeterminate-24wOy\"",
-                "attr 0:div>0:div>0:span class=\"styles-addon-fHX-H styles-append-2Bs2q\"",
-                "attr 0:div>0:div>1:input class=\"styles-control-12Pze text-field-touched-2sKii\"",
-                "attr 0:div>0:div>1:input name=\"user-name\" x2",
-                "attr 0:div>0:div>3:label class=\"styles-label-3Zc32\"",
-                "attr 0:div>0:div class=\"styles-group-NqOA7 progress normal text-field-touched-2sKii\""
-              ],
-              "f": "0:div>0:div>1:input"
+              "m": ["attr 0:div>1:input name=\"user-name\" x2"],
+              "f": "0:div>1:input"
             }
           }
         }
@@ -249,57 +201,42 @@
     },
     "success": {
       "dom": [
-        "<div>",
-        "  <div class=\"styles-group-NqOA7 text-field-success-1OCQF normal\" id=\"du-success\">",
-        "    <span class=\"styles-addon-fHX-H styles-append-2Bs2q\">",
-        "      <svg class=\"icon-icon-35iz-\" role=\"img\" width=\"24\" height=\"24\" aria-hidden=\"true\">",
-        "        <use href=\"/static/search/icons.svg#check\">",
-        "    <input class=\"styles-control-12Pze styles-focus-29vz3\" id=\"du-success-control\" aria-invalid=\"false\" aria-describedby=\"du-success-message\" value=\"john\" name=\"user-name\">",
-        "    <span id=\"du-success-helper\" class=\"text-field-helper-2vqOg\">",
-        "      \"Nice to meet you john!\"",
-        "    <label class=\"styles-label-3Zc32\" for=\"du-success-control\">",
-        "      \"User name\""
+        "<unit DU-07>",
+        "  <div id=\"du-success\">",
+        "  <svg role=\"img\" width=\"24\" height=\"24\" aria-hidden=\"true\">",
+        "  <use href=\"/static/search/icons.svg#check\">",
+        "  <input id=\"du-success-control\" aria-invalid=\"false\" aria-describedby=\"du-success-message\" value=\"john\" name=\"user-name\">",
+        "  <span id=\"du-success-helper\">",
+        "  \"Nice to meet you john!\"",
+        "  <label for=\"du-success-control\">",
+        "  \"User name\""
       ],
-      "mount": { "v": ["0:div>0:div>1:input:valid"], "f": "body" },
+      "mount": { "v": ["0:div>1:input:valid"], "f": "body" },
       "nodes": [
-        "0:div>0:div",
-        "0:div>0:div>0:span",
-        "0:div>0:div>0:span>0:svg",
-        "0:div>0:div>0:span>0:svg>0:use",
-        "0:div>0:div>1:input",
-        "0:div>0:div>2:span",
-        "0:div>0:div>3:label"
+        "0:div",
+        "0:div>0:svg",
+        "0:div>0:svg>0:use",
+        "0:div>1:input",
+        "0:div>2:span",
+        "0:div>3:label"
       ],
       "interactions": {
-        "quiet": [
-          "0:div>0:div",
-          "0:div>0:div>0:span",
-          "0:div>0:div>0:span>0:svg",
-          "0:div>0:div>0:span>0:svg>0:use",
-          "0:div>0:div>2:span"
-        ],
+        "quiet": ["0:div", "0:div>0:svg", "0:div>0:svg>0:use", "0:div>2:span"],
         "active": {
-          "0:div>0:div>1:input": {
+          "0:div>1:input": {
             "click,dblclick,focus,Enter,Esc,ArrowDown": {
-              "f": "0:div>0:div>1:input"
+              "f": "0:div>1:input"
             },
             "Space": {
-              "m": ["attr 0:div>0:div>1:input name=\"user-name\" x2"],
-              "f": "0:div>0:div>1:input"
+              "m": ["attr 0:div>1:input name=\"user-name\" x2"],
+              "f": "0:div>1:input"
             }
           },
-          "0:div>0:div>3:label": {
-            "click": { "f": "0:div>0:div>1:input" },
+          "0:div>3:label": {
+            "click": { "f": "0:div>1:input" },
             "dblclick": {
-              "m": [
-                "attr 0:div>0:div>0:span>0:svg class=\"icon-icon-35iz-\"",
-                "attr 0:div>0:div>0:span class=\"styles-addon-fHX-H styles-append-2Bs2q\"",
-                "attr 0:div>0:div>1:input class=\"styles-control-12Pze styles-focus-29vz3 text-field-touched-2sKii\"",
-                "attr 0:div>0:div>1:input name=\"user-name\" x2",
-                "attr 0:div>0:div>3:label class=\"styles-label-3Zc32\"",
-                "attr 0:div>0:div class=\"styles-group-NqOA7 text-field-success-1OCQF normal text-field-touched-2sKii\""
-              ],
-              "f": "0:div>0:div>1:input"
+              "m": ["attr 0:div>1:input name=\"user-name\" x2"],
+              "f": "0:div>1:input"
             }
           }
         }
@@ -307,57 +244,42 @@
     },
     "error": {
       "dom": [
-        "<div>",
-        "  <div class=\"styles-group-NqOA7 text-field-error-1Ow1I normal\" id=\"du-error\">",
-        "    <span class=\"styles-addon-fHX-H styles-append-2Bs2q\">",
-        "      <svg class=\"icon-icon-35iz-\" role=\"img\" width=\"24\" height=\"24\" aria-hidden=\"true\">",
-        "        <use href=\"/static/search/icons.svg#alert-circle-outline\">",
-        "    <input class=\"styles-control-12Pze styles-focus-29vz3\" id=\"du-error-control\" aria-invalid=\"true\" aria-describedby=\"du-error-message\" name=\"user-name\">",
-        "    <span id=\"du-error-helper\" class=\"text-field-helper-2vqOg\">",
-        "      \"User name is required\"",
-        "    <label class=\"styles-label-3Zc32\" for=\"du-error-control\">",
-        "      \"User name\""
+        "<unit DU-07>",
+        "  <div id=\"du-error\">",
+        "  <svg role=\"img\" width=\"24\" height=\"24\" aria-hidden=\"true\">",
+        "  <use href=\"/static/search/icons.svg#alert-circle-outline\">",
+        "  <input id=\"du-error-control\" aria-invalid=\"true\" aria-describedby=\"du-error-message\" name=\"user-name\">",
+        "  <span id=\"du-error-helper\">",
+        "  \"User name is required\"",
+        "  <label for=\"du-error-control\">",
+        "  \"User name\""
       ],
-      "mount": { "v": ["0:div>0:div>1:input:valid"], "f": "body" },
+      "mount": { "v": ["0:div>1:input:valid"], "f": "body" },
       "nodes": [
-        "0:div>0:div",
-        "0:div>0:div>0:span",
-        "0:div>0:div>0:span>0:svg",
-        "0:div>0:div>0:span>0:svg>0:use",
-        "0:div>0:div>1:input",
-        "0:div>0:div>2:span",
-        "0:div>0:div>3:label"
+        "0:div",
+        "0:div>0:svg",
+        "0:div>0:svg>0:use",
+        "0:div>1:input",
+        "0:div>2:span",
+        "0:div>3:label"
       ],
       "interactions": {
-        "quiet": [
-          "0:div>0:div",
-          "0:div>0:div>0:span",
-          "0:div>0:div>0:span>0:svg",
-          "0:div>0:div>0:span>0:svg>0:use",
-          "0:div>0:div>2:span"
-        ],
+        "quiet": ["0:div", "0:div>0:svg", "0:div>0:svg>0:use", "0:div>2:span"],
         "active": {
-          "0:div>0:div>1:input": {
+          "0:div>1:input": {
             "click,dblclick,focus,Enter,Esc,ArrowDown": {
-              "f": "0:div>0:div>1:input"
+              "f": "0:div>1:input"
             },
             "Space": {
-              "m": ["attr 0:div>0:div>1:input name=\"user-name\" x2"],
-              "f": "0:div>0:div>1:input"
+              "m": ["attr 0:div>1:input name=\"user-name\" x2"],
+              "f": "0:div>1:input"
             }
           },
-          "0:div>0:div>3:label": {
-            "click": { "f": "0:div>0:div>1:input" },
+          "0:div>3:label": {
+            "click": { "f": "0:div>1:input" },
             "dblclick": {
-              "m": [
-                "attr 0:div>0:div>0:span>0:svg class=\"icon-icon-35iz-\"",
-                "attr 0:div>0:div>0:span class=\"styles-addon-fHX-H styles-append-2Bs2q\"",
-                "attr 0:div>0:div>1:input class=\"styles-control-12Pze styles-focus-29vz3 text-field-touched-2sKii\"",
-                "attr 0:div>0:div>1:input name=\"user-name\" x2",
-                "attr 0:div>0:div>3:label class=\"styles-label-3Zc32\"",
-                "attr 0:div>0:div class=\"styles-group-NqOA7 text-field-error-1Ow1I normal text-field-touched-2sKii\""
-              ],
-              "f": "0:div>0:div>1:input"
+              "m": ["attr 0:div>1:input name=\"user-name\" x2"],
+              "f": "0:div>1:input"
             }
           }
         }
@@ -365,35 +287,32 @@
     },
     "status-icon-string": {
       "dom": [
-        "<div>",
-        "  <div class=\"styles-group-NqOA7 normal\" id=\"du-pencil\">",
-        "    <span class=\"styles-addon-fHX-H styles-append-2Bs2q\">",
-        "      <svg class=\"icon-icon-35iz-\" role=\"img\" width=\"24\" height=\"24\" aria-hidden=\"true\">",
-        "        <use href=\"/static/search/icons.svg#pencil\">",
-        "    <input class=\"styles-control-12Pze\" id=\"du-pencil-control\" aria-invalid=\"false\" aria-describedby=\"du-pencil-message\" disabled=\"\" value=\"x@localhost\" name=\"email\">",
-        "    <span id=\"du-pencil-helper\" class=\"text-field-helper-2vqOg\">",
-        "    <label class=\"styles-label-3Zc32\" for=\"du-pencil-control\">",
-        "      \"E-mail\""
+        "<unit DU-07>",
+        "  <div id=\"du-pencil\">",
+        "  <svg role=\"img\" width=\"24\" height=\"24\" aria-hidden=\"true\">",
+        "  <use href=\"/static/search/icons.svg#pencil\">",
+        "  <input id=\"du-pencil-control\" aria-invalid=\"false\" aria-describedby=\"du-pencil-message\" disabled=\"\" value=\"x@localhost\" name=\"email\">",
+        "  <span id=\"du-pencil-helper\">",
+        "  <label for=\"du-pencil-control\">",
+        "  \"E-mail\""
       ],
-      "mount": { "v": ["0:div>0:div>1:input:valid"], "f": "body" },
+      "mount": { "v": ["0:div>1:input:valid"], "f": "body" },
       "nodes": [
-        "0:div>0:div",
-        "0:div>0:div>0:span",
-        "0:div>0:div>0:span>0:svg",
-        "0:div>0:div>0:span>0:svg>0:use",
-        "0:div>0:div>1:input",
-        "0:div>0:div>2:span",
-        "0:div>0:div>3:label"
+        "0:div",
+        "0:div>0:svg",
+        "0:div>0:svg>0:use",
+        "0:div>1:input",
+        "0:div>2:span",
+        "0:div>3:label"
       ],
       "interactions": {
         "quiet": [
-          "0:div>0:div",
-          "0:div>0:div>0:span",
-          "0:div>0:div>0:span>0:svg",
-          "0:div>0:div>0:span>0:svg>0:use",
-          "0:div>0:div>1:input",
-          "0:div>0:div>2:span",
-          "0:div>0:div>3:label"
+          "0:div",
+          "0:div>0:svg",
+          "0:div>0:svg>0:use",
+          "0:div>1:input",
+          "0:div>2:span",
+          "0:div>3:label"
         ],
         "active": {}
       }
