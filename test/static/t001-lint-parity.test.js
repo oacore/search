@@ -775,7 +775,7 @@ describe('T-001 @P0 lint parity', () => {
     // the script counts the same directives
     expect(report.disables.total).toBe(95) // AD-883
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(53) // AD-873
+    expect(report.disables.files).toBe(55) // AD-883
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })
