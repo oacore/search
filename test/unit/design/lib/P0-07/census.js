@@ -310,12 +310,13 @@ const isAntdSheetRecord = (r) =>
   (r.type === 'childList' &&
     r.addedNodes.length + r.removedNodes.length > 0 &&
     [...r.addedNodes, ...r.removedNodes].every(isAntdSheet))
-// 7.2.DU-11: in a replaced unit, a write of the value an attribute already
-// has (Tippy's setProps writes aria-expanded on every render, the antd unit
-// once) changes nothing and is not compared: each record's new value is the
-// next record's old value of that attribute, or its value now
+// 7.2.DU-11: in the Popover census only, an aria-expanded write of the value
+// the attribute already has (Tippy's setProps writes it on every render, the
+// antd unit once) changes nothing and is not compared (AD-882): each record's
+// new value is the next record's old value of that attribute, or its value now
+let currentDu = null
 const withoutNoopWrites = (records) => {
-  if (!replacedMode) return records
+  if (currentDu !== 'DU-11') return records
   const now = new Map()
   const valueAfter = (r) => {
     let byName = now.get(r.target)
@@ -336,7 +337,8 @@ const withoutNoopWrites = (records) => {
   const keep = new Array(records.length).fill(true)
   for (let i = records.length - 1; i >= 0; i -= 1) {
     const r = records[i]
-    if (r.type === 'attributes') keep[i] = valueAfter(r) !== r.oldValue
+    if (r.type === 'attributes' && r.attributeName === 'aria-expanded')
+      keep[i] = valueAfter(r) !== r.oldValue
   }
   return records.filter((r, i) => keep[i])
 }
@@ -857,10 +859,12 @@ const unitCensusOf = async (unit, impl, opts) => {
 
 const unitCensus = async (unit, impl, opts) => {
   replacedMode = REPLACED_DUS.has(unit.du)
+  currentDu = replacedMode ? unit.du : null
   try {
     return await unitCensusOf(unit, impl, opts)
   } finally {
     replacedMode = false
+    currentDu = null
   }
 }
 

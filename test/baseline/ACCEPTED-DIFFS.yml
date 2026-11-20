@@ -9714,3 +9714,14 @@
   step: '7.2.DU-11'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+- id: AD-882
+  kind: product
+  test: T-417
+  key: "P0-07 census mutation summary of the Popover unit (test/unit/design/lib/P0-07/census.js, withoutNoopWrites)"
+  from: "every attribute mutation record of the unit is compared"
+  to: "in the DU-11 Popover census only, an aria-expanded record whose new value equals its old value is left out; every other unit, attribute and write is compared as before"
+  reason: "T-417, OD-28(c). Step 7.2.DU-11 (Popover on antd Popover): Tippy's setProps re-writes aria-expanded on the reference with the value it already has on every render, the unit once. A write of the same value changes no attribute, no ARIA state and no accessibility event, so the census leaves out only those writes; a change of the value is still compared, on the reference and on the root. Visitor effect: none."
+  ref: [OD-28, OD-31]
+  step: '7.2.DU-11'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
