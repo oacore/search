@@ -40,7 +40,7 @@
 
 @import "../../components/common/search-result/index.css";
 @import "../../components/common/select/select.css";
-@import "pending/modules/popover/popover.css";
+@import "../../components/common/popover/popover.css";
 @import "pending/modules/modal/modal.css";
 @import "../../components/layout/header/styles.css";
 @import "../../components/common/select/advanced-search.css";

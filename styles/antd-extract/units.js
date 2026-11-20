@@ -18,6 +18,9 @@
 // (antd's link colours, transition, focus outline and word-break would
 // outrank the design's `a` rules and the callers' rules); the design's `a`
 // rules draw it
+// DU-11 Popover: Popover, paths only: the runtime injects none of its rules
+// and the CSS holds none; its root, container and content are display:
+// contents wrappers around the design Card, which the design CSS draws
 module.exports = (h) => [
   h('spin', { key: 'du-21' }),
   h('avatar', { key: 'du-13' }),
@@ -33,4 +36,5 @@ module.exports = (h) => [
     className: 'ant-typography-link',
     pathOnly: true,
   }),
+  h('popover', { key: 'du-11', content: 'x', pathOnly: true }, 'x'),
 ]

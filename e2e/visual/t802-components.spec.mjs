@@ -22,7 +22,8 @@
 // c4 is the known answer of the emulation (a probe page: a parser, a linked, an attached and a rewritten
 // <style>, each with a layered, a :where() and a plain rule). Each antd unit is 0 px under both.
 // CONTENTS (7.2.DU-21, the .browserslistrc versions without display: contents: bb 7, bb 10, ie_mob 10 and 11):
-// `none` removes the inline display: contents of every antd root (`.ant-spin`, and `.ant-avatar` from 7.2.DU-13)
+// `none` removes the inline display: contents of every antd root (`.ant-spin`, and `.ant-avatar` from 7.2.DU-13,
+// the popover's root, container and content from 7.2.DU-11)
 // before the shot, as those browsers drop it, so the unit's fallback (components/common/progress-spinner/
 // progress-spinner.css, shared by DU-21 and DU-13) lays it out;
 // `bare` (the known negative) also removes the root's non-antd class tokens, so the root is a plain block box
@@ -585,12 +586,15 @@ const expectNoRuntimeSheets = async (page) => {
 }
 
 // CONTENTS: the antd roots lose display: contents (and with `bare` their own class tokens); the count goes to
-// an annotation, and a DU-21 state of IMPL=antd must have had one, a DU-13 state at least one
+// an annotation, and a DU-21 state of IMPL=antd must have had one, a DU-13 state at least one, a DU-11 state
+// the open popover's three
 const dropContents = async (page, c) => {
   if (!CONTENTS) return
   const n = await page.evaluate((mode) => {
     let k = 0
-    for (const el of document.querySelectorAll('.ant-spin, .ant-avatar')) {
+    for (const el of document.querySelectorAll(
+      '.ant-spin, .ant-avatar, .ant-popover, .ant-popover-container, .ant-popover-content'
+    )) {
       if (el.style.getPropertyValue('display') !== 'contents') continue
       el.style.removeProperty('display')
       if (mode === 'bare')
@@ -612,6 +616,8 @@ const dropContents = async (page, c) => {
       n,
       `${CONTENTS}: antd roots without display: contents`
     ).toBeGreaterThanOrEqual(1)
+  if (IMPL === 'antd' && c.id.startsWith('du-11-'))
+    expect(n, `${CONTENTS}: antd roots without display: contents`).toBe(3)
 }
 
 async function captureState(page, p2Env, c, width) {

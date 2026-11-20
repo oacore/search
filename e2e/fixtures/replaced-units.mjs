@@ -28,8 +28,11 @@
 // DU-04 (Card on antd Card.Grid) is a selfOnly entry on the design's card class, which the design element and
 // antd's element both carry (every Card of the app and its ports; the statics stay the design's elements): the
 // unit renders the caller's element with one more class token, `ant-card-grid`, and no wrapper. The vendored
-// Popover's and Fieldset's cards (`popover-content`, `fieldset-box-item`) are left out: they stay the design's
-// Card until their units.
+// Fieldset's cards (`fieldset-box-item`) are left out: they stay the design's Card until DU-15 (the Popover's
+// card, `popover-content`, is the DU-04 unit since 7.2.DU-11).
+// DU-11 (Popover on antd Popover) is a self entry on the popover root `[data-tippy-root]`, the design's own
+// <div> in both trees: below it antd's root, container and content are display: contents wrappers around the
+// card. The reference and the popover's wrapper <div> are the design's elements, compared in full.
 // plus `"rcPortalDefault": true` where the unit leaves @rc-component/portal's unused default container (an
 // empty, attribute-less <div> appended to <body>, also with getContainer={false}) in the page: T-805 then
 // leaves such <body> children out. The T-805 (c1, c3, c5) and T-803 normalisers read the same entries

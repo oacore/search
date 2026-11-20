@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react'
-import { Popover } from '@oacore/design/lib/modules'
 import LogRocket from 'logrocket'
 
 import redirect from '../../public/static/images/redirect.svg'
@@ -10,6 +9,7 @@ import Card from 'components/common/card'
 import classNames from 'components/common/class-names'
 import DataProviderLogo from 'components/common/data-provider-logo'
 import Button from 'components/common/button'
+import Popover from 'components/common/popover'
 
 const DropDown = ({
   title,

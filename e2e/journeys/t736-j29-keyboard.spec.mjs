@@ -74,11 +74,17 @@ async function tabStops(page, p2Env, n) {
   return stops
 }
 
+// the design's popover boxes: an element with a non-antd class token naming the popover (antd's own
+// `ant-popover*` wrappers of the DU-11 unit are left out, OD-28(c)(b), 7.2.DU-11)
 const tooltips = (page) =>
   page.evaluate(() =>
-    [...document.querySelectorAll('[class*="popover"]')].map(
-      (d) => `${d.textContent}:${getComputedStyle(d).visibility}`
-    )
+    [...document.querySelectorAll('[class*="popover"]')]
+      .filter((d) =>
+        [...d.classList].some(
+          (t) => t.includes('popover') && !t.startsWith('ant-')
+        )
+      )
+      .map((d) => `${d.textContent}:${getComputedStyle(d).visibility}`)
   )
 
 test.describe('T-736 @P1 J29 keyboard only', () => {

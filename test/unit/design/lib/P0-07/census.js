@@ -310,9 +310,39 @@ const isAntdSheetRecord = (r) =>
   (r.type === 'childList' &&
     r.addedNodes.length + r.removedNodes.length > 0 &&
     [...r.addedNodes, ...r.removedNodes].every(isAntdSheet))
+// 7.2.DU-11: in a replaced unit, a write of the value an attribute already
+// has (Tippy's setProps writes aria-expanded on every render, the antd unit
+// once) changes nothing and is not compared: each record's new value is the
+// next record's old value of that attribute, or its value now
+const withoutNoopWrites = (records) => {
+  if (!replacedMode) return records
+  const now = new Map()
+  const valueAfter = (r) => {
+    let byName = now.get(r.target)
+    if (!byName) {
+      byName = new Map()
+      now.set(r.target, byName)
+    }
+    if (!byName.has(r.attributeName)) {
+      byName.set(
+        r.attributeName,
+        r.target.getAttribute ? r.target.getAttribute(r.attributeName) : null
+      )
+    }
+    const after = byName.get(r.attributeName)
+    byName.set(r.attributeName, r.oldValue)
+    return after
+  }
+  const keep = new Array(records.length).fill(true)
+  for (let i = records.length - 1; i >= 0; i -= 1) {
+    const r = records[i]
+    if (r.type === 'attributes') keep[i] = valueAfter(r) !== r.oldValue
+  }
+  return records.filter((r, i) => keep[i])
+}
 const summarizeMutations = (records) =>
   runLength(
-    records
+    withoutNoopWrites(records)
       .filter((r) => !isAntdSheetRecord(r))
       // a replaced unit: class, style and data-* may change (OD-28(c)(b))
       .filter(
@@ -614,6 +644,7 @@ const observe = async (mounted, action) => {
     subtree: true,
     childList: true,
     attributes: true,
+    attributeOldValue: true,
     characterData: true,
   })
   let error = null
