@@ -107,6 +107,12 @@
     },
     "eslint-plugin-react": {
       "eslint": "$eslint"
+    },
+    "stylelint-config-css-modules": {
+      "stylelint": "$stylelint"
+    },
+    "stylelint-scss": {
+      "stylelint": "$stylelint"
     }
   },
   "engines": {
