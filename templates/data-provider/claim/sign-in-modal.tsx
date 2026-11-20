@@ -1,13 +1,14 @@
 // Deprecated
 // Use dashboard.core.ac.uk
 import React from 'react'
-import { Modal, TextField } from '@oacore/design'
+import { TextField } from '@oacore/design'
 
 import useInput from '../hooks/use-input'
 import styles from './styles.module.css'
 
 import * as classNames from 'components/common/class-names/namespace'
 import Button from 'components/common/button'
+import Modal from 'components/common/modal'
 
 const SignInModal = ({ className, setModalActive, onSignInClick }: any) => {
   const {

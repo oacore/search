@@ -21,6 +21,10 @@
 // DU-11 Popover: Popover, paths only: the runtime injects none of its rules
 // and the CSS holds none; its root, container and content are display:
 // contents wrappers around the design Card, which the design CSS draws
+// DU-06 Modal: Modal, paths only: the runtime injects none of its rules and
+// the CSS holds none; its root, wrapper, panel, container and body are
+// display: contents wrappers around the design's dialog, which the design CSS
+// draws
 module.exports = (h) => [
   h('spin', { key: 'du-21' }),
   h('avatar', { key: 'du-13' }),
@@ -37,4 +41,17 @@ module.exports = (h) => [
     pathOnly: true,
   }),
   h('popover', { key: 'du-11', content: 'x', pathOnly: true }, 'x'),
+  h(
+    'modal',
+    {
+      key: 'du-06',
+      open: true,
+      getContainer: false,
+      closable: false,
+      footer: null,
+      mask: { enabled: false },
+      pathOnly: true,
+    },
+    'x'
+  ),
 ]

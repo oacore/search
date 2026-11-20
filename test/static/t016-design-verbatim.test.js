@@ -516,6 +516,9 @@ describe('T-016 @P0 vendored design', () => {
     // 7.2.DU-11 (Popover on antd Popover): modules/dropdown imported only
     // Popover from @oacore/design/lib/modules and now imports
     // components/common/popover: two of those externals go (AD-879)
+    // 7.2.DU-06 (Modal on antd Modal): templates/search/modals/download-results
+    // imported only Modal from @oacore/design/lib/modules and now imports
+    // components/common/modal: the last of those externals goes (AD-884)
     expect([...server.bundled].sort()).toEqual(
       [
         'webpack://search/external commonjs "@oacore/design"',
@@ -538,7 +541,6 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib/elements"',
-        'webpack://search/external commonjs "@oacore/design/lib/modules"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
@@ -546,7 +548,7 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
       ].sort()
     ) // AD-061, AD-201, AD-844, AD-845, AD-851, AD-853, AD-868, AD-872,
-    // AD-875, AD-877, AD-879
+    // AD-875, AD-877, AD-879, AD-884
     expect(server.externals).toEqual([]) // AD-140
   }, 300000)
 

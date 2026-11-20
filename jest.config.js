@@ -54,6 +54,9 @@ const shared = {
     // bundles tree-shake it); Node loads the same module from antd's
     // CommonJS build
     '^antd/es/(.*)$': 'antd/lib/$1',
+    // the DU-06 Modal unit reads the order context of the portal module
+    // antd's dialog imports: its CommonJS build there
+    '^@rc-component/portal/es/(.*)$': '@rc-component/portal/lib/$1',
     // global CSS (not CSS modules) -> empty style object
     '^(?!.*\\.module\\.css$).+\\.css$': '<rootDir>/test/mocks/style.js',
     [`^(${ALIASES.join('|')})(/.*)?$`]: '<rootDir>/$1$2',

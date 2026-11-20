@@ -312,6 +312,17 @@ const INLINE_DISABLES = [
     1,
   ],
   [
+    'components/common/modal/antd-modal.tsx',
+    'import/no-extraneous-dependencies',
+    1,
+  ],
+  ['components/common/modal/index.tsx', 'import/no-extraneous-dependencies', 1],
+  [
+    'components/common/modal/index.tsx',
+    'jsx-a11y/no-static-element-interactions',
+    1,
+  ],
+  [
     'components/common/metadata-list/metadata-list-item.tsx',
     'react/require-default-props',
     3,
@@ -757,14 +768,14 @@ describe('T-001 @P0 lint parity', () => {
     expect(report.outside).toEqual([])
   })
 
-  test('T-001 c1 @P0 92 inline eslint-disable directives in 53 application files', () => {
+  test('T-001 c1 @P0 95 inline eslint-disable directives in 55 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(92) // AD-873
+    expect(scan.comments).toBe(95) // AD-883
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    expect(report.disables.total).toBe(92) // AD-873
+    expect(report.disables.total).toBe(95) // AD-883
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(53) // AD-873
+    expect(report.disables.files).toBe(55) // AD-883
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })

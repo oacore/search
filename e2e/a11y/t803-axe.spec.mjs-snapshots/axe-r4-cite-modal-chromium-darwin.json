@@ -13,7 +13,7 @@
     {
       "id": "aria-dialog-name",
       "impact": "serious",
-      "nodes": [{ "target": [".modal-modal"] }]
+      "nodes": [{ "target": ["<DU-06> dialog#1"] }]
     },
     {
       "id": "color-contrast",
@@ -38,14 +38,10 @@
       "impact": "serious",
       "nodes": [
         { "target": [".card-dropdown_icon-copy"] },
-        {
-          "target": [
-            ".modal-close-button > .icon-icon[role=\"img\"][width=\"24\"]"
-          ]
-        },
         { "target": [".styles_related-searches-icon"] },
         { "target": ["<DU-03> img#1"] },
-        { "target": ["<DU-03> img#1"] }
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-06> img#1"] }
       ]
     }
   ],

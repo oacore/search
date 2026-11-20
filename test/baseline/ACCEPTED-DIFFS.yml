@@ -9623,6 +9623,7 @@
   step: '7.2.DU-03'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+  withdrawn: 'superseded by AD-883, which adds the three DU-06 unit directives (7.2.DU-06): 95 in 55, 2026-11-20'
 - id: AD-874
   kind: product
   test: T-611
@@ -9703,6 +9704,7 @@
   step: '7.2.DU-11'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-885, one more client chunk with the DU-06 Modal unit (7.2.DU-06): [25, 8], 2026-11-20'
 - id: AD-881
   kind: product
   test: T-611
@@ -9714,6 +9716,7 @@
   step: '7.2.DU-11'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-886, the per-unit heap rule after 7.2.DU-06: 205.6, 2026-11-20'
 - id: AD-882
   kind: product
   test: T-417
@@ -9723,5 +9726,49 @@
   reason: "T-417, OD-28(c). Step 7.2.DU-11 (Popover on antd Popover): Tippy's setProps re-writes aria-expanded on the reference with the value it already has on every render, the unit once. A write of the same value changes no attribute, no ARIA state and no accessibility event, so the census leaves out only those writes; a change of the value is still compared, on the reference and on the root. Visitor effect: none."
   ref: [OD-28, OD-31]
   step: '7.2.DU-11'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-883
+  kind: product
+  test: T-001
+  key: "c1 inline directives: count and INLINE_DISABLES"
+  from: "92 directives in 53 application files (AD-873)"
+  to: "95 directives in 55 application files: AD-873's 92 in 53 plus components/common/modal/index.tsx import/no-extraneous-dependencies and jsx-a11y/no-static-element-interactions, and components/common/modal/antd-modal.tsx import/no-extraneous-dependencies"
+  reason: "T-001 c1. Step 7.2.DU-06 (Modal on antd Modal): the unit imports react-focus-lock (held, comes with @oacore/design until 7.F) and the order context of @rc-component/portal (comes with antd), and keeps the design's overlay, a static element with the click and keydown handlers. Each is disabled inline. ESLint and Stylelint findings stay 18 + 12. Supersedes AD-873. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-06'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-884
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-06 unit (7.2.DU-06): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list that follows AD-879)"
+  from: "AD-879's list: 26 entries, one of them external commonjs @oacore/design/lib/modules"
+  to: "25 entries: AD-879's 26 without the external commonjs @oacore/design/lib/modules entry; the other entries unchanged"
+  reason: "T-016 c2. Step 7.2.DU-06 (Modal on antd Modal): templates/search/modals/download-results imported only Modal from @oacore/design/lib/modules and now imports components/common/modal, so the search page's server bundle no longer lists that external. externals [] (AD-140) holds. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-06'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-885
+  kind: product
+  test: T-601
+  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([24, 8])` of the clause '.map 200 (S-9)')"
+  from: "[24, 8]"
+  to: "[25, 8]"
+  reason: "T-601 c5, S-9. Step 7.2.DU-06 (Modal on antd Modal): webpack puts the Modal unit's modules (antd's Modal component, @rc-component/dialog, Skeleton, which Modal.js imports, and the unit) into client chunks of the modal routes (search, outputs, works, data-providers/[id], outputs/update), one more client .js file with a map than at 7.2.DU-11; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect: T-801, T-802 0 px. Supersedes AD-880."
+  ref: [OD-39, S-9, OD-49, OD-31]
+  step: '7.2.DU-06'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-886
+  kind: product
+  test: T-611
+  key: "c2 MEMORY_B0.heapTotalMiB of e2e/http/t611-size-budgets.spec.mjs"
+  from: "204.6"
+  to: "205.6"
+  reason: "T-611 c2, R-048. Step 7.2.DU-06 (Modal on antd Modal; the server build replaces the unit's antd module with its stub, so the server loads the unit, its portal and react-focus-lock, which the vendored package already required, but not antd's Modal): the per-unit heap rule of docs/upgrade/records/7.2.md section 3.1 (B0 = the largest over 1.1 when above B0). Build 2522d15de3b5b93c read 225.0 MiB in the chromium tier, then 225.3, 226.1 and 223.5 in three plain sweeps and 225.0, 224.6 and 224.8 on the rerun, against the limit 225.06; 226.1 / 1.1 = 205.55, rounded up to 205.6 (+0.5 %, under the 5 % stop), so the limit moves to 226.16 MiB. The measurement method is unchanged. The heap retained after collection (88.6..90.0 MiB, limit 146.19) and the peak RSS (462.1..522.8 MiB, limit 863.5) are within their budgets. Visitor effect: none."
+  ref: [OD-49, R-048, OD-31]
+  step: '7.2.DU-06'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'

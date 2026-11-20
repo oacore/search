@@ -1,4 +1,3 @@
-import { Modal } from '@oacore/design/lib/modules'
 import React from 'react'
 import { Fieldset } from '@oacore/design/lib/elements'
 import { useStore as useStoreApi } from 'zustand'
@@ -8,6 +7,7 @@ import styles from './styles.module.css'
 // import Fieldset from 'modules/fieldset'
 import { useStore, observe } from 'store'
 import Button from 'components/common/button'
+import Modal from 'components/common/modal'
 
 const downloadVariants = [
   {

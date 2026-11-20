@@ -7002,8 +7002,16 @@
       "position": "fixed",
       "right": "373px",
       "top": "1px",
-      "transform-origin": "0.5px 0px",
+      "transform-origin": null,
       "width": "1px"
+    },
+    {
+      "block-size": "812px",
+      "height": "812px",
+      "inline-size": "375px",
+      "perspective-origin": "187.5px 406px",
+      "transform-origin": null,
+      "width": "375px"
     },
     {
       "-webkit-box-orient": "vertical",
@@ -7049,7 +7057,7 @@
       "right": "-187.5px",
       "top": "406px",
       "transform": "matrix(1, 0, 0, 1, -187.5, -33.2891)",
-      "transform-origin": "187.5px 33.2891px",
+      "transform-origin": null,
       "width": "375px"
     },
     {
@@ -7111,7 +7119,7 @@
       "text-transform": "uppercase",
       "top": "20px",
       "transform": "matrix(1, 0, 0, 1, 0, -8)",
-      "transform-origin": "20px 20px",
+      "transform-origin": null,
       "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow",
       "unicode-bidi": "normal",
       "user-select": "none",
@@ -7156,7 +7164,7 @@
       "text-decoration-color": "rgb(97, 97, 97)",
       "text-emphasis-color": "rgb(97, 97, 97)",
       "text-transform": "uppercase",
-      "transform-origin": "12px 12px",
+      "transform-origin": null,
       "unicode-bidi": "normal",
       "user-select": "none",
       "vertical-align": "middle",
@@ -7191,7 +7199,7 @@
       "text-decoration-color": "rgb(97, 97, 97)",
       "text-emphasis-color": "rgb(97, 97, 97)",
       "text-transform": "uppercase",
-      "transform-origin": "0px 0px",
+      "transform-origin": null,
       "unicode-bidi": "normal",
       "user-select": "none"
     },
@@ -7230,7 +7238,7 @@
       "row-rule-color": "rgb(33, 33, 33)",
       "text-decoration-color": "rgb(33, 33, 33)",
       "text-emphasis-color": "rgb(33, 33, 33)",
-      "transform-origin": "167.5px 12.5px",
+      "transform-origin": null,
       "width": "335px"
     }
   ],
@@ -7768,14 +7776,14 @@
     "body[1]/next-route-announcer[1]/p[1] 225",
     "body[1]/div[2] 226",
     "body[1]/div[2]/div[1] 227",
-    "body[1]/div[2]/div[1]/div[1] 228",
-    "body[1]/div[2]/div[1]/div[2] 2",
-    "body[1]/div[2]/div[1]/div[2]/div[1] 2",
-    "body[1]/div[2]/div[1]/div[2]/div[1]/div[1] 229",
-    "body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/button[1] 230",
-    "body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/button[1]/svg[1] 231",
-    "body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/button[1]/svg[1]/use[1] 232",
-    "body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/h2[1] 233",
-    "body[1]/div[2]/div[1]/div[3] 228"
+    "body[1]/div[2]/div[1]/<DU-06>/div[1] 228",
+    "body[1]/div[2]/div[1]/<DU-06>/div[2] 229",
+    "body[1]/div[2]/div[1]/<DU-06>/div[3] 229",
+    "body[1]/div[2]/div[1]/<DU-06>/div[4] 230",
+    "body[1]/div[2]/div[1]/<DU-06>/button[1] 231",
+    "body[1]/div[2]/div[1]/<DU-06>/svg[1] 232",
+    "body[1]/div[2]/div[1]/<DU-06>/use[1] 233",
+    "body[1]/div[2]/div[1]/<DU-06>/h2[1] 234",
+    "body[1]/div[2]/div[1]/<DU-06>/div[5] 228"
   ]
 }

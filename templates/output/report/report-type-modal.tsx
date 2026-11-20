@@ -1,5 +1,4 @@
 import React from 'react'
-import { Modal } from '@oacore/design'
 
 import { useReportController } from '../hooks'
 import { UPDATE_OPTIONS } from '../utils/dummy-data'
@@ -9,6 +8,7 @@ import Card from 'components/common/card'
 import Icon from 'components/common/icon'
 import classNames from 'components/common/class-names'
 import Button from 'components/common/button'
+import Modal from 'components/common/modal'
 import { observe } from 'store'
 
 const selectOperation = (state?: any) => ({ updateOption: state.updateOption })

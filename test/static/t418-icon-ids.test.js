@@ -181,7 +181,9 @@ describe('T-418 @P0 icon ids', () => {
     // 7.1.12 (DU-08, DU-09 ports): the ids of the select, the advanced
     // search, the header, its search bar and the logo moved with their lib
     // files into components/; each port references exactly the design ids
-    // of its lib file, and they stay design ids (DESIGN_IDS)
+    // of its lib file, and they stay design ids (DESIGN_IDS); 7.2.DU-06
+    // (Modal on antd Modal): the close button's id moved with
+    // lib/modules/modal/modal.js into components/common/modal/index.tsx
     const PORTS = {
       'components/common/select/advanced-search.tsx':
         'lib/modules/header/advanced-search.js',
@@ -190,6 +192,7 @@ describe('T-418 @P0 icon ids', () => {
       'components/layout/header/search-bar.tsx':
         'lib/modules/header/search-bar.js',
       'components/layout/logo/index.tsx': 'lib/elements/logo/logo.js',
+      'components/common/modal/index.tsx': 'lib/modules/modal/modal.js',
     }
     for (const [file, lib] of Object.entries(PORTS)) {
       const ids = Object.keys(found).filter((id) => found[id].has(file))

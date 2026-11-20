@@ -86,21 +86,30 @@ const B0 = {
 // @rc-component/tooltip, trigger, motion and portal, and the unit, in two
 // new chunks of the popover routes), /data-providers/[id] +70, the other
 // routes -9 to -12 (the route manifests)
+// was: 7.2.DU-11 (build 1c83c01960dd46a8, / 1402840, /search 1451458).
+// 7.2.DU-06 (Modal on antd Modal): over the DU-11 build, /search +19125,
+// /outputs/[id] +19133, /works/[id] +19132, /data-providers/[id] +21480,
+// /outputs/update +21271 (antd's Modal component without its statics,
+// @rc-component/dialog and the unit in two new chunks of the modal routes;
+// Modal.js imports Skeleton, the close icon and the footer statically, which
+// do not render; react-focus-lock stays the one copy in _app), every other
+// route +3149 to +3150 (_app's antd modules keep more exports, with the same
+// module list)
 const UNIT = {
-  link: '7.2.DU-11',
-  build: '1c83c01960dd46a8',
+  link: '7.2.DU-06',
+  build: '2522d15de3b5b93c',
   routes: {
-    '/': { files: 5, gzip: 1402840 },
-    '/404': { files: 5, gzip: 1403424 },
-    '/_app': { files: 4, gzip: 1402571 },
-    '/_error': { files: 5, gzip: 1403725 },
-    '/data-providers': { files: 6, gzip: 1416485 },
-    '/data-providers/[id]': { files: 8, gzip: 1427421 },
-    '/error-card': { files: 5, gzip: 1403234 },
-    '/outputs/[id]': { files: 11, gzip: 1454119 },
-    '/outputs/update': { files: 6, gzip: 1409397 },
-    '/search': { files: 9, gzip: 1451458 },
-    '/works/[id]': { files: 11, gzip: 1454134 },
+    '/': { files: 5, gzip: 1405990 },
+    '/404': { files: 5, gzip: 1406574 },
+    '/_app': { files: 4, gzip: 1405721 },
+    '/_error': { files: 5, gzip: 1406875 },
+    '/data-providers': { files: 6, gzip: 1419634 },
+    '/data-providers/[id]': { files: 9, gzip: 1448901 },
+    '/error-card': { files: 5, gzip: 1406383 },
+    '/outputs/[id]': { files: 12, gzip: 1473252 },
+    '/outputs/update': { files: 7, gzip: 1430668 },
+    '/search': { files: 10, gzip: 1470583 },
+    '/works/[id]': { files: 12, gzip: 1473266 },
   },
 }
 

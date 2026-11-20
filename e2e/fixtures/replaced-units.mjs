@@ -14,8 +14,7 @@
 // the Avatar root is a display: contents wrapper. T-417 applies the same rule below a DU-13 root that another
 // unit renders (SearchResult). DU-03 (Button on antd Button) is a self entry on the design's button class, which
 // the design element and antd's element both carry (every Button of the app and its ports): the element is the
-// unit with what it holds. The vendored Modal's close button (`modal-close-button`) is left out: it stays the
-// design's Button until DU-06, so it is compared in full.
+// unit with what it holds. Since 7.2.DU-06 the Modal's close button (`modal-close-button`) is the DU-03 unit too.
 // DU-05 (Link and BaseLink on antd Typography) is a self entry: antd's element carries `ant-typography-link`;
 // the design's <a> has no class of its own, so the design side is every classless <a> (but Leaflet's attribution links) plus the app classes the
 // callers pass to a Link (the Cookies and Footer ports, SearchResult's repository link, authors-box,
@@ -34,6 +33,11 @@
 // `[data-tippy-root]`, the design's own <div> in both trees, compared in full (attributes and inline style);
 // below it antd's root, container and content are display: contents wrappers around the card. The reference
 // is the design's element, compared in full.
+// DU-06 (Modal on antd Modal) is a container entry: the root is the overlay root `.modal-overlay-root-HYDcG`, the
+// design's own <div> in both trees (in the persistent #modal-root, which stays outside the unit), compared in
+// full; below it the focus lock, the overlay and the dialog are the design's elements and antd's root, wrapper,
+// panel, container and body are display: contents wrappers between the overlay and the dialog. The unit leaves
+// no rc-portal default container in <body> (no `rcPortalDefault`).
 // plus `"rcPortalDefault": true` where the unit leaves @rc-component/portal's unused default container (an
 // empty, attribute-less <div> appended to <body>, also with getContainer={false}) in the page: T-805 then
 // leaves such <body> children out. The T-805 (c1, c3, c5) and T-803 normalisers read the same entries
