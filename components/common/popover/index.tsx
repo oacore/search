@@ -18,8 +18,8 @@
 // (styles/antd-extract/units.js lists its paths only, so the runtime injects
 // none and the CSS holds none), and its motion is off (an empty motion
 // name).
-// antd's own open state stays false: each of its trigger handlers runs
-// Tippy's listener of that event first (below, Tippy's logic on this
+// antd's own open state stays false: for each event its trigger listens to,
+// Tippy's listener of that event runs instead (below, Tippy's logic on this
 // component's elements), which shows and hides the root. So antd's trigger
 // does no alignment, scroll watching or resize observing (ResizeObserver,
 // which some browsers of .browserslistrc and jsdom lack), and the design's
@@ -154,15 +154,18 @@ const fillRef = (ref: any, node: any) => {
   else if (ref && typeof ref === 'object') ref.current = node
 }
 
-// The reference as antd's trigger sees it: antd's event handlers go to the
-// caller's element (they call the caller's own first), and antd's class name
-// (`ant-popover-open`) and aria-describedby do not: the design's
-// aria-describedby is set as Tippy sets it
+// The reference as antd's trigger sees it: for each event antd's trigger
+// listens to (its handler props), the caller's element gets Tippy's listener
+// of that event and then the caller's own handler. antd's handlers are not
+// called: its open state stays false, and they would call flushSync, which
+// React refuses during a commit (a blur when a modal takes the focus).
+// antd's class name (`ant-popover-open`) and aria-describedby do not go to
+// the element either: the design's aria-describedby is set as Tippy sets it
 const Reference = forwardRef(
   ({ element, intercept, ...props }: any, ref: any) => {
     const handlers: any = {}
     REFERENCE_EVENTS.forEach((name) => {
-      if (props[name]) handlers[name] = intercept(name, props[name])
+      if (props[name]) handlers[name] = intercept(name, element.props[name])
     })
     const elementRef = element.props.ref
     return cloneElement(element, {
@@ -567,9 +570,8 @@ const Popover: any = ({
       scheduleHide(event)
     }
 
-    // each handler that antd's trigger puts on the reference runs Tippy's
-    // listener of that event first (Tippy's listeners are the reference's
-    // own, so they run before the caller's handlers, which antd's call)
+    // Tippy's listener of the event, then the caller's handler (Tippy's
+    // listeners are the reference's own, so they run before the caller's)
     const intercept =
       (name: string, handler: any) =>
       (e: any, ...args: any[]) => {
@@ -592,7 +594,7 @@ const Popover: any = ({
         else if (name === 'onFocus' && onFocusTrigger) onTrigger(event)
         else if (name === 'onBlur' && t.match(/focus/)) onBlurOrFocusOut(event)
         else if (name === 'onClick' && t.indexOf('click') >= 0) onTrigger(event)
-        return handler(e, ...args)
+        return handler ? handler(e, ...args) : undefined
       }
 
     // the hideOnBlur plugin: focus leaving the root
