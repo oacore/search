@@ -23,6 +23,8 @@
 //   caller's other props, in the design's order;
 // - no rel unless the caller or `external` sets one;
 // - the caller's children as they are;
+// - `linkAs`: the component that renders the <a> with these props, such as
+//   next/link (7.F.2, CS-AN-4);
 // - the caller's class name after antd's; an object class name (a classNames
 //   instance) stays an object, a new one on each render, so React sets the
 //   class attribute again on each render as it does for the design's element;
@@ -48,7 +50,18 @@ const linkClassNames = {
 // last); when the caller's class name is an object, the class name is an
 // object, a new one on each render
 const Anchor = forwardRef(
-  ({ className, hashId, objectClass, order, children, ...props }: any, ref) => {
+  (
+    {
+      className,
+      hashId,
+      objectClass,
+      order,
+      linkAs: Tag = 'a',
+      children,
+      ...props
+    }: any,
+    ref
+  ) => {
     const value = className
       .split(' ')
       .filter(
@@ -65,9 +78,9 @@ const Anchor = forwardRef(
       {}
     )
     return (
-      <a ref={ref} {...ordered}>
+      <Tag ref={ref} {...ordered}>
         {children}
-      </a>
+      </Tag>
     )
   }
 )
@@ -93,6 +106,7 @@ const BaseLink: any = forwardRef(
       type,
       referrerPolicy,
       itemProp,
+      linkAs,
       ...restProps
     }: any,
     ref
@@ -118,6 +132,7 @@ const BaseLink: any = forwardRef(
         ref={ref}
         // Typography.Link's root: component "a" and its link class
         component={Anchor}
+        linkAs={linkAs}
         hashId={hashId}
         objectClass={className != null && typeof className === 'object'}
         order={Object.keys(props)}

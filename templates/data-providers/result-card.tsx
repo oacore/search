@@ -19,14 +19,13 @@ const ResultCard = ({
   <Search.Result className={styles['result-card']} {...restProps}>
     <span className={styles['result-heading']}>
       <Icon src={icon} aria-hidden />
-      <NextLink href={`/data-providers/${repoId}`} legacyBehavior>
-        <Link
-          className={styles['result-title']}
-          href={`/data-providers/${repoId}`}
-        >
-          {title}
-        </Link>
-      </NextLink>
+      <Link
+        linkAs={NextLink}
+        className={styles['result-title']}
+        href={`/data-providers/${repoId}`}
+      >
+        {title}
+      </Link>
     </span>
 
     <MetadataList className={styles['result-metadata']}>

@@ -76,68 +76,63 @@ const Pagination = ({ shallow, total, ...restProps }: any) => {
       </div>
       <div className={styles['arrow-pagination']}>
         <div>
-          <Link href={urlTo('FIRST')} passHref shallow={shallow} legacyBehavior>
-            <Button
-              tag="a"
-              className={classNames.use(
-                styles.arrow,
-                !actionEnabled.first && styles.disabled
-              )}
-              aria-label="First"
-              aria-disabled={!actionEnabled.first}
-              title="Navigate to the first page"
-            >
-              <Icon src="#chevron-double-left" />
-            </Button>
-          </Link>
-
-          <Link
-            href={urlTo('PREVIOUS')}
-            passHref
+          <Button
+            linkAs={Link}
+            href={urlTo('FIRST')}
             shallow={shallow}
-            legacyBehavior
+            className={classNames.use(
+              styles.arrow,
+              !actionEnabled.first && styles.disabled
+            )}
+            aria-label="First"
+            aria-disabled={!actionEnabled.first}
+            title="Navigate to the first page"
           >
-            <Button
-              tag="a"
-              className={classNames.use(
-                styles.arrow,
-                !actionEnabled.previous && styles.disabled
-              )}
-              aria-label="Previous"
-              aria-disabled={!actionEnabled.previous}
-              title="Navigate to the previous page"
-            >
-              <Icon src="#chevron-left" />
-            </Button>
-          </Link>
-          <Link href={urlTo('NEXT')} passHref shallow={shallow} legacyBehavior>
-            <Button
-              tag="a"
-              className={classNames.use(
-                styles.arrow,
-                !actionEnabled.next && styles.disabled
-              )}
-              aria-label="Next"
-              aria-disabled={!actionEnabled.next}
-              title="Navigate to the next page"
-            >
-              <Icon src="#chevron-right" />
-            </Button>
-          </Link>
-          <Link href={urlTo('LAST')} passHref shallow={shallow} legacyBehavior>
-            <Button
-              tag="a"
-              className={classNames.use(
-                styles.arrow,
-                !actionEnabled.last && styles.disabled
-              )}
-              aria-label="Last"
-              aria-disabled={!actionEnabled.last}
-              title="Navigate to the last page"
-            >
-              <Icon src="#chevron-double-right" />
-            </Button>
-          </Link>
+            <Icon src="#chevron-double-left" />
+          </Button>
+
+          <Button
+            linkAs={Link}
+            href={urlTo('PREVIOUS')}
+            shallow={shallow}
+            className={classNames.use(
+              styles.arrow,
+              !actionEnabled.previous && styles.disabled
+            )}
+            aria-label="Previous"
+            aria-disabled={!actionEnabled.previous}
+            title="Navigate to the previous page"
+          >
+            <Icon src="#chevron-left" />
+          </Button>
+          <Button
+            linkAs={Link}
+            href={urlTo('NEXT')}
+            shallow={shallow}
+            className={classNames.use(
+              styles.arrow,
+              !actionEnabled.next && styles.disabled
+            )}
+            aria-label="Next"
+            aria-disabled={!actionEnabled.next}
+            title="Navigate to the next page"
+          >
+            <Icon src="#chevron-right" />
+          </Button>
+          <Button
+            linkAs={Link}
+            href={urlTo('LAST')}
+            shallow={shallow}
+            className={classNames.use(
+              styles.arrow,
+              !actionEnabled.last && styles.disabled
+            )}
+            aria-label="Last"
+            aria-disabled={!actionEnabled.last}
+            title="Navigate to the last page"
+          >
+            <Icon src="#chevron-double-right" />
+          </Button>
         </div>
       </div>
     </nav>

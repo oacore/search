@@ -168,17 +168,6 @@ export const DEV_WARNING_MAP = [
     },
   },
   {
-    // Next 15 development warns that next/link's legacyBehavior is deprecated (templates/data-providers/
-    // result-card.jsx, templates/data-provider/pagination.jsx); production prints nothing (W7a)
-    id: 'next15-dev-link-legacybehavior',
-    issue: 'P0-12-11',
-    devOnly: true,
-    match: {
-      kind: 'console',
-      text: /^`legacyBehavior` is deprecated and will be removed in a future release\. A codemod is available to upgrade your components:/,
-    },
-  },
-  {
     id: 'q016-dev-overlay-focus-probe',
     q: 'Q-016',
     devOnly: true,
