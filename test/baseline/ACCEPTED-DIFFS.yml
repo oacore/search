@@ -9772,3 +9772,36 @@
   step: '7.2.DU-06'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+- id: AD-887
+  kind: product
+  test: T-016
+  key: "c2 client design modules that differ from their files by the minifier's chunk context (test/static/t016-design-verbatim.test.js: the mismatched list of the build and of the tampered-chunk negative control)"
+  from: "config.js, elements/logo/index.js, elements/math-markdown/utils/hasMathMLSupport.js, modules/header/context/actions.js, utils/can-use-dom.js (AD-200; with elements/label.js in the control, AD-202)"
+  to: "the same without elements/logo/index.js, which compares equal again"
+  reason: "T-016 c2. Step 7.2.DU-07 (Form and TextField on antd Form and Input): the Select port (the header search, in _app) imported Form from the package barrel, and now imports the DU-07 statics, so the barrel and the package modules it evaluates move from _app to a shared chunk of the routes that still import the barrel. In that chunk the minifier names logo/index.js as in its file; the other four still differ by the chunk context only. sourceDiffers [] and addedRequires 0 hold, the 106 modules are the same. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-888
+  kind: product
+  test: T-016
+  key: "c4 app-tree targets of the client design requires (test/static/detector-t016-c4-design-requires.test.js: the unhashed list)"
+  from: "cookies-provider.js and use-cookies.js -> <unmapped:static/chunks/pages/_app-<hash>.js:56554>; lib/modules/header/index.js -> components/layout/header/index.tsx (AD-855)"
+  to: "cookies-provider.js and use-cookies.js -> <unmapped:static/chunks/52-<hash>.js:56554> (numbered chunk hashes unhashed as the _app hash is); the header edge unchanged"
+  reason: "T-016 c4. Step 7.2.DU-07: the package barrel leaves _app for a shared chunk (see AD-887), so the two cookie modules' unmapped require (the same module id, 56554) now sits in that chunk. The edge set and the resolution are unchanged. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-889
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-07 unit (7.2.DU-07): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list that follows AD-884)"
+  from: "AD-884's list: 25 entries, 11 of them external commonjs @oacore/design and 2 external commonjs @oacore/design/lib"
+  to: "17 entries: AD-884's 25 without six external commonjs @oacore/design and both external commonjs @oacore/design/lib entries; the other entries unchanged"
+  reason: "T-016 c2. Step 7.2.DU-07 (Form and TextField on antd Form and Input): the claim modals, the add-provider form, the update link form, the filter search, the Select port and the copyable input imported TextField or Form from @oacore/design or @oacore/design/lib and now import components/common/form, so those server bundles no longer list the externals. externals [] (AD-140) holds. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'

@@ -465,13 +465,15 @@ describe('T-016 @P0 vendored design', () => {
     // chunk context (minifier names; no source change)
     // 6.9 (CS-CSS-2/-3, the app chunk changed): loading-bar/index.js equal
     // again
+    // 7.2.DU-07 (the Select port imports the DU-07 statics, so the package
+    // barrel leaves _app for a shared chunk of the routes that import it):
+    // logo/index.js equal again (AD-887)
     expect([...res.mismatched].sort()).toEqual([
       'node_modules/@oacore/design/lib/config.js',
-      'node_modules/@oacore/design/lib/elements/logo/index.js',
       'node_modules/@oacore/design/lib/elements/math-markdown/utils/hasMathMLSupport.js',
       'node_modules/@oacore/design/lib/modules/header/context/actions.js',
       'node_modules/@oacore/design/lib/utils/can-use-dom.js',
-    ]) // AD-057, AD-200
+    ]) // AD-057, AD-200, AD-887
     // the file webpack read is the installed file
     expect(res.sourceDiffers).toEqual([])
     // no import added to any module (babel's useBuiltIns: 'usage' would add
@@ -519,25 +521,22 @@ describe('T-016 @P0 vendored design', () => {
     // 7.2.DU-06 (Modal on antd Modal): templates/search/modals/download-results
     // imported only Modal from @oacore/design/lib/modules and now imports
     // components/common/modal: the last of those externals goes (AD-884)
+    // 7.2.DU-07 (Form and TextField on antd Form and Input): the claim
+    // modals, the add-provider form, the update link form, the filter search,
+    // the Select port and the copyable input import components/common/form
+    // instead of @oacore/design and @oacore/design/lib: six @oacore/design and
+    // both @oacore/design/lib externals go (AD-889)
     expect([...server.bundled].sort()).toEqual(
       [
-        'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
-        'webpack://search/external commonjs "@oacore/design"',
-        'webpack://search/external commonjs "@oacore/design"',
-        'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
-        'webpack://search/external commonjs "@oacore/design"',
-        'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
-        'webpack://search/external commonjs "@oacore/design/lib"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
-        'webpack://search/external commonjs "@oacore/design/lib"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib/elements"',
@@ -548,7 +547,7 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
       ].sort()
     ) // AD-061, AD-201, AD-844, AD-845, AD-851, AD-853, AD-868, AD-872,
-    // AD-875, AD-877, AD-879, AD-884
+    // AD-875, AD-877, AD-879, AD-884, AD-889
     expect(server.externals).toEqual([]) // AD-140
   }, 300000)
 
@@ -636,15 +635,14 @@ describe('T-016 @P0 vendored design', () => {
       const res = await analyseClient(path.join(tmp, '.next'), root, minifier)
       expect(res.designSources).toBe(designSourcesOf(map).length)
       // W7a (Next 15.5): the victim is elements/label.js (W7c: the chunk
-      // context mismatches of c2 above)
+      // context mismatches of c2 above; 7.2.DU-07: without logo/index.js)
       expect([...res.mismatched].sort()).toEqual([
         'node_modules/@oacore/design/lib/config.js',
         'node_modules/@oacore/design/lib/elements/label.js',
-        'node_modules/@oacore/design/lib/elements/logo/index.js',
         'node_modules/@oacore/design/lib/elements/math-markdown/utils/hasMathMLSupport.js',
         'node_modules/@oacore/design/lib/modules/header/context/actions.js',
         'node_modules/@oacore/design/lib/utils/can-use-dom.js',
-      ]) // AD-139, AD-202
+      ]) // AD-139, AD-202, AD-887
       expect(res.sourceDiffers).toEqual([other.file])
       expect(res.addedRequires).toBe(0)
     } finally {
