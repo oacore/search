@@ -2207,6 +2207,7 @@
   step: W6d
   signedOffBy: 'SIGNED: owner, 2026-11-06 (jump 3 batch W6d rows, approved in the work session)'
   date: '2026-11-06'
+  withdrawn: 'superseded by AD-892, the react-cookie entry on the shared chunk 52 after the DU-07 unit (7.2.DU-07), 2026-11-20'
 - id: AD-207
   kind: product
   test: T-010
@@ -9825,6 +9826,17 @@
   to: "works-4040 55457 / 13661, outputs-2002 55405 / 13627, outputs-2003 65527 / 17080 (the DU-07 build 9232be12fb6b2d9e)"
   reason: "T-611 c1, R-048. Step 7.2.DU-07 (Form and TextField on antd Form and Input): every SSR page grows by 166 B (antd Input's class tokens on the header search input, a replaced unit, OD-28(c)(b)) and the output and works pages by 272 B more (three more first-load chunk scripts: the package barrel's shared chunk and antd Form's chunks, see AD-890). Those three rows, which stood at +4.8 % over their B0 at 7.2.DU-06 (55019, 54967, 65089 B raw), reach +5.6 to +5.7 % against the 5 % tolerance; every other row stays within it. Their B0 becomes this build's measure, as the per-unit rule of docs/upgrade/records/7.2.md section 3.1 does for the heap. Visitor effect: 438 B more HTML on those pages, nothing visible (T-801 0 px)."
   ref: [OD-49, R-048, OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-892
+  kind: product
+  test: T-601
+  key: "c5 the sources without content of each client map on Next 14.2 (e2e/http/t601-route-matrix.spec.mjs:234-249, withoutContent)"
+  from: "[] for the .js maps but two; chunks/pages/_app-<hash>.js.map ['webpack://_N_E/./node_modules/react-cookie/es6/types.js']; chunks/webpack-<hash>.js.map ['webpack://_N_E/webpack/before-startup', 'webpack://_N_E/webpack/startup', 'webpack://_N_E/webpack/after-startup']; the 8 .css.map [] (AD-206)"
+  to: "the same, with the react-cookie entry on chunks/52-<hash>.js.map instead of the _app map, which lists none"
+  reason: "T-601 c5, S-9, OD-42. Step 7.2.DU-07 (Form and TextField on antd Form and Input): the Select port (the header search, in _app) no longer imports the package barrel, so the barrel and the empty react-cookie types module it reaches move from _app to the shared chunk 52 of the routes that still import it (AD-887, AD-890). The module has no content in either place; every app and package source keeps its content and every map is still served 200 JSON. Framework detail (chunk graph), no visitor effect. Supersedes AD-206."
+  ref: [OD-39, S-9, OD-42, OD-31]
   step: '7.2.DU-07'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
