@@ -8,12 +8,15 @@
 // has, and with them @rc-component/trigger and antd's tooltip into every route
 // (T-007, +39 KB gzip on `/`); without them its element is the same root.
 // The design draws it: antd's Typography rules are left out of the app CSS
-// and the runtime injects none (styles/antd-extract/units.js, paths only), so
-// no antd rule reaches the element and the design's `a` rules and the
-// callers' rules are its author styles, in every browser of .browserslistrc,
-// with or without cascade layers or :where(). The element carries antd's
-// class tokens (OD-28(c)(b): DU-05 in e2e/fixtures/replaced-units.json) and
-// the design's props:
+// and the runtime injects none (styles/antd-extract/units.js, paths only),
+// and the element does not keep antd's hash class, to which antd's global
+// link rules (`a:where(.css-<hash>)`: colour, cursor, colour transition,
+// focus outline, in the extract for the other units) are scoped; so no antd
+// rule reaches the element and the design's `a` rules and the callers' rules
+// are its author styles, in every browser of .browserslistrc, with or
+// without cascade layers or :where(). The element carries antd's prefix,
+// link and css-var class tokens (OD-28(c)(b): DU-05 in
+// e2e/fixtures/replaced-units.json) and the design's props:
 // - BaseLink: the link attributes (href, target, download, ping, rel,
 //   hrefLang, type, referrerPolicy, itemProp) only with an href, then the
 //   caller's other props, in the design's order;
@@ -28,6 +31,7 @@
 // The package's prop types are not kept: React 19 does not read them.
 import React, { forwardRef } from 'react'
 import Typography from 'antd/es/typography/Typography'
+import useToken from 'antd/es/theme/useToken'
 
 import Icon from 'components/common/icon'
 
@@ -36,17 +40,28 @@ const linkClassNames = {
   icon: 'link-icon-_QgXo',
 }
 
-// Typography's element when the caller's class name is an object: the <a>
-// with antd's class names as an object, a new one on each render
-const ObjectClassAnchor = forwardRef(
-  ({ className, children, ...props }: any, ref) => (
-    <a ref={ref} className={{ toString: () => className } as any} {...props}>
-      {children}
-    </a>
-  )
+// Typography's element: the <a> with antd's class names less its hash class;
+// when the caller's class name is an object, as an object, a new one on each
+// render
+const Anchor = forwardRef(
+  ({ className, hashId, objectClass, children, ...props }: any, ref) => {
+    const value = className
+      .split(' ')
+      .filter((token: string) => token !== hashId)
+      .join(' ')
+    return (
+      <a
+        ref={ref}
+        className={objectClass ? ({ toString: () => value } as any) : value}
+        {...props}
+      >
+        {children}
+      </a>
+    )
+  }
 )
 
-ObjectClassAnchor.displayName = 'ObjectClassAnchor'
+Anchor.displayName = 'Anchor'
 
 /**
  * The BaseLink component reflects WHATWG <a> element specification,
@@ -83,14 +98,16 @@ const BaseLink: any = forwardRef(
       referrerPolicy,
       itemProp,
     }
-    const objectClass = className != null && typeof className === 'object'
+    const [, , hashId] = useToken()
     return (
       <Typography
         {...(href == null ? {} : linkProps)}
         {...restProps}
         ref={ref}
         // Typography.Link's root: component "a" and its link class
-        component={objectClass ? ObjectClassAnchor : 'a'}
+        component={Anchor}
+        hashId={hashId}
+        objectClass={className != null && typeof className === 'object'}
         className={
           className == null
             ? 'ant-typography-link'
