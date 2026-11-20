@@ -1,5 +1,5 @@
 // asset imports: CSS modules are class maps; global CSS has no exports;
-// images are URL strings (next-images)
+// images are URL strings (the image rule of next.config.js)
 declare module '*.module.css' {
   const classes: { readonly [key: string]: string }
   export default classes
