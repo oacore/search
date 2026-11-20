@@ -38,24 +38,12 @@
       "impact": "serious",
       "nodes": [
         { "target": [".card-dropdown_icon-copy"] },
-        {
-          "target": [
-            ".fieldset-box-item-active > .fieldset-description.card-description > .fieldset-icon.icon-icon[width=\"24\"]"
-          ]
-        },
-        {
-          "target": [
-            ".fieldset-box-item.card-outlined.card-container:nth-child(1) > .fieldset-description.card-description > .fieldset-icon.icon-icon[width=\"24\"]"
-          ]
-        },
-        {
-          "target": [
-            ".fieldset-box-item.card-outlined.card-container:nth-child(3) > .fieldset-description.card-description > .fieldset-icon.icon-icon[width=\"24\"]"
-          ]
-        },
         { "target": [".styles_related-searches-icon"] },
         { "target": ["<DU-03> img#1"] },
-        { "target": ["<DU-03> img#1"] }
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-06> img#1"] },
+        { "target": ["<DU-06> img#2"] },
+        { "target": ["<DU-06> img#3"] }
       ]
     }
   ],

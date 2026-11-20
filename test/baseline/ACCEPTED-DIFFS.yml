@@ -9704,6 +9704,7 @@
   step: '7.2.DU-11'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-885, one more client chunk with the DU-06 Modal unit (7.2.DU-06): [25, 8], 2026-11-20'
 - id: AD-881
   kind: product
   test: T-611
@@ -9745,6 +9746,17 @@
   to: "25 entries: AD-879's 26 without the external commonjs @oacore/design/lib/modules entry; the other entries unchanged"
   reason: "T-016 c2. Step 7.2.DU-06 (Modal on antd Modal): templates/search/modals/download-results imported only Modal from @oacore/design/lib/modules and now imports components/common/modal, so the search page's server bundle no longer lists that external. externals [] (AD-140) holds. Visitor effect: none."
   ref: [OD-31]
+  step: '7.2.DU-06'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-885
+  kind: product
+  test: T-601
+  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([24, 8])` of the clause '.map 200 (S-9)')"
+  from: "[24, 8]"
+  to: "[25, 8]"
+  reason: "T-601 c5, S-9. Step 7.2.DU-06 (Modal on antd Modal): webpack puts the Modal unit's modules (antd's Modal component, @rc-component/dialog, Skeleton, which Modal.js imports, and the unit) into client chunks of the modal routes (search, outputs, works, data-providers/[id], outputs/update), one more client .js file with a map than at 7.2.DU-11; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect: T-801, T-802 0 px. Supersedes AD-880."
+  ref: [OD-39, S-9, OD-49, OD-31]
   step: '7.2.DU-06'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
