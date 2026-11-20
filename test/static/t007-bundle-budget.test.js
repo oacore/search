@@ -110,21 +110,30 @@ const B0 = {
 // its Field, List and the async validator, and scroll-into-view-if-needed)
 // 7.2.DU07f (the control passes the caller's onChange the browser's event and
 // drops antd's css-var classes): every route +42 over dd52ec3ee9418957.
+// was: 7.2.DU07f (build c9701dede6216ba5, / 1315861, /search 1479643).
+// 7.2.DU-15 (Fieldset on antd Radio.Group): over the DU07f build, /search
+// +11941, /outputs/[id] +5599, /works/[id] +5600 (antd's Radio.Group, the
+// Radio and Radio.Button modules group.js imports statically with
+// @rc-component/checkbox, and the unit, in a new chunk of the routes with a
+// Fieldset), /outputs/update -84675 (the report form no longer imports the
+// package barrel, which leaves that route), /data-providers/[id] -850, every
+// other route +104 (_app's antd modules keep more exports, with the same
+// module list)
 const UNIT = {
-  link: '7.2.DU-07',
-  build: 'c9701dede6216ba5',
+  link: '7.2.DU-15',
+  build: '08a06a26723dee3c',
   routes: {
-    '/': { files: 5, gzip: 1315861 },
-    '/404': { files: 5, gzip: 1316445 },
-    '/_app': { files: 4, gzip: 1315592 },
-    '/_error': { files: 5, gzip: 1316746 },
-    '/data-providers': { files: 7, gzip: 1334590 },
-    '/data-providers/[id]': { files: 11, gzip: 1462087 },
-    '/error-card': { files: 5, gzip: 1316254 },
-    '/outputs/[id]': { files: 15, gzip: 1506701 },
-    '/outputs/update': { files: 10, gzip: 1463901 },
-    '/search': { files: 12, gzip: 1479643 },
-    '/works/[id]': { files: 15, gzip: 1506717 },
+    '/': { files: 5, gzip: 1315965 },
+    '/404': { files: 5, gzip: 1316549 },
+    '/_app': { files: 4, gzip: 1315696 },
+    '/_error': { files: 5, gzip: 1316850 },
+    '/data-providers': { files: 7, gzip: 1334694 },
+    '/data-providers/[id]': { files: 11, gzip: 1461237 },
+    '/error-card': { files: 5, gzip: 1316358 },
+    '/outputs/[id]': { files: 16, gzip: 1512300 },
+    '/outputs/update': { files: 11, gzip: 1379226 },
+    '/search': { files: 13, gzip: 1491584 },
+    '/works/[id]': { files: 16, gzip: 1512317 },
   },
 }
 
