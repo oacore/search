@@ -216,7 +216,17 @@ export function moInitScript(arg) {
   // non-wrapper ancestor's (the children it changes are that ancestor's in the design tree); an attribute
   // record on a wrapper (class, style or data-*) is not kept. 7.2.DU-07: in a childList record on an element
   // in a unit, an added or removed wrapper (a removed one is detached, so it is told by its own attributes) is
-  // written as the nodes it holds (the DU-21 spinner's root in the TextField's progress addon).
+  // written as the nodes it holds; so is a wrapper that is the root of a `self` entry `P > C` added to or
+  // removed from an element matching P (the DU-21 spinner's root in the TextField's progress addon).
+  const selfParents = roots
+    .filter(({ self }) => self)
+    .flatMap(({ selector }) => selector.split(','))
+    .map((part) => part.trim())
+    .filter((part) => part.includes(' > '))
+    .map((part) => {
+      const i = part.lastIndexOf(' > ')
+      return [part.slice(0, i), part.slice(i + 3)]
+    })
   const inUnit = (el) =>
     roots.some(({ selector, self }) => {
       const from = self ? el : el.parentElement
@@ -330,8 +340,12 @@ export function moInitScript(arg) {
         m.target.nodeType === 1 &&
         (inUnit(m.target) ||
           roots.some(({ selector }) => m.target.matches(selector)))
+      const selfRoot = (n) =>
+        m.type === 'childList' &&
+        m.target.nodeType === 1 &&
+        selfParents.some(([p, c]) => m.target.matches(p) && n.matches(c))
       const sigs = (n) =>
-        unitTarget && n.nodeType === 1 && wrapperShape(n)
+        n.nodeType === 1 && wrapperShape(n) && (unitTarget || selfRoot(n))
           ? Array.from(n.childNodes).flatMap(sigs)
           : [sig(n)]
       s.records.push({
