@@ -155,7 +155,8 @@ export function diffNext(
   // pair 42408f8fc24dacfd): for two different roots that one file's
   // parameters are renamed by their position (p0, p1, ...) in the parameter
   // list and in the function body, outside string literals, object keys and
-  // member names. The values, their order and the body are compared byte for
+  // member names (and number literals: 7.2.DU05f, a parameter named `e` met
+  // `errorRate:1e-4`). The values, their order and the body are compared byte for
   // byte as before (decided by the work session under the owner's lean
   // direction, 2026-11-19; an acceptance change, 40 §8 rule 8)
   const MANIFEST_FN = /^self\.__BUILD_MANIFEST=function\(([\w$,]*)\)\{/
@@ -185,6 +186,12 @@ export function diffNext(
         while (j < s.length && s[j] !== c) j += s[j] === '\\' ? 2 : 1
         out += s.slice(i, j + 1)
         i = j + 1
+      } else if (/[0-9]/.test(c)) {
+        // a number literal (`1e-4`): its exponent letter is no parameter
+        let j = i + 1
+        while (j < s.length && /[\w.]/.test(s[j])) j++
+        out += s.slice(i, j)
+        i = j
       } else if (/[A-Za-z_$]/.test(c)) {
         let j = i + 1
         while (j < s.length && /[\w$]/.test(s[j])) j++
