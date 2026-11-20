@@ -9830,6 +9830,7 @@
   step: '7.2.DU-07'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-894, the per-unit size rule after 7.2.DU-07: raw B0 = the measure over 1.05, 2026-11-20'
 - id: AD-892
   kind: product
   test: T-601
@@ -9848,6 +9849,17 @@
   from: "205.6"
   to: "206.6"
   reason: "T-611 c2, R-048. Step 7.2.DU-07 (Form and TextField on antd Form and Input, rendered on the server in every page's header search and on the form pages, with antd's Input, Form and @rc-component/form in the server bundle): the per-unit heap rule of docs/upgrade/records/7.2.md section 3.1 (B0 = the largest over 1.1 when above B0). Builds 9232be12fb6b2d9e and dd52ec3ee9418957 (the same server code but a comment and the form's class filter) read 224.4 MiB in the first chromium tier, 225.4, 225.1 and 224.1 in three plain sweeps, 224.9 in the second tier, 226.1, 225.6 and 225.4 in three more sweeps, and 227.2 in the third tier, against the limit 226.16; 227.2 / 1.1 = 206.55, rounded up to 206.6 (+0.5 %, under the 5 % stop), so the limit moves to 227.26 MiB. The measurement method is unchanged. The heap retained after collection (88.9..89.5 MiB, limit 146.19) and the peak RSS (452.5..509.6 MiB, limit 863.5) are within their budgets. Visitor effect: none."
+  ref: [OD-49, R-048, OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-894
+  kind: product
+  test: T-611
+  key: "c1 BUDGET rows works-4040, outputs-2002 and outputs-2003 (raw) of e2e/http/t611-size-budgets.spec.mjs"
+  from: "works-4040 52488, outputs-2002 52436 (B2-local), outputs-2003 62026 (B4-local)"
+  to: "works-4040 52817, outputs-2002 52767, outputs-2003 62407; gzip B0 unchanged (13059, 13024, 16321)"
+  reason: "T-611 c1, R-048. Step 7.2.DU-07 (Form and TextField on antd Form and Input): every SSR page grows by 166 B (antd Input's class tokens on the header search input, a replaced unit, OD-28(c)(b)) and the output and works pages by 272 B more (three more first-load chunk scripts, see AD-890). Those three rows stood at +4.8 % at 7.2.DU-06 and read 55457, 55405 and 65527 B raw (+5.6 to +5.7 %) against the 5 % tolerance; their gzip (+4.6 %) and every other row stay within it. The per-unit size rule of docs/upgrade/records/7.2.md section 3.1 (raw or gzip B0 = the measure over 1.05, rounded up, when over the tolerance): 55457 / 1.05 = 52816.2, 55405 / 1.05 = 52766.7, 65527 / 1.05 = 62406.7, so the B0s rise by +0.63 %, +0.63 % and +0.61 % (under the 5 % stop per unit and since 7.2) and the limits equal the measures. The measurement method is unchanged. Visitor effect: 438 B more HTML on those pages, nothing visible (T-801 0 px). Supersedes AD-891."
   ref: [OD-49, R-048, OD-31]
   step: '7.2.DU-07'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'

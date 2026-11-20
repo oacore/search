@@ -108,21 +108,23 @@ const B0 = {
 // Input), /outputs/[id] +33407, /works/[id] +33409, /outputs/update +33191
 // (also antd's Form: @rc-component/form, which Form.js imports whole with
 // its Field, List and the async validator, and scroll-into-view-if-needed)
+// 7.2.DU07f (the control passes the caller's onChange the browser's event and
+// drops antd's css-var classes): every route +42 over dd52ec3ee9418957.
 const UNIT = {
   link: '7.2.DU-07',
-  build: 'dd52ec3ee9418957',
+  build: 'c9701dede6216ba5',
   routes: {
-    '/': { files: 5, gzip: 1315819 },
-    '/404': { files: 5, gzip: 1316403 },
-    '/_app': { files: 4, gzip: 1315550 },
-    '/_error': { files: 5, gzip: 1316704 },
-    '/data-providers': { files: 7, gzip: 1334548 },
-    '/data-providers/[id]': { files: 11, gzip: 1462045 },
-    '/error-card': { files: 5, gzip: 1316212 },
-    '/outputs/[id]': { files: 15, gzip: 1506659 },
-    '/outputs/update': { files: 10, gzip: 1463859 },
-    '/search': { files: 12, gzip: 1479601 },
-    '/works/[id]': { files: 15, gzip: 1506675 },
+    '/': { files: 5, gzip: 1315861 },
+    '/404': { files: 5, gzip: 1316445 },
+    '/_app': { files: 4, gzip: 1315592 },
+    '/_error': { files: 5, gzip: 1316746 },
+    '/data-providers': { files: 7, gzip: 1334590 },
+    '/data-providers/[id]': { files: 11, gzip: 1462087 },
+    '/error-card': { files: 5, gzip: 1316254 },
+    '/outputs/[id]': { files: 15, gzip: 1506701 },
+    '/outputs/update': { files: 10, gzip: 1463901 },
+    '/search': { files: 12, gzip: 1479643 },
+    '/works/[id]': { files: 15, gzip: 1506717 },
   },
 }
 

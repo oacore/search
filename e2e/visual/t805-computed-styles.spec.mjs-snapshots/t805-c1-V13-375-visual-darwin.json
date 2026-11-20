@@ -2191,7 +2191,7 @@
       "padding-right": "15px",
       "padding-top": "4px",
       "perspective-origin": "171.5px 24px",
-      "transform-origin": null,
+      "transform-origin": "171.5px 24px",
       "unicode-bidi": "normal",
       "width": "343px"
     },
@@ -2226,7 +2226,6 @@
       "row-rule-color": "rgb(117, 117, 117)",
       "text-decoration-color": "rgb(117, 117, 117)",
       "text-emphasis-color": "rgb(117, 117, 117)",
-      "transform-origin": null,
       "unicode-bidi": "normal",
       "width": "100%"
     },
@@ -2290,7 +2289,7 @@
       "text-decoration-color": "rgb(183, 84, 0)",
       "text-emphasis-color": "rgb(183, 84, 0)",
       "top": "0px",
-      "transform-origin": null,
+      "transform-origin": "0px 14px",
       "unicode-bidi": "normal",
       "width": "319px",
       "z-index": "100"
@@ -3791,9 +3790,9 @@
     "body[1]/div[1]/div[1]/main[1]/section[2]/form[1] 48",
     "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/p[1] 49",
     "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1] 50",
-    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/<DU-07>/input[1] 51",
-    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/<DU-07>/span[1] 52",
-    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/<DU-07>/label[1] 53 ::before=\"\"",
+    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/input[1] 51",
+    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/span[1] 52",
+    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/label[1] 53 ::before=\"\"",
     "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/<DU-03>/button[1] 54",
     "body[1]/div[1]/div[1]/main[1]/section[3] 55",
     "body[1]/div[1]/div[1]/main[1]/section[3]/h4[1] 56",

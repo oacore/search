@@ -38,11 +38,15 @@
         {
           "target": [".sort_sort-box > .icon-icon[height=\"24\"][width=\"24\"]"]
         },
+        {
+          "target": [
+            ".styles-prepend > .icon-icon[height=\"24\"][width=\"24\"]"
+          ]
+        },
         { "target": ["<DU-03> img#1"] },
         { "target": ["<DU-03> img#1"] },
         { "target": ["<DU-03> img#1"] },
-        { "target": ["<DU-03> img#1"] },
-        { "target": ["<DU-07> img#1"] }
+        { "target": ["<DU-03> img#1"] }
       ]
     }
   ],
