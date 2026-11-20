@@ -9656,3 +9656,14 @@
   step: '7.2.DU-05'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+- id: AD-877
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-04 unit (7.2.DU-04): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list that follows AD-875)"
+  from: "AD-875's list: 31 entries, four of them external commonjs @oacore/design/lib/elements"
+  to: "28 entries: AD-875's 31 with one external commonjs @oacore/design/lib/elements entry left of four; the other entries unchanged"
+  reason: "T-016 c2. Step 7.2.DU-04 (Card on antd Card.Grid): templates/output (index, card-dropdown, other-versions) and templates/data-provider/meta-box imported only Card from @oacore/design/lib/elements and now import components/common/card, so their server bundles no longer list that external. externals [] (AD-140) holds. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-04'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
