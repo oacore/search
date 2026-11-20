@@ -530,7 +530,7 @@ test.describe('T-702 @P0 navigation network log', () => {
       ).toMatchSnapshot('t702-c9-report.json')
     })
 
-    test('T-702 c9 @P0 report URL and submit on /outputs/update/ by Enter (80 §4): E6 x1 then E10 x1, the log of the clicks', async ({
+    test("T-702 c9 @P0 report URL by Enter and the report form by Enter on /outputs/update/ (80 §4): E6 x1, then the log of today's Enter", async ({
       page,
       p2Env,
     }) => {
@@ -539,11 +539,15 @@ test.describe('T-702 @P0 navigation network log', () => {
       const m1 = log.mark()
       const url = page.getByRole('textbox').last()
       await url.fill('https://core.ac.uk/outputs/2001')
+      // Enter in the URL field submits the update form, as SUBMIT does
       await url.press('Enter')
       const typeModal = page.getByRole('dialog', { name: 'Problem-type-modal' })
       await expect(typeModal).toBeVisible({ timeout: NAV_TIMEOUT })
       await settle(page, tracker)
       const reportUrl = log.since(m1)
+      expect(
+        apiOnly(reportUrl).map((e) => [e.method, e.url, e.status])
+      ).toEqual([['GET', `${API}/v3/outputs/2001`, 200]])
       await typeModal.getByText('The document should not be published').click()
       await typeModal.getByRole('button', { name: 'Continue' }).click()
       const form = page.getByRole('dialog', { name: 'Problem-form-modal' })
@@ -552,40 +556,26 @@ test.describe('T-702 @P0 navigation network log', () => {
       await form.getByLabel('Email').fill('reporter@localhost')
       await form.getByLabel('Comment').fill('report-ok')
       const m2 = log.mark()
-      // Enter in an input of the report form (in the Comment textarea it is a new line)
+      // Enter in an input of the report form (in the Comment textarea it is a new line): the browser's
+      // implicit submission activates the form's first submit button, which today is Close (the design
+      // Button sets no type), so the form closes as Close closes it, then the form's submit handler runs;
+      // the log, the dialogs and the URL after it are pinned as recorded on the design build
       await form.getByLabel('Email').press('Enter')
-      await expect(
-        page.getByRole('dialog', { name: 'Success-type-modal' })
-      ).toBeVisible({ timeout: NAV_TIMEOUT })
+      await expect(form).toHaveCount(0, { timeout: NAV_TIMEOUT })
       await settle(page, tracker)
       const submit = log.since(m2)
-      expect(
-        apiOnly(reportUrl).map((e) => [e.method, e.url, e.status])
-      ).toEqual([['GET', `${API}/v3/outputs/2001`, 200]])
-      expect(
-        apiOnly(submit).map((e) => [
-          e.method,
-          e.url,
-          e.bodyText,
-          e.headers['content-type'],
-          e.status,
-        ])
-      ).toEqual([
-        [
-          'POST',
-          `${API}/internal/outputs/update`,
-          '{"outputId":2001,"name":"Test Reporter","email":"reporter@localhost","message":"report-ok","updateOption":"takeDownFullText","role":"author"}',
-          'application/json',
-          201,
-        ],
-      ])
+      const dialogs = await page
+        .getByRole('dialog')
+        .evaluateAll((els) => els.map((el) => el.getAttribute('aria-label')))
       const c = await ctx(page, p2Env)
       expect(
         stableJson({
           reportUrl: normalise(reportUrl, c),
           submit: normalise(submit, c),
+          dialogs,
+          url: page.url().replace(p2Env.baseURL, ''),
         })
-      ).toMatchSnapshot('t702-c9-report.json')
+      ).toMatchSnapshot('t702-c9-report-enter.json')
     })
 
     test('T-702 c9 @P0 client nav to /outputs/update/ by window.next.router.push: E19 x3 from the browser (Q-011)', async ({

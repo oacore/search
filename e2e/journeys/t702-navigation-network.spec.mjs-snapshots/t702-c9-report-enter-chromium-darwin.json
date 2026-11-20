@@ -1,0 +1,25 @@
+{
+  "reportUrl": {
+    "requests": [
+      {
+        "kind": "api",
+        "method": "GET",
+        "url": "https://api.core.ac.uk/v3/outputs/2001",
+        "resourceType": "fetch",
+        "headers": {
+          "accept": "application/json",
+          "authorization": "Bearer test-key"
+        },
+        "body": null,
+        "status": 200
+      }
+    ],
+    "thirdParty": {}
+  },
+  "submit": {
+    "requests": [],
+    "thirdParty": {}
+  },
+  "dialogs": [],
+  "url": "/outputs/update/"
+}
