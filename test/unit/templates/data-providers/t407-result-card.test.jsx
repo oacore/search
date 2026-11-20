@@ -42,7 +42,14 @@ describe('T-407 @P0 providers result card', () => {
     const title = screen.getByRole('link', { name: props.title })
     expect(title).toBe(heading.children[1])
     expect(title.getAttribute('href')).toBe('/data-providers/86')
-    expect(title.getAttribute('class')).toBe('result-title')
+    // the Link is antd's Typography element since 7.2.DU-05: antd's class
+    // tokens (its prefix and css-var class) beside the app's (OD-28(c)(b))
+    expect(
+      title
+        .getAttribute('class')
+        .split(' ')
+        .filter((token) => !/^(ant-|css-var-)/.test(token))
+    ).toEqual(['result-title'])
     expect(title.hasAttribute('target')).toBe(false)
 
     const list = card.querySelector(':scope > dl.result-metadata')
