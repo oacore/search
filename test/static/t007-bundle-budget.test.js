@@ -80,21 +80,27 @@ const B0 = {
 // /data-providers/[id] +509, /outputs/[id] +535, /outputs/update +935,
 // /search +516, /works/[id] +534 (Card.Grid and the unit in the route
 // chunks of the card consumers; Card.js, with Tabs and Skeleton, not used)
+// was: 7.2.DU-04 (build 6d5e8de688763e28, / 1402851, /search 1427846).
+// 7.2.DU-11 (Popover on antd Popover): over the DU-04 build, /search +23616,
+// /outputs/[id] +23665, /works/[id] +23667 (antd's Popover and Tooltip,
+// @rc-component/tooltip, trigger, motion and portal, and the unit, in two
+// new chunks of the popover routes), /data-providers/[id] +70, the other
+// routes -9 to -12 (the route manifests)
 const UNIT = {
-  link: '7.2.DU-04',
-  build: '6d5e8de688763e28',
+  link: '7.2.DU-11',
+  build: '7cfbc9708ad79783',
   routes: {
-    '/': { files: 5, gzip: 1402851 },
-    '/404': { files: 5, gzip: 1403433 },
-    '/_app': { files: 4, gzip: 1402582 },
-    '/_error': { files: 5, gzip: 1403736 },
-    '/data-providers': { files: 6, gzip: 1416495 },
-    '/data-providers/[id]': { files: 8, gzip: 1427351 },
-    '/error-card': { files: 5, gzip: 1403243 },
-    '/outputs/[id]': { files: 9, gzip: 1430458 },
-    '/outputs/update': { files: 6, gzip: 1409409 },
-    '/search': { files: 7, gzip: 1427846 },
-    '/works/[id]': { files: 9, gzip: 1430471 },
+    '/': { files: 5, gzip: 1402840 },
+    '/404': { files: 5, gzip: 1403424 },
+    '/_app': { files: 4, gzip: 1402571 },
+    '/_error': { files: 5, gzip: 1403725 },
+    '/data-providers': { files: 6, gzip: 1416485 },
+    '/data-providers/[id]': { files: 8, gzip: 1427421 },
+    '/error-card': { files: 5, gzip: 1403234 },
+    '/outputs/[id]': { files: 11, gzip: 1454123 },
+    '/outputs/update': { files: 6, gzip: 1409397 },
+    '/search': { files: 9, gzip: 1451462 },
+    '/works/[id]': { files: 11, gzip: 1454138 },
   },
 }
 
@@ -219,16 +225,40 @@ describe('T-007 @P1 bundle budget (first-load JS gzip per route)', () => {
 // antd's ConfigProvider imports its tooltip UniqueProvider unconditionally and
 // renders it only with `tooltip.unique`, which search never sets; both builds
 // alias it to an empty module (next.config.js), so no client chunk carries
-// the tooltip or @rc-component/trigger's popup stack (7.0 review, OD-49)
+// its unique popup stack (7.0 review, OD-49). From 7.2.DU-11 the Popover unit
+// (antd's Popover, on antd's Tooltip and @rc-component/trigger) brings the
+// tooltip and trigger modules it imports into the client chunks of the
+// popover routes; the list is pinned, and the UniqueProviders stay out
+const POPOVER_STACK = [
+  'node_modules/@rc-component/trigger/es/Popup/Arrow.js',
+  'node_modules/@rc-component/trigger/es/Popup/Mask.js',
+  'node_modules/@rc-component/trigger/es/Popup/PopupContent.js',
+  'node_modules/@rc-component/trigger/es/Popup/index.js',
+  'node_modules/@rc-component/trigger/es/context.js',
+  'node_modules/@rc-component/trigger/es/hooks/useAction.js',
+  'node_modules/@rc-component/trigger/es/hooks/useAlign.js',
+  'node_modules/@rc-component/trigger/es/hooks/useDelay.js',
+  'node_modules/@rc-component/trigger/es/hooks/useOffsetStyle.js',
+  'node_modules/@rc-component/trigger/es/hooks/useWatch.js',
+  'node_modules/@rc-component/trigger/es/hooks/useWinClick.js',
+  'node_modules/@rc-component/trigger/es/index.js',
+  'node_modules/@rc-component/trigger/es/util.js',
+  'node_modules/antd/es/tooltip/PurePanel.js',
+  'node_modules/antd/es/tooltip/hook/useMergedArrow.js',
+  'node_modules/antd/es/tooltip/index.js',
+  'node_modules/antd/es/tooltip/style/index.js',
+  'node_modules/antd/es/tooltip/util.js',
+]
 describe('T-007 @P1 antd modules left out of the client chunks', () => {
-  test('T-007 @P1 no client chunk source map lists @rc-component/trigger or antd/es/tooltip', () => {
+  test("T-007 @P1 the client chunks list only the Popover unit's @rc-component/trigger and antd/es/tooltip modules, no UniqueProvider", () => {
     const build = openBuild(buildDirs('T-007'))
     const listed = [...bundledSources(build, build.clientScripts())]
       .filter((p) =>
         /node_modules\/(@rc-component\/trigger|antd\/es\/tooltip)\//.test(p)
       )
       .sort(byCodePoint)
-    expect(listed).toEqual([])
+    expect(listed).toEqual([...POPOVER_STACK].sort(byCodePoint))
+    expect(listed.filter((p) => /UniqueProvider/.test(p))).toEqual([])
   })
 })
 

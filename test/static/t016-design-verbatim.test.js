@@ -513,6 +513,9 @@ describe('T-016 @P0 vendored design', () => {
     // card-dropdown, other-versions) and templates/data-provider/meta-box
     // imported only Card from @oacore/design/lib/elements and now import
     // components/common/card: three of those externals go (AD-877)
+    // 7.2.DU-11 (Popover on antd Popover): modules/dropdown imported only
+    // Popover from @oacore/design/lib/modules and now imports
+    // components/common/popover: two of those externals go (AD-879)
     expect([...server.bundled].sort()).toEqual(
       [
         'webpack://search/external commonjs "@oacore/design"',
@@ -526,14 +529,12 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design"',
-        'webpack://search/external commonjs "@oacore/design/lib/modules"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib"',
-        'webpack://search/external commonjs "@oacore/design/lib/modules"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib/elements"',
@@ -545,7 +546,7 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
       ].sort()
     ) // AD-061, AD-201, AD-844, AD-845, AD-851, AD-853, AD-868, AD-872,
-    // AD-875, AD-877
+    // AD-875, AD-877, AD-879
     expect(server.externals).toEqual([]) // AD-140
   }, 300000)
 

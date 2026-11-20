@@ -9679,3 +9679,14 @@
   step: '7.2.DU-04'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+- id: AD-879
+  kind: product
+  test: T-016
+  key: "c2 server bundles after the DU-11 unit (7.2.DU-11): the design sources counted as bundled (test/static/t016-design-verbatim.test.js: the list that follows AD-877)"
+  from: "AD-877's list: 28 entries, three of them external commonjs @oacore/design/lib/modules"
+  to: "26 entries: AD-877's 28 with one external commonjs @oacore/design/lib/modules entry left of three; the other entries unchanged"
+  reason: "T-016 c2. Step 7.2.DU-11 (Popover on antd Popover): modules/dropdown imported only Popover from @oacore/design/lib/modules and now imports components/common/popover, so the two server bundles that listed it through modules/dropdown no longer do (the search page keeps it for the vendored Modal of the CSV download). externals [] (AD-140) holds. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.2.DU-11'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
