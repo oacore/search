@@ -25,8 +25,14 @@
     },
     {
       "du": "DU-04",
-      "root": ".card-container-11P0y:not(.popover-content-3mgoY):not(.fieldset-box-item-2sAPu)",
+      "root": ".card-container-11P0y:not(.fieldset-box-item-2sAPu)",
       "selfOnly": true,
+      "portals": []
+    },
+    {
+      "du": "DU-11",
+      "root": "[data-tippy-root]",
+      "self": true,
       "portals": []
     }
   ]
