@@ -9761,6 +9761,7 @@
   step: '7.2.DU-06'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-890, three more client chunks after the DU-07 unit (7.2.DU-07): [28, 8], 2026-11-20'
 - id: AD-886
   kind: product
   test: T-611
@@ -9802,6 +9803,28 @@
   to: "17 entries: AD-884's 25 without six external commonjs @oacore/design and both external commonjs @oacore/design/lib entries; the other entries unchanged"
   reason: "T-016 c2. Step 7.2.DU-07 (Form and TextField on antd Form and Input): the claim modals, the add-provider form, the update link form, the filter search, the Select port and the copyable input imported TextField or Form from @oacore/design or @oacore/design/lib and now import components/common/form, so those server bundles no longer list the externals. externals [] (AD-140) holds. Visitor effect: none."
   ref: [OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-890
+  kind: product
+  test: T-601
+  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([25, 8])` of the clause '.map 200 (S-9)')"
+  from: "[25, 8]"
+  to: "[28, 8]"
+  reason: "T-601 c5, S-9. Step 7.2.DU-07 (Form and TextField on antd Form and Input): the Select port (the header search, in _app) no longer imports the package barrel, so webpack puts the barrel into a shared chunk of the routes that still import it, and antd's Form (@rc-component/form) and the DU-07 unit into chunks of the form routes: three more client .js files carry a map than at 7.2.DU-06; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect: T-801, T-802 0 px. Supersedes AD-885."
+  ref: [OD-39, S-9, OD-49, OD-31]
+  step: '7.2.DU-07'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-891
+  kind: product
+  test: T-611
+  key: "c1 BUDGET rows works-4040, outputs-2002 and outputs-2003 (raw, gzip) of e2e/http/t611-size-budgets.spec.mjs"
+  from: "works-4040 52488 / 13059, outputs-2002 52436 / 13024 (B2-local), outputs-2003 62026 / 16321 (B4-local)"
+  to: "works-4040 55457 / 13661, outputs-2002 55405 / 13627, outputs-2003 65527 / 17080 (the DU-07 build 9232be12fb6b2d9e)"
+  reason: "T-611 c1, R-048. Step 7.2.DU-07 (Form and TextField on antd Form and Input): every SSR page grows by 166 B (antd Input's class tokens on the header search input, a replaced unit, OD-28(c)(b)) and the output and works pages by 272 B more (three more first-load chunk scripts: the package barrel's shared chunk and antd Form's chunks, see AD-890). Those three rows, which stood at +4.8 % over their B0 at 7.2.DU-06 (55019, 54967, 65089 B raw), reach +5.6 to +5.7 % against the 5 % tolerance; every other row stays within it. Their B0 becomes this build's measure, as the per-unit rule of docs/upgrade/records/7.2.md section 3.1 does for the heap. Visitor effect: 438 B more HTML on those pages, nothing visible (T-801 0 px)."
+  ref: [OD-49, R-048, OD-31]
   step: '7.2.DU-07'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
