@@ -9820,6 +9820,7 @@
   step: '7.2.DU-07'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-897, one more client chunk after the DU-15 unit (7.2.DU-15): [29, 8], 2026-11-20'
 - id: AD-891
   kind: product
   test: T-611
@@ -9843,6 +9844,7 @@
   step: '7.2.DU-07'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-899, the shared barrel chunk numbered 1 after the DU-15 unit (7.2.DU-15), 2026-11-20'
 - id: AD-893
   kind: product
   test: T-611
@@ -9865,6 +9867,7 @@
   step: '7.2.DU-07'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-898, the per-unit size rule after 7.2.DU-15: raw B0 = the DU-15 measure over 1.05, 2026-11-20'
 - id: AD-895
   kind: product
   test: T-016
@@ -9884,6 +9887,39 @@
   to: "cookies-provider.js and use-cookies.js -> <unmapped:static/chunks/1-<hash>.js:56554>; the header edge unchanged"
   reason: "T-016 c4. Step 7.2.DU-15: the report form no longer imports the package barrel (Fieldset now comes from components/common/fieldset), so the barrel's shared chunk, now loaded by the SearchResult port's routes only, is numbered 1. The two cookie modules' unmapped require (the same module id, 56554) sits in it. The edge set and the resolution are unchanged. Supersedes AD-888. Visitor effect: none."
   ref: [OD-31]
+  step: '7.2.DU-15'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-897
+  kind: product
+  test: T-601
+  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([28, 8])` of the clause '.map 200 (S-9)')"
+  from: "[28, 8]"
+  to: "[29, 8]"
+  reason: "T-601 c5, S-9. Step 7.2.DU-15 (Fieldset on antd Radio.Group): webpack puts antd's Radio.Group (with the Radio modules group.js imports, @rc-component/checkbox) and the unit into a new client chunk of the routes with a Fieldset (search, outputs, works), one more client .js file with a map than at 7.2.DU-07; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect: T-801, T-802 0 px. Supersedes AD-890."
+  ref: [OD-39, S-9, OD-49, OD-31]
+  step: '7.2.DU-15'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-898
+  kind: product
+  test: T-611
+  key: "c1 BUDGET rows works-4040, outputs-2002 and outputs-2003 (raw) of e2e/http/t611-size-budgets.spec.mjs"
+  from: "works-4040 52817, outputs-2002 52767, outputs-2003 62407 (AD-894)"
+  to: "works-4040 52953, outputs-2002 52903, outputs-2003 62543; gzip B0 unchanged (13059, 13024, 16321)"
+  reason: "T-611 c1, R-048. Step 7.2.DU-15 (Fieldset on antd Radio.Group): the output and works pages carry one more first-load chunk script (the new Fieldset chunk, see AD-897), +143 B raw. Those three rows stood at their limits after 7.2.DU-07 and read 55600, 55548 and 65670 B raw against the 5 % tolerance; their gzip and every other row stay within it. The per-unit size rule of docs/upgrade/records/7.2.md section 3.1: 55600 / 1.05 = 52952.4, 55548 / 1.05 = 52902.9, 65670 / 1.05 = 62542.9, so the B0s rise by +0.26 % each (under the 5 % stop per unit; +0.83 % to +0.89 % since 7.2) and the limits equal the measures. The measurement method is unchanged. Visitor effect: 143 B more HTML on those pages, nothing visible (T-801 0 px). Supersedes AD-894."
+  ref: [OD-49, R-048, OD-31]
+  step: '7.2.DU-15'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-899
+  kind: product
+  test: T-601
+  key: "c5 the sources without content of each client map on Next 14.2 (e2e/http/t601-route-matrix.spec.mjs, withoutContent)"
+  from: "the react-cookie entry on chunks/52-<hash>.js.map (AD-892)"
+  to: "the same, with the react-cookie entry on chunks/1-<hash>.js.map"
+  reason: "T-601 c5, S-9, OD-42. Step 7.2.DU-15 (Fieldset on antd Radio.Group): the report form no longer imports the package barrel, so the barrel's shared chunk (with the empty react-cookie types module it reaches) is numbered 1 (AD-896). The module has no content in either place; every app and package source keeps its content and every map is still served 200 JSON. Framework detail (chunk graph), no visitor effect. Supersedes AD-892."
+  ref: [OD-39, S-9, OD-42, OD-31]
   step: '7.2.DU-15'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
