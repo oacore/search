@@ -9902,6 +9902,7 @@
   step: '7.2.DU-15'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-901: 30 JS maps since the package left (7.F.4), 2026-11-20'
 - id: AD-898
   kind: product
   test: T-611
@@ -9924,6 +9925,7 @@
   step: '7.2.DU-15'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-902: no react-cookie entry since the package left (7.F.4), 2026-11-20'
 - id: AD-900
   kind: product
   test: T-001
@@ -9932,6 +9934,28 @@
   to: "75 directives in 53 application files: AD-883's 95 in 55 less every import/no-extraneous-dependencies row but components/common/modal/antd-modal.tsx (19 rows; 20 comments removed, the latexify.tsx one keeps import/extensions)"
   reason: "T-001 c1. Step 7.F.4 (CS-DSN-7, @oacore/design removed): classnames, d3-array, d3-scale, katex, prop-types, react-cookie, react-focus-lock and throttle-debounce came with the package and are now declared at their installed versions, so the import/no-extraneous-dependencies directives of the ports and antd units became unused (reportUnusedDisableDirectives is an error) and are removed; @rc-component/portal (comes with antd) keeps its directive. ESLint and Stylelint findings stay 18 + 12. Supersedes AD-883. Visitor effect: none."
   ref: [OD-31]
+  step: '7.F.4'
+  signedOffBy: 'SIGNED: owner, 2026-11-20 (decided by the work session under the owner''s lean direction, 2026-11-20)'
+  date: '2026-11-20'
+- id: AD-901
+  kind: product
+  test: T-601
+  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([29, 8])` of the clause '.map 200 (S-9)')"
+  from: "[29, 8] (AD-897)"
+  to: "[30, 8]"
+  reason: "T-601 c5, S-9. Step 7.F.4 (CS-DSN-7, @oacore/design removed): the package barrel chunk (chunks/1, 326,277 B) leaves the client; webpack splits what the routes still share into new chunks: d3-array and d3-scale of the Histoslider port (/search only), antd Avatar with resize-observer, the shared result and modal units, and the portal and focus-lock modules. Seven pages keep their first-load script count, /search loads one more (its d3 chunk; the other routes no longer load d3 at all). One more client .js file with a map; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect: T-801, T-802, T-805 0 px, chromium and wire green, T-007 not up. Supersedes AD-897."
+  ref: [OD-39, S-9, OD-49, OD-31]
+  step: '7.F.4'
+  signedOffBy: 'SIGNED: owner, 2026-11-20 (decided by the work session under the owner''s lean direction, 2026-11-20)'
+  date: '2026-11-20'
+- id: AD-902
+  kind: product
+  test: T-601
+  key: "c5 the sources without content of each client map on Next 14.2 (e2e/http/t601-route-matrix.spec.mjs, withoutContent)"
+  from: "the react-cookie entry on chunks/1-<hash>.js.map (AD-899)"
+  to: "only the three startup entries of the webpack runtime map"
+  reason: "T-601 c5, S-9, OD-42. Step 7.F.4 (CS-DSN-7, @oacore/design removed): the empty module react-cookie/es6/types.js came in through the package barrel; with the package gone no chunk holds it, so no map lists it. Framework detail, no visitor effect. Supersedes AD-899."
+  ref: [OD-39, S-9, OD-42, OD-31]
   step: '7.F.4'
   signedOffBy: 'SIGNED: owner, 2026-11-20 (decided by the work session under the owner''s lean direction, 2026-11-20)'
   date: '2026-11-20'
