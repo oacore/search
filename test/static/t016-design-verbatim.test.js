@@ -544,7 +544,8 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
       ].sort()
-    ) // AD-061, AD-201, AD-844, AD-845, AD-851, AD-853, AD-868, AD-872, AD-875, AD-877
+    ) // AD-061, AD-201, AD-844, AD-845, AD-851, AD-853, AD-868, AD-872,
+    // AD-875, AD-877
     expect(server.externals).toEqual([]) // AD-140
   }, 300000)
 
