@@ -2,16 +2,16 @@
 // design-unit state of the harness page (test/harness-pages/[state].jsx, built only into the harness
 // variant: `npm run build:parity -- --variant harness`, served by `npm run e2e:up -- --run <id> --variant
 // harness`; never in the parity build, T-011 c3) is captured pixel-exact (e2e/fixtures/pixel-exact.mjs).
-// c1 the harness build serves the states with IMPL (app env `IMPL`, default design; this spec reads the
-//    expected value from its own env `IMPL`) and only through the allow-all proxy;
-// c2 each state of IMPL equals the package capture (IMPL=design) at 0 px: the copy (W0.5, W5), each port
-//    (7.1) and each antd unit (7.2) are compared with the same files. Captures are recorded only with
-//    IMPL=design (`npm run e2e:record -- --run <id> --provisional --project visual -g 'T-802'`; host
-//    baseline on this machine until B0);
+// c1 the harness build serves the states with IMPL=antd (the app's ports and antd units; app env `IMPL`
+//    unset or antd, and so this spec's env `IMPL`) and only through the allow-all proxy;
+// c2 each state equals the package capture at 0 px: the copy (W0.5, W5), each port (7.1) and each antd
+//    unit (7.2) were compared with the same files. The captures were recorded with IMPL=design (the
+//    installed package) and are frozen since 7.F, which retired the package run (80 §5 item 1): nothing
+//    records them;
 // c3 the DU-08 edge states: 0, 1, 11 options, a long option, an empty query (menu open, both widths).
-// DU-09 since 7.1.12: the client build resolves the vendored header.js to the port
-// (next.config.js), so the IMPL=design states du-09-bar-* run the port's code on the client and
-// IMPL=design equals the port there; DU-09's evidence is the frozen 7.0 captures (c2) and T-417 c1.
+// DU-09 since 7.1.12: the client build resolves the vendored header.js to the port (next.config.js), so
+// the package captures du-09-bar-* were taken with the port's code on the client; DU-09's evidence is the
+// frozen 7.0 captures (c2) and T-417 c1.
 // CASCADE (7.2, antd's CSS in old browsers; records/7.2.md): `nolayer` deletes every @layer block and
 // statement, as the .browserslistrc versions without cascade layers drop them; `nowhere` also deletes every
 // style rule with a :where() selector, as the versions without :where() drop it. Unset, nothing is deleted.
@@ -44,7 +44,10 @@ import { test, expect, setFixedTime } from '../fixtures/guard.mjs'
 import { expectPixelExact } from '../fixtures/pixel-exact.mjs'
 import { spriteCheck, useBox } from '../fixtures/visual-ready.mjs'
 
-const IMPL = process.env.IMPL || 'design'
+// the one implementation left (7.F): the package run (IMPL=design) is retired
+const IMPL = 'antd'
+if ((process.env.IMPL || IMPL) !== IMPL)
+  throw new Error(`T-802: unknown IMPL ${process.env.IMPL} (only ${IMPL})`)
 const CASCADE = process.env.CASCADE || ''
 if (!['', 'nolayer', 'nowhere'].includes(CASCADE))
   throw new Error(`T-802: unknown CASCADE ${CASCADE}`)
@@ -587,7 +590,7 @@ const expectNoRuntimeSheets = async (page) => {
 }
 
 // CONTENTS: the antd roots lose display: contents (and with `bare` their own class tokens); the count goes to
-// an annotation, and a DU-21 state of IMPL=antd must have had one, a DU-13 state at least one, a DU-11 state
+// an annotation, and a DU-21 state must have had one, a DU-13 state at least one, a DU-11 state
 // the open popover's three, a DU-06 state the open modal's five (root, wrapper, panel, container, body), the
 // DU-07 status state the progress addon's spinner
 const dropContents = async (page, c) => {
@@ -611,24 +614,26 @@ const dropContents = async (page, c) => {
     type: 'contents',
     description: `${CONTENTS} ${n}`,
   })
-  if (IMPL === 'antd' && c.id.startsWith('du-21-'))
+  if (c.id.startsWith('du-21-'))
     expect(n, `${CONTENTS}: antd roots without display: contents`).toBe(1)
-  if (IMPL === 'antd' && c.id.startsWith('du-13-'))
+  if (c.id.startsWith('du-13-'))
     expect(
       n,
       `${CONTENTS}: antd roots without display: contents`
     ).toBeGreaterThanOrEqual(1)
-  if (IMPL === 'antd' && c.id.startsWith('du-11-'))
+  if (c.id.startsWith('du-11-'))
     expect(n, `${CONTENTS}: antd roots without display: contents`).toBe(3)
-  if (IMPL === 'antd' && c.id.startsWith('du-06-'))
+  if (c.id.startsWith('du-06-'))
     expect(n, `${CONTENTS}: antd roots without display: contents`).toBe(5)
-  if (IMPL === 'antd' && c.id === 'du-07-text-field-status')
+  if (c.id === 'du-07-text-field-status')
     expect(n, `${CONTENTS}: antd roots without display: contents`).toBe(1)
 }
 
 async function captureState(page, p2Env, c, width) {
-  if (process.env.RECORD === '1' && (IMPL !== 'design' || CONTENTS))
-    throw new Error('T-802: captures are recorded only with IMPL=design')
+  if (process.env.RECORD === '1')
+    throw new Error(
+      'T-802: the package captures are frozen (7.F); nothing records them'
+    )
   const root = await openState(page, p2Env, c, width)
   await act(page, c)
   await settleAnimations(page)
@@ -650,7 +655,7 @@ test.describe('T-802 @P0 component visuals', () => {
   }) => {
     // the harness variant of the build (the parity build has no harness page)
     expect(p2Env.build.variant).toBe('harness')
-    expect((p2Env.appEnv && p2Env.appEnv.IMPL) || 'design').toBe(IMPL)
+    expect((p2Env.appEnv && p2Env.appEnv.IMPL) || IMPL).toBe(IMPL)
     await routeAssets(page, p2Env)
     const res = await page.goto(harnessURL(p2Env, 'index'))
     expect(res.status()).toBe(200)

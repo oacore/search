@@ -1,74 +1,72 @@
 // T-417 implementation loader (P0-07). The design contract is one census run
-// against an implementation of the 23 design components, `useCookie` and
-// `classNames`. IMPL selects it: `design` = the installed @oacore/design
-// package, loaded through the exact import paths the app uses
-// (findings/04 §1a). The copy (W0.5, W5), each port (7.1) and each antd unit
-// (7.2) add their own entry here and must give a census identical to the
-// package reference recorded by `RECORD=1` (T-417 c3).
-const IMPLS = {
-  design: () => {
-    const root = require('@oacore/design')
-    const lib = require('@oacore/design/lib')
-    const elements = require('@oacore/design/lib/elements')
-    const modules = require('@oacore/design/lib/modules')
-    const utils = require('@oacore/design/lib/utils')
-    const classNamesModule = require('@oacore/design/lib/utils/class-names')
-    const iconModule = require('@oacore/design/lib/elements/icon')
-    const logoModule = require('@oacore/design/lib/elements/logo')
-    return {
-      name: 'design',
-      // the compiled package: its CSS (60 §6 rows 5, 6, 11, 15), its own
-      // icon config (row 16) and the files the server runs
-      root: require('path').dirname(
-        require.resolve('@oacore/design/package.json')
-      ),
-      // every import path of the app, for the identity checks of c1
-      paths: {
-        '@oacore/design': root,
-        '@oacore/design/lib': lib,
-        '@oacore/design/lib/elements': elements,
-        '@oacore/design/lib/modules': modules,
-        '@oacore/design/lib/utils': utils,
-        '@oacore/design/lib/utils/class-names': classNamesModule,
-        '@oacore/design/lib/elements/icon': iconModule,
-        '@oacore/design/lib/elements/logo': logoModule,
-      },
-      // the 23 components (findings/04 §0) as the app imports them
-      components: {
-        Button: root.Button,
-        Card: root.Card,
-        Cookies: root.Cookies,
-        CookiesProvider: root.CookiesProvider,
-        DataProviderLogo: root.DataProviderLogo,
-        DesignProvider: root.DesignProvider,
-        ExpandableList: root.ExpandableList,
-        Fieldset: root.Fieldset,
-        Footer: root.Footer,
-        Form: root.Form,
-        Header: root.Header,
-        Histoslider: elements.Histoslider,
-        Icon: root.Icon,
-        Link: root.Link,
-        LoadingBar: root.LoadingBar,
-        MathMarkdown: elements.MathMarkdown,
-        MetadataList: root.MetadataList,
-        Modal: root.Modal,
-        Popover: modules.Popover,
-        ProgressSpinner: elements.ProgressSpinner,
-        SearchResult: root.SearchResult,
-        Select: root.Select,
-        TextField: root.TextField,
-      },
-      useCookie: root.useCookie,
-      // both shapes (60 §6 row 13): the namespace of `/lib/utils` and the
-      // default class of `/lib/utils/class-names`
-      classNamesNamespace: utils.classNames,
-      classNamesDefault: classNamesModule.default,
-    }
-  },
+// against the implementation of the 23 design components, `useCookie` and
+// `classNames` the app uses: the 7.1 ports and the 7.2 antd units, through
+// the import paths the app uses (findings/04 §1a). Its census must equal the
+// package reference recorded before 7.1 (T-417 c3). The package run
+// (IMPL=design) and the separate port run were retired at 7.F (80 §5 item 1);
+// the installed package still gives the import paths and files no unit
+// replaces (its CSS, icon config and the barrels).
+const base = () => {
+  const root = require('@oacore/design')
+  const lib = require('@oacore/design/lib')
+  const elements = require('@oacore/design/lib/elements')
+  const modules = require('@oacore/design/lib/modules')
+  const utils = require('@oacore/design/lib/utils')
+  const classNamesModule = require('@oacore/design/lib/utils/class-names')
+  const iconModule = require('@oacore/design/lib/elements/icon')
+  const logoModule = require('@oacore/design/lib/elements/logo')
+  return {
+    // the compiled package: its CSS (60 §6 rows 5, 6, 11, 15), its own
+    // icon config (row 16) and the files the server runs
+    root: require('path').dirname(
+      require.resolve('@oacore/design/package.json')
+    ),
+    // every import path of the app, for the identity checks of c1
+    paths: {
+      '@oacore/design': root,
+      '@oacore/design/lib': lib,
+      '@oacore/design/lib/elements': elements,
+      '@oacore/design/lib/modules': modules,
+      '@oacore/design/lib/utils': utils,
+      '@oacore/design/lib/utils/class-names': classNamesModule,
+      '@oacore/design/lib/elements/icon': iconModule,
+      '@oacore/design/lib/elements/logo': logoModule,
+    },
+    // the 23 components (findings/04 §0) as the app imports them
+    components: {
+      Button: root.Button,
+      Card: root.Card,
+      Cookies: root.Cookies,
+      CookiesProvider: root.CookiesProvider,
+      DataProviderLogo: root.DataProviderLogo,
+      DesignProvider: root.DesignProvider,
+      ExpandableList: root.ExpandableList,
+      Fieldset: root.Fieldset,
+      Footer: root.Footer,
+      Form: root.Form,
+      Header: root.Header,
+      Histoslider: elements.Histoslider,
+      Icon: root.Icon,
+      Link: root.Link,
+      LoadingBar: root.LoadingBar,
+      MathMarkdown: elements.MathMarkdown,
+      MetadataList: root.MetadataList,
+      Modal: root.Modal,
+      Popover: modules.Popover,
+      ProgressSpinner: elements.ProgressSpinner,
+      SearchResult: root.SearchResult,
+      Select: root.Select,
+      TextField: root.TextField,
+    },
+    useCookie: root.useCookie,
+    // both shapes (60 §6 row 13): the namespace of `/lib/utils` and the
+    // default class of `/lib/utils/class-names`
+    classNamesNamespace: utils.classNames,
+    classNamesDefault: classNamesModule.default,
+  }
 }
 
-// `port` = the package with the 7.1 ports in place of their units, through
+// the ports = the package with the 7.1 ports in place of their units, through
 // the paths the app now imports them from: DU-01 classNames
 // (components/common/class-names/namespace and components/common/class-names),
 // DU-02 Icon (components/common/icon, in place of Icon in every barrel and of
@@ -87,8 +85,8 @@ const IMPLS = {
 // Select (components/common/select), DU-09 Header (components/layout/header)
 // and DU-10 DesignProvider (components/layout/design-provider), in place of
 // them in every barrel (one context, 60 §8 trap 9)
-IMPLS.port = () => {
-  const design = IMPLS.design()
+const ports = () => {
+  const design = base()
   const classNamesNamespace = require('components/common/class-names/namespace')
   const classNamesModule = require('components/common/class-names')
   const iconModule = require('components/common/icon')
@@ -126,7 +124,6 @@ IMPLS.port = () => {
   }
   return {
     ...design,
-    name: 'port',
     paths: {
       ...design.paths,
       '@oacore/design': root,
@@ -178,7 +175,7 @@ IMPLS.port = () => {
   }
 }
 
-// `antd` = the ports with the 7.2 antd units in place of theirs, through the
+// antd = the ports with the 7.2 antd units in place of theirs, through the
 // paths the app imports them from: DU-21 ProgressSpinner on antd Spin
 // (components/common/progress-spinner, in place of ProgressSpinner in every
 // barrel), DU-13 DataProviderLogo on antd Avatar
@@ -194,8 +191,8 @@ IMPLS.port = () => {
 // and Input (components/common/form, in place of Form and TextField in every
 // barrel) and DU-15 Fieldset on antd Radio.Group (components/common/fieldset,
 // in place of Fieldset in every barrel)
-IMPLS.antd = () => {
-  const port = IMPLS.port()
+const antd = () => {
+  const port = ports()
   const ProgressSpinner = require('components/common/progress-spinner').default
   const DataProviderLogo =
     require('components/common/data-provider-logo').default
@@ -267,19 +264,22 @@ IMPLS.antd = () => {
   }
 }
 
-const IMPL_NAMES = Object.keys(IMPLS)
+// T417_IMPL may only name the one implementation left
+const IMPL = 'antd'
 
-const implName = (env = process.env) => env.T417_IMPL || 'design'
-
-const loadImpl = (name = implName()) => {
-  if (!IMPLS[name]) {
+const implName = (env = process.env) => {
+  const name = env.T417_IMPL || IMPL
+  if (name !== IMPL) {
     throw new Error(
-      `T-417: unknown implementation "${name}" (known: ${IMPL_NAMES.join(
-        ', '
-      )})`
+      `T-417: unknown implementation "${name}" (only ${IMPL}; the package and port runs were retired at 7.F)`
     )
   }
-  return IMPLS[name]()
+  return name
 }
 
-module.exports = { loadImpl, implName, IMPL_NAMES }
+const loadImpl = (name = implName()) => {
+  implName({ T417_IMPL: name })
+  return antd()
+}
+
+module.exports = { loadImpl, implName }

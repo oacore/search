@@ -1,8 +1,8 @@
 // T-417 (41 E; R-024, R-025, R-056, R-075; Q-047, Q-068, Q-072, Q-090): the
 // design contract of the 23 @oacore/design components the app imports, plus
-// `useCookie` and `classNames` (findings/04 §0), on the implementation IMPL
-// (T417_IMPL, default `design` = the installed 5.0.74 package; see
-// lib/P0-07/impl.js).
+// `useCookie` and `classNames` (findings/04 §0), on the implementation the app
+// uses: the 7.1 ports and the 7.2 antd units (lib/P0-07/impl.js; the package
+// run, IMPL=design, was retired at 7.F, 80 §5 item 1).
 // c1 DOM and classes of every unit state (lib/P0-07/units.jsx: the styleguide
 //    props of findings/04 §5 and the app's call shapes), the statics, both
 //    classNames shapes, useCookie, the 60 §6 preserved behaviours and the E22
@@ -12,10 +12,11 @@
 //    DOM mutations, focus, URL and navigation intents, network,
 //    checkValidity() (lib/P0-07/census.js).
 // c3 the package census is the reference for the copy (W0.5, W5), each port
-//    (7.1) and each antd unit (7.2): it is recorded per component under
-//    lib/P0-07/reference/ (RECORD=1, IMPL=design only) and a second census in a
-//    fresh module registry reproduces it exactly. With another IMPL every c1,
-//    c2 and c4 comparison below is that implementation against the package.
+//    (7.1) and each antd unit (7.2): it was recorded per component under
+//    lib/P0-07/reference/ from the installed 5.0.74 package and is frozen since
+//    7.F (nothing records it); a second census in a fresh module registry
+//    reproduces it exactly. Every c1, c2 and c4 comparison below is the
+//    implementation against the package reference.
 // c4 overlays (modal, select, popover, header dropdown) open: window blur,
 //    scroll by 100 px, resize by +1 and -1 px: DOM mutations, focus, network.
 // Every unit census runs in its own fresh module registry
@@ -98,30 +99,9 @@ const computeCensus = (name) =>
     return engine.unitCensus(unit, freshImpl, { server })
   })
 
-const referenceDocument = (result) => ({
-  schema: reference.SCHEMA,
-  impl: 'design',
-  package: reference.packageIdentity(),
-  du: result.du,
-  name: result.name,
-  states: result.states,
-  overlay: result.overlay,
-})
-
+// the package reference is frozen (7.F): no run records it
 const censusOf = (name) => {
-  if (!censusCache.has(name)) {
-    censusCache.set(
-      name,
-      computeCensus(name).then((result) => {
-        if (reference.recording()) {
-          if (IMPL !== 'design')
-            throw new Error('T-417: RECORD=1 is only allowed with IMPL=design')
-          reference.write(name, referenceDocument(result))
-        }
-        return result
-      })
-    )
-  }
+  if (!censusCache.has(name)) censusCache.set(name, computeCensus(name))
   return censusCache.get(name)
 }
 
@@ -265,8 +245,6 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
         const result = await censusOf(name)
         const ref = reference.read(name)
         expect(ref.impl).toBe('design')
-        if (IMPL === 'design')
-          expect(ref.package).toEqual(reference.packageIdentity())
         expect(Object.keys(result.states)).toEqual(Object.keys(unit.states))
         expect(staticPart(result.states)).toEqual(staticPart(ref.states))
       })
