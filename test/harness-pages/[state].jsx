@@ -57,6 +57,7 @@ import AntdCard from 'components/common/card'
 import AntdPopover from 'components/common/popover'
 import AntdModal from 'components/common/modal'
 import AntdForm, { TextField as AntdTextField } from 'components/common/form'
+import AntdFieldset from 'components/common/fieldset'
 import filterStyles from 'modules/filters/styles.module.css'
 
 const DESIGN = {
@@ -116,7 +117,8 @@ const IMPLS = {
 // components/common/card, DU-11 Popover on antd Popover:
 // components/common/popover, DU-06 Modal on antd Modal:
 // components/common/modal, DU-07 Form and TextField on antd Form and Input:
-// components/common/form). The SearchResult port renders the DU-13 unit
+// components/common/form, DU-15 Fieldset on antd Radio.Group:
+// components/common/fieldset). The SearchResult port renders the DU-13 unit
 // since 7.2.DU-13, so the du-16 logos are the antd unit in `port` and `antd`;
 // the ports (Header, Select, ExpandableList, Cookies) render the DU-03 unit
 // since 7.2.DU-03
@@ -131,6 +133,7 @@ IMPLS.antd = {
   Modal: AntdModal,
   Form: AntdForm,
   TextField: AntdTextField,
+  Fieldset: AntdFieldset,
 }
 
 // the 30 icon ids of T-418: the app's 20 and the rendered design units' 14

@@ -29,6 +29,10 @@
 // runtime injects none of their rules and the CSS holds none; the form and
 // the control keep antd's class tokens but not its hash class, and the
 // design CSS draws them
+// DU-15 Fieldset: Radio.Group, button option type, solid, paths only: the
+// runtime injects none of its rules and the CSS holds none; the boxes keep
+// antd's group tokens but not its hash or css-var classes, and the design CSS
+// draws them
 module.exports = (h) => [
   h('spin', { key: 'du-21' }),
   h('avatar', { key: 'du-13' }),
@@ -60,4 +64,10 @@ module.exports = (h) => [
   ),
   h('form', { key: 'du-07', component: false, pathOnly: true }, 'x'),
   h('input', { key: 'du-07-input', pathOnly: true }),
+  h('radio/group', {
+    key: 'du-15',
+    optionType: 'button',
+    buttonStyle: 'solid',
+    pathOnly: true,
+  }),
 ]
