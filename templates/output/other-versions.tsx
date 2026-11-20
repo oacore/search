@@ -1,8 +1,9 @@
 import React from 'react'
-import { Card } from '@oacore/design/lib/elements'
 
 import styles from './styles.module.css'
 import CardDropdown from './card-dropdown'
+
+import Card from 'components/common/card'
 
 const OtherVersions = ({ outputs, metadata, useOtherVersions }: any) => (
   <Card className={styles.boxes} variant="outlined">

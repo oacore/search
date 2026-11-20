@@ -21,6 +21,10 @@
 // callers pass to a Link (the Cookies and Footer ports, SearchResult's repository link, authors-box,
 // data-providers result card, output card-dropdown and update links, the search logos). An <a> matched by the
 // design side is the same element with the same classes in both trees, so it opens the unit in both.
+// DU-04 (Card on antd Card.Grid) is a self entry on the design's card class, which the design element and
+// antd's element both carry (every Card of the app and its ports; the statics stay the design's elements). The
+// vendored Popover's and Fieldset's cards (`popover-content`, `fieldset-box-item`) are left out: they stay the
+// design's Card until their units, so they are compared in full.
 // plus `"rcPortalDefault": true` where the unit leaves @rc-component/portal's unused default container (an
 // empty, attribute-less <div> appended to <body>, also with getContainer={false}) in the page: T-805 then
 // leaves such <body> children out. The T-805 (c1, c3, c5) and T-803 normalisers read the same entries

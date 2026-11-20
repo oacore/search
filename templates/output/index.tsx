@@ -1,6 +1,5 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
 import React, { useEffect, useRef, useState } from 'react'
-import { Card } from '@oacore/design/lib/elements'
 import { useRouter } from 'next/router'
 
 import SimilarWorks from './similar-works'
@@ -16,6 +15,7 @@ import OtherVersions from './other-versions'
 import { KeptDiv } from './kept-element'
 import useRepairedSidebar from './repaired-sidebar'
 
+import Card from 'components/common/card'
 import Icon from 'components/common/icon'
 import MathMarkdown from 'components/common/math-markdown'
 import Button from 'components/common/button'

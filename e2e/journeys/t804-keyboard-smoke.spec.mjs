@@ -100,7 +100,10 @@ const pointerOnly = (page, scope = null) =>
       const p = el.parentElement
       if (p && p !== root && pointer(p) && !tabbable(p)) continue
       out.push(
+        // antd's class tokens (ant-, css-var-) are not part of the label:
+        // OD-28(c)(b) inside a replaced unit (7.2.DU-04 Card)
         `${el.tagName.toLowerCase()}.${[...el.classList]
+          .filter((c) => !/^(ant-|css-var-)/.test(c))
           .map(stem)
           .join('.')} ${(el.textContent || '')
           .replace(/\s+/g, ' ')

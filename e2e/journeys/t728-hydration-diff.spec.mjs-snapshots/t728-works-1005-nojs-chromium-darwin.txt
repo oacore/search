@@ -272,127 +272,75 @@
                 <h2>
                   "Similar works"
           <div class="styles_sidebar styles_container-sidebar">
-            <span class="card-container-11P0y card-elevated-1Clhn thumbnail-card_container" id="full-text-thumbnail-1005">
-              <h2 class="thumbnail-card_title" id="full-text-thumbnail-1005-title">
-                "Full text"
-              <div>
-                <div class="thumbnail-card_button-container">
-                  <unit DU-03>
-                    <a href="<stack>/reader/566708785">
-                    "Open in the Core reader"
-                    <!--" "-->
-                    <svg height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#open-in-new">
-                <div class="thumbnail-card_download-container">
-                  <unit DU-03>
-                    <a download="" target="_blank">
-                    "Download PDF"
-            <div class="card-container-11P0y card-outlined-1ScI1 styles_boxes">
-              <h3 class="card-title-2rvi9 styles_version-title">
-                "Available Versions"
-              <div class="styles_card-item card-dropdown_dropdown">
-                <div class="styles_header">
-                  <div class="styles_content">
-                    <div class="styles_header-wrapper styles_header-wrapper-clickable">
-                      <div class="styles_item-wrapper">
-                        <unit DU-13>
-                          <svg height="24" role="img" width="24">
-                          <use href="/static/search/icons.svg#office-building">
-                        <div class="styles_inner-wrapper">
-                          <h3 class="card-title-2rvi9 styles_title styles_title-colored">
-                            "Stirling Online Research Repository (RIOXX)"
-                        <img alt="redirect" class="styles_redirect-img" src=<len=666 sha256=2efe7dd1c0c348ee "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
-                    <span class="card-description-3Qppz styles_subtitle styles_oai-title">
-                      <unit DU-03>
-                        <button>
-                        "See this paper in CORE"
-                      <unit DU-05>
-                        <a href="https://api.core.ac.uk/oai/oai:dspace.stir.ac.uk:1893/35102">
-                        <button>
-                        "Go to the repository landing page"
-                      <div>
-                        <unit DU-03>
-                          <button>
-                          "Download from data provider"
-                      <span class="card-description-3Qppz card-dropdown_identifier">
-                        <div class="card-dropdown_inner-identifier">
-                          <img alt="oai" class="card-dropdown_logo" src="/static/search/static/images/oai.svg">
-                          <a class="card-dropdown_ellipsis" href="https://api.core.ac.uk/oai/oai:dspace.stir.ac.uk:1893/35102">
-                            "oai:dspace.stir.ac.uk:1893/351..."
-                        <div>
-                          <svg class="icon-icon-35iz- card-dropdown_icon-copy" height="24" role="img" width="24">
-                            <use href="/static/search/icons.svg#content-copy">
-                <div>
-                  <span class="card-description-3Qppz card-dropdown_date">
-                    "Last time updated on "
-                    <!--" "-->
-                    "25/05/2023"
-              <div class="styles_card-item card-dropdown_dropdown">
-                <div class="styles_header">
-                  <div class="styles_content">
-                    <div class="styles_header-wrapper styles_header-wrapper-clickable">
-                      <div class="styles_item-wrapper">
-                        <unit DU-13>
-                          <svg height="24" role="img" width="24">
-                          <use href="/static/search/icons.svg#office-building">
-                        <div class="styles_inner-wrapper">
-                          <h3 class="card-title-2rvi9 styles_title styles_title-colored">
-                            "Stirling Online Research Repository"
-                        <img alt="redirect" class="styles_redirect-img" src=<len=666 sha256=2efe7dd1c0c348ee "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
-                    <span class="card-description-3Qppz styles_subtitle styles_oai-title">
-                      <unit DU-03>
-                        <button>
-                        "See this paper in CORE"
-                      <unit DU-05>
-                        <a href="https://api.core.ac.uk/oai/oai:dspace.stir.ac.uk:1893/35102">
-                        <button>
-                        "Go to the repository landing page"
-                      <div>
-                        <unit DU-03>
-                          <button>
-                          "Download from data provider"
-                      <span class="card-description-3Qppz card-dropdown_identifier">
-                        <div class="card-dropdown_inner-identifier">
-                          <img alt="oai" class="card-dropdown_logo" src="/static/search/static/images/oai.svg">
-                          <a class="card-dropdown_ellipsis" href="https://api.core.ac.uk/oai/oai:dspace.stir.ac.uk:1893/35102">
-                            "oai:dspace.stir.ac.uk:1893/351..."
-                        <div>
-                          <svg class="icon-icon-35iz- card-dropdown_icon-copy" height="24" role="img" width="24">
-                            <use href="/static/search/icons.svg#content-copy">
-                <div>
-                  <span class="card-description-3Qppz card-dropdown_date">
-                    "Last time updated on "
-                    <!--" "-->
-                    "25/05/2023"
-              <div class="styles_card-item card-dropdown_dropdown">
-                <div class="styles_header">
-                  <div class="styles_content">
-                    <div class="styles_header-wrapper styles_header-wrapper-clickable">
-                      <div class="styles_item-wrapper">
-                        <unit DU-13>
-                          <svg height="24" role="img" width="24">
-                          <use href="/static/search/icons.svg#office-building">
-                        <div class="styles_inner-wrapper">
-                          <h3 class="card-title-2rvi9 styles_title styles_title-colored">
-                            "Crossref"
-                        <img alt="redirect" class="styles_redirect-img" src=<len=666 sha256=2efe7dd1c0c348ee "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
-                    <span class="card-description-3Qppz styles_subtitle">
-                      <unit DU-03>
-                        <button>
-                        "See this paper in CORE"
-                      <unit DU-05>
-                        <a href="https://doi.org/10.1111/rego.12518">
-                        <button>
-                        "Go to the repository landing page"
-                      <div>
-                        <unit DU-03>
-                          <button>
-                          "Download from data provider"
-                <div>
-                  <span class="card-description-3Qppz card-dropdown_date">
-                    "Last time updated on "
-                    <!--" "-->
-                    "24/10/2023"
+            <unit DU-04>
+              <span id="full-text-thumbnail-1005">
+              <h2 id="full-text-thumbnail-1005-title">
+              "Full text"
+              <a href="<stack>/reader/566708785">
+              "Open in the Core reader"
+              <!--" "-->
+              <svg height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#open-in-new">
+              <a download="" target="_blank">
+              "Download PDF"
+            <unit DU-04>
+              <h3>
+              "Available Versions"
+              <svg height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <h3>
+              "Stirling Online Research Repository (RIOXX)"
+              <img alt="redirect" src=<len=666 sha256=2efe7dd1c0c348ee "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+              <button>
+              "See this paper in CORE"
+              <a href="https://api.core.ac.uk/oai/oai:dspace.stir.ac.uk:1893/35102">
+              <button>
+              "Go to the repository landing page"
+              <button>
+              "Download from data provider"
+              <img alt="oai" src="/static/search/static/images/oai.svg">
+              <a href="https://api.core.ac.uk/oai/oai:dspace.stir.ac.uk:1893/35102">
+              "oai:dspace.stir.ac.uk:1893/351..."
+              <svg height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#content-copy">
+              "Last time updated on "
+              <!--" "-->
+              "25/05/2023"
+              <svg height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <h3>
+              "Stirling Online Research Repository"
+              <img alt="redirect" src=<len=666 sha256=2efe7dd1c0c348ee "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+              <button>
+              "See this paper in CORE"
+              <a href="https://api.core.ac.uk/oai/oai:dspace.stir.ac.uk:1893/35102">
+              <button>
+              "Go to the repository landing page"
+              <button>
+              "Download from data provider"
+              <img alt="oai" src="/static/search/static/images/oai.svg">
+              <a href="https://api.core.ac.uk/oai/oai:dspace.stir.ac.uk:1893/35102">
+              "oai:dspace.stir.ac.uk:1893/351..."
+              <svg height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#content-copy">
+              "Last time updated on "
+              <!--" "-->
+              "25/05/2023"
+              <svg height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <h3>
+              "Crossref"
+              <img alt="redirect" src=<len=666 sha256=2efe7dd1c0c348ee "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+              <button>
+              "See this paper in CORE"
+              <a href="https://doi.org/10.1111/rego.12518">
+              <button>
+              "Go to the repository landing page"
+              <button>
+              "Download from data provider"
+              "Last time updated on "
+              <!--" "-->
+              "24/10/2023"
       <footer class="footer-footer-7joNV" id="footer">
         <div class="footer-container-1XrUr">
           <div class="footer-section-logos-1_Ejr">

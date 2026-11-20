@@ -1,8 +1,8 @@
-import { Card } from '@oacore/design'
 import React from 'react'
 
 import styles from './styles.module.css'
 
+import Card from 'components/common/card'
 import CopyableInput from 'modules/copyable-input'
 
 const ApiCard = () => (

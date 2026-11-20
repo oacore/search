@@ -1,8 +1,8 @@
 import React from 'react'
-import { Card } from '@oacore/design/lib/elements'
 
 import styles from './styles.module.css'
 
+import Card from 'components/common/card'
 import * as classNames from 'components/common/class-names/namespace'
 
 const numberWithCommas = (num?: any) =>

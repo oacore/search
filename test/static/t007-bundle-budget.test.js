@@ -74,21 +74,27 @@ const B0 = {
 // Footer): every route +3570 to +3589 over the DU03f build a079551671828cf2
 // (antd's Typography root, its style hook and useTypographySemantic; not
 // Typography.Link's Base)
+// was: 7.2.DU-05 (build bc6c9338791eedc4, / 1402600, /search 1427079).
+// 7.2.DU-04 (Card on antd Card.Grid): over the DU05f build cd4a67ea05d01982,
+// /, /404, /_app, /_error and /error-card unchanged, /data-providers +789,
+// /data-providers/[id] +509, /outputs/[id] +535, /outputs/update +935,
+// /search +516, /works/[id] +534 (Card.Grid and the unit in the route
+// chunks of the card consumers; Card.js, with Tabs and Skeleton, not used)
 const UNIT = {
-  link: '7.2.DU-05',
-  build: 'bc6c9338791eedc4',
+  link: '7.2.DU-04',
+  build: '6d5e8de688763e28',
   routes: {
-    '/': { files: 5, gzip: 1402600 },
-    '/404': { files: 5, gzip: 1403182 },
-    '/_app': { files: 4, gzip: 1402331 },
-    '/_error': { files: 5, gzip: 1403485 },
-    '/data-providers': { files: 6, gzip: 1415455 },
-    '/data-providers/[id]': { files: 8, gzip: 1426591 },
-    '/error-card': { files: 5, gzip: 1402992 },
-    '/outputs/[id]': { files: 9, gzip: 1429672 },
-    '/outputs/update': { files: 6, gzip: 1408223 },
-    '/search': { files: 7, gzip: 1427079 },
-    '/works/[id]': { files: 9, gzip: 1429686 },
+    '/': { files: 5, gzip: 1402851 },
+    '/404': { files: 5, gzip: 1403433 },
+    '/_app': { files: 4, gzip: 1402582 },
+    '/_error': { files: 5, gzip: 1403736 },
+    '/data-providers': { files: 6, gzip: 1416495 },
+    '/data-providers/[id]': { files: 8, gzip: 1427351 },
+    '/error-card': { files: 5, gzip: 1403243 },
+    '/outputs/[id]': { files: 9, gzip: 1430458 },
+    '/outputs/update': { files: 6, gzip: 1409409 },
+    '/search': { files: 7, gzip: 1427846 },
+    '/works/[id]': { files: 9, gzip: 1430471 },
   },
 }
 

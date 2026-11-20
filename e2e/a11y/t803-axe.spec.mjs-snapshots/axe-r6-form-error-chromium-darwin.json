@@ -36,7 +36,7 @@
     {
       "id": "link-in-text-block",
       "impact": "serious",
-      "nodes": [{ "target": ["<DU-05> a#1"] }]
+      "nodes": [{ "target": ["<DU-04> a#1"] }]
     },
     {
       "id": "page-has-heading-one",
@@ -47,8 +47,8 @@
       "id": "role-img-alt",
       "impact": "serious",
       "nodes": [
-        { "target": ["h2 > span[aria-label=\"\"][role=\"img\"]"] },
-        { "target": ["p > span[aria-label=\"\"][role=\"img\"]"] }
+        { "target": ["<DU-04> img#1"] },
+        { "target": ["<DU-04> img#2"] }
       ]
     },
     {

@@ -1,9 +1,9 @@
 import React from 'react'
-import { Card } from '@oacore/design'
 
 import styles from './thumbnail-card.module.css'
 import CardDropdown from './card-dropdown'
 
+import Card from 'components/common/card'
 import Icon from 'components/common/icon'
 import * as classNames from 'components/common/class-names/namespace'
 import Button from 'components/common/button'

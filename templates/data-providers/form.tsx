@@ -1,8 +1,9 @@
 import React from 'react'
-import { TextField, Card } from '@oacore/design'
+import { TextField } from '@oacore/design'
 
 import styles from './styles.module.css'
 
+import Card from 'components/common/card'
 import Button from 'components/common/button'
 
 const AddDataProviderForm = React.forwardRef(

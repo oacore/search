@@ -13,10 +13,7 @@
     {
       "id": "color-contrast",
       "impact": "serious",
-      "nodes": [
-        { "target": [".card-dropdown_member-highlight"] },
-        { "target": ["<DU-05> a#1"] }
-      ]
+      "nodes": [{ "target": ["<DU-04> a#5"] }, { "target": ["<DU-05> a#1"] }]
     },
     {
       "id": "heading-order",
@@ -47,20 +44,12 @@
       "id": "svg-img-alt",
       "impact": "serious",
       "nodes": [
-        { "target": [".card-dropdown_icon-copy"] },
-        {
-          "target": [
-            ".styles_card-modal.styles_card-modal-report-type.card-outlined:nth-child(1) > .styles_card-modal-description.card-description > .icon-icon[role=\"img\"][width=\"24\"]"
-          ]
-        },
-        {
-          "target": [
-            ".styles_card-modal.styles_card-modal-report-type.card-outlined:nth-child(2) > .styles_card-modal-description.card-description > .icon-icon[role=\"img\"][width=\"24\"]"
-          ]
-        },
         { "target": [".styles_related-searches-icon"] },
         { "target": ["<DU-03> img#1"] },
-        { "target": ["<DU-03> img#1"] }
+        { "target": ["<DU-04> img#1"] },
+        { "target": ["<DU-04> img#1"] },
+        { "target": ["<DU-04> img#1"] },
+        { "target": ["<DU-04> img#5"] }
       ]
     }
   ],
@@ -79,7 +68,7 @@
       "outcome": "violation",
       "id": "full-text-thumbnail-2001-body",
       "count": 2,
-      "target": [".thumbnail-card_body"]
+      "target": ["<DU-04> div#4"]
     },
     {
       "rule": "duplicate-id-aria",

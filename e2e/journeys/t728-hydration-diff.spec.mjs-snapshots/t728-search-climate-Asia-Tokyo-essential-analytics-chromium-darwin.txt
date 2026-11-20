@@ -69,22 +69,17 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/span[1] "relevance"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/svg[1] <svg class="icon-icon-35iz-" height="24" role="img" width="24">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/svg[1]/use[1] <use href="/static/search/icons.svg#menu-down">
-@@ -238 +303 @@
-+ <DU-13> <unit DU-13>
-+ <DU-13> <img alt="UNT (University of North Texas) Digital Library" src="https://api.core.ac.uk/data-providers/2313/logo">
-@@ -526 +593 @@
-+ <DU-13> <unit DU-13>
-+ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -576 +645 @@
-+ <DU-13> <unit DU-13>
-+ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -626 +697 @@
-+ <DU-13> <unit DU-13>
-+ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -676 +749 @@
-+ <DU-13> <unit DU-13>
-+ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -735 +810 @@
+@@ -228 +293 @@
++ <DU-04> <img alt="UNT (University of North Texas) Digital Library" src="https://api.core.ac.uk/data-providers/2313/logo">
+@@ -472 +538 @@
++ <DU-04> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
+@@ -512 +579 @@
++ <DU-04> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
+@@ -552 +620 @@
++ <DU-04> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
+@@ -592 +661 @@
++ <DU-04> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
+@@ -643 +713 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/ul[1]/li[5] <li>
 + <DU-03> <unit DU-03>
 + <DU-03> <button>
@@ -101,7 +96,7 @@
 + <DU-03> <unit DU-03>
 + <DU-03> <button>
 + <DU-03> "7"
-@@ -879 +970 @@
+@@ -787 +873 @@
 + html[1]/body[1]/script[2] <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-TEST000000">
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
