@@ -3,9 +3,9 @@
 // inside dataProviders.map (60 §6 row 10, Q-047, Q-090): one browser GET of
 // api.core.ac.uk/data-providers/{id}/logo per provider per card (E22), and a
 // mounted card whose provider count changes crashes. MetadataList,
-// ExpandableList and MathMarkdown are the ports, DataProviderLogo and BaseLink
-// are the antd units (7.2.DU-13, 7.2.DU-05); Card, Heading and LogoGroup are
-// the package's until they leave at 7.F.
+// ExpandableList and MathMarkdown are the ports, Card, DataProviderLogo and
+// BaseLink are the antd units (7.2.DU-04, 7.2.DU-13, 7.2.DU-05); only Heading
+// and LogoGroup are still the package's, until they leave at 7.F.
 // prop-types comes with @oacore/design; 7.F declares it when the package leaves
 // eslint-disable-next-line import/no-extraneous-dependencies
 import PropTypes from 'prop-types'
