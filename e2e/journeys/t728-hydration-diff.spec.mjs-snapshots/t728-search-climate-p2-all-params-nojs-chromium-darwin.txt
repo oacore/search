@@ -182,421 +182,500 @@
                       <svg height="24" role="img" width="24">
                       <use href="/static/search/icons.svg#share-variant">
                 <span class="styles_solid">
-              <unit DU-04>
-                <div id="work-search-output-80231700" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header>
-                <h3 itemprop="name">
-                <a href="<stack>/works/80231700/?t=4c40c26125fce3f4ed314570a8f9b337-80231700&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                "An Analysis of the Relationship Between School-Based Management/shared Decision Making and School Climate"
-                <dl>
-                <dt id="search-output-80231700-author-title">
-                "Author"
-                <dd aria-labelledby="search-output-80231700-author-title">
-                <ol aria-label="Author">
-                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Perry, Carol Yvonne Worsham)&t=4c40c26125fce3f4ed314570a8f9b337-80231700">
-                <span itemprop="name">
-                "Perry  Carol Yvonne Worsham"
-                <dt id="search-output-80231700-venue-title">
-                "Publication venue"
-                <dd aria-labelledby="search-output-80231700-venue-title">
-                <dt id="search-output-80231700-publication-date-title">
-                "Publication date"
-                <dd aria-labelledby="search-output-80231700-publication-date-title" itemprop="datePublished">
-                "10000"
-                <dt id="search-output-80231700-field-title">
-                "Field of study"
-                <dd aria-labelledby="search-output-80231700-field-title" itemprop="about">
-                <figure>
-                <a>
-                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80231700/medium">
-                "No full text"
-                <div itemprop="abstract">
-                <len=952 sha256=04be39138f03d6db "214 p.Thesis (Ph.D.)--University of Illinois at "...>
-              <unit DU-04>
-                <div id="work-search-output-80234289" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header>
-                <h3 itemprop="name">
-                <a href="<stack>/works/80234289/?t=4c40c26125fce3f4ed314570a8f9b337-80234289&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                "Modeling Hydrological Response to Potential Climate Change and Urbanization in the Kishwaukee River Basin"
-                <dl>
-                <dt id="search-output-80234289-author-title">
-                "Author"
-                <dd aria-labelledby="search-output-80234289-author-title">
-                <ol aria-label="Author">
-                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Choi, Woonsup)&t=4c40c26125fce3f4ed314570a8f9b337-80234289">
-                <span itemprop="name">
-                "Choi  Woonsup"
-                <dt id="search-output-80234289-venue-title">
-                "Publication venue"
-                <dd aria-labelledby="search-output-80234289-venue-title">
-                <dt id="search-output-80234289-publication-date-title">
-                "Publication date"
-                <dd aria-labelledby="search-output-80234289-publication-date-title" itemprop="datePublished">
-                "10000"
-                <dt id="search-output-80234289-field-title">
-                "Field of study"
-                <dd aria-labelledby="search-output-80234289-field-title" itemprop="about">
-                <figure>
-                <a>
-                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80234289/medium">
-                "No full text"
-                <div itemprop="abstract">
-                <len=2198 sha256=39d71bd1bcc1e4c3 "210 p.Thesis (Ph.D.)--University of Illinois at "...>
-              <unit DU-04>
-                <div id="work-search-output-27467543" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header>
-                <h3 itemprop="name">
-                <a href="<stack>/works/27467543/?t=4c40c26125fce3f4ed314570a8f9b337-27467543&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                "Land use and climate change controls on recharge, northern High Plains aquifer, USA"
-                <dl>
-                <dt id="search-output-27467543-author-title">
-                "Author"
-                <dd aria-labelledby="search-output-27467543-author-title">
-                <ol aria-label="Author">
-                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Lauffenburger, Zachary Howard)&t=4c40c26125fce3f4ed314570a8f9b337-27467543">
-                <span itemprop="name">
-                "Lauffenburger  Zachary Howard"
-                <dt id="search-output-27467543-venue-title">
-                "Publication venue"
-                <dd aria-labelledby="search-output-27467543-venue-title">
-                "San Francisco State University"
-                <dt id="search-output-27467543-publication-date-title">
-                "Publication date"
-                <dd aria-labelledby="search-output-27467543-publication-date-title" itemprop="datePublished">
-                "10000"
-                <dt id="search-output-27467543-field-title">
-                "Field of study"
-                <dd aria-labelledby="search-output-27467543-field-title" itemprop="about">
-                <figure>
-                <a>
-                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/27467543/medium">
-                "No full text"
-                <div itemprop="abstract">
-                <len=1532 sha256=59d2500fea5a7c0f "Understanding the controls of land use/land cove"...>
-              <unit DU-04>
-                <div id="work-search-output-11556528" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header>
-                <h3 itemprop="name">
-                <a href="<stack>/works/11556528/?t=4c40c26125fce3f4ed314570a8f9b337-11556528&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                "Variability of temperature and chlorophyll of the Iberian Peninsula near costal ecosystem during an upwelling event for the present climate and a future climate scenario"
-                <dl>
-                <dt id="search-output-11556528-author-title">
-                "Author"
-                <dd aria-labelledby="search-output-11556528-author-title">
-                <ol aria-label="Author">
-                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Rocha, Alfredo C.)&t=4c40c26125fce3f4ed314570a8f9b337-11556528">
-                <span itemprop="name">
-                "Rocha  Alfredo C."
-                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Ferreira, Juan A.)&t=4c40c26125fce3f4ed314570a8f9b337-11556528">
-                <span itemprop="name">
-                "Ferreira  Juan A."
-                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Lopes, José F.)&t=4c40c26125fce3f4ed314570a8f9b337-11556528">
-                <span itemprop="name">
-                "Lopes  José F."
-                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Cardoso, Ana Cristina)&t=4c40c26125fce3f4ed314570a8f9b337-11556528">
-                <span itemprop="name">
-                "Cardoso  Ana Cristina"
-                <dt id="search-output-11556528-venue-title">
-                "Publication venue"
-                <dd aria-labelledby="search-output-11556528-venue-title">
-                "Elsevier"
-                <dt id="search-output-11556528-publication-date-title">
-                "Publication date"
-                <dd aria-labelledby="search-output-11556528-publication-date-title" itemprop="datePublished">
-                "10000"
-                <dt id="search-output-11556528-field-title">
-                "Field of study"
-                <dd aria-labelledby="search-output-11556528-field-title" itemprop="about">
-                <figure>
-                <a>
-                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/11556528/medium">
-                "No full text"
-                <div itemprop="abstract">
-                <len=1997 sha256=7612f53d955fd95c "Understanding the importance and the implication"...>
-                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                <a href="/data-providers/4786?t=4c40c26125fce3f4ed314570a8f9b337-11556528">
-                <span itemprop="name">
-                "Crossref"
-                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                <a href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-11556528">
-                <span itemprop="name">
-                "Repositório Institucional da Universidade de Aveiro"
-              <unit DU-04>
-                <div id="work-search-output-80233820" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header>
-                <h3 itemprop="name">
-                <a href="<stack>/works/80233820/?t=4c40c26125fce3f4ed314570a8f9b337-80233820&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                "Influence of Climate Variability on Terrestrial Hydrology in North America"
-                <dl>
-                <dt id="search-output-80233820-author-title">
-                "Author"
-                <dd aria-labelledby="search-output-80233820-author-title">
-                <ol aria-label="Author">
-                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Chen, Ji)&t=4c40c26125fce3f4ed314570a8f9b337-80233820">
-                <span itemprop="name">
-                "Chen  Ji"
-                <dt id="search-output-80233820-venue-title">
-                "Publication venue"
-                <dd aria-labelledby="search-output-80233820-venue-title">
-                <dt id="search-output-80233820-publication-date-title">
-                "Publication date"
-                <dd aria-labelledby="search-output-80233820-publication-date-title" itemprop="datePublished">
-                "10000"
-                <dt id="search-output-80233820-field-title">
-                "Field of study"
-                <dd aria-labelledby="search-output-80233820-field-title" itemprop="about">
-                <figure>
-                <a>
-                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80233820/medium">
-                "No full text"
-                <div itemprop="abstract">
-                <len=1204 sha256=0ede4a462785f212 "218 p.Thesis (Ph.D.)--University of Illinois at "...>
-              <unit DU-04>
-                <div id="work-search-output-11485299" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header>
-                <h3 itemprop="name">
-                <a href="<stack>/works/11485299/?t=4c40c26125fce3f4ed314570a8f9b337-11485299&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                "Fire weather risk assessment under climate change using a dynamical downscaling approach"
-                <dl>
-                <dt id="search-output-11485299-author-title">
-                "Author"
-                <dd aria-labelledby="search-output-11485299-author-title">
-                <ol aria-label="Author">
-                <li aria-setsize="8" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Carvalho, A.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
-                <span itemprop="name">
-                "Carvalho  A."
-                <li aria-setsize="8" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Marques, C.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
-                <span itemprop="name">
-                "Marques  C."
-                <li aria-setsize="8">
-                <button title="Show more">
-                "+"
-                <!--" "-->
-                "6"
-                <!--" "-->
-                " more"
-                <li aria-setsize="8" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Martins, H.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
-                <span itemprop="name">
-                "Martins  H."
-                <li aria-setsize="8" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Borrego, C.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
-                <span itemprop="name">
-                "Borrego  C."
-                <li aria-setsize="8" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Rocha, A.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
-                <span itemprop="name">
-                "Rocha  A."
-                <li aria-setsize="8" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Carvalho, A. C.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
-                <span itemprop="name">
-                "Carvalho  A. C."
-                <li aria-setsize="8" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Miranda, A. I.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
-                <span itemprop="name">
-                "Miranda  A. I."
-                <li aria-setsize="8" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Viegas, D. X.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
-                <span itemprop="name">
-                "Viegas  D. X."
-                <dt id="search-output-11485299-venue-title">
-                "Publication venue"
-                <dd aria-labelledby="search-output-11485299-venue-title">
-                "Elsevier"
-                <dt id="search-output-11485299-publication-date-title">
-                "Publication date"
-                <dd aria-labelledby="search-output-11485299-publication-date-title" itemprop="datePublished">
-                "10000"
-                <dt id="search-output-11485299-field-title">
-                "Field of study"
-                <dd aria-labelledby="search-output-11485299-field-title" itemprop="about">
-                <figure>
-                <a>
-                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/11485299/medium">
-                "No full text"
-                <div itemprop="abstract">
-                <len=2482 sha256=b555fe1a5b6bd79e "Results from general circulation models suggest "...>
-                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                <a href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-11485299">
-                <span itemprop="name">
-                "Repositório Institucional da Universidade de Aveiro"
-              <unit DU-04>
-                <div id="work-search-output-80224613" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header>
-                <h3 itemprop="name">
-                <a href="<stack>/works/80224613/?t=4c40c26125fce3f4ed314570a8f9b337-80224613&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                "The effects of data aggregation on econometric estimates of climate change impact on corn and soybean production in the Midwest"
-                <dl>
-                <dt id="search-output-80224613-author-title">
-                "Author"
-                <dd aria-labelledby="search-output-80224613-author-title">
-                <ol aria-label="Author">
-                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Park, Wayne Ivan)&t=4c40c26125fce3f4ed314570a8f9b337-80224613">
-                <span itemprop="name">
-                "Park  Wayne Ivan"
-                <dt id="search-output-80224613-venue-title">
-                "Publication venue"
-                <dd aria-labelledby="search-output-80224613-venue-title">
-                <dt id="search-output-80224613-publication-date-title">
-                "Publication date"
-                <dd aria-labelledby="search-output-80224613-publication-date-title" itemprop="datePublished">
-                "10000"
-                <dt id="search-output-80224613-field-title">
-                "Field of study"
-                <dd aria-labelledby="search-output-80224613-field-title" itemprop="about">
-                <figure>
-                <a>
-                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80224613/medium">
-                "No full text"
-                <div itemprop="abstract">
-                "Climatologists have attempted to predict changes in regional climate patterns caused by increasing levels of CO"
-                "\\sb2"
-                <len=2067 sha256=a8019db674cf477b " and other trace gases in the atmosphere. Althou"...>
-              <unit DU-04>
-                <div id="work-search-output-27467818" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header>
-                <h3 itemprop="name">
-                <a href="<stack>/works/27467818/?t=4c40c26125fce3f4ed314570a8f9b337-27467818&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                "Effects of climate change on the prevalence of avian malaria in Alaska"
-                <dl>
-                <dt id="search-output-27467818-author-title">
-                "Author"
-                <dd aria-labelledby="search-output-27467818-author-title">
-                <ol aria-label="Author">
-                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Wilkinson, Laura Christine)&t=4c40c26125fce3f4ed314570a8f9b337-27467818">
-                <span itemprop="name">
-                "Wilkinson  Laura Christine"
-                <dt id="search-output-27467818-venue-title">
-                "Publication venue"
-                <dd aria-labelledby="search-output-27467818-venue-title">
-                "San Francisco State University"
-                <dt id="search-output-27467818-publication-date-title">
-                "Publication date"
-                <dd aria-labelledby="search-output-27467818-publication-date-title" itemprop="datePublished">
-                "10000"
-                <dt id="search-output-27467818-field-title">
-                "Field of study"
-                <dd aria-labelledby="search-output-27467818-field-title" itemprop="about">
-                <figure>
-                <a>
-                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/27467818/medium">
-                "No full text"
-                <div itemprop="abstract">
-                <len=1605 sha256=87d28867e96494b3 "Parasite prevalence is widely influenced by biol"...>
-              <unit DU-04>
-                <div id="work-search-output-361023302" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header>
-                <h3 itemprop="name">
-                <a href="<stack>/works/361023302/?t=4c40c26125fce3f4ed314570a8f9b337-361023302&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                "Groundwater management in transboundary watersheds: vulnerability, environmental risk and climate changes"
-                <dl>
-                <dt id="search-output-361023302-author-title">
-                "Author"
-                <dd aria-labelledby="search-output-361023302-author-title">
-                <ol aria-label="Author">
-                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Antunes, Isabel Margarida Horta Ribeiro)&t=4c40c26125fce3f4ed314570a8f9b337-361023302">
-                <span itemprop="name">
-                "Antunes  Isabel Margarida Horta Ribeiro"
-                <dt id="search-output-361023302-venue-title">
-                "Publication venue"
-                <dd aria-labelledby="search-output-361023302-venue-title">
-                <dt id="search-output-361023302-publication-date-title">
-                "Publication date"
-                <dd aria-labelledby="search-output-361023302-publication-date-title" itemprop="datePublished">
-                "10000"
-                <dt id="search-output-361023302-field-title">
-                "Field of study"
-                <dd aria-labelledby="search-output-361023302-field-title" itemprop="about">
-                <figure>
-                <a>
-                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/361023302/medium">
-                "No full text"
-                <div itemprop="abstract">
-                "Apresentação efetuada no &quot;Two days International Workshop on Climate Change Impacts on Groundwater Quality and Health Issues&quot;, na India (on-line), 202"
-                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                <a href="/data-providers/2274?t=4c40c26125fce3f4ed314570a8f9b337-361023302">
-                <span itemprop="name">
-                "Universidade do Minho: RepositoriUM"
-              <unit DU-04>
-                <div id="work-search-output-6490824" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header>
-                <h3 itemprop="name">
-                <a href="<stack>/works/6490824/?t=4c40c26125fce3f4ed314570a8f9b337-6490824&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
-                "The impact of spatial resolution on area burned and fire occurrence projections in Portugal under climate change"
-                <dl>
-                <dt id="search-output-6490824-author-title">
-                "Author"
-                <dd aria-labelledby="search-output-6490824-author-title">
-                <ol aria-label="Author">
-                <li aria-setsize="6" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Miranda, Ana)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
-                <span itemprop="name">
-                "Miranda  Ana"
-                <li aria-setsize="6" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Flannigan, Mike)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
-                <span itemprop="name">
-                "Flannigan  Mike"
-                <li aria-setsize="6">
-                <button title="Show more">
-                "+"
-                <!--" "-->
-                "4"
-                <!--" "-->
-                " more"
-                <li aria-setsize="6" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Logan, Kim)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
-                <span itemprop="name">
-                "Logan  Kim"
-                <li aria-setsize="6" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Gowman, Lynn)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
-                <span itemprop="name">
-                "Gowman  Lynn"
-                <li aria-setsize="6" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Carvalho, Anabela)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
-                <span itemprop="name">
-                "Carvalho  Anabela"
-                <li aria-setsize="6" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                <a href="/search?q=author:(Borrego, Carlos)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
-                <span itemprop="name">
-                "Borrego  Carlos"
-                <dt id="search-output-6490824-venue-title">
-                "Publication venue"
-                <dd aria-labelledby="search-output-6490824-venue-title">
-                "Springer"
-                <dt id="search-output-6490824-publication-date-title">
-                "Publication date"
-                <dd aria-labelledby="search-output-6490824-publication-date-title" itemprop="datePublished">
-                "10000"
-                <dt id="search-output-6490824-field-title">
-                "Field of study"
-                <dd aria-labelledby="search-output-6490824-field-title" itemprop="about">
-                <figure>
-                <a>
-                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/6490824/medium">
-                "No full text"
-                <div itemprop="abstract">
-                <len=851 sha256=d2a8d5719b98b92f "In this study, we investigated the impact of fut"...>
-                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                <a href="/data-providers/4786?t=4c40c26125fce3f4ed314570a8f9b337-6490824">
-                <span itemprop="name">
-                "Crossref"
-                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                <a href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-6490824">
-                <span itemprop="name">
-                "Repositório Institucional da Universidade de Aveiro"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-80231700" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/80231700/?t=4c40c26125fce3f4ed314570a8f9b337-80231700&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "An Analysis of the Relationship Between School-Based Management/shared Decision Making and School Climate"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-80231700-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-80231700-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Perry, Carol Yvonne Worsham)&t=4c40c26125fce3f4ed314570a8f9b337-80231700">
+                            <span itemprop="name">
+                              "Perry  Carol Yvonne Worsham"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-80231700-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-80231700-venue-title">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-80231700-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-80231700-publication-date-title" itemprop="datePublished">
+                      "10000"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-80231700-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-80231700-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80231700/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=952 sha256=04be39138f03d6db "214 p.Thesis (Ph.D.)--University of Illinois at "...>
+                <div class="styles-footnote-2WLsl">
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-80234289" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/80234289/?t=4c40c26125fce3f4ed314570a8f9b337-80234289&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Modeling Hydrological Response to Potential Climate Change and Urbanization in the Kishwaukee River Basin"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-80234289-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-80234289-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Choi, Woonsup)&t=4c40c26125fce3f4ed314570a8f9b337-80234289">
+                            <span itemprop="name">
+                              "Choi  Woonsup"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-80234289-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-80234289-venue-title">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-80234289-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-80234289-publication-date-title" itemprop="datePublished">
+                      "10000"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-80234289-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-80234289-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80234289/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=2198 sha256=39d71bd1bcc1e4c3 "210 p.Thesis (Ph.D.)--University of Illinois at "...>
+                <div class="styles-footnote-2WLsl">
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-27467543" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/27467543/?t=4c40c26125fce3f4ed314570a8f9b337-27467543&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Land use and climate change controls on recharge, northern High Plains aquifer, USA"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-27467543-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-27467543-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Lauffenburger, Zachary Howard)&t=4c40c26125fce3f4ed314570a8f9b337-27467543">
+                            <span itemprop="name">
+                              "Lauffenburger  Zachary Howard"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-27467543-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-27467543-venue-title">
+                      "San Francisco State University"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-27467543-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-27467543-publication-date-title" itemprop="datePublished">
+                      "10000"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-27467543-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-27467543-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/27467543/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=1532 sha256=59d2500fea5a7c0f "Understanding the controls of land use/land cove"...>
+                <div class="styles-footnote-2WLsl">
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-11556528" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/11556528/?t=4c40c26125fce3f4ed314570a8f9b337-11556528&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Variability of temperature and chlorophyll of the Iberian Peninsula near costal ecosystem during an upwelling event for the present climate and a future climate scenario"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-11556528-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-11556528-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Rocha, Alfredo C.)&t=4c40c26125fce3f4ed314570a8f9b337-11556528">
+                            <span itemprop="name">
+                              "Rocha  Alfredo C."
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Ferreira, Juan A.)&t=4c40c26125fce3f4ed314570a8f9b337-11556528">
+                            <span itemprop="name">
+                              "Ferreira  Juan A."
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Lopes, José F.)&t=4c40c26125fce3f4ed314570a8f9b337-11556528">
+                            <span itemprop="name">
+                              "Lopes  José F."
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Cardoso, Ana Cristina)&t=4c40c26125fce3f4ed314570a8f9b337-11556528">
+                            <span itemprop="name">
+                              "Cardoso  Ana Cristina"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-11556528-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-11556528-venue-title">
+                      "Elsevier"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-11556528-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-11556528-publication-date-title" itemprop="datePublished">
+                      "10000"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-11556528-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-11556528-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/11556528/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=1997 sha256=7612f53d955fd95c "Understanding the importance and the implication"...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/4786?t=4c40c26125fce3f4ed314570a8f9b337-11556528">
+                      <span itemprop="name">
+                      "Crossref"
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-11556528">
+                      <span itemprop="name">
+                      "Repositório Institucional da Universidade de Aveiro"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-80233820" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/80233820/?t=4c40c26125fce3f4ed314570a8f9b337-80233820&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Influence of Climate Variability on Terrestrial Hydrology in North America"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-80233820-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-80233820-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Chen, Ji)&t=4c40c26125fce3f4ed314570a8f9b337-80233820">
+                            <span itemprop="name">
+                              "Chen  Ji"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-80233820-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-80233820-venue-title">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-80233820-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-80233820-publication-date-title" itemprop="datePublished">
+                      "10000"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-80233820-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-80233820-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80233820/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=1204 sha256=0ede4a462785f212 "218 p.Thesis (Ph.D.)--University of Illinois at "...>
+                <div class="styles-footnote-2WLsl">
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-11485299" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/11485299/?t=4c40c26125fce3f4ed314570a8f9b337-11485299&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Fire weather risk assessment under climate change using a dynamical downscaling approach"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-11485299-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-11485299-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li aria-setsize="8" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Carvalho, A.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
+                            <span itemprop="name">
+                              "Carvalho  A."
+                        <li aria-setsize="8" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Marques, C.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
+                            <span itemprop="name">
+                              "Marques  C."
+                        <li aria-setsize="8" class="expandable-list-show-more-2ndlc">
+                          <unit DU-03>
+                            <button title="Show more">
+                            "+"
+                            <!--" "-->
+                            "6"
+                            <!--" "-->
+                            " more"
+                        <li aria-setsize="8" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Martins, H.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
+                            <span itemprop="name">
+                              "Martins  H."
+                        <li aria-setsize="8" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Borrego, C.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
+                            <span itemprop="name">
+                              "Borrego  C."
+                        <li aria-setsize="8" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Rocha, A.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
+                            <span itemprop="name">
+                              "Rocha  A."
+                        <li aria-setsize="8" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Carvalho, A. C.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
+                            <span itemprop="name">
+                              "Carvalho  A. C."
+                        <li aria-setsize="8" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Miranda, A. I.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
+                            <span itemprop="name">
+                              "Miranda  A. I."
+                        <li aria-setsize="8" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Viegas, D. X.)&t=4c40c26125fce3f4ed314570a8f9b337-11485299">
+                            <span itemprop="name">
+                              "Viegas  D. X."
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-11485299-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-11485299-venue-title">
+                      "Elsevier"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-11485299-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-11485299-publication-date-title" itemprop="datePublished">
+                      "10000"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-11485299-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-11485299-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/11485299/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=2482 sha256=b555fe1a5b6bd79e "Results from general circulation models suggest "...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-11485299">
+                      <span itemprop="name">
+                      "Repositório Institucional da Universidade de Aveiro"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-80224613" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/80224613/?t=4c40c26125fce3f4ed314570a8f9b337-80224613&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "The effects of data aggregation on econometric estimates of climate change impact on corn and soybean production in the Midwest"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-80224613-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-80224613-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Park, Wayne Ivan)&t=4c40c26125fce3f4ed314570a8f9b337-80224613">
+                            <span itemprop="name">
+                              "Park  Wayne Ivan"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-80224613-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-80224613-venue-title">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-80224613-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-80224613-publication-date-title" itemprop="datePublished">
+                      "10000"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-80224613-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-80224613-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/80224613/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    "Climatologists have attempted to predict changes in regional climate patterns caused by increasing levels of CO"
+                    <span>
+                      "\\sb2"
+                    <len=2067 sha256=a8019db674cf477b " and other trace gases in the atmosphere. Althou"...>
+                <div class="styles-footnote-2WLsl">
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-27467818" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/27467818/?t=4c40c26125fce3f4ed314570a8f9b337-27467818&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Effects of climate change on the prevalence of avian malaria in Alaska"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-27467818-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-27467818-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Wilkinson, Laura Christine)&t=4c40c26125fce3f4ed314570a8f9b337-27467818">
+                            <span itemprop="name">
+                              "Wilkinson  Laura Christine"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-27467818-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-27467818-venue-title">
+                      "San Francisco State University"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-27467818-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-27467818-publication-date-title" itemprop="datePublished">
+                      "10000"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-27467818-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-27467818-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/27467818/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=1605 sha256=87d28867e96494b3 "Parasite prevalence is widely influenced by biol"...>
+                <div class="styles-footnote-2WLsl">
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-361023302" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/361023302/?t=4c40c26125fce3f4ed314570a8f9b337-361023302&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "Groundwater management in transboundary watersheds: vulnerability, environmental risk and climate changes"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-361023302-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-361023302-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Antunes, Isabel Margarida Horta Ribeiro)&t=4c40c26125fce3f4ed314570a8f9b337-361023302">
+                            <span itemprop="name">
+                              "Antunes  Isabel Margarida Horta Ribeiro"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-361023302-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-361023302-venue-title">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-361023302-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-361023302-publication-date-title" itemprop="datePublished">
+                      "10000"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-361023302-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-361023302-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/361023302/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    "Apresentação efetuada no &quot;Two days International Workshop on Climate Change Impacts on Groundwater Quality and Health Issues&quot;, na India (on-line), 202"
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/2274?t=4c40c26125fce3f4ed314570a8f9b337-361023302">
+                      <span itemprop="name">
+                      "Universidade do Minho: RepositoriUM"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-6490824" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/6490824/?t=4c40c26125fce3f4ed314570a8f9b337-6490824&search=q=climate&page=2&limit=10&sort=recent&t=fafad9968b7cd268c5fd64342bf88a26">
+                      "The impact of spatial resolution on area burned and fire occurrence projections in Portugal under climate change"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-6490824-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-6490824-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li aria-setsize="6" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Miranda, Ana)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
+                            <span itemprop="name">
+                              "Miranda  Ana"
+                        <li aria-setsize="6" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Flannigan, Mike)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
+                            <span itemprop="name">
+                              "Flannigan  Mike"
+                        <li aria-setsize="6" class="expandable-list-show-more-2ndlc">
+                          <unit DU-03>
+                            <button title="Show more">
+                            "+"
+                            <!--" "-->
+                            "4"
+                            <!--" "-->
+                            " more"
+                        <li aria-setsize="6" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Logan, Kim)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
+                            <span itemprop="name">
+                              "Logan  Kim"
+                        <li aria-setsize="6" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Gowman, Lynn)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
+                            <span itemprop="name">
+                              "Gowman  Lynn"
+                        <li aria-setsize="6" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Carvalho, Anabela)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
+                            <span itemprop="name">
+                              "Carvalho  Anabela"
+                        <li aria-setsize="6" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Borrego, Carlos)&t=4c40c26125fce3f4ed314570a8f9b337-6490824">
+                            <span itemprop="name">
+                              "Borrego  Carlos"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-6490824-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-6490824-venue-title">
+                      "Springer"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-6490824-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-6490824-publication-date-title" itemprop="datePublished">
+                      "10000"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-6490824-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-6490824-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/6490824/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=851 sha256=d2a8d5719b98b92f "In this study, we investigated the impact of fut"...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/4786?t=4c40c26125fce3f4ed314570a8f9b337-6490824">
+                      <span itemprop="name">
+                      "Crossref"
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/580?t=4c40c26125fce3f4ed314570a8f9b337-6490824">
+                      <span itemprop="name">
+                      "Repositório Institucional da Universidade de Aveiro"
               <ul class="styles_pagination">
                 <li>
                   <unit DU-03>

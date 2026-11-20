@@ -116,11 +116,20 @@ const elementChildren = (node) => Array.from(node.children || [])
 // element on), where the readers of e2e/ open it too; the other unit's
 // elements are compared in full, and its serialisation leaves only those
 // wrappers out.
+// A `selfOnly` entry (7.2.DU-04 Card) opens no unit: only antd's class tokens
+// of its own element are left out (attrs, mutations, withoutUnitWrappers).
 let replacedMode = false
-const NESTED_ROOTS = replacedUnits.units.map((u) => ({
-  selector: u.root,
-  self: !!u.self,
-}))
+const NESTED_ROOTS = replacedUnits.units
+  .filter((u) => !u.selfOnly)
+  .map((u) => ({
+    selector: u.root,
+    self: !!u.self,
+  }))
+const TOKEN_ROOTS = replacedUnits.units
+  .filter((u) => u.selfOnly)
+  .map((u) => u.root)
+const onTokenRoot = (el) =>
+  !!el.matches && TOKEN_ROOTS.some((selector) => el.matches(selector))
 const inNestedUnit = (el) =>
   NESTED_ROOTS.some(({ selector, self }) => {
     const from = self ? el : el.parentElement
@@ -181,14 +190,19 @@ const withoutAntdTokens = (value) =>
     .split(/\s+/)
     .filter((token) => token && !ANTD_CLASS_TOKEN.test(token))
     .join(' ')
+const antdTokensOut = (el) => inNestedUnit(el) || onTokenRoot(el)
 const attrs = (el) =>
   Array.from(el.attributes)
     .filter(
       (a) =>
-        !(a.name === 'class' && inNestedUnit(el) && !withoutAntdTokens(a.value))
+        !(
+          a.name === 'class' &&
+          antdTokensOut(el) &&
+          !withoutAntdTokens(a.value)
+        )
     )
     .map((a) =>
-      a.name === 'class' && inNestedUnit(el)
+      a.name === 'class' && antdTokensOut(el)
         ? `${a.name}=${literal(withoutAntdTokens(a.value))}`
         : `${a.name}=${literal(a.value)}`
     )
@@ -215,7 +229,9 @@ const serialize = (node, depth = 0, out = []) => {
 // data-*: every node one level deep, div/span elements left with no attribute
 // not written, whitespace-only text dropped. Tags, the other attributes, text
 // and order stay compared. Empty list: every unit is serialised in full.
-const REPLACED_DUS = new Set(replacedUnits.units.map((u) => u.du))
+const REPLACED_DUS = new Set(
+  replacedUnits.units.filter((u) => !u.selfOnly).map((u) => u.du)
+)
 const unitAttr = (n) => n !== 'class' && n !== 'style' && !n.startsWith('data-')
 const serializeReplaced = (node, out = []) => {
   for (const child of Array.from(node.childNodes)) {
@@ -313,8 +329,15 @@ const summarizeMutations = (records) =>
       .map((r) => {
         const target = pathOf(r.target)
         if (r.type === 'attributes') {
-          const value =
+          let value =
             r.target.getAttribute && r.target.getAttribute(r.attributeName)
+          // a selfOnly root (7.2.DU-04): its class without antd's tokens
+          if (
+            value != null &&
+            r.attributeName === 'class' &&
+            onTokenRoot(r.target)
+          )
+            value = withoutAntdTokens(value)
           return `attr ${target} ${r.attributeName}=${
             value == null ? '(removed)' : literal(value)
           }`
@@ -819,7 +842,7 @@ const withoutUnitWrappers = (node) => {
   // the roots match in the document only: mark the wrappers there first
   const marks = Array.from(node.querySelectorAll('div,span')).map(isWrapper)
   // and antd's class tokens of a nested unit's elements (7.2.DU-03)
-  const units = [node, ...node.querySelectorAll('*')].map(inNestedUnit)
+  const units = [node, ...node.querySelectorAll('*')].map(antdTokensOut)
   ;[copy, ...copy.querySelectorAll('*')].forEach((el, i) => {
     if (!units[i] || !el.hasAttribute('class')) return
     const value = withoutAntdTokens(el.getAttribute('class'))

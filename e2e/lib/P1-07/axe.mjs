@@ -79,7 +79,9 @@ export async function runAxe(page) {
 }
 
 // in-page: the unit key of each single-selector target inside a replaced unit, else null
-function unitKeysInPage({ targets, units }) {
+function unitKeysInPage({ targets, units: all }) {
+  // a `selfOnly` entry opens no unit: its element and what it holds keep their selectors
+  const units = all.filter((u) => !u.selfOnly)
   const unitOf = (el) => {
     for (const u of units)
       if (el.matches(u.root) || (u.portals || []).some((s) => el.matches(s)))

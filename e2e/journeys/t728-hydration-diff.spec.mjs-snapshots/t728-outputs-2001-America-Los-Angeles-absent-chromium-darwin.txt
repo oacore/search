@@ -14,131 +14,152 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[4]/dd[1]/ol[1]/li[1] <li id="doi" itemprop="doi" itemtype="doi">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[4]/dd[1]/ol[1]/li[1] "DOI: 10.1186/1756-0500-5-503"
 @@ -235 +242 @@
-+ <DU-04> <unit DU-04>
-+ <DU-04> <div id="work-similar-output-566708785" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-+ <DU-04> <header>
-+ <DU-04> <h3 itemprop="name">
-+ <DU-04> "Mandatory due diligence laws and climate change litigation: Bridging the corporate climate accountability gap?"
-+ <DU-04> <dl>
-+ <DU-04> <dt id="similar-output-566708785-author-title">
-+ <DU-04> "Author"
-+ <DU-04> <dd aria-labelledby="similar-output-566708785-author-title">
-+ <DU-04> <ol aria-label="Author">
-+ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ <DU-04> <a href="/search?q=author:(Rajavuori, Mikko)">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "Rajavuori  Mikko"
-+ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ <DU-04> <a href="/search?q=author:(Savaresi, Annalisa)">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "Savaresi  Annalisa"
-+ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ <DU-04> <a href="/search?q=author:(van Asselt, Harro)">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "van Asselt  Harro"
-+ <DU-04> <dt id="similar-output-566708785-venue-title">
-+ <DU-04> "Publication venue"
-+ <DU-04> <dd aria-labelledby="similar-output-566708785-venue-title">
-+ <DU-04> <dt id="similar-output-566708785-publication-date-title">
-+ <DU-04> "Publication date"
-+ <DU-04> <dd aria-labelledby="similar-output-566708785-publication-date-title" itemprop="datePublished">
-+ <DU-04> "13/03/2023"
-+ <DU-04> <dt id="similar-output-566708785-field-title">
-+ <DU-04> "Field of study"
-+ <DU-04> <dd aria-labelledby="similar-output-566708785-field-title" itemprop="about">
-+ <DU-04> <figure>
-+ <DU-04> <a href="<stack>/reader/566708785">
-+ <DU-04> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ <DU-04> "Full text link"
-+ <DU-04> <div itemprop="abstract">
-+ <DU-04> <len=1292 sha256=900706bab4d9158e "The debate on corporate climate accountability h"...>
-+ <DU-04> <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ <DU-04> <a href="/data-providers/10883">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "Stirling Online Research Repository (RIOXX)"
-+ <DU-04> <unit DU-04>
-+ <DU-04> <div id="work-similar-output-567714872" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-+ <DU-04> <header>
-+ <DU-04> <h3 itemprop="name">
-+ <DU-04> "Mandatory due diligence laws and climate change litigation: Bridging the corporate climate accountability gap?"
-+ <DU-04> <dl>
-+ <DU-04> <dt id="similar-output-567714872-author-title">
-+ <DU-04> "Author"
-+ <DU-04> <dd aria-labelledby="similar-output-567714872-author-title">
-+ <DU-04> <ol aria-label="Author">
-+ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ <DU-04> <a href="/search?q=author:(Rajavuori, Mikko)">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "Rajavuori  Mikko"
-+ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ <DU-04> <a href="/search?q=author:(Savaresi, Annalisa)">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "Savaresi  Annalisa"
-+ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ <DU-04> <a href="/search?q=author:(van Asselt, Harro)">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "van Asselt  Harro"
-+ <DU-04> <dt id="similar-output-567714872-venue-title">
-+ <DU-04> "Publication venue"
-+ <DU-04> <dd aria-labelledby="similar-output-567714872-venue-title">
-+ <DU-04> <dt id="similar-output-567714872-publication-date-title">
-+ <DU-04> "Publication date"
-+ <DU-04> <dd aria-labelledby="similar-output-567714872-publication-date-title" itemprop="datePublished">
-+ <DU-04> "13/03/2023"
-+ <DU-04> <dt id="similar-output-567714872-field-title">
-+ <DU-04> "Field of study"
-+ <DU-04> <dd aria-labelledby="similar-output-567714872-field-title" itemprop="about">
-+ <DU-04> <figure>
-+ <DU-04> <a href="<stack>/reader/567714872">
-+ <DU-04> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ <DU-04> "Full text link"
-+ <DU-04> <div itemprop="abstract">
-+ <DU-04> <len=1292 sha256=900706bab4d9158e "The debate on corporate climate accountability h"...>
-+ <DU-04> <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ <DU-04> <a href="/data-providers/107">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "Stirling Online Research Repository"
-+ <DU-04> <unit DU-04>
-+ <DU-04> <div id="work-similar-output-580296804" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-+ <DU-04> <header>
-+ <DU-04> <h3 itemprop="name">
-+ <DU-04> "Mandatory due diligence laws and climate change litigation: Bridging the corporate climate accountability gap?"
-+ <DU-04> <dl>
-+ <DU-04> <dt id="similar-output-580296804-author-title">
-+ <DU-04> "Author"
-+ <DU-04> <dd aria-labelledby="similar-output-580296804-author-title">
-+ <DU-04> <ol aria-label="Author">
-+ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ <DU-04> <a href="/search?q=author:(Mikko Rajavuori)">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "Mikko Rajavuori"
-+ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ <DU-04> <a href="/search?q=author:(Annalisa Savaresi)">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "Annalisa Savaresi"
-+ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ <DU-04> <a href="/search?q=author:(Harro van Asselt)">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "Harro van Asselt"
-+ <DU-04> <dt id="similar-output-580296804-venue-title">
-+ <DU-04> "Publication venue"
-+ <DU-04> <dd aria-labelledby="similar-output-580296804-venue-title">
-+ <DU-04> <dt id="similar-output-580296804-publication-date-title">
-+ <DU-04> "Publication date"
-+ <DU-04> <dd aria-labelledby="similar-output-580296804-publication-date-title" itemprop="datePublished">
-+ <DU-04> "2023"
-+ <DU-04> <dt id="similar-output-580296804-field-title">
-+ <DU-04> "Field of study"
-+ <DU-04> <dd aria-labelledby="similar-output-580296804-field-title" itemprop="about">
-+ <DU-04> <figure>
-+ <DU-04> <a>
-+ <DU-04> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ <DU-04> "No full text"
-+ <DU-04> <div itemprop="abstract">
-+ <DU-04> <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ <DU-04> <a href="/data-providers/4786">
-+ <DU-04> <span itemprop="name">
-+ <DU-04> "Crossref"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-566708785" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1] <header class="styles-header-13tcI">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1]/h3[1] "Mandatory due diligence laws and climate change litigation: Bridging the corporate climate accountability gap?"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1] <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1] <div class="metadata-list-group-1lOSg">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dt[1] <dt id="similar-output-566708785-author-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dt[1] "Author"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1] <dd aria-labelledby="similar-output-566708785-author-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1] <ol aria-label="Author" class="expandable-list-list-2znM0">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[1] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Rajavuori, Mikko)">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] <span itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] "Rajavuori  Mikko"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[2] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Savaresi, Annalisa)">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1]/span[1] <span itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1]/span[1] "Savaresi  Annalisa"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[3] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(van Asselt, Harro)">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/a[1]/span[1] <span itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/a[1]/span[1] "van Asselt  Harro"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[2] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[2]/dt[1] <dt id="similar-output-566708785-venue-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[2]/dt[1] "Publication venue"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[2]/dd[1] <dd aria-labelledby="similar-output-566708785-venue-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[3] <div class="metadata-list-group-1lOSg">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[3]/dt[1] <dt id="similar-output-566708785-publication-date-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[3]/dt[1] "Publication date"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[3]/dd[1] <dd aria-labelledby="similar-output-566708785-publication-date-title" itemprop="datePublished">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[3]/dd[1] "13/03/2023"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[4] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[4]/dt[1] <dt id="similar-output-566708785-field-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[4]/dt[1] "Field of study"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-566708785-field-title" itemprop="about">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/figure[1] <figure class="styles-thumbnail-1xurx">
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="<stack>/reader/566708785">
++ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-05> "Full text link"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[1]/span[1] <span>
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[1]/span[1] <len=1292 sha256=900706bab4d9158e "The debate on corporate climate accountability h"...>
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[2] <div class="styles-footnote-2WLsl">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="/data-providers/10883">
++ <DU-05> <span itemprop="name">
++ <DU-05> "Stirling Online Research Repository (RIOXX)"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-567714872" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/header[1] <header class="styles-header-13tcI">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/header[1]/h3[1] "Mandatory due diligence laws and climate change litigation: Bridging the corporate climate accountability gap?"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1] <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1] <div class="metadata-list-group-1lOSg">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dt[1] <dt id="similar-output-567714872-author-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dt[1] "Author"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1] <dd aria-labelledby="similar-output-567714872-author-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1] <ol aria-label="Author" class="expandable-list-list-2znM0">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[1] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Rajavuori, Mikko)">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] <span itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] "Rajavuori  Mikko"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[2] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Savaresi, Annalisa)">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1]/span[1] <span itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1]/span[1] "Savaresi  Annalisa"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[3] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(van Asselt, Harro)">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/a[1]/span[1] <span itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/a[1]/span[1] "van Asselt  Harro"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[2] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[2]/dt[1] <dt id="similar-output-567714872-venue-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[2]/dt[1] "Publication venue"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[2]/dd[1] <dd aria-labelledby="similar-output-567714872-venue-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[3] <div class="metadata-list-group-1lOSg">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[3]/dt[1] <dt id="similar-output-567714872-publication-date-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[3]/dt[1] "Publication date"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[3]/dd[1] <dd aria-labelledby="similar-output-567714872-publication-date-title" itemprop="datePublished">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[3]/dd[1] "13/03/2023"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[4] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[4]/dt[1] <dt id="similar-output-567714872-field-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[4]/dt[1] "Field of study"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-567714872-field-title" itemprop="about">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/figure[1] <figure class="styles-thumbnail-1xurx">
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="<stack>/reader/567714872">
++ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-05> "Full text link"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[1]/span[1] <span>
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[1]/span[1] <len=1292 sha256=900706bab4d9158e "The debate on corporate climate accountability h"...>
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[2] <div class="styles-footnote-2WLsl">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="/data-providers/107">
++ <DU-05> <span itemprop="name">
++ <DU-05> "Stirling Online Research Repository"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a" id="work-similar-output-580296804" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/header[1] <header class="styles-header-13tcI">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/header[1]/h3[1] "Mandatory due diligence laws and climate change litigation: Bridging the corporate climate accountability gap?"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1] <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1] <div class="metadata-list-group-1lOSg">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dt[1] <dt id="similar-output-580296804-author-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dt[1] "Author"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1] <dd aria-labelledby="similar-output-580296804-author-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1] <ol aria-label="Author" class="expandable-list-list-2znM0">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[1] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Mikko Rajavuori)">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] <span itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] "Mikko Rajavuori"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[2] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Annalisa Savaresi)">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1]/span[1] <span itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1]/span[1] "Annalisa Savaresi"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[3] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Harro van Asselt)">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/a[1]/span[1] <span itemprop="name">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[3]/a[1]/span[1] "Harro van Asselt"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[2] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[2]/dt[1] <dt id="similar-output-580296804-venue-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[2]/dt[1] "Publication venue"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[2]/dd[1] <dd aria-labelledby="similar-output-580296804-venue-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[3] <div class="metadata-list-group-1lOSg">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[3]/dt[1] <dt id="similar-output-580296804-publication-date-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[3]/dt[1] "Publication date"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[3]/dd[1] <dd aria-labelledby="similar-output-580296804-publication-date-title" itemprop="datePublished">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[3]/dd[1] "2023"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[4] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[4]/dt[1] <dt id="similar-output-580296804-field-title">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[4]/dt[1] "Field of study"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-580296804-field-title" itemprop="about">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/figure[1] <figure class="styles-thumbnail-1xurx">
++ <DU-05> <unit DU-05>
++ <DU-05> <a>
++ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-05> "No full text"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[1]/span[1] <span>
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[2] <div class="styles-footnote-2WLsl">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="/data-providers/4786">
++ <DU-05> <span itemprop="name">
++ <DU-05> "Crossref"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/h2[1] <h2>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/h2[1] "Related searches"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2] <div class="styles_related-searches-result">
@@ -147,60 +168,65 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1] <div class="styles_detach-dot">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/span[1] <span>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/span[1] "No results"
-@@ -248 +388 @@
-- <DU-04> <svg height="24" role="img" width="24">
-- <DU-04> <use href="/static/search/icons.svg#office-building">
-+ <DU-04> <img alt="Open Research Online (The Open University)" src="https://api.core.ac.uk/data-providers/86/logo">
-@@ -274 +413 @@
-+ <DU-04> <div id="map" tabindex="0">
-+ <DU-04> <img alt="" src="https://c.tile.openstreetmap.org/2/1/1.png">
-+ <DU-04> <img alt="" src="https://a.tile.openstreetmap.org/2/1/2.png">
-+ <DU-04> <img alt="" src="https://b.tile.openstreetmap.org/2/0/1.png">
-+ <DU-04> <img alt="" src="https://a.tile.openstreetmap.org/2/2/1.png">
-+ <DU-04> <img alt="" src="https://c.tile.openstreetmap.org/2/0/2.png">
-+ <DU-04> <img alt="" src="https://b.tile.openstreetmap.org/2/2/2.png">
-+ <DU-04> <img alt="Marker" role="button" src="/static/search/static/images/map/marker.svg" tabindex="0">
-+ <DU-04> <a aria-disabled="false" aria-label="Zoom in" href="#" role="button" title="Zoom in">
-+ <DU-04> <span aria-hidden="true">
-+ <DU-04> "+"
-+ <DU-04> <a aria-disabled="false" aria-label="Zoom out" href="#" role="button" title="Zoom out">
-+ <DU-04> <span aria-hidden="true">
-+ <DU-04> "−"
-+ <DU-04> <a href="https://leafletjs.com" title="A JavaScript library for interactive maps">
-+ <DU-04> <svg aria-hidden="true" height="8" viewBox="0 0 12 8" width="12" xmlns="http://www.w3.org/2000/svg">
-+ <DU-04> <path d="M0 0h12v4H0z" fill="#4C7BE1">
-+ <DU-04> <path d="M0 4h12v3H0z" fill="#FFD500">
-+ <DU-04> <path d="M0 7h12v1H0z" fill="#E0BC00">
-+ <DU-04> " Leaflet"
-+ <DU-04> <span aria-hidden="true">
-+ <DU-04> "|"
-+ <DU-04> " © "
-+ <DU-04> <a href="https://www.openstreetmap.org/copyright">
-+ <DU-04> "OpenStreetMap"
-+ <DU-04> " contributors"
-@@ -281 +446 @@
+@@ -258 +419 @@
+- <DU-13> <svg height="24" role="img" width="24">
+- <DU-13> <use href="/static/search/icons.svg#office-building">
++ <DU-13> <img alt="Open Research Online (The Open University)" src="https://api.core.ac.uk/data-providers/86/logo">
+@@ -296 +456 @@
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1] <div class="styles_map leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" id="map" tabindex="0">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-tile-pane">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1] <div class="leaflet-layer" style="z-index: 1; opacity: 1;">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1] <div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 18; transform: translate3d(0px, 0px, 0px) scale(1);">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/img[1] <img alt="" class="leaflet-tile leaflet-tile-loaded" src="https://c.tile.openstreetmap.org/2/1/1.png" style="width: 256px; height: 256px; transform: translate3d(77px, -80px, 0px); opacity: 1;">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/img[2] <img alt="" class="leaflet-tile leaflet-tile-loaded" src="https://a.tile.openstreetmap.org/2/1/2.png" style="width: 256px; height: 256px; transform: translate3d(77px, 176px, 0px); opacity: 1;">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/img[3] <img alt="" class="leaflet-tile leaflet-tile-loaded" src="https://b.tile.openstreetmap.org/2/0/1.png" style="width: 256px; height: 256px; transform: translate3d(-179px, -80px, 0px); opacity: 1;">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/img[4] <img alt="" class="leaflet-tile leaflet-tile-loaded" src="https://a.tile.openstreetmap.org/2/2/1.png" style="width: 256px; height: 256px; transform: translate3d(333px, -80px, 0px); opacity: 1;">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/img[5] <img alt="" class="leaflet-tile leaflet-tile-loaded" src="https://c.tile.openstreetmap.org/2/0/2.png" style="width: 256px; height: 256px; transform: translate3d(-179px, 176px, 0px); opacity: 1;">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/img[6] <img alt="" class="leaflet-tile leaflet-tile-loaded" src="https://b.tile.openstreetmap.org/2/2/2.png" style="width: 256px; height: 256px; transform: translate3d(333px, 176px, 0px); opacity: 1;">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2] <div class="leaflet-pane leaflet-overlay-pane">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[3] <div class="leaflet-pane leaflet-shadow-pane">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[4] <div class="leaflet-pane leaflet-marker-pane">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[4]/img[1] <img alt="Marker" class="leaflet-marker-icon leaflet-zoom-animated leaflet-interactive" role="button" src="/static/search/static/images/map/marker.svg" style="margin-left: -16px; margin-top: -32px; width: 18px; height: 18px; transform: translate3d(331px, 2px, 0px); z-index: 2;" tabindex="0">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[5] <div class="leaflet-pane leaflet-tooltip-pane">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[6] <div class="leaflet-pane leaflet-popup-pane">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[7] <div class="leaflet-proxy leaflet-zoom-animated">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2] <div class="leaflet-control-container">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1] <div class="leaflet-top leaflet-left">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1] <div class="leaflet-control-zoom leaflet-bar leaflet-control">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1] <a aria-disabled="false" aria-label="Zoom in" class="leaflet-control-zoom-in" href="#" role="button" title="Zoom in">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]/span[1] <span aria-hidden="true">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]/span[1] "+"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[2] <a aria-disabled="false" aria-label="Zoom out" class="leaflet-control-zoom-out" href="#" role="button" title="Zoom out">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[2]/span[1] <span aria-hidden="true">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/a[2]/span[1] "−"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[2] <div class="leaflet-top leaflet-right">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[3] <div class="leaflet-bottom leaflet-left">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4] <div class="leaflet-bottom leaflet-right">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1] <div class="leaflet-control-attribution leaflet-control">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[1] <a href="https://leafletjs.com" title="A JavaScript library for interactive maps">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[1]/svg[1] <svg aria-hidden="true" class="leaflet-attribution-flag" height="8" viewBox="0 0 12 8" width="12" xmlns="http://www.w3.org/2000/svg">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[1]/svg[1]/path[1] <path d="M0 0h12v4H0z" fill="#4C7BE1">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[1]/svg[1]/path[2] <path d="M0 4h12v3H0z" fill="#FFD500">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[1]/svg[1]/path[3] <path d="M0 7h12v1H0z" fill="#E0BC00">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[1] " Leaflet"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1] " "
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/span[1] <span aria-hidden="true">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/span[1] "|"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1] " © "
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] <a href="https://www.openstreetmap.org/copyright">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] "OpenStreetMap"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1] " contributors"
+@@ -305 +509 @@
+- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2] <div class="card-container-11P0y card-outlined-1ScI1 styles_report-card">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2] <div class="thumbnail-card_body" id="full-text-thumbnail-2001-body">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/h1[1] <h1 class="card-title-2rvi9 styles_report-card-text">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/h1[1] "Having an issue?"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/p[1] <p class="card-description-3Qppz styles_report-card-text">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/p[1] "Is data on this page outdated, violates copyrights or anything else? Report the problem now and we will take corresponding actions after reviewing your request."
+@@ -310 +514 @@
+- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[1] <div class="card-footer-1UaTv styles_report-card-footer">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[1] <div class="">
-+ <DU-03> <unit DU-03>
-+ <DU-03> <button>
-+ <DU-03> "Report"
-@@ -282 +456 @@
-- <DU-04> <h1>
-- <DU-04> "Having an issue?"
-- <DU-04> <p>
-- <DU-04> "Is data on this page outdated, violates copyrights or anything else? Report the problem now and we will take corresponding actions after reviewing your request."
-- <DU-04> <button>
-- <DU-04> "Report"
+@@ -314 +518 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[3] <div class="styles_license-wrapper">
-@@ -290 +457 @@
-- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[3]/span[1] <span class="styles_license-type">
-- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[3]/span[1] "http://creativecommons.org/licenses/by/4.0"
-+ <DU-04> "http://creativecommons.org/licenses/by/4.0"
-@@ -410 +576 @@
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[3] <div class="card-container-11P0y card-outlined-1ScI1 styles_card">
+@@ -436 +640 @@
 + html[1]/body[1]/div[1]/div[2] <div class="cookies-popup-2NSSr" id="cookies-popup">
 + html[1]/body[1]/div[1]/div[2]/div[1] <div class="cookies-popup-body-1VEen">
 + html[1]/body[1]/div[1]/div[2]/div[1]/p[1] <p>
@@ -215,7 +241,7 @@
 + <DU-03> <unit DU-03>
 + <DU-03> <button id="essential_cookies_allowed,analytics_cookies_allowed">
 + <DU-03> "I agree"
-@@ -411 +591 @@
+@@ -437 +655 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
 ## MutationObserver (from the first Next chunk script)

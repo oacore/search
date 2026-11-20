@@ -26,7 +26,10 @@ export const DOM_FORMAT = 2
 export const LONG_VALUE = 200
 
 // ---------- page side (serialisable functions: no closures over module scope) ----------
-export function serializeBodyInPage({ buildId, long, units = [] }) {
+export function serializeBodyInPage({ buildId, long, units: all = [] }) {
+  // a `selfOnly` entry opens no unit: its element is written in full, its class without antd's tokens
+  const units = all.filter((u) => !u.selfOnly)
+  const tokenRoots = all.filter((u) => u.selfOnly).map((u) => u.root)
   const MODULE_IDENT = /^([A-Za-z0-9-]+_[A-Za-z0-9_-]+?)__[A-Za-z0-9_-]{5}$/
   const enc = new TextEncoder()
   const hex = (buf) =>
@@ -144,6 +147,11 @@ export function serializeBodyInPage({ buildId, long, units = [] }) {
         v = v
           .split(/\s+/)
           .filter(Boolean)
+          .filter(
+            (t) =>
+              !/^(ant-|css-var-)/.test(t) ||
+              !tokenRoots.some((s) => el.matches(s))
+          )
           .map((t) => t.replace(MODULE_IDENT, '$1'))
           .join(' ')
       attrs.push([a.name, v])
@@ -187,7 +195,10 @@ export function serializeBodyInPage({ buildId, long, units = [] }) {
 // left out. window.__p012.lastMutationAt feeds the settle check.
 // the replaced-unit roots for moInitScript (its argument: addInitScript(moInitScript, MO_ARG))
 export const MO_ARG = {
-  roots: REPLACED_UNITS.map((u) => ({ selector: u.root, self: !!u.self })),
+  roots: REPLACED_UNITS.filter((u) => !u.selfOnly).map((u) => ({
+    selector: u.root,
+    self: !!u.self,
+  })),
 }
 export function moInitScript(arg) {
   const roots = (arg && arg.roots) || []

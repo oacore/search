@@ -42,8 +42,8 @@
       "id": "role-img-alt",
       "impact": "serious",
       "nodes": [
-        { "target": ["<DU-04> img#1"] },
-        { "target": ["<DU-04> img#2"] }
+        { "target": ["h2 > span[aria-label=\"\"][role=\"img\"]"] },
+        { "target": ["p > span[aria-label=\"\"][role=\"img\"]"] }
       ]
     },
     {

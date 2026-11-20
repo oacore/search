@@ -78,25 +78,33 @@
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[10]/span[1]/svg[1]/use[1] <use href="/static/search/icons.svg#magnify">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[10]/span[2] <span class="select-option-value-1vWUd">
 + html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/ul[1]/li[10]/span[2] "Refleksje. Pismo naukowe studentów i doktorantów WNPiD UAM"
-@@ -193 +269 @@
-- <DU-04> <input :checked="false" :value="" aria-describedby="data-provider-url-message" aria-invalid="false" id="data-provider-url-control" name="dataProviderUrl" placeholder="For example, https://oro.open.ac.uk" required="" type="url" value="">
-+ <DU-04> <svg aria-hidden="true" height="24" role="img" width="24">
-+ <DU-04> <use href="/static/search/icons.svg#check">
-+ <DU-04> <input :checked="false" :value="https://created.example.org/" aria-describedby="data-provider-url-message" aria-invalid="false" id="data-provider-url-control" name="dataProviderUrl" placeholder="For example, https://oro.open.ac.uk" required="" type="url" value="https://created.example.org/">
-@@ -195 +273 @@
-- <DU-04> "It can be any resource, home page or an OAI-PMH endpoint"
-+ <DU-04> "We found "
-+ <DU-04> "Example Repository"
-+ <DU-04> " under the entered address and added it to our data provider collection. As soon as we approve adding, we will start harvesting and sent a confirmation email to"
-+ <DU-04> <a href="mailto:" title="the administrator email address">
-+ <DU-04> ". Join the community and add a"
-+ <DU-04> <a href="https://core.ac.uk/faq#harvested-by-CORE-snippet" title="Harvested by CORE Logo">
-+ <DU-04> "harvested by CORE"
-+ <DU-04> "badge on your website."
-@@ -198 +283 @@
-- <DU-04> <button disabled="" type="submit">
-+ <DU-04> <button type="submit">
-@@ -204 +289 @@
+@@ -197 +273 @@
+- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1] <div class="styles-group-NqOA7 normal" id="data-provider-url">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1] <div class="styles-group-NqOA7 text-field-success-1OCQF normal" id="data-provider-url">
+@@ -199 +275 @@
+- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/input[1] <input :checked="false" :value="" aria-describedby="data-provider-url-message" aria-invalid="false" class="styles-control-12Pze" id="data-provider-url-control" name="dataProviderUrl" placeholder="For example, https://oro.open.ac.uk" required="" type="url" value="">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[1]/svg[1] <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[1]/svg[1]/use[1] <use href="/static/search/icons.svg#check">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/input[1] <input :checked="false" :value="https://created.example.org/" aria-describedby="data-provider-url-message" aria-invalid="false" class="styles-control-12Pze styles-focus-29vz3" id="data-provider-url-control" name="dataProviderUrl" placeholder="For example, https://oro.open.ac.uk" required="" type="url" value="https://created.example.org/">
+@@ -201 +279 @@
+- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] "It can be any resource, home page or an OAI-PMH endpoint"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] "We found "
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] "Example Repository"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] " under the entered address and added it to our data provider collection. As soon as we approve adding, we will start harvesting and sent a confirmation email to"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] " "
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="mailto:" title="the administrator email address">
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] ". Join the community and add a"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] " "
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="https://core.ac.uk/faq#harvested-by-CORE-snippet" title="Harvested by CORE Logo">
++ <DU-05> "harvested by CORE"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] " "
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/span[2] "badge on your website."
+@@ -206 +296 @@
+- <DU-03> <button disabled="" type="submit">
++ <DU-03> <button type="submit">
+@@ -213 +303 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1] <div class="styles_map leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" id="map" tabindex="0">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-tile-pane">
@@ -141,7 +149,7 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] <a href="https://www.openstreetmap.org/copyright">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] "OpenStreetMap"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[4]/div[1] " contributors"
-@@ -342 +471 @@
+@@ -351 +485 @@
 + html[1]/body[1]/script[2] <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-TEST000000">
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">

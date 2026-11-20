@@ -14,7 +14,7 @@
       "id": "color-contrast",
       "impact": "serious",
       "nodes": [
-        { "target": ["<DU-04> span#11"] },
+        { "target": ["<DU-05> span#1"] },
         { "target": ["<DU-05> span#1"] }
       ]
     },

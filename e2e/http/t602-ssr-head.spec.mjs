@@ -320,7 +320,7 @@ test.describe('T-602 @P0 SSR head', () => {
       },
       {
         source: html,
-        roots: REPLACED_UNITS.map((u) => ({
+        roots: REPLACED_UNITS.filter((u) => !u.selfOnly).map((u) => ({
           selector: u.root,
           self: !!u.self,
         })),
