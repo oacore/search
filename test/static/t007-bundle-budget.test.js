@@ -119,21 +119,28 @@ const B0 = {
 // package barrel, which leaves that route), /data-providers/[id] -850, every
 // other route +104 (_app's antd modules keep more exports, with the same
 // module list)
+// was: 7.2.DU-15 (build 08a06a26723dee3c, / 1315965, /search 1491584).
+// 7.2.r (end review fixes, the DU-15 link re-measured): over the DU-15
+// build, /outputs/[id] -33855 and /works/[id] -33857 (the report form modal
+// loads on demand, with antd's Form and the Fieldset), /outputs/update -1096
+// (chunk graph), /search +254,
+// /data-providers +376, /data-providers/[id] +154, every other route +117
+// (Button and Link drop antd's css-var classes)
 const UNIT = {
   link: '7.2.DU-15',
-  build: '08a06a26723dee3c',
+  build: 'f66392c15d31c198',
   routes: {
-    '/': { files: 5, gzip: 1315965 },
-    '/404': { files: 5, gzip: 1316549 },
-    '/_app': { files: 4, gzip: 1315696 },
-    '/_error': { files: 5, gzip: 1316850 },
-    '/data-providers': { files: 7, gzip: 1334694 },
-    '/data-providers/[id]': { files: 11, gzip: 1461237 },
-    '/error-card': { files: 5, gzip: 1316358 },
-    '/outputs/[id]': { files: 16, gzip: 1512300 },
-    '/outputs/update': { files: 11, gzip: 1379226 },
-    '/search': { files: 13, gzip: 1491584 },
-    '/works/[id]': { files: 16, gzip: 1512317 },
+    '/': { files: 5, gzip: 1316082 },
+    '/404': { files: 5, gzip: 1316666 },
+    '/_app': { files: 4, gzip: 1315813 },
+    '/_error': { files: 5, gzip: 1316967 },
+    '/data-providers': { files: 7, gzip: 1335070 },
+    '/data-providers/[id]': { files: 11, gzip: 1461391 },
+    '/error-card': { files: 5, gzip: 1316475 },
+    '/outputs/[id]': { files: 11, gzip: 1478445 },
+    '/outputs/update': { files: 9, gzip: 1378130 },
+    '/search': { files: 13, gzip: 1491838 },
+    '/works/[id]': { files: 11, gzip: 1478460 },
   },
 }
 
