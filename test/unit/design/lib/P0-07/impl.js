@@ -187,9 +187,10 @@ IMPLS.port = () => {
 // (components/common/button, in place of Button in every barrel), DU-05
 // Link on antd Typography.Link (components/common/link, in place of Link in
 // every barrel and of lib/elements/link) and DU-04 Card on antd Card.Grid
-// (components/common/card, in place of Card in every barrel) and DU-11
+// (components/common/card, in place of Card in every barrel), DU-11
 // Popover on antd Popover (components/common/popover, in place of Popover in
-// every barrel)
+// every barrel) and DU-06 Modal on antd Modal (components/common/modal, in
+// place of Modal in every barrel)
 IMPLS.antd = () => {
   const port = IMPLS.port()
   const ProgressSpinner = require('components/common/progress-spinner').default
@@ -200,6 +201,7 @@ IMPLS.antd = () => {
   const Link = linkModule.default
   const Card = require('components/common/card').default
   const Popover = require('components/common/popover').default
+  const Modal = require('components/common/modal').default
   const root = {
     ...port.paths['@oacore/design'],
     ProgressSpinner,
@@ -208,6 +210,7 @@ IMPLS.antd = () => {
     Link,
     Card,
     Popover,
+    Modal,
   }
   return {
     ...port,
@@ -227,6 +230,7 @@ IMPLS.antd = () => {
       '@oacore/design/lib/modules': {
         ...port.paths['@oacore/design/lib/modules'],
         Popover,
+        Modal,
       },
       '@oacore/design/lib/elements/link': linkModule,
       '@oacore/design/lib/elements/logo': {
@@ -242,6 +246,7 @@ IMPLS.antd = () => {
       Link,
       Card,
       Popover,
+      Modal,
     },
   }
 }

@@ -23,7 +23,7 @@ const tree = (files) => {
 }
 
 describe('T-611 @P1 server stubs', () => {
-  test('T-611 c3 @P1 server stub aliases known answers; components/ has none before the first antd unit', () => {
+  test('T-611 c3 @P1 server stub aliases known answers; components/ has the DU-06 Modal stub only (7.2.DU-06)', () => {
     const dir = tree([
       'a/modal.jsx',
       'a/modal.server.jsx',
@@ -50,6 +50,10 @@ describe('T-611 @P1 server stubs', () => {
       serverStubAliases(tree(['x.js', 'x.jsx', 'x.server.js']))
     ).toThrow(/found 2/)
     expect(serverStubAliases(path.join(dir, 'missing'))).toEqual({})
-    expect(serverStubAliases(path.join(ROOT, 'components'))).toEqual({})
+    const components = path.join(ROOT, 'components')
+    expect(serverStubAliases(components)).toEqual({
+      [`${components}/common/modal/antd-modal$`]: `${components}/common/modal/antd-modal.server.tsx`,
+      [`${components}/common/modal/antd-modal.tsx$`]: `${components}/common/modal/antd-modal.server.tsx`,
+    })
   })
 })

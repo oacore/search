@@ -1,5 +1,4 @@
 import React from 'react'
-import { Modal } from '@oacore/design'
 
 import successCheckSVG from './images/modal/check.svg'
 import successCheckInvitationSVG from './images/modal/invitation.svg'
@@ -7,6 +6,7 @@ import styles from './styles.module.css'
 
 import * as classNames from 'components/common/class-names/namespace'
 import Button from 'components/common/button'
+import Modal from 'components/common/modal'
 
 const ClaimSuccessModal = ({
   className,

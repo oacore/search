@@ -13,7 +13,7 @@
     },
     {
       "du": "DU-03",
-      "root": ".button-button-3fr3r:not(.modal-close-button-1qkbz)",
+      "root": ".button-button-3fr3r",
       "self": true,
       "portals": []
     },
@@ -32,6 +32,11 @@
     {
       "du": "DU-11",
       "root": "[data-tippy-root]",
+      "portals": []
+    },
+    {
+      "du": "DU-06",
+      "root": ".modal-overlay-root-HYDcG",
       "portals": []
     }
   ]
