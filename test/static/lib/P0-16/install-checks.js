@@ -30,15 +30,13 @@ const DESIGN = {
 
 // 02 §1 rule 6: the strict-mode `npm ls --all` problems of the unchanged
 // tree (7), keyed `kind:name` or `kind:name<-dependent`, with the step that
-// closes each of them (02 §4)
+// closes each of them (02 §4); the three next-images peers closed at 7.F.3
+// (CS-AN-5, next-images removed)
 const PLAN_ALLOW = {
   'invalid:react': 'W0 (logrocket-react peer)',
   'invalid:react-dom': 'W0 (logrocket-react peer)',
   'missing:eslint-plugin-react-hooks<-eslint-config-airbnb': 'W1',
   'missing:jquery<-slick-carousel': '6.9',
-  'missing:webpack<-next-images': '7.F',
-  'missing:webpack<-file-loader': '7.F',
-  'missing:webpack<-url-loader': '7.F',
 }
 // Two further strict-mode problems that the Jest/RTL test devDependencies
 // add to the lock (issue P0-16-1): RTL 12.1.5 depends on `@types/react-dom

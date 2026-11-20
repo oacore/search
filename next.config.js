@@ -1,6 +1,5 @@
 const path = require('path')
 
-const withImages = require('next-images')
 const { withSentryConfig } = require('@sentry/nextjs/config')
 
 const envConfig = require('./env.config')
@@ -34,7 +33,7 @@ const nextConfig = {
   trailingSlash: true,
   env: envConfig,
   assetPrefix: helpers.getAssetsPath(''),
-  // image imports stay URL strings of next-images (withImages below); Next's
+  // image imports stay URL strings (the image rule in webpack() below); Next's
   // own static image imports (from Next 11 on) would turn them into objects
   images: { disableStaticImages: true },
   // public client source maps under /_next/static, as the next-source-maps
@@ -97,8 +96,30 @@ const nextConfig = {
     ]
   },
 
-  webpack(config, { isServer, dev, defaultLoaders }) {
+  webpack(config, { isServer, dev, defaultLoaders, webpack }) {
     const { rules } = config.module
+
+    // Image imports, as next-images 1.8 set them up (CS-AN-5): outside CSS
+    // (css-loader handles url()), a file of up to 8,192 B is a base64 data
+    // URI, a larger one is emitted to .next/static/images as
+    // <name>-<md4 of the content>.<ext> and served from
+    // <assetPrefix>/_next/static/images/; the module exports the string
+    rules.push({
+      test: /\.(jpg|jpeg|png|svg|gif|ico|webp|jp2|avif)$/,
+      issuer: /\.\w+(?<!(s?c|sa)ss)$/i,
+      type: 'asset',
+      parser: { dataUrlCondition: { maxSize: 8192 } },
+      generator: {
+        filename: ({ filename, module }) => {
+          const { name, ext } = path.parse(filename)
+          const hash = webpack.util.createHash('md4')
+          hash.update(module.originalSource().buffer())
+          return `${name}-${hash.digest('hex')}${ext}`
+        },
+        outputPath: `${isServer ? '../' : ''}static/images/`,
+        publicPath: `${nextConfig.assetPrefix || ''}/_next/static/images/`,
+      },
+    })
     // `fs` resolves to an empty module in the client bundle (lib/loader.js
     // imports it; its cache reads and writes are caught there)
     if (!isServer)
@@ -341,12 +362,7 @@ const nextConfig = {
   },
 }
 
-// next-images always sets serverRuntimeConfig (undefined without
-// dynamicAssetPrefix, which the app does not use); Next 16 has no runtime
-// config and warns about the key, so the empty key is dropped (CS-N16-6)
-const { serverRuntimeConfig, ...config } = withImages(nextConfig)
-if (serverRuntimeConfig !== undefined)
-  throw new Error('next-images set serverRuntimeConfig, which Next 16 ignores')
+const config = nextConfig
 
 // @sentry/nextjs (CS-SEN-2): the SDK is set up in instrumentation.ts and
 // instrumentation-client.ts. The build uploads and deletes no source maps,
