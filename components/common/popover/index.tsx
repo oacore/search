@@ -13,8 +13,8 @@
 // the accessibility tree is the design's: the reference's aria-describedby
 // names the root, whose text is the content. The content is the design Card
 // (the DU-04 unit) with the design's `popover-content` class and the
-// caller's class name, drawn by the frozen design CSS (popover.css next to
-// this file). antd's Popover rules never reach the page
+// caller's class name, drawn by the frozen design CSS (next to this file).
+// antd's Popover rules never reach the page
 // (styles/antd-extract/units.js lists its paths only, so the runtime injects
 // none and the CSS holds none), and its motion is off (an empty motion
 // name).
@@ -58,8 +58,8 @@ import { distanceOf, placeBox } from './position'
 import Card from 'components/common/card'
 import * as classNames from 'components/common/class-names/namespace'
 
-// the package's CSS-module names (popover.css)
-const styles = { content: 'popover-content-3mgoY' }
+// the package's CSS-module names (of the design's popover sheet)
+const popoverClassNames = { content: 'popover-content-3mgoY' }
 
 // antd's Popover with the props of its trigger (focusDelay, blurDelay) that
 // its types leave out
@@ -73,6 +73,11 @@ const WRAPPER_STYLE = { display: 'contents' }
 // antd's root while closed has pointer-events: none: the design's root says
 // (none, or auto when interactive)
 const ROOT_STYLE = { display: 'contents', pointerEvents: 'inherit' }
+
+// the window's timers through a reference: SWC's usage polyfills would add
+// web.timers (timer arguments for IE 9, which these calls do not pass) to the
+// routes' first-loaded core-js set
+const timers: any = typeof window === 'undefined' ? null : window
 
 const useIsomorphicLayoutEffect =
   typeof window !== 'undefined' ? useLayoutEffect : useEffect
@@ -241,8 +246,8 @@ const Popover: any = ({
     const later: any = {}
 
     const clearDelayTimeouts = () => {
-      clearTimeout(inst.showTimeout)
-      clearTimeout(inst.hideTimeout)
+      timers.clearTimeout(inst.showTimeout)
+      timers.clearTimeout(inst.hideTimeout)
       cancelAnimationFrame(inst.hideFrame)
     }
 
@@ -273,7 +278,8 @@ const Popover: any = ({
       if (inst.isVisible)
         node.setAttribute(attr, currentValue ? `${currentValue} ${id}` : id)
       else {
-        const nextValue = currentValue && currentValue.replace(id, '').trim()
+        const nextValue =
+          currentValue && currentValue.replace(id, '').replace(/^\s+|\s+$/g, '')
         if (nextValue) node.setAttribute(attr, nextValue)
         else node.removeAttribute(attr)
       }
@@ -381,7 +387,7 @@ const Popover: any = ({
         clearDelayTimeouts()
         later.hide()
         inst.didHideDueToDocumentMouseDown = true
-        setTimeout(() => {
+        timers.setTimeout(() => {
           inst.didHideDueToDocumentMouseDown = false
         })
         if (!inst.isMounted) later.removeDocumentPress()
@@ -479,7 +485,8 @@ const Popover: any = ({
       clearDelayTimeouts()
       addDocumentPress()
       const showDelayMs = getDelay(true)
-      if (showDelayMs) inst.showTimeout = setTimeout(() => show(), showDelayMs)
+      if (showDelayMs)
+        inst.showTimeout = timers.setTimeout(() => show(), showDelayMs)
       else show()
     }
 
@@ -498,7 +505,7 @@ const Popover: any = ({
         return
       const hideDelayMs = getDelay(false)
       if (hideDelayMs) {
-        inst.hideTimeout = setTimeout(() => {
+        inst.hideTimeout = timers.setTimeout(() => {
           if (inst.isVisible) hide()
         }, hideDelayMs)
       } else inst.hideFrame = requestAnimationFrame(() => hide())
@@ -691,7 +698,7 @@ const Popover: any = ({
 
   const box = (
     <Card
-      className={classNames.use(styles.content, className)}
+      className={classNames.use(popoverClassNames.content, className)}
       data-placement={boxPlacement}
     >
       {content}

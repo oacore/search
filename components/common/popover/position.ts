@@ -13,12 +13,18 @@ type Sides = { top: number; right: number; bottom: number; left: number }
 type Offsets = { x: number; y: number }
 
 const BASE = ['top', 'bottom', 'right', 'left']
-const VARIATIONS = BASE.flatMap((p) => [`${p}-start`, `${p}-end`])
+const VARIATIONS = BASE.reduce(
+  (acc: string[], p) => acc.concat([`${p}-start`, `${p}-end`]),
+  []
+)
 const ALL = [
   'auto',
   'auto-start',
   'auto-end',
-  ...BASE.flatMap((p) => [p, `${p}-start`, `${p}-end`]),
+  ...BASE.reduce(
+    (acc: string[], p) => acc.concat([p, `${p}-start`, `${p}-end`]),
+    []
+  ),
 ]
 const OPPOSITE: any = {
   left: 'right',
