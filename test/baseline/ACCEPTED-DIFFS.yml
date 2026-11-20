@@ -650,6 +650,7 @@
   step: W4c
   signedOffBy: 'SIGNED: owner, 2026-10-30 (jump 2 batch round 1, approved in the work session)'
   date: '2026-10-30'
+  withdrawn: 'superseded by AD-903: floor > 1300 since the design closure left the lock (7.F.4), 2026-11-20'
 - id: AD-060
   kind: product
   test: T-010
@@ -9956,6 +9957,17 @@
   to: "only the three startup entries of the webpack runtime map"
   reason: "T-601 c5, S-9, OD-42. Step 7.F.4 (CS-DSN-7, @oacore/design removed): the empty module react-cookie/es6/types.js came in through the package barrel; with the package gone no chunk holds it, so no map lists it. Framework detail, no visitor effect. Supersedes AD-899."
   ref: [OD-39, S-9, OD-42, OD-31]
+  step: '7.F.4'
+  signedOffBy: 'SIGNED: owner, 2026-11-20 (decided by the work session under the owner''s lean direction, 2026-11-20)'
+  date: '2026-11-20'
+- id: AD-903
+  kind: product
+  test: T-013
+  key: "c1 entries of the reference lock (floor) (test/static/t013-lock-immutable.test.js, `expect(report.oldEntries).toBeGreaterThan(1400)`)"
+  from: "> 1400 (W83)"
+  to: "> 1300"
+  reason: "T-013 c1 (R-015, R-084). The reference is the latest dependency step merge, now the 7.F.4 merge (CS-DSN-7): the lock lost the 123 entries of the @oacore/design closure (the package, react-markdown and its unified tree, Tippy and Popper, slick-carousel, sanitize.css, the icon build's svgo, yargs, cosmiconfig and svgstore trees, @mdi/svg), 1397 entries besides the root. The floor only proves that the script read a real lock; every entry is still compared one by one. No visitor effect."
+  ref: [R-015, R-084, OD-31]
   step: '7.F.4'
   signedOffBy: 'SIGNED: owner, 2026-11-20 (decided by the work session under the owner''s lean direction, 2026-11-20)'
   date: '2026-11-20'
