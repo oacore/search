@@ -16,7 +16,9 @@
 // - a link (`href`, or `tag="a"` without one) is one <a>, with the caller's
 //   tabIndex and aria-disabled only (antd adds tabindex="0" and
 //   aria-disabled), and with `disabled` it keeps its href and onClick, as the
-//   design's <a href disabled> does (antd's disabled link has neither).
+//   design's <a href disabled> does (antd's disabled link has neither);
+// - `linkAs` (a link only): the component that renders that <a> with these
+//   props, such as NextAnchor (7.F.2, CS-AN-4).
 // antd's text variant has no Wave (wave off, as in the design); the design's
 // variants are its class names.
 // prop-types comes with @oacore/design; 7.F declares it when the package leaves
@@ -52,6 +54,7 @@ const Button = forwardRef(
       variant = 'text',
       href,
       tag = href ? 'a' : 'button',
+      linkAs,
       ...restProps
     }: any,
     ref
@@ -103,7 +106,7 @@ const Button = forwardRef(
     // the design: a new object on every render, so React sets the class
     // attribute again on each render, as it does for the design's element
     // eslint-disable-next-line react/no-children-prop
-    return React.createElement(element.type, {
+    return React.createElement((isLink && linkAs) || element.type, {
       className: classNames.use(
         antd.className
           .split(' ')

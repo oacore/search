@@ -1,10 +1,10 @@
 import React from 'react'
-import NextLink from 'next/link'
 
 import styles from './styles.module.css'
 
 import Icon from 'components/common/icon'
 import Link from 'components/common/link'
+import NextAnchor from 'components/common/next-anchor'
 import MetadataList from 'components/common/metadata-list'
 import Search from 'modules/search-layout'
 
@@ -19,14 +19,13 @@ const ResultCard = ({
   <Search.Result className={styles['result-card']} {...restProps}>
     <span className={styles['result-heading']}>
       <Icon src={icon} aria-hidden />
-      <NextLink href={`/data-providers/${repoId}`} legacyBehavior>
-        <Link
-          className={styles['result-title']}
-          href={`/data-providers/${repoId}`}
-        >
-          {title}
-        </Link>
-      </NextLink>
+      <Link
+        linkAs={NextAnchor}
+        className={styles['result-title']}
+        href={`/data-providers/${repoId}`}
+      >
+        {title}
+      </Link>
     </span>
 
     <MetadataList className={styles['result-metadata']}>
