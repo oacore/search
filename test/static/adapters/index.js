@@ -155,31 +155,6 @@ function literalSites(build, scripts, needle) {
 
 const IMAGE_EXT = /\.(png|jpe?g|gif|svg|webp|ico|bmp)$/i
 
-// image modules of next-images (url-loader/file-loader output kept in the
-// maps' sourcesContent): {module: {kind: 'file'|'data', value}}
-function imageModules(build, scripts) {
-  const mods = {}
-  for (const s of scripts.filter((x) => x.map)) {
-    s.map.sources.forEach((raw, i) => {
-      const src = build.normaliseSource(raw).path
-      if (!src || !IMAGE_EXT.test(src)) return
-      const content = s.map.sourcesContent[i] || ''
-      const m = content.match(/module\.exports\s*=\s*("(?:[^"\\]|\\.)*")/)
-      if (!m) return
-      const value = JSON.parse(m[1])
-      const entry = {
-        kind: value.startsWith('data:') ? 'data' : 'file',
-        value,
-      }
-      const prev = mods[src]
-      if (prev && prev.value !== entry.value)
-        throw new Error(`image module ${src} has two different exports`)
-      mods[src] = entry
-    })
-  }
-  return sortObject(mods)
-}
-
 // default-import sites of image files in the app source tree (the sites
 // CS-N11-3 lists: every `.js`/`.jsx` outside the test, tooling and data
 // directories), resolved to repo-relative module paths
@@ -230,6 +205,61 @@ function sourceImageImports(root = ROOT) {
     }
   }
   return sites
+}
+
+// image modules (the image rule of next.config.js, CS-AN-5; next-images up
+// to 7.F.3): {module: {kind: 'file'|'data', value}}. Webpack asset modules
+// have no source map entry and may be inlined into their importer, so each
+// image URL or data URI string of the generated code is matched to the image
+// file of the app tree whose bytes it serves (the emitted file of a URL, the
+// decoded data URI); a URL that matches none is listed as `<unmatched>`.
+const IMAGE_LITERAL =
+  /"(\/[^"\\]*\/_next\/static\/images\/[^"\\]+|data:image\/[^"\\]+)"/g
+function imageModules(build, scripts) {
+  const root = fs.existsSync(path.join(build.appRoot, 'package.json'))
+    ? build.appRoot
+    : ROOT
+  const bySha = {}
+  new Set(sourceImageImports(root).map((x) => x.module)).forEach((mod) => {
+    const file = path.join(root, mod)
+    if (!fs.existsSync(file)) return
+    const h = sha256(fs.readFileSync(file))
+    if (bySha[h] && bySha[h] !== mod) {
+      throw new Error(
+        `image modules ${bySha[h]} and ${mod} have the same bytes`
+      )
+    }
+    bySha[h] = mod
+  })
+  const mods = {}
+  scripts.forEach((s) => {
+    ;[...s.code.matchAll(IMAGE_LITERAL)].forEach((m) => {
+      const value = m[1]
+      let bytes = null
+      if (value.startsWith('data:')) {
+        const comma = value.indexOf(',')
+        if (/;base64$/.test(value.slice(0, comma)))
+          bytes = Buffer.from(value.slice(comma + 1), 'base64')
+      } else {
+        const name = value.slice(value.indexOf('/_next/static/images/') + 21)
+        const emitted = build.staticFile(`static/images/${name}`)
+        if (fs.existsSync(emitted)) bytes = fs.readFileSync(emitted)
+      }
+      const match = bytes && bySha[sha256(bytes)]
+      // other data URIs of the code (library constants) are no image module
+      if (!match && value.startsWith('data:')) return
+      const src = match || `<unmatched:${value}>`
+      const entry = {
+        kind: value.startsWith('data:') ? 'data' : 'file',
+        value,
+      }
+      const prev = mods[src]
+      if (prev && prev.value !== entry.value)
+        throw new Error(`image module ${src} has two different exports`)
+      mods[src] = entry
+    })
+  })
+  return sortObject(mods)
 }
 
 // the icon sprite: <symbol> count, ids in order, duplicated ids, bytes hash
