@@ -16,6 +16,7 @@ const ANTD_ES_PACKAGES = [
   '@ant-design/cssinjs',
   '@ant-design/cssinjs-utils',
   '@ant-design/fast-color',
+  '@rc-component/async-validator',
   '@rc-component/checkbox',
   '@rc-component/color-picker',
   '@rc-component/form',
