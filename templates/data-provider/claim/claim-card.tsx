@@ -1,6 +1,5 @@
 /* eslint-disable prefer-const */
 import React, { useState } from 'react'
-import { Card } from '@oacore/design'
 
 import ClaimModal from './claim-modal'
 import ClaimModalEdit from './claim-modal-edit'
@@ -9,6 +8,7 @@ import ClaimSuccessModal from './claim-success-modal'
 import fetchClaim from '../../../api/claim'
 import fetchDataProviderAccounts from '../../../api/data-provider-accounts'
 
+import Card from 'components/common/card'
 import * as classNames from 'components/common/class-names/namespace'
 import Button from 'components/common/button'
 

@@ -10,10 +10,11 @@
 // eslint-disable-next-line import/no-extraneous-dependencies
 import PropTypes from 'prop-types'
 import React, { useState, useEffect } from 'react'
-import { Card, Heading, LogoGroup } from '@oacore/design'
+import { Heading, LogoGroup } from '@oacore/design'
 
 import searchResultClassNames from './class-names'
 
+import Card from 'components/common/card'
 import * as classNames from 'components/common/class-names/namespace'
 import DataProviderLogo from 'components/common/data-provider-logo'
 import ExpandableList from 'components/common/expandable-list'

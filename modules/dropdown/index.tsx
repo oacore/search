@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react'
-import { Card } from '@oacore/design/lib/elements'
 import { Popover } from '@oacore/design/lib/modules'
 import LogRocket from 'logrocket'
 
@@ -7,6 +6,7 @@ import redirect from '../../public/static/images/redirect.svg'
 import styles from './styles.module.css'
 import { capitalizeFirstLetter } from '../../utils/titleCase'
 
+import Card from 'components/common/card'
 import classNames from 'components/common/class-names'
 import DataProviderLogo from 'components/common/data-provider-logo'
 import Button from 'components/common/button'
