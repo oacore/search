@@ -232,51 +232,34 @@
                     <svg height="24" role="img" width="24">
                     <use href="/static/search/icons.svg#chevron-double-right">
           <div class="styles_sidebar" tag="aside">
-            <div class="card-container-11P0y card-elevated-1Clhn styles_meta">
-              <div class="styles_boxes">
-                <div class="styles_box-item">
-                  <h1 class="card-title-2rvi9 styles_count">
-                    "0"
-                  <span class="styles_caption">
-                    "full texts"
-                <div class="styles_box-item">
-                  <h1 class="card-title-2rvi9 styles_count">
-                    "0"
-                  <span class="styles_caption">
-                    "metadata records"
-              <div class="styles_update-date">
-                "Updated in last 30 days."
-            <figure class="card-container-11P0y card-elevated-1Clhn styles_card styles_map-card">
-              <div class="styles_container styles_map">
-              <figcaption class="styles_map-caption">
-                "9 Eylül University"
-                <!--" "-->
-                " "
-            <div class="card-container-11P0y card-elevated-1Clhn styles_claim-card styles_card">
-              <div class="styles_card-title">
-                "Access Repository Dashboard"
-              <div>
-                "Do you manage Open Research Online? Become a"
-                <!--" "-->
-                " "
-                <unit DU-05>
-                  <a href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
-                  "CORE Member"
-                " "
-                <!--" "-->
-                "to access insider analytics, issue reports and manage access to outputs from your repository in the"
-                <!--" "-->
-                " "
-                <unit DU-05>
-                  <a href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
-                  "CORE Repository Dashboard!"
-                " "
-                <!--" "-->
-                "👇"
-              <div class="styles_claim-card-actions">
-                <unit DU-03>
-                  <button>
-                  "Become a member"
+            <unit DU-04>
+              <h1>
+              "0"
+              "full texts"
+              <h1>
+              "0"
+              "metadata records"
+              "Updated in last 30 days."
+            <unit DU-04>
+              <figure>
+              <figcaption>
+              "9 Eylül University"
+              <!--" "-->
+            <unit DU-04>
+              "Access Repository Dashboard"
+              "Do you manage Open Research Online? Become a"
+              <!--" "-->
+              <a href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
+              "CORE Member"
+              <!--" "-->
+              "to access insider analytics, issue reports and manage access to outputs from your repository in the"
+              <!--" "-->
+              <a href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
+              "CORE Repository Dashboard!"
+              <!--" "-->
+              "👇"
+              <button>
+              "Become a member"
       <footer class="footer-footer-7joNV" id="footer">
         <div class="footer-container-1XrUr">
           <div class="footer-section-logos-1_Ejr">

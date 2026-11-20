@@ -169,81 +169,62 @@
             <!--" "-->
             "4"
           <div class="styles_main">
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/3354">
-                  "9 Eylül University"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="http://deu.mitosweb.com" rel="noopener noreferrer" target="_blank">
-                      "http://deu.mitosweb.com"
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-country-title">
-                    "country"
-                  <dd aria-labelledby="data-provider-country-title">
-                    "Turkey"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/1343">
-                  "Dokuz Eylul University Research Information System"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="https://avesis.deu.edu.tr" rel="noopener noreferrer" target="_blank">
-                      "https://avesis.deu.edu.tr"
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-country-title">
-                    "country"
-                  <dd aria-labelledby="data-provider-country-title">
-                    "Turkey"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/22303">
-                  "DSpace at Dokuz Eylul University"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="https://acikerisim.deu.edu.tr/oai/request" rel="noopener noreferrer" target="_blank">
-                      "https://acikerisim.deu.edu.tr/oai/request"
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-country-title">
-                    "country"
-                  <dd aria-labelledby="data-provider-country-title">
-                    "Turkey"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/22202">
-                  "EKSEN Dokuz Eylül University Journal"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="https://dergipark.org.tr/en/pub/eksen" rel="noopener noreferrer" target="_blank">
-                      "https://dergipark.org.tr/en/pub/eksen"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/3354">
+              "9 Eylül University"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="http://deu.mitosweb.com" rel="noopener noreferrer" target="_blank">
+              "http://deu.mitosweb.com"
+              <dt id="data-provider-country-title">
+              "country"
+              <dd aria-labelledby="data-provider-country-title">
+              "Turkey"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/1343">
+              "Dokuz Eylul University Research Information System"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="https://avesis.deu.edu.tr" rel="noopener noreferrer" target="_blank">
+              "https://avesis.deu.edu.tr"
+              <dt id="data-provider-country-title">
+              "country"
+              <dd aria-labelledby="data-provider-country-title">
+              "Turkey"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/22303">
+              "DSpace at Dokuz Eylul University"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="https://acikerisim.deu.edu.tr/oai/request" rel="noopener noreferrer" target="_blank">
+              "https://acikerisim.deu.edu.tr/oai/request"
+              <dt id="data-provider-country-title">
+              "country"
+              <dd aria-labelledby="data-provider-country-title">
+              "Turkey"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/22202">
+              "EKSEN Dokuz Eylül University Journal"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="https://dergipark.org.tr/en/pub/eksen" rel="noopener noreferrer" target="_blank">
+              "https://dergipark.org.tr/en/pub/eksen"
             <div class="styles_add-data-provider" id="add-new-data-provider">
               <p>
                 "Cannot find your repository or journal in our list? Become a data provider now!"

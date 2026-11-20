@@ -182,538 +182,446 @@
                       <svg height="24" role="img" width="24">
                       <use href="/static/search/icons.svg#share-variant">
                 <span class="styles_solid">
-              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-19211324" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header class="styles-header-13tcI">
-                  <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <unit DU-05>
-                      <a href="<stack>/works/19211324/?t=fafad9968b7cd268c5fd64342bf88a26-19211324&search=q=climate">
-                      "Climate change 2015: growing risks, critical choices"
-                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-19211324-author-title">
-                      "Author"
-                    <dd aria-labelledby="search-output-19211324-author-title">
-                      <ol aria-label="Author" class="expandable-list-list-2znM0">
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Climate Council)&t=fafad9968b7cd268c5fd64342bf88a26-19211324">
-                            <span itemprop="name">
-                              "Climate Council"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-19211324-venue-title">
-                      "Publication venue"
-                    <dd aria-labelledby="search-output-19211324-venue-title">
-                      "Climate Council"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-19211324-publication-date-title">
-                      "Publication date"
-                    <dd aria-labelledby="search-output-19211324-publication-date-title" itemprop="datePublished">
-                      "2015"
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-19211324-field-title">
-                      "Field of study"
-                    <dd aria-labelledby="search-output-19211324-field-title" itemprop="about">
-                <figure class="styles-thumbnail-1xurx">
-                  <unit DU-05>
-                    <a href="<stack>/download/30671329.pdf">
-                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30671329/large">
-                    "Full text link"
-                <div class="styles-content-35LN7" itemprop="abstract">
-                  <span>
-                    <len=882 sha256=ee8adc8e507f9fc7 "This latest Climate Council report provides an u"...>
-                <div class="styles-footnote-2WLsl">
-                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <unit DU-05>
-                      <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19211324">
-                      <span itemprop="name">
-                      "Analysis and Policy Observatory (APO)"
-              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles-container-recommended-2a9gS styles_search-results" id="work-search-output-62704171" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <div class="styles-text-upper-header-3Z0Zx">
-                  "Recommended from our members"
-                <header class="styles-header-13tcI">
-                  <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <unit DU-05>
-                      <a href="<stack>/works/62704171/?t=fafad9968b7cd268c5fd64342bf88a26-62704171&search=q=climate">
-                      "Climate and Airborne Pollutants"
-                  <div class="group-group-2Ka5T">
-                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-62704171-author-title">
-                      "Author"
-                    <dd aria-labelledby="search-output-62704171-author-title">
-                      <ol aria-label="Author" class="expandable-list-list-2znM0">
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Climate Change Science Program (U.S.))&t=fafad9968b7cd268c5fd64342bf88a26-62704171">
-                            <span itemprop="name">
-                              "Climate Change Science Program (U.S.)"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-62704171-venue-title">
-                      "Publication venue"
-                    <dd aria-labelledby="search-output-62704171-venue-title">
-                      "Climate Change Science Program (U.S.)"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-62704171-publication-date-title">
-                      "Publication date"
-                    <dd aria-labelledby="search-output-62704171-publication-date-title" itemprop="datePublished">
-                      "2008"
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-62704171-field-title">
-                      "Field of study"
-                    <dd aria-labelledby="search-output-62704171-field-title" itemprop="about">
-                <figure class="styles-thumbnail-1xurx">
-                  <unit DU-05>
-                    <a href="<stack>/download/216240794.pdf">
-                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/216240794/large">
-                    "Full text link"
-                <div class="styles-content-35LN7" itemprop="abstract">
-                  <span>
-                    "Pamphlet describing climate projections based on emission scenarios for long-lived and short-lived radiatively active gases and aerosols"
-                <div class="styles-footnote-2WLsl">
-                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <unit DU-05>
-                      <a href="/data-providers/2313?t=fafad9968b7cd268c5fd64342bf88a26-62704171">
-                      <span itemprop="name">
-                      "UNT (University of North Texas) Digital Library"
-              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-19212910" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header class="styles-header-13tcI">
-                  <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <unit DU-05>
-                      <a href="<stack>/works/19212910/?t=fafad9968b7cd268c5fd64342bf88a26-19212910&search=q=climate">
-                      "Thirsty country: climate change and drought in Australia"
-                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-19212910-author-title">
-                      "Author"
-                    <dd aria-labelledby="search-output-19212910-author-title">
-                      <ol aria-label="Author" class="expandable-list-list-2znM0">
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Climate Council)&t=fafad9968b7cd268c5fd64342bf88a26-19212910">
-                            <span itemprop="name">
-                              "Climate Council"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-19212910-venue-title">
-                      "Publication venue"
-                    <dd aria-labelledby="search-output-19212910-venue-title">
-                      "Climate Council"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-19212910-publication-date-title">
-                      "Publication date"
-                    <dd aria-labelledby="search-output-19212910-publication-date-title" itemprop="datePublished">
-                      "2015"
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-19212910-field-title">
-                      "Field of study"
-                    <dd aria-labelledby="search-output-19212910-field-title" itemprop="about">
-                <figure class="styles-thumbnail-1xurx">
-                  <unit DU-05>
-                    <a href="<stack>/download/30672389.pdf">
-                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30672389/large">
-                    "Full text link"
-                <div class="styles-content-35LN7" itemprop="abstract">
-                  <span>
-                    <len=1172 sha256=1a0c29a91b8bc934 "This report argues that climate change is likely"...>
-                <div class="styles-footnote-2WLsl">
-                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <unit DU-05>
-                      <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19212910">
-                      <span itemprop="name">
-                      "Analysis and Policy Observatory (APO)"
-              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-18872441" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header class="styles-header-13tcI">
-                  <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <unit DU-05>
-                      <a href="<stack>/works/18872441/?t=fafad9968b7cd268c5fd64342bf88a26-18872441&search=q=climate">
-                      "Midwestern Regional Climate Center"
-                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-18872441-author-title">
-                      "Author"
-                    <dd aria-labelledby="search-output-18872441-author-title">
-                      <ol aria-label="Author" class="expandable-list-list-2znM0">
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Midwestern Regional Climate Center)&t=fafad9968b7cd268c5fd64342bf88a26-18872441">
-                            <span itemprop="name">
-                              "Midwestern Regional Climate Center"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-18872441-venue-title">
-                      "Publication venue"
-                    <dd aria-labelledby="search-output-18872441-venue-title">
-                      "Midwestern Regional Climate Center"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-18872441-publication-date-title">
-                      "Publication date"
-                    <dd aria-labelledby="search-output-18872441-publication-date-title" itemprop="datePublished">
-                      "01/01/2001"
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-18872441-field-title">
-                      "Field of study"
-                    <dd aria-labelledby="search-output-18872441-field-title" itemprop="about">
-                <figure class="styles-thumbnail-1xurx">
-                  <unit DU-05>
-                    <a href="<stack>/download/158316893.pdf">
-                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/158316893/large">
-                    "Full text link"
-                <div class="styles-content-35LN7" itemprop="abstract">
-                  <span>
-                    <len=709 sha256=a261557a0adc1ebc "Made available in DSpace on 2016-11-14T22:36:27Z"...>
-                <div class="styles-footnote-2WLsl">
-                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <unit DU-05>
-                      <a href="/data-providers/198?t=fafad9968b7cd268c5fd64342bf88a26-18872441">
-                      <span itemprop="name">
-                      "Illinois Digital Environment for Access to Learning and Scholarship Repository"
-              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-17489114" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header class="styles-header-13tcI">
-                  <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <unit DU-05>
-                      <a href="<stack>/works/17489114/?t=fafad9968b7cd268c5fd64342bf88a26-17489114&search=q=climate">
-                      "Seasonal Climate Forecasts and Risk Management Among Georgia Farmers"
-                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-17489114-author-title">
-                      "Author"
-                    <dd aria-labelledby="search-output-17489114-author-title">
-                      <ol aria-label="Author" class="expandable-list-list-2znM0">
-                        <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Hoogenhoom, G.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Hoogenhoom  G."
-                        <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Broad, K.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Broad  K."
-                        <li aria-setsize="14" class="expandable-list-show-more-2ndlc">
-                          <unit DU-03>
-                            <button title="Show more">
-                            "+"
-                            <!--" "-->
-                            "12"
-                            <!--" "-->
-                            " more"
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Breuer, N.E)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Breuer  N.E"
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Paz, J.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Paz  J."
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Ingram, K.T)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Ingram  K.T"
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Roncoli, C.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Roncoli  C."
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Ingram, K.T.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Ingram  K.T."
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Crane, T.A)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Crane  T.A"
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Breuer, N.E.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Breuer  N.E."
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Crane, T.A.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Crane  T.A."
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Broad, K)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Broad  K"
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Roncoli, C)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Roncoli  C"
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Hoogenhoom, G)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Hoogenhoom  G"
-                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Paz, J)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                            <span itemprop="name">
-                              "Paz  J"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-17489114-venue-title">
-                      "Publication venue"
-                    <dd aria-labelledby="search-output-17489114-venue-title">
-                      "Southeast Climate Consortium"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-17489114-publication-date-title">
-                      "Publication date"
-                    <dd aria-labelledby="search-output-17489114-publication-date-title" itemprop="datePublished">
-                      "01/01/2008"
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-17489114-field-title">
-                      "Field of study"
-                    <dd aria-labelledby="search-output-17489114-field-title" itemprop="about">
-                <figure class="styles-thumbnail-1xurx">
-                  <unit DU-05>
-                    <a href="<stack>/download/29255347.pdf">
-                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/29255347/large">
-                    "Full text link"
-                <div class="styles-content-35LN7" itemprop="abstract">
-                  <span>
-                    <len=1548 sha256=eb4e678488e58074 "Recent increases in the scientific robustness of"...>
-                <div class="styles-footnote-2WLsl">
-                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <unit DU-05>
-                      <a href="/data-providers/679?t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                      <span itemprop="name">
-                      "Wageningen University & Research Publications"
-                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <unit DU-05>
-                      <a href="/data-providers/14567?t=fafad9968b7cd268c5fd64342bf88a26-17489114">
-                      <span itemprop="name">
-                      "University of Miami: Scholarship@Miami"
-              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-19213079" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <header class="styles-header-13tcI">
-                  <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <unit DU-05>
-                      <a href="<stack>/works/19213079/?t=fafad9968b7cd268c5fd64342bf88a26-19213079&search=q=climate">
-                      "Going for zero: state decarbonisation strategies for prosperity in a zero-emission world"
-                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-19213079-author-title">
-                      "Author"
-                    <dd aria-labelledby="search-output-19213079-author-title">
-                      <ol aria-label="Author" class="expandable-list-list-2znM0">
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Climate Institute)&t=fafad9968b7cd268c5fd64342bf88a26-19213079">
-                            <span itemprop="name">
-                              "Climate Institute"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-19213079-venue-title">
-                      "Publication venue"
-                    <dd aria-labelledby="search-output-19213079-venue-title">
-                      "Climate Institute"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-19213079-publication-date-title">
-                      "Publication date"
-                    <dd aria-labelledby="search-output-19213079-publication-date-title" itemprop="datePublished">
-                      "2015"
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-19213079-field-title">
-                      "Field of study"
-                    <dd aria-labelledby="search-output-19213079-field-title" itemprop="about">
-                <figure class="styles-thumbnail-1xurx">
-                  <unit DU-05>
-                    <a href="<stack>/download/30672404.pdf">
-                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30672404/large">
-                    "Full text link"
-                <div class="styles-content-35LN7" itemprop="abstract">
-                  <span>
-                    <len=2153 sha256=2149212b3a9f60d8 "This paper explains why states should have a dec"...>
-                <div class="styles-footnote-2WLsl">
-                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <unit DU-05>
-                      <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19213079">
-                      <span itemprop="name">
-                      "Analysis and Policy Observatory (APO)"
-              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-153927213" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <div class="styles-text-upper-header-3Z0Zx">
-                  "Recommended from our members"
-                <header class="styles-header-13tcI">
-                  <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <unit DU-05>
-                      <a href="<stack>/works/153927213/?t=fafad9968b7cd268c5fd64342bf88a26-153927213&search=q=climate">
-                      "Sixth Oregon climate assessment"
-                  <div class="group-group-2Ka5T">
-                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-153927213-author-title">
-                      "Author"
-                    <dd aria-labelledby="search-output-153927213-author-title">
-                      <ol aria-label="Author" class="expandable-list-list-2znM0">
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-153927213">
-                            <span itemprop="name">
-                              "Fleishman  Erica"
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-153927213">
-                            <span itemprop="name">
-                              "Oregon Climate Change Research Institute"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-153927213-venue-title">
-                      "Publication venue"
-                    <dd aria-labelledby="search-output-153927213-venue-title">
-                      "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-153927213-publication-date-title">
-                      "Publication date"
-                    <dd aria-labelledby="search-output-153927213-publication-date-title" itemprop="datePublished">
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-153927213-field-title">
-                      "Field of study"
-                    <dd aria-labelledby="search-output-153927213-field-title" itemprop="about">
-                <figure class="styles-thumbnail-1xurx">
-                  <unit DU-05>
-                    <a>
-                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/153927213/medium">
-                    "No full text"
-                <div class="styles-content-35LN7" itemprop="abstract">
-                  <span>
-                    <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
-                <div class="styles-footnote-2WLsl">
-                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <unit DU-05>
-                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-153927213">
-                      <span itemprop="name">
-                      "ScholarsArchive@OSU"
-              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-385302858" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <div class="styles-text-upper-header-3Z0Zx">
-                  "Recommended from our members"
-                <header class="styles-header-13tcI">
-                  <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <unit DU-05>
-                      <a href="<stack>/works/385302858/?t=fafad9968b7cd268c5fd64342bf88a26-385302858&search=q=climate">
-                      "Sixth Oregon climate assessment"
-                  <div class="group-group-2Ka5T">
-                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-385302858-author-title">
-                      "Author"
-                    <dd aria-labelledby="search-output-385302858-author-title">
-                      <ol aria-label="Author" class="expandable-list-list-2znM0">
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-385302858">
-                            <span itemprop="name">
-                              "Fleishman  Erica"
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-385302858">
-                            <span itemprop="name">
-                              "Oregon Climate Change Research Institute"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-385302858-venue-title">
-                      "Publication venue"
-                    <dd aria-labelledby="search-output-385302858-venue-title">
-                      "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-385302858-publication-date-title">
-                      "Publication date"
-                    <dd aria-labelledby="search-output-385302858-publication-date-title" itemprop="datePublished">
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-385302858-field-title">
-                      "Field of study"
-                    <dd aria-labelledby="search-output-385302858-field-title" itemprop="about">
-                <figure class="styles-thumbnail-1xurx">
-                  <unit DU-05>
-                    <a>
-                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/385302858/medium">
-                    "No full text"
-                <div class="styles-content-35LN7" itemprop="abstract">
-                  <span>
-                    <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
-                <div class="styles-footnote-2WLsl">
-                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <unit DU-05>
-                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-385302858">
-                      <span itemprop="name">
-                      "ScholarsArchive@OSU"
-              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-366588237" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <div class="styles-text-upper-header-3Z0Zx">
-                  "Recommended from our members"
-                <header class="styles-header-13tcI">
-                  <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <unit DU-05>
-                      <a href="<stack>/works/366588237/?t=fafad9968b7cd268c5fd64342bf88a26-366588237&search=q=climate">
-                      "Sixth Oregon climate assessment"
-                  <div class="group-group-2Ka5T">
-                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-366588237-author-title">
-                      "Author"
-                    <dd aria-labelledby="search-output-366588237-author-title">
-                      <ol aria-label="Author" class="expandable-list-list-2znM0">
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-366588237">
-                            <span itemprop="name">
-                              "Fleishman  Erica"
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-366588237">
-                            <span itemprop="name">
-                              "Oregon Climate Change Research Institute"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-366588237-venue-title">
-                      "Publication venue"
-                    <dd aria-labelledby="search-output-366588237-venue-title">
-                      "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-366588237-publication-date-title">
-                      "Publication date"
-                    <dd aria-labelledby="search-output-366588237-publication-date-title" itemprop="datePublished">
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-366588237-field-title">
-                      "Field of study"
-                    <dd aria-labelledby="search-output-366588237-field-title" itemprop="about">
-                <figure class="styles-thumbnail-1xurx">
-                  <unit DU-05>
-                    <a>
-                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/366588237/medium">
-                    "No full text"
-                <div class="styles-content-35LN7" itemprop="abstract">
-                  <span>
-                    <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
-                <div class="styles-footnote-2WLsl">
-                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <unit DU-05>
-                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-366588237">
-                      <span itemprop="name">
-                      "ScholarsArchive@OSU"
-              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-164917271" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-                <div class="styles-text-upper-header-3Z0Zx">
-                  "Recommended from our members"
-                <header class="styles-header-13tcI">
-                  <h3 class="styles-title-1k6Ib" itemprop="name">
-                    <unit DU-05>
-                      <a href="<stack>/works/164917271/?t=fafad9968b7cd268c5fd64342bf88a26-164917271&search=q=climate">
-                      "Seventh Oregon climate assessment"
-                  <div class="group-group-2Ka5T">
-                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-164917271-author-title">
-                      "Author"
-                    <dd aria-labelledby="search-output-164917271-author-title">
-                      <ol aria-label="Author" class="expandable-list-list-2znM0">
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-164917271">
-                            <span itemprop="name">
-                              "Fleishman  Erica"
-                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-                          <a class="styles-link-ezM5z" href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-164917271">
-                            <span itemprop="name">
-                              "Oregon Climate Change Research Institute"
-                  <div class="metadata-list-group-1lOSg">
-                    <dt id="search-output-164917271-venue-title">
-                      "Publication venue"
-                    <dd aria-labelledby="search-output-164917271-venue-title">
-                      "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-164917271-publication-date-title">
-                      "Publication date"
-                    <dd aria-labelledby="search-output-164917271-publication-date-title" itemprop="datePublished">
-                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-                    <dt id="search-output-164917271-field-title">
-                      "Field of study"
-                    <dd aria-labelledby="search-output-164917271-field-title" itemprop="about">
-                <figure class="styles-thumbnail-1xurx">
-                  <unit DU-05>
-                    <a>
-                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/164917271/medium">
-                    "No full text"
-                <div class="styles-content-35LN7" itemprop="abstract">
-                  <span>
-                    <len=553 sha256=f491ce6ba6793398 "Consistent with its charge under Oregon House Bi"...>
-                <div class="styles-footnote-2WLsl">
-                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-                    <unit DU-05>
-                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-164917271">
-                      <span itemprop="name">
-                      "ScholarsArchive@OSU"
+              <unit DU-04>
+                <div id="work-search-output-19211324" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header>
+                <h3 itemprop="name">
+                <a href="<stack>/works/19211324/?t=fafad9968b7cd268c5fd64342bf88a26-19211324&search=q=climate">
+                "Climate change 2015: growing risks, critical choices"
+                <dl>
+                <dt id="search-output-19211324-author-title">
+                "Author"
+                <dd aria-labelledby="search-output-19211324-author-title">
+                <ol aria-label="Author">
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Climate Council)&t=fafad9968b7cd268c5fd64342bf88a26-19211324">
+                <span itemprop="name">
+                "Climate Council"
+                <dt id="search-output-19211324-venue-title">
+                "Publication venue"
+                <dd aria-labelledby="search-output-19211324-venue-title">
+                "Climate Council"
+                <dt id="search-output-19211324-publication-date-title">
+                "Publication date"
+                <dd aria-labelledby="search-output-19211324-publication-date-title" itemprop="datePublished">
+                "2015"
+                <dt id="search-output-19211324-field-title">
+                "Field of study"
+                <dd aria-labelledby="search-output-19211324-field-title" itemprop="about">
+                <figure>
+                <a href="<stack>/download/30671329.pdf">
+                <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30671329/large">
+                "Full text link"
+                <div itemprop="abstract">
+                <len=882 sha256=ee8adc8e507f9fc7 "This latest Climate Council report provides an u"...>
+                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19211324">
+                <span itemprop="name">
+                "Analysis and Policy Observatory (APO)"
+              <unit DU-04>
+                <div id="work-search-output-62704171" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                "Recommended from our members"
+                <header>
+                <h3 itemprop="name">
+                <a href="<stack>/works/62704171/?t=fafad9968b7cd268c5fd64342bf88a26-62704171&search=q=climate">
+                "Climate and Airborne Pollutants"
+                <dl>
+                <dt id="search-output-62704171-author-title">
+                "Author"
+                <dd aria-labelledby="search-output-62704171-author-title">
+                <ol aria-label="Author">
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Climate Change Science Program (U.S.))&t=fafad9968b7cd268c5fd64342bf88a26-62704171">
+                <span itemprop="name">
+                "Climate Change Science Program (U.S.)"
+                <dt id="search-output-62704171-venue-title">
+                "Publication venue"
+                <dd aria-labelledby="search-output-62704171-venue-title">
+                "Climate Change Science Program (U.S.)"
+                <dt id="search-output-62704171-publication-date-title">
+                "Publication date"
+                <dd aria-labelledby="search-output-62704171-publication-date-title" itemprop="datePublished">
+                "2008"
+                <dt id="search-output-62704171-field-title">
+                "Field of study"
+                <dd aria-labelledby="search-output-62704171-field-title" itemprop="about">
+                <figure>
+                <a href="<stack>/download/216240794.pdf">
+                <img alt="" itemprop="image" loading="lazy" src="<stack>/image/216240794/large">
+                "Full text link"
+                <div itemprop="abstract">
+                "Pamphlet describing climate projections based on emission scenarios for long-lived and short-lived radiatively active gases and aerosols"
+                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                <a href="/data-providers/2313?t=fafad9968b7cd268c5fd64342bf88a26-62704171">
+                <span itemprop="name">
+                "UNT (University of North Texas) Digital Library"
+              <unit DU-04>
+                <div id="work-search-output-19212910" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header>
+                <h3 itemprop="name">
+                <a href="<stack>/works/19212910/?t=fafad9968b7cd268c5fd64342bf88a26-19212910&search=q=climate">
+                "Thirsty country: climate change and drought in Australia"
+                <dl>
+                <dt id="search-output-19212910-author-title">
+                "Author"
+                <dd aria-labelledby="search-output-19212910-author-title">
+                <ol aria-label="Author">
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Climate Council)&t=fafad9968b7cd268c5fd64342bf88a26-19212910">
+                <span itemprop="name">
+                "Climate Council"
+                <dt id="search-output-19212910-venue-title">
+                "Publication venue"
+                <dd aria-labelledby="search-output-19212910-venue-title">
+                "Climate Council"
+                <dt id="search-output-19212910-publication-date-title">
+                "Publication date"
+                <dd aria-labelledby="search-output-19212910-publication-date-title" itemprop="datePublished">
+                "2015"
+                <dt id="search-output-19212910-field-title">
+                "Field of study"
+                <dd aria-labelledby="search-output-19212910-field-title" itemprop="about">
+                <figure>
+                <a href="<stack>/download/30672389.pdf">
+                <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30672389/large">
+                "Full text link"
+                <div itemprop="abstract">
+                <len=1172 sha256=1a0c29a91b8bc934 "This report argues that climate change is likely"...>
+                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19212910">
+                <span itemprop="name">
+                "Analysis and Policy Observatory (APO)"
+              <unit DU-04>
+                <div id="work-search-output-18872441" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header>
+                <h3 itemprop="name">
+                <a href="<stack>/works/18872441/?t=fafad9968b7cd268c5fd64342bf88a26-18872441&search=q=climate">
+                "Midwestern Regional Climate Center"
+                <dl>
+                <dt id="search-output-18872441-author-title">
+                "Author"
+                <dd aria-labelledby="search-output-18872441-author-title">
+                <ol aria-label="Author">
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Midwestern Regional Climate Center)&t=fafad9968b7cd268c5fd64342bf88a26-18872441">
+                <span itemprop="name">
+                "Midwestern Regional Climate Center"
+                <dt id="search-output-18872441-venue-title">
+                "Publication venue"
+                <dd aria-labelledby="search-output-18872441-venue-title">
+                "Midwestern Regional Climate Center"
+                <dt id="search-output-18872441-publication-date-title">
+                "Publication date"
+                <dd aria-labelledby="search-output-18872441-publication-date-title" itemprop="datePublished">
+                "01/01/2001"
+                <dt id="search-output-18872441-field-title">
+                "Field of study"
+                <dd aria-labelledby="search-output-18872441-field-title" itemprop="about">
+                <figure>
+                <a href="<stack>/download/158316893.pdf">
+                <img alt="" itemprop="image" loading="lazy" src="<stack>/image/158316893/large">
+                "Full text link"
+                <div itemprop="abstract">
+                <len=709 sha256=a261557a0adc1ebc "Made available in DSpace on 2016-11-14T22:36:27Z"...>
+                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                <a href="/data-providers/198?t=fafad9968b7cd268c5fd64342bf88a26-18872441">
+                <span itemprop="name">
+                "Illinois Digital Environment for Access to Learning and Scholarship Repository"
+              <unit DU-04>
+                <div id="work-search-output-17489114" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header>
+                <h3 itemprop="name">
+                <a href="<stack>/works/17489114/?t=fafad9968b7cd268c5fd64342bf88a26-17489114&search=q=climate">
+                "Seasonal Climate Forecasts and Risk Management Among Georgia Farmers"
+                <dl>
+                <dt id="search-output-17489114-author-title">
+                "Author"
+                <dd aria-labelledby="search-output-17489114-author-title">
+                <ol aria-label="Author">
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Hoogenhoom, G.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Hoogenhoom  G."
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Broad, K.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Broad  K."
+                <li aria-setsize="14">
+                <button title="Show more">
+                "+"
+                <!--" "-->
+                "12"
+                <!--" "-->
+                " more"
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Breuer, N.E)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Breuer  N.E"
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Paz, J.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Paz  J."
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Ingram, K.T)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Ingram  K.T"
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Roncoli, C.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Roncoli  C."
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Ingram, K.T.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Ingram  K.T."
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Crane, T.A)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Crane  T.A"
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Breuer, N.E.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Breuer  N.E."
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Crane, T.A.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Crane  T.A."
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Broad, K)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Broad  K"
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Roncoli, C)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Roncoli  C"
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Hoogenhoom, G)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Hoogenhoom  G"
+                <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Paz, J)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Paz  J"
+                <dt id="search-output-17489114-venue-title">
+                "Publication venue"
+                <dd aria-labelledby="search-output-17489114-venue-title">
+                "Southeast Climate Consortium"
+                <dt id="search-output-17489114-publication-date-title">
+                "Publication date"
+                <dd aria-labelledby="search-output-17489114-publication-date-title" itemprop="datePublished">
+                "01/01/2008"
+                <dt id="search-output-17489114-field-title">
+                "Field of study"
+                <dd aria-labelledby="search-output-17489114-field-title" itemprop="about">
+                <figure>
+                <a href="<stack>/download/29255347.pdf">
+                <img alt="" itemprop="image" loading="lazy" src="<stack>/image/29255347/large">
+                "Full text link"
+                <div itemprop="abstract">
+                <len=1548 sha256=eb4e678488e58074 "Recent increases in the scientific robustness of"...>
+                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                <a href="/data-providers/679?t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "Wageningen University & Research Publications"
+                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                <a href="/data-providers/14567?t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                <span itemprop="name">
+                "University of Miami: Scholarship@Miami"
+              <unit DU-04>
+                <div id="work-search-output-19213079" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header>
+                <h3 itemprop="name">
+                <a href="<stack>/works/19213079/?t=fafad9968b7cd268c5fd64342bf88a26-19213079&search=q=climate">
+                "Going for zero: state decarbonisation strategies for prosperity in a zero-emission world"
+                <dl>
+                <dt id="search-output-19213079-author-title">
+                "Author"
+                <dd aria-labelledby="search-output-19213079-author-title">
+                <ol aria-label="Author">
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Climate Institute)&t=fafad9968b7cd268c5fd64342bf88a26-19213079">
+                <span itemprop="name">
+                "Climate Institute"
+                <dt id="search-output-19213079-venue-title">
+                "Publication venue"
+                <dd aria-labelledby="search-output-19213079-venue-title">
+                "Climate Institute"
+                <dt id="search-output-19213079-publication-date-title">
+                "Publication date"
+                <dd aria-labelledby="search-output-19213079-publication-date-title" itemprop="datePublished">
+                "2015"
+                <dt id="search-output-19213079-field-title">
+                "Field of study"
+                <dd aria-labelledby="search-output-19213079-field-title" itemprop="about">
+                <figure>
+                <a href="<stack>/download/30672404.pdf">
+                <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30672404/large">
+                "Full text link"
+                <div itemprop="abstract">
+                <len=2153 sha256=2149212b3a9f60d8 "This paper explains why states should have a dec"...>
+                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19213079">
+                <span itemprop="name">
+                "Analysis and Policy Observatory (APO)"
+              <unit DU-04>
+                <div id="work-search-output-153927213" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                "Recommended from our members"
+                <header>
+                <h3 itemprop="name">
+                <a href="<stack>/works/153927213/?t=fafad9968b7cd268c5fd64342bf88a26-153927213&search=q=climate">
+                "Sixth Oregon climate assessment"
+                <dl>
+                <dt id="search-output-153927213-author-title">
+                "Author"
+                <dd aria-labelledby="search-output-153927213-author-title">
+                <ol aria-label="Author">
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-153927213">
+                <span itemprop="name">
+                "Fleishman  Erica"
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-153927213">
+                <span itemprop="name">
+                "Oregon Climate Change Research Institute"
+                <dt id="search-output-153927213-venue-title">
+                "Publication venue"
+                <dd aria-labelledby="search-output-153927213-venue-title">
+                "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
+                <dt id="search-output-153927213-publication-date-title">
+                "Publication date"
+                <dd aria-labelledby="search-output-153927213-publication-date-title" itemprop="datePublished">
+                <dt id="search-output-153927213-field-title">
+                "Field of study"
+                <dd aria-labelledby="search-output-153927213-field-title" itemprop="about">
+                <figure>
+                <a>
+                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/153927213/medium">
+                "No full text"
+                <div itemprop="abstract">
+                <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
+                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-153927213">
+                <span itemprop="name">
+                "ScholarsArchive@OSU"
+              <unit DU-04>
+                <div id="work-search-output-385302858" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                "Recommended from our members"
+                <header>
+                <h3 itemprop="name">
+                <a href="<stack>/works/385302858/?t=fafad9968b7cd268c5fd64342bf88a26-385302858&search=q=climate">
+                "Sixth Oregon climate assessment"
+                <dl>
+                <dt id="search-output-385302858-author-title">
+                "Author"
+                <dd aria-labelledby="search-output-385302858-author-title">
+                <ol aria-label="Author">
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-385302858">
+                <span itemprop="name">
+                "Fleishman  Erica"
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-385302858">
+                <span itemprop="name">
+                "Oregon Climate Change Research Institute"
+                <dt id="search-output-385302858-venue-title">
+                "Publication venue"
+                <dd aria-labelledby="search-output-385302858-venue-title">
+                "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
+                <dt id="search-output-385302858-publication-date-title">
+                "Publication date"
+                <dd aria-labelledby="search-output-385302858-publication-date-title" itemprop="datePublished">
+                <dt id="search-output-385302858-field-title">
+                "Field of study"
+                <dd aria-labelledby="search-output-385302858-field-title" itemprop="about">
+                <figure>
+                <a>
+                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/385302858/medium">
+                "No full text"
+                <div itemprop="abstract">
+                <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
+                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-385302858">
+                <span itemprop="name">
+                "ScholarsArchive@OSU"
+              <unit DU-04>
+                <div id="work-search-output-366588237" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                "Recommended from our members"
+                <header>
+                <h3 itemprop="name">
+                <a href="<stack>/works/366588237/?t=fafad9968b7cd268c5fd64342bf88a26-366588237&search=q=climate">
+                "Sixth Oregon climate assessment"
+                <dl>
+                <dt id="search-output-366588237-author-title">
+                "Author"
+                <dd aria-labelledby="search-output-366588237-author-title">
+                <ol aria-label="Author">
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-366588237">
+                <span itemprop="name">
+                "Fleishman  Erica"
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-366588237">
+                <span itemprop="name">
+                "Oregon Climate Change Research Institute"
+                <dt id="search-output-366588237-venue-title">
+                "Publication venue"
+                <dd aria-labelledby="search-output-366588237-venue-title">
+                "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
+                <dt id="search-output-366588237-publication-date-title">
+                "Publication date"
+                <dd aria-labelledby="search-output-366588237-publication-date-title" itemprop="datePublished">
+                <dt id="search-output-366588237-field-title">
+                "Field of study"
+                <dd aria-labelledby="search-output-366588237-field-title" itemprop="about">
+                <figure>
+                <a>
+                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/366588237/medium">
+                "No full text"
+                <div itemprop="abstract">
+                <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
+                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-366588237">
+                <span itemprop="name">
+                "ScholarsArchive@OSU"
+              <unit DU-04>
+                <div id="work-search-output-164917271" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                "Recommended from our members"
+                <header>
+                <h3 itemprop="name">
+                <a href="<stack>/works/164917271/?t=fafad9968b7cd268c5fd64342bf88a26-164917271&search=q=climate">
+                "Seventh Oregon climate assessment"
+                <dl>
+                <dt id="search-output-164917271-author-title">
+                "Author"
+                <dd aria-labelledby="search-output-164917271-author-title">
+                <ol aria-label="Author">
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-164917271">
+                <span itemprop="name">
+                "Fleishman  Erica"
+                <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                <a href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-164917271">
+                <span itemprop="name">
+                "Oregon Climate Change Research Institute"
+                <dt id="search-output-164917271-venue-title">
+                "Publication venue"
+                <dd aria-labelledby="search-output-164917271-venue-title">
+                "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
+                <dt id="search-output-164917271-publication-date-title">
+                "Publication date"
+                <dd aria-labelledby="search-output-164917271-publication-date-title" itemprop="datePublished">
+                <dt id="search-output-164917271-field-title">
+                "Field of study"
+                <dd aria-labelledby="search-output-164917271-field-title" itemprop="about">
+                <figure>
+                <a>
+                <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/164917271/medium">
+                "No full text"
+                <div itemprop="abstract">
+                <len=553 sha256=f491ce6ba6793398 "Consistent with its charge under Oregon House Bi"...>
+                <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-164917271">
+                <span itemprop="name">
+                "ScholarsArchive@OSU"
               <ul class="styles_pagination">
                 <li>
                   <unit DU-03>

@@ -169,45 +169,36 @@
             <!--" "-->
             "1"
           <div class="styles_main">
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/4835">
-                  "Aberystwyth Research Portal"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="https://research.aber.ac.uk/portal/" rel="noopener noreferrer" target="_blank">
-                      "https://research.aber.ac.uk/portal/"
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-country-title">
-                    "country"
-                  <dd aria-labelledby="data-provider-country-title">
-                    "United Kingdom"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/4835">
+              "Aberystwyth Research Portal"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="https://research.aber.ac.uk/portal/" rel="noopener noreferrer" target="_blank">
+              "https://research.aber.ac.uk/portal/"
+              <dt id="data-provider-country-title">
+              "country"
+              <dd aria-labelledby="data-provider-country-title">
+              "United Kingdom"
             <div class="styles_add-data-provider" id="add-new-data-provider">
-              <div class="card-container-11P0y card-elevated-1Clhn styles_add-data-provider-card">
+              <unit DU-04>
                 <h3>
-                  "Suggest a new data provider"
+                "Suggest a new data provider"
                 <form>
-                  <div class="styles-group-NqOA7 normal" id="data-provider-url">
-                    <span class="styles-addon-fHX-H styles-append-2Bs2q">
-                    <input :checked="false" :value="" aria-describedby="data-provider-url-message" aria-invalid="false" class="styles-control-12Pze" id="data-provider-url-control" name="dataProviderUrl" placeholder="For example, https://oro.open.ac.uk" required="" type="url" value="">
-                    <span class="text-field-helper-2vqOg" id="data-provider-url-helper">
-                      "It can be any resource, home page or an OAI-PMH endpoint"
-                    <label class="styles-label-3Zc32" for="data-provider-url-control">
-                      "Data provider URL"
-                  <div class="styles_submit-section">
-                    <unit DU-03>
-                      <button disabled="" type="submit">
-                      "Finish"
-                    <unit DU-03>
-                      <button type="button">
-                      "Cancel"
+                <div id="data-provider-url">
+                <input :checked="false" :value="" aria-describedby="data-provider-url-message" aria-invalid="false" id="data-provider-url-control" name="dataProviderUrl" placeholder="For example, https://oro.open.ac.uk" required="" type="url" value="">
+                <span id="data-provider-url-helper">
+                "It can be any resource, home page or an OAI-PMH endpoint"
+                <label for="data-provider-url-control">
+                "Data provider URL"
+                <button disabled="" type="submit">
+                "Finish"
+                <button type="button">
+                "Cancel"
           <div class="styles_sidebar">
             <div class="styles_container styles_map">
             <p>

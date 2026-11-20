@@ -169,46 +169,36 @@
             <!--" "-->
             "2"
           <div class="styles_main">
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/24390">
-                  "BiRD - Birkbeck Research Data"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="https://researchdata.bbk.ac.uk" rel="noopener noreferrer" target="_blank">
-                      "https://researchdata.bbk.ac.uk"
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-country-title">
-                    "country"
-                  <dd aria-labelledby="data-provider-country-title">
-                    "United Kingdom"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/8">
-                  "Birkbeck Institutional Research Online"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="https://eprints.bbk.ac.uk" rel="noopener noreferrer" target="_blank">
-                      "https://eprints.bbk.ac.uk"
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-country-title">
-                    "country"
-                  <dd aria-labelledby="data-provider-country-title">
-                    "United Kingdom"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/24390">
+              "BiRD - Birkbeck Research Data"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="https://researchdata.bbk.ac.uk" rel="noopener noreferrer" target="_blank">
+              "https://researchdata.bbk.ac.uk"
+              <dt id="data-provider-country-title">
+              "country"
+              <dd aria-labelledby="data-provider-country-title">
+              "United Kingdom"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/8">
+              "Birkbeck Institutional Research Online"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="https://eprints.bbk.ac.uk" rel="noopener noreferrer" target="_blank">
+              "https://eprints.bbk.ac.uk"
+              <dt id="data-provider-country-title">
+              "country"
+              <dd aria-labelledby="data-provider-country-title">
+              "United Kingdom"
             <div class="styles_add-data-provider" id="add-new-data-provider">
               <p>
                 "Cannot find your repository or journal in our list? Become a data provider now!"

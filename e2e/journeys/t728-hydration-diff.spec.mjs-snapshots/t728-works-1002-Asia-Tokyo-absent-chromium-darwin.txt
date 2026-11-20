@@ -11,277 +11,238 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[4]/dd[1]/ol[1]/li[1] <li id="doi" itemprop="doi" itemtype="doi">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[4]/dd[1]/ol[1]/li[1] "DOI: 10.7910/DVN/HCYDPQ"
 @@ -216 +223 @@
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-19211324" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1] <header class="styles-header-13tcI">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1]/h3[1] "Climate change 2015: growing risks, critical choices"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1] <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1] <div class="metadata-list-group-1lOSg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dt[1] <dt id="similar-output-19211324-author-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dt[1] "Author"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1] <dd aria-labelledby="similar-output-19211324-author-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1] <ol aria-label="Author" class="expandable-list-list-2znM0">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[1] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Climate Council)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] "Climate Council"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[2] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[2]/dt[1] <dt id="similar-output-19211324-venue-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[2]/dt[1] "Publication venue"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[2]/dd[1] <dd aria-labelledby="similar-output-19211324-venue-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[3] <div class="metadata-list-group-1lOSg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[3]/dt[1] <dt id="similar-output-19211324-publication-date-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[3]/dt[1] "Publication date"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[3]/dd[1] <dd aria-labelledby="similar-output-19211324-publication-date-title" itemprop="datePublished">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[3]/dd[1] "2015"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[4] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[4]/dt[1] <dt id="similar-output-19211324-field-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[4]/dt[1] "Field of study"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-19211324-field-title" itemprop="about">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/figure[1] <figure class="styles-thumbnail-1xurx">
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="<stack>/reader/30671329">
-+ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ <DU-05> "Full text link"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[1]/span[1] <span>
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[1]/span[1] <len=882 sha256=ee8adc8e507f9fc7 "This latest Climate Council report provides an u"...>
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[2] <div class="styles-footnote-2WLsl">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="/data-providers/713">
-+ <DU-05> <span itemprop="name">
-+ <DU-05> "Analysis and Policy Observatory (APO)"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-62704171" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/header[1] <header class="styles-header-13tcI">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/header[1]/h3[1] "Climate and Airborne Pollutants"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/header[1]/div[1] <div class="group-group-2Ka5T">
-+ <DU-13> <unit DU-13>
-+ <DU-13> <img alt="UNT (University of North Texas) Digital Library" src="https://api.core.ac.uk/data-providers/2313/logo">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1] <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1] <div class="metadata-list-group-1lOSg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dt[1] <dt id="similar-output-62704171-author-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dt[1] "Author"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1] <dd aria-labelledby="similar-output-62704171-author-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1] <ol aria-label="Author" class="expandable-list-list-2znM0">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[1] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Climate Change Science Program (U.S.))">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] "Climate Change Science Program (U.S.)"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[2] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[2]/dt[1] <dt id="similar-output-62704171-venue-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[2]/dt[1] "Publication venue"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[2]/dd[1] <dd aria-labelledby="similar-output-62704171-venue-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[3] <div class="metadata-list-group-1lOSg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[3]/dt[1] <dt id="similar-output-62704171-publication-date-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[3]/dt[1] "Publication date"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[3]/dd[1] <dd aria-labelledby="similar-output-62704171-publication-date-title" itemprop="datePublished">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[3]/dd[1] "2008"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[4] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[4]/dt[1] <dt id="similar-output-62704171-field-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[4]/dt[1] "Field of study"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-62704171-field-title" itemprop="about">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/figure[1] <figure class="styles-thumbnail-1xurx">
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="<stack>/reader/216240794">
-+ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ <DU-05> "Full text link"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[1]/span[1] <span>
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[1]/span[1] "Pamphlet describing climate projections based on emission scenarios for long-lived and short-lived radiatively active gases and aerosols"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[2] <div class="styles-footnote-2WLsl">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[2]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="/data-providers/2313">
-+ <DU-05> <span itemprop="name">
-+ <DU-05> "UNT (University of North Texas) Digital Library"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-19212910" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/header[1] <header class="styles-header-13tcI">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/header[1]/h3[1] "Thirsty country: climate change and drought in Australia"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1] <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1] <div class="metadata-list-group-1lOSg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dt[1] <dt id="similar-output-19212910-author-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dt[1] "Author"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1] <dd aria-labelledby="similar-output-19212910-author-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1] <ol aria-label="Author" class="expandable-list-list-2znM0">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[1] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Climate Council)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] "Climate Council"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[2] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[2]/dt[1] <dt id="similar-output-19212910-venue-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[2]/dt[1] "Publication venue"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[2]/dd[1] <dd aria-labelledby="similar-output-19212910-venue-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[3] <div class="metadata-list-group-1lOSg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[3]/dt[1] <dt id="similar-output-19212910-publication-date-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[3]/dt[1] "Publication date"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[3]/dd[1] <dd aria-labelledby="similar-output-19212910-publication-date-title" itemprop="datePublished">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[3]/dd[1] "2015"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[4] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[4]/dt[1] <dt id="similar-output-19212910-field-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[4]/dt[1] "Field of study"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-19212910-field-title" itemprop="about">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/figure[1] <figure class="styles-thumbnail-1xurx">
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="<stack>/reader/30672389">
-+ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ <DU-05> "Full text link"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[1]/span[1] <span>
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[1]/span[1] <len=1172 sha256=1a0c29a91b8bc934 "This report argues that climate change is likely"...>
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[2] <div class="styles-footnote-2WLsl">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[3]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="/data-providers/713">
-+ <DU-05> <span itemprop="name">
-+ <DU-05> "Analysis and Policy Observatory (APO)"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-18872441" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/header[1] <header class="styles-header-13tcI">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/header[1]/h3[1] "Midwestern Regional Climate Center"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1] <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[1] <div class="metadata-list-group-1lOSg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[1]/dt[1] <dt id="similar-output-18872441-author-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[1]/dt[1] "Author"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[1]/dd[1] <dd aria-labelledby="similar-output-18872441-author-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[1]/dd[1]/ol[1] <ol aria-label="Author" class="expandable-list-list-2znM0">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[1]/dd[1]/ol[1]/li[1] <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Midwestern Regional Climate Center)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] "Midwestern Regional Climate Center"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[2] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[2]/dt[1] <dt id="similar-output-18872441-venue-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[2]/dt[1] "Publication venue"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[2]/dd[1] <dd aria-labelledby="similar-output-18872441-venue-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[3] <div class="metadata-list-group-1lOSg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[3]/dt[1] <dt id="similar-output-18872441-publication-date-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[3]/dt[1] "Publication date"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[3]/dd[1] <dd aria-labelledby="similar-output-18872441-publication-date-title" itemprop="datePublished">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[3]/dd[1] "01/01/2001"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[4] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[4]/dt[1] <dt id="similar-output-18872441-field-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[4]/dt[1] "Field of study"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-18872441-field-title" itemprop="about">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/figure[1] <figure class="styles-thumbnail-1xurx">
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="<stack>/reader/158316893">
-+ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ <DU-05> "Full text link"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[1]/span[1] <span>
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[1]/span[1] <len=709 sha256=a261557a0adc1ebc "Made available in DSpace on 2016-11-14T22:36:27Z"...>
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[2] <div class="styles-footnote-2WLsl">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[4]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="/data-providers/198">
-+ <DU-05> <span itemprop="name">
-+ <DU-05> "Illinois Digital Environment for Access to Learning and Scholarship Repository"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-17489114" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/header[1] <header class="styles-header-13tcI">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/header[1]/h3[1] "Seasonal Climate Forecasts and Risk Management Among Georgia Farmers"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1] <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1] <div class="metadata-list-group-1lOSg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dt[1] <dt id="similar-output-17489114-author-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dt[1] "Author"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1] <dd aria-labelledby="similar-output-17489114-author-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1] <ol aria-label="Author" class="expandable-list-list-2znM0">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[1] <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Hoogenhoom, G.)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[1]/a[1]/span[1] "Hoogenhoom  G."
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[2] <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Broad, K.)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[2]/a[1]/span[1] "Broad  K."
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[3] <li aria-setsize="14" class="expandable-list-show-more-2ndlc">
-+ <DU-03> <unit DU-03>
-+ <DU-03> <button title="Show more">
-+ <DU-03> "+"
-+ <DU-03> "12"
-+ <DU-03> " more"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[4] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[4]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Breuer, N.E)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[4]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[4]/a[1]/span[1] "Breuer  N.E"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[5] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[5]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Paz, J.)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[5]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[5]/a[1]/span[1] "Paz  J."
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[6] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[6]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Ingram, K.T)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[6]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[6]/a[1]/span[1] "Ingram  K.T"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[7] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[7]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Roncoli, C.)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[7]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[7]/a[1]/span[1] "Roncoli  C."
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[8] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[8]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Ingram, K.T.)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[8]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[8]/a[1]/span[1] "Ingram  K.T."
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[9] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[9]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Crane, T.A)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[9]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[9]/a[1]/span[1] "Crane  T.A"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[10] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[10]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Breuer, N.E.)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[10]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[10]/a[1]/span[1] "Breuer  N.E."
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[11] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[11]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Crane, T.A.)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[11]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[11]/a[1]/span[1] "Crane  T.A."
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[12] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[12]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Broad, K)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[12]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[12]/a[1]/span[1] "Broad  K"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[13] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[13]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Roncoli, C)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[13]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[13]/a[1]/span[1] "Roncoli  C"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[14] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[14]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Hoogenhoom, G)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[14]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[14]/a[1]/span[1] "Hoogenhoom  G"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[15] <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[15]/a[1] <a class="styles-link-ezM5z" href="/search?q=author:(Paz, J)">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[15]/a[1]/span[1] <span itemprop="name">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[1]/dd[1]/ol[1]/li[15]/a[1]/span[1] "Paz  J"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[2] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[2]/dt[1] <dt id="similar-output-17489114-venue-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[2]/dt[1] "Publication venue"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[2]/dd[1] <dd aria-labelledby="similar-output-17489114-venue-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[3] <div class="metadata-list-group-1lOSg">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[3]/dt[1] <dt id="similar-output-17489114-publication-date-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[3]/dt[1] "Publication date"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[3]/dd[1] <dd aria-labelledby="similar-output-17489114-publication-date-title" itemprop="datePublished">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[3]/dd[1] "01/01/2008"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[4] <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[4]/dt[1] <dt id="similar-output-17489114-field-title">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[4]/dt[1] "Field of study"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/dl[1]/div[4]/dd[1] <dd aria-labelledby="similar-output-17489114-field-title" itemprop="about">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/figure[1] <figure class="styles-thumbnail-1xurx">
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="<stack>/reader/29255347">
-+ <DU-05> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
-+ <DU-05> "Full text link"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[1] <div class="styles-content-35LN7" itemprop="abstract">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[1]/span[1] <span>
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[1]/span[1] <len=1548 sha256=eb4e678488e58074 "Recent increases in the scientific robustness of"...>
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2] <div class="styles-footnote-2WLsl">
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2]/div[1] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="/data-providers/679">
-+ <DU-05> <span itemprop="name">
-+ <DU-05> "Wageningen University & Research Publications"
-+ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[5]/div[2]/div[2] <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="/data-providers/14567">
-+ <DU-05> <span itemprop="name">
-+ <DU-05> "University of Miami: Scholarship@Miami"
++ <DU-04> <unit DU-04>
++ <DU-04> <div id="work-similar-output-19211324" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
++ <DU-04> <header>
++ <DU-04> <h3 itemprop="name">
++ <DU-04> "Climate change 2015: growing risks, critical choices"
++ <DU-04> <dl>
++ <DU-04> <dt id="similar-output-19211324-author-title">
++ <DU-04> "Author"
++ <DU-04> <dd aria-labelledby="similar-output-19211324-author-title">
++ <DU-04> <ol aria-label="Author">
++ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Climate Council)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Climate Council"
++ <DU-04> <dt id="similar-output-19211324-venue-title">
++ <DU-04> "Publication venue"
++ <DU-04> <dd aria-labelledby="similar-output-19211324-venue-title">
++ <DU-04> <dt id="similar-output-19211324-publication-date-title">
++ <DU-04> "Publication date"
++ <DU-04> <dd aria-labelledby="similar-output-19211324-publication-date-title" itemprop="datePublished">
++ <DU-04> "2015"
++ <DU-04> <dt id="similar-output-19211324-field-title">
++ <DU-04> "Field of study"
++ <DU-04> <dd aria-labelledby="similar-output-19211324-field-title" itemprop="about">
++ <DU-04> <figure>
++ <DU-04> <a href="<stack>/reader/30671329">
++ <DU-04> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-04> "Full text link"
++ <DU-04> <div itemprop="abstract">
++ <DU-04> <len=882 sha256=ee8adc8e507f9fc7 "This latest Climate Council report provides an u"...>
++ <DU-04> <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
++ <DU-04> <a href="/data-providers/713">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Analysis and Policy Observatory (APO)"
++ <DU-04> <unit DU-04>
++ <DU-04> <div id="work-similar-output-62704171" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
++ <DU-04> <header>
++ <DU-04> <h3 itemprop="name">
++ <DU-04> "Climate and Airborne Pollutants"
++ <DU-04> <img alt="UNT (University of North Texas) Digital Library" src="https://api.core.ac.uk/data-providers/2313/logo">
++ <DU-04> <dl>
++ <DU-04> <dt id="similar-output-62704171-author-title">
++ <DU-04> "Author"
++ <DU-04> <dd aria-labelledby="similar-output-62704171-author-title">
++ <DU-04> <ol aria-label="Author">
++ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Climate Change Science Program (U.S.))">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Climate Change Science Program (U.S.)"
++ <DU-04> <dt id="similar-output-62704171-venue-title">
++ <DU-04> "Publication venue"
++ <DU-04> <dd aria-labelledby="similar-output-62704171-venue-title">
++ <DU-04> <dt id="similar-output-62704171-publication-date-title">
++ <DU-04> "Publication date"
++ <DU-04> <dd aria-labelledby="similar-output-62704171-publication-date-title" itemprop="datePublished">
++ <DU-04> "2008"
++ <DU-04> <dt id="similar-output-62704171-field-title">
++ <DU-04> "Field of study"
++ <DU-04> <dd aria-labelledby="similar-output-62704171-field-title" itemprop="about">
++ <DU-04> <figure>
++ <DU-04> <a href="<stack>/reader/216240794">
++ <DU-04> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-04> "Full text link"
++ <DU-04> <div itemprop="abstract">
++ <DU-04> "Pamphlet describing climate projections based on emission scenarios for long-lived and short-lived radiatively active gases and aerosols"
++ <DU-04> <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
++ <DU-04> <a href="/data-providers/2313">
++ <DU-04> <span itemprop="name">
++ <DU-04> "UNT (University of North Texas) Digital Library"
++ <DU-04> <unit DU-04>
++ <DU-04> <div id="work-similar-output-19212910" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
++ <DU-04> <header>
++ <DU-04> <h3 itemprop="name">
++ <DU-04> "Thirsty country: climate change and drought in Australia"
++ <DU-04> <dl>
++ <DU-04> <dt id="similar-output-19212910-author-title">
++ <DU-04> "Author"
++ <DU-04> <dd aria-labelledby="similar-output-19212910-author-title">
++ <DU-04> <ol aria-label="Author">
++ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Climate Council)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Climate Council"
++ <DU-04> <dt id="similar-output-19212910-venue-title">
++ <DU-04> "Publication venue"
++ <DU-04> <dd aria-labelledby="similar-output-19212910-venue-title">
++ <DU-04> <dt id="similar-output-19212910-publication-date-title">
++ <DU-04> "Publication date"
++ <DU-04> <dd aria-labelledby="similar-output-19212910-publication-date-title" itemprop="datePublished">
++ <DU-04> "2015"
++ <DU-04> <dt id="similar-output-19212910-field-title">
++ <DU-04> "Field of study"
++ <DU-04> <dd aria-labelledby="similar-output-19212910-field-title" itemprop="about">
++ <DU-04> <figure>
++ <DU-04> <a href="<stack>/reader/30672389">
++ <DU-04> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-04> "Full text link"
++ <DU-04> <div itemprop="abstract">
++ <DU-04> <len=1172 sha256=1a0c29a91b8bc934 "This report argues that climate change is likely"...>
++ <DU-04> <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
++ <DU-04> <a href="/data-providers/713">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Analysis and Policy Observatory (APO)"
++ <DU-04> <unit DU-04>
++ <DU-04> <div id="work-similar-output-18872441" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
++ <DU-04> <header>
++ <DU-04> <h3 itemprop="name">
++ <DU-04> "Midwestern Regional Climate Center"
++ <DU-04> <dl>
++ <DU-04> <dt id="similar-output-18872441-author-title">
++ <DU-04> "Author"
++ <DU-04> <dd aria-labelledby="similar-output-18872441-author-title">
++ <DU-04> <ol aria-label="Author">
++ <DU-04> <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Midwestern Regional Climate Center)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Midwestern Regional Climate Center"
++ <DU-04> <dt id="similar-output-18872441-venue-title">
++ <DU-04> "Publication venue"
++ <DU-04> <dd aria-labelledby="similar-output-18872441-venue-title">
++ <DU-04> <dt id="similar-output-18872441-publication-date-title">
++ <DU-04> "Publication date"
++ <DU-04> <dd aria-labelledby="similar-output-18872441-publication-date-title" itemprop="datePublished">
++ <DU-04> "01/01/2001"
++ <DU-04> <dt id="similar-output-18872441-field-title">
++ <DU-04> "Field of study"
++ <DU-04> <dd aria-labelledby="similar-output-18872441-field-title" itemprop="about">
++ <DU-04> <figure>
++ <DU-04> <a href="<stack>/reader/158316893">
++ <DU-04> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-04> "Full text link"
++ <DU-04> <div itemprop="abstract">
++ <DU-04> <len=709 sha256=a261557a0adc1ebc "Made available in DSpace on 2016-11-14T22:36:27Z"...>
++ <DU-04> <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
++ <DU-04> <a href="/data-providers/198">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Illinois Digital Environment for Access to Learning and Scholarship Repository"
++ <DU-04> <unit DU-04>
++ <DU-04> <div id="work-similar-output-17489114" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
++ <DU-04> <header>
++ <DU-04> <h3 itemprop="name">
++ <DU-04> "Seasonal Climate Forecasts and Risk Management Among Georgia Farmers"
++ <DU-04> <dl>
++ <DU-04> <dt id="similar-output-17489114-author-title">
++ <DU-04> "Author"
++ <DU-04> <dd aria-labelledby="similar-output-17489114-author-title">
++ <DU-04> <ol aria-label="Author">
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Hoogenhoom, G.)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Hoogenhoom  G."
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Broad, K.)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Broad  K."
++ <DU-04> <li aria-setsize="14">
++ <DU-04> <button title="Show more">
++ <DU-04> "+"
++ <DU-04> "12"
++ <DU-04> " more"
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Breuer, N.E)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Breuer  N.E"
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Paz, J.)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Paz  J."
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Ingram, K.T)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Ingram  K.T"
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Roncoli, C.)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Roncoli  C."
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Ingram, K.T.)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Ingram  K.T."
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Crane, T.A)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Crane  T.A"
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Breuer, N.E.)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Breuer  N.E."
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Crane, T.A.)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Crane  T.A."
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Broad, K)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Broad  K"
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Roncoli, C)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Roncoli  C"
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Hoogenhoom, G)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Hoogenhoom  G"
++ <DU-04> <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
++ <DU-04> <a href="/search?q=author:(Paz, J)">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Paz  J"
++ <DU-04> <dt id="similar-output-17489114-venue-title">
++ <DU-04> "Publication venue"
++ <DU-04> <dd aria-labelledby="similar-output-17489114-venue-title">
++ <DU-04> <dt id="similar-output-17489114-publication-date-title">
++ <DU-04> "Publication date"
++ <DU-04> <dd aria-labelledby="similar-output-17489114-publication-date-title" itemprop="datePublished">
++ <DU-04> "01/01/2008"
++ <DU-04> <dt id="similar-output-17489114-field-title">
++ <DU-04> "Field of study"
++ <DU-04> <dd aria-labelledby="similar-output-17489114-field-title" itemprop="about">
++ <DU-04> <figure>
++ <DU-04> <a href="<stack>/reader/29255347">
++ <DU-04> <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/images/document-placeholder.svg">
++ <DU-04> "Full text link"
++ <DU-04> <div itemprop="abstract">
++ <DU-04> <len=1548 sha256=eb4e678488e58074 "Recent increases in the scientific robustness of"...>
++ <DU-04> <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
++ <DU-04> <a href="/data-providers/679">
++ <DU-04> <span itemprop="name">
++ <DU-04> "Wageningen University & Research Publications"
++ <DU-04> <div itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
++ <DU-04> <a href="/data-providers/14567">
++ <DU-04> <span itemprop="name">
++ <DU-04> "University of Miami: Scholarship@Miami"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/h2[1] <h2>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/h2[1] "Related searches"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2] <div class="styles_related-searches-result">
@@ -290,7 +251,7 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1] <div class="styles_detach-dot">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/span[1] <span>
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[1]/span[1] "No results"
-@@ -378 +664 @@
+@@ -362 +609 @@
 + html[1]/body[1]/div[1]/div[2] <div class="cookies-popup-2NSSr" id="cookies-popup">
 + html[1]/body[1]/div[1]/div[2]/div[1] <div class="cookies-popup-body-1VEen">
 + html[1]/body[1]/div[1]/div[2]/div[1]/p[1] <p>
@@ -305,7 +266,7 @@
 + <DU-03> <unit DU-03>
 + <DU-03> <button id="essential_cookies_allowed,analytics_cookies_allowed">
 + <DU-03> "I agree"
-@@ -379 +679 @@
+@@ -363 +624 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
 ## MutationObserver (from the first Next chunk script)

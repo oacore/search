@@ -169,156 +169,116 @@
             <!--" "-->
             "15,672"
           <div class="styles_main">
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/22159">
-                  "Akademik Platform Helal Yaşam Dergisi"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="https://dergipark.org.tr/api/public/oai/apjhls/" rel="noopener noreferrer" target="_blank">
-                      "https://dergipark.org.tr/api/public/oai/apjhls/"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/2474">
-                  "Kultury Wschodniosłowiańskie - Oblicza i Dialog"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
-                      "http://pressto.amu.edu.pl"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/2477">
-                  "Poznańskie Spotkania Językoznawcze"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
-                      "http://pressto.amu.edu.pl"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/2478">
-                  "Poznańskie Studia Polonistyczne. Seria Językoznawcza"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
-                      "http://pressto.amu.edu.pl"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/2479">
-                  "Poznańskie Studia Polonistyczne. Seria Literacka"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
-                      "http://pressto.amu.edu.pl"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/2480">
-                  "Poznańskie Studia Slawistyczne"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
-                      "http://pressto.amu.edu.pl"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/2481">
-                  "Poznańskie Studia Teologiczne"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
-                      "http://pressto.amu.edu.pl"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/2483">
-                  "Przegląd Politologiczny"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
-                      "http://pressto.amu.edu.pl"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/2485">
-                  "Przegląd Strategiczny"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
-                      "http://pressto.amu.edu.pl"
-            <div class="card-container-11P0y card-elevated-1Clhn styles_result styles_result-card">
-              <span class="styles_result-heading">
-                <svg aria-hidden="true" class="icon-icon-35iz-" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#office-building">
-                <unit DU-05>
-                  <a href="/data-providers/2487">
-                  "Refleksje. Pismo naukowe studentów i doktorantów WNPiD UAM"
-              <dl class="metadata-list-list-3uNb8 styles_result-metadata">
-                <div class="metadata-list-group-1lOSg">
-                  <dt id="data-provider-webpage-title">
-                    "webpage"
-                  <dd aria-labelledby="data-provider-webpage-title">
-                    <unit DU-05>
-                      <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
-                      "http://pressto.amu.edu.pl"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/22159">
+              "Akademik Platform Helal Yaşam Dergisi"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="https://dergipark.org.tr/api/public/oai/apjhls/" rel="noopener noreferrer" target="_blank">
+              "https://dergipark.org.tr/api/public/oai/apjhls/"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/2474">
+              "Kultury Wschodniosłowiańskie - Oblicza i Dialog"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
+              "http://pressto.amu.edu.pl"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/2477">
+              "Poznańskie Spotkania Językoznawcze"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
+              "http://pressto.amu.edu.pl"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/2478">
+              "Poznańskie Studia Polonistyczne. Seria Językoznawcza"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
+              "http://pressto.amu.edu.pl"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/2479">
+              "Poznańskie Studia Polonistyczne. Seria Literacka"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
+              "http://pressto.amu.edu.pl"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/2480">
+              "Poznańskie Studia Slawistyczne"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
+              "http://pressto.amu.edu.pl"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/2481">
+              "Poznańskie Studia Teologiczne"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
+              "http://pressto.amu.edu.pl"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/2483">
+              "Przegląd Politologiczny"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
+              "http://pressto.amu.edu.pl"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/2485">
+              "Przegląd Strategiczny"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
+              "http://pressto.amu.edu.pl"
+            <unit DU-04>
+              <svg aria-hidden="true" height="24" role="img" width="24">
+              <use href="/static/search/icons.svg#office-building">
+              <a href="/data-providers/2487">
+              "Refleksje. Pismo naukowe studentów i doktorantów WNPiD UAM"
+              <dl>
+              <dt id="data-provider-webpage-title">
+              "webpage"
+              <dd aria-labelledby="data-provider-webpage-title">
+              <a href="http://pressto.amu.edu.pl" rel="noopener noreferrer" target="_blank">
+              "http://pressto.amu.edu.pl"
             <unit DU-03>
               <button>
               "Load more"
