@@ -98,10 +98,14 @@ const BUDGET = [
 // 7.2.DU-06 (Modal on antd Modal, its antd module stubbed in the server build; build 2522d15de3b5b93c): 225.0
 // in the chromium tier, then 225.3, 226.1, 223.5, 225.0, 224.6, 224.8 MiB; the largest, 226.1 / 1.1 = 205.55,
 // rounded up to 205.6 (+0.5 %); the limit moves to 226.16
+// 7.2.DU-07 (Form and TextField on antd Form and Input, rendered on the server in every page's header search
+// and on the form pages; builds 9232be12fb6b2d9e and dd52ec3ee9418957): 224.4 in the first chromium tier,
+// then 225.4, 225.1, 224.1, 224.9 in the second tier, 226.1, 225.6, 225.4, and 227.2 in the third tier; the
+// largest, 227.2 / 1.1 = 206.55, rounded up to 206.6 (+0.5 %); the limit moves to 227.26
 const MEMORY_B0 = {
   peakRssMiB: 785, // AD-151
   heapUsedAfterGcMiB: 132.9,
-  heapTotalMiB: 205.6, // AD-886 (7.2.DU-06; AD-881, AD-878, AD-876, AD-874, AD-871, AD-152 before)
+  heapTotalMiB: 206.6, // AD-893 (7.2.DU-07; AD-886, AD-881, AD-878, AD-876, AD-874, AD-871, AD-152 before)
 }
 const SWEEP_ROUNDS = 3
 
