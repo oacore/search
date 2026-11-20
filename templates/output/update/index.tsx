@@ -1,5 +1,4 @@
 import React from 'react'
-import { Form, TextField } from '@oacore/design/lib'
 
 import { useReportController } from '../hooks'
 import ReportTypeModal from '../report/report-type-modal'
@@ -13,6 +12,7 @@ import takedownSVG from './images/takedown.svg'
 import classNames from 'components/common/class-names'
 import Button from 'components/common/button'
 import Link from 'components/common/link'
+import Form, { TextField } from 'components/common/form'
 import { observe } from 'store'
 import useInput from 'hooks/use-input'
 
