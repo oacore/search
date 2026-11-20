@@ -4,13 +4,10 @@
 // api.core.ac.uk/data-providers/{id}/logo per provider per card (E22), and a
 // mounted card whose provider count changes crashes. MetadataList,
 // ExpandableList and MathMarkdown are the ports, Card, DataProviderLogo and
-// BaseLink are the antd units (7.2.DU-04, 7.2.DU-13, 7.2.DU-05); only Heading
-// and LogoGroup are still the package's, until they leave at 7.F.
-// prop-types comes with @oacore/design; 7.F declares it when the package leaves
-// eslint-disable-next-line import/no-extraneous-dependencies
+// BaseLink are the antd units (7.2.DU-04, 7.2.DU-13, 7.2.DU-05); Heading and
+// LogoGroup are ported with the package's removal (7.F).
 import PropTypes from 'prop-types'
 import React, { useState, useEffect } from 'react'
-import { Heading, LogoGroup } from '@oacore/design'
 
 import searchResultClassNames from './class-names'
 
@@ -18,7 +15,9 @@ import Card from 'components/common/card'
 import * as classNames from 'components/common/class-names/namespace'
 import DataProviderLogo from 'components/common/data-provider-logo'
 import ExpandableList from 'components/common/expandable-list'
+import Heading from 'components/common/heading'
 import { BaseLink as Link } from 'components/common/link'
+import LogoGroup from 'components/common/logo-group'
 import MathMarkdown from 'components/common/math-markdown'
 import MetadataList from 'components/common/metadata-list'
 
