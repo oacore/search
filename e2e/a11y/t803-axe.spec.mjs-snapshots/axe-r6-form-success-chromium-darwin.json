@@ -19,7 +19,7 @@
       "id": "color-contrast",
       "impact": "serious",
       "nodes": [
-        { "target": ["<DU-04> span#2"] },
+        { "target": ["#data-provider-url-helper"] },
         { "target": ["<DU-05> span#1"] },
         { "target": ["label[for=\"select-app-bar-search\"]"] }
       ]
@@ -37,7 +37,7 @@
     {
       "id": "link-in-text-block",
       "impact": "serious",
-      "nodes": [{ "target": ["<DU-04> a#2"] }]
+      "nodes": [{ "target": ["<DU-05> a#1"] }]
     },
     {
       "id": "page-has-heading-one",
@@ -48,8 +48,8 @@
       "id": "role-img-alt",
       "impact": "serious",
       "nodes": [
-        { "target": ["<DU-04> img#1"] },
-        { "target": ["<DU-04> img#2"] }
+        { "target": ["h2 > span[aria-label=\"\"][role=\"img\"]"] },
+        { "target": ["p > span[aria-label=\"\"][role=\"img\"]"] }
       ]
     },
     {

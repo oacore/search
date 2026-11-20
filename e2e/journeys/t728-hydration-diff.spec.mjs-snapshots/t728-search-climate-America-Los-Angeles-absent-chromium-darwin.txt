@@ -69,23 +69,28 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/span[1] "relevance"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/svg[1] <svg class="icon-icon-35iz-" height="24" role="img" width="24">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/svg[1]/use[1] <use href="/static/search/icons.svg#menu-down">
-@@ -228 +293 @@
-+ <DU-04> <img alt="UNT (University of North Texas) Digital Library" src="https://api.core.ac.uk/data-providers/2313/logo">
-@@ -316 +382 @@
-- <DU-04> "01/01/2001"
-+ <DU-04> "31/12/2000"
-@@ -411 +477 @@
-- <DU-04> "01/01/2008"
-+ <DU-04> "31/12/2007"
-@@ -472 +538 @@
-+ <DU-04> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -512 +579 @@
-+ <DU-04> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -552 +620 @@
-+ <DU-04> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -592 +661 @@
-+ <DU-04> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -643 +713 @@
+@@ -238 +303 @@
++ <DU-13> <unit DU-13>
++ <DU-13> <img alt="UNT (University of North Texas) Digital Library" src="https://api.core.ac.uk/data-providers/2313/logo">
+@@ -345 +412 @@
+- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[5]/dl[1]/div[3]/dd[1] "01/01/2001"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[5]/dl[1]/div[3]/dd[1] "31/12/2000"
+@@ -449 +516 @@
+- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[6]/dl[1]/div[3]/dd[1] "01/01/2008"
++ html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[6]/dl[1]/div[3]/dd[1] "31/12/2007"
+@@ -526 +593 @@
++ <DU-13> <unit DU-13>
++ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
+@@ -576 +645 @@
++ <DU-13> <unit DU-13>
++ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
+@@ -626 +697 @@
++ <DU-13> <unit DU-13>
++ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
+@@ -676 +749 @@
++ <DU-13> <unit DU-13>
++ <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
+@@ -735 +810 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/ul[1]/li[5] <li>
 + <DU-03> <unit DU-03>
 + <DU-03> <button>
@@ -102,7 +107,7 @@
 + <DU-03> <unit DU-03>
 + <DU-03> <button>
 + <DU-03> "7"
-@@ -786 +872 @@
+@@ -878 +969 @@
 + html[1]/body[1]/div[1]/div[2] <div class="cookies-popup-2NSSr" id="cookies-popup">
 + html[1]/body[1]/div[1]/div[2]/div[1] <div class="cookies-popup-body-1VEen">
 + html[1]/body[1]/div[1]/div[2]/div[1]/p[1] <p>
@@ -117,7 +122,7 @@
 + <DU-03> <unit DU-03>
 + <DU-03> <button id="essential_cookies_allowed,analytics_cookies_allowed">
 + <DU-03> "I agree"
-@@ -787 +887 @@
+@@ -879 +984 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
 ## MutationObserver (from the first Next chunk script)

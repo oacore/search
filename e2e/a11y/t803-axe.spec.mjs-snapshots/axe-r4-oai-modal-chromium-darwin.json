@@ -14,10 +14,10 @@
       "id": "color-contrast",
       "impact": "serious",
       "nodes": [
-        { "target": ["<DU-04> a#5"] },
-        { "target": ["<DU-04> span#4"] },
-        { "target": ["<DU-04> span#4"] },
+        { "target": [".card-dropdown_member-highlight"] },
         { "target": ["<DU-05> a#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
         { "target": ["<DU-05> span#1"] }
       ]
     },
@@ -35,10 +35,10 @@
       "id": "svg-img-alt",
       "impact": "serious",
       "nodes": [
+        { "target": [".card-dropdown_icon-copy"] },
         { "target": [".styles_related-searches-icon"] },
         { "target": ["<DU-03> img#1"] },
-        { "target": ["<DU-04> img#1"] },
-        { "target": ["<DU-04> img#5"] }
+        { "target": ["<DU-03> img#1"] }
       ]
     }
   ],
@@ -57,7 +57,7 @@
       "outcome": "violation",
       "id": "full-text-thumbnail-2001-body",
       "count": 2,
-      "target": ["<DU-04> div#4"]
+      "target": ["#full-text-thumbnail-2001 > .thumbnail-card_body"]
     },
     {
       "rule": "duplicate-id-aria",

@@ -197,356 +197,427 @@
                     <span class="sort_active-item">
                   <svg class="icon-icon-35iz-" height="24" role="img" width="24">
                     <use href="/static/search/icons.svg#menu-down">
-            <unit DU-04>
-              <div id="work-search-output-699439957" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/699439957">
-              "AI, Copyright, and Open Licensing"
-              <dl>
-              <dt id="search-output-699439957-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-699439957-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Eve, Martin Paul)">
-              <span itemprop="name">
-              "Eve  Martin Paul"
-              <dt id="search-output-699439957-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-699439957-venue-title">
-              "TBC"
-              <dt id="search-output-699439957-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-699439957-publication-date-title" itemprop="datePublished">
-              "01/01/2028"
-              <dt id="search-output-699439957-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-699439957-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/699439957/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=736 sha256=1c9ac1e8569f4c71 "For many years, proponents of open culture sugge"...>
-            <unit DU-04>
-              <div id="work-search-output-699439958" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/699439958">
-              "The Archive at the End of the World: Speculative Preservation and the Politics of Loss"
-              <dl>
-              <dt id="search-output-699439958-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-699439958-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Eve, Martin Paul)">
-              <span itemprop="name">
-              "Eve  Martin Paul"
-              <dt id="search-output-699439958-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-699439958-venue-title">
-              "Oxford University Press"
-              <dt id="search-output-699439958-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-699439958-publication-date-title" itemprop="datePublished">
-              "01/01/2028"
-              <dt id="search-output-699439958-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-699439958-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/699439958/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=832 sha256=0f78a26e167a081c "This chapter proposes the possibility that futur"...>
-            <unit DU-04>
-              <div id="work-search-output-711557165" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/711557165">
-              "AI and the Gothic"
-              <dl>
-              <dt id="search-output-711557165-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-711557165-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Eve, Martin Paul)">
-              <span itemprop="name">
-              "Eve  Martin Paul"
-              <dt id="search-output-711557165-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-711557165-venue-title">
-              "Routledge"
-              <dt id="search-output-711557165-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-711557165-publication-date-title" itemprop="datePublished">
-              "01/05/2028"
-              <dt id="search-output-711557165-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-711557165-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/711557165/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=883 sha256=d7d16ac99e3593a9 "For as long as technology has existed, there hav"...>
-            <unit DU-04>
-              <div id="work-search-output-757454717" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/757454717">
-              "The cost of “what might have been”: false memories for counterfactual actions"
-              <dl>
-              <dt id="search-output-757454717-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-757454717-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Seghezzi, Silvia)">
-              <span itemprop="name">
-              "Seghezzi  Silvia"
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Armstrong, M.)">
-              <span itemprop="name">
-              "Armstrong  M."
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Haggard, P.)">
-              <span itemprop="name">
-              "Haggard  P."
-              <dt id="search-output-757454717-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-757454717-venue-title">
-              "Elsevier"
-              <dt id="search-output-757454717-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-757454717-publication-date-title" itemprop="datePublished">
-              "2027"
-              <dt id="search-output-757454717-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-757454717-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/757454717/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=1559 sha256=cbde7644c991abe6 "Deciding what to do should typically involve con"...>
-            <unit DU-04>
-              <div id="work-search-output-684672624" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/684672624">
-              "The Dark Web"
-              <dl>
-              <dt id="search-output-684672624-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-684672624-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Eve, Martin Paul)">
-              <span itemprop="name">
-              "Eve  Martin Paul"
-              <dt id="search-output-684672624-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-684672624-venue-title">
-              "The MIT Press"
-              <dt id="search-output-684672624-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-684672624-publication-date-title" itemprop="datePublished">
-              "10/07/2027"
-              <dt id="search-output-684672624-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-684672624-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/684672624/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=1491 sha256=2da0d3f4e73e38e9 "With 5.52 billion internet users in 2024, the wo"...>
-            <unit DU-04>
-              <div id="work-search-output-739600522" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/739600522">
-              "The shadow circuits: transnational adoption, forced disappearance and genocide in Guatemala"
-              <dl>
-              <dt id="search-output-739600522-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-739600522-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Posocco, Silvia)">
-              <span itemprop="name">
-              "Posocco  Silvia"
-              <dt id="search-output-739600522-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-739600522-venue-title">
-              "Rutgers University Press"
-              <dt id="search-output-739600522-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-739600522-publication-date-title" itemprop="datePublished">
-              "01/01/2027"
-              <dt id="search-output-739600522-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-739600522-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/739600522/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=2385 sha256=8f9b8b1e2d9c44db "This chapter evokes the shadow circuits that sin"...>
-            <unit DU-04>
-              <div id="work-search-output-752783466" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/752783466">
-              "Financial regulatory rulemaking in the European Union: when expertise meets politics"
-              <dl>
-              <dt id="search-output-752783466-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-752783466-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Griffiths, Dilwyn)">
-              <span itemprop="name">
-              "Griffiths  Dilwyn"
-              <dt id="search-output-752783466-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-752783466-venue-title">
-              "Palgrave Macmillan"
-              <dt id="search-output-752783466-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-752783466-publication-date-title" itemprop="datePublished">
-              "10/02/2027"
-              <dt id="search-output-752783466-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-752783466-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/752783466/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=1458 sha256=aeb287f7be05547e "Book synopsis: This book provides the first comp"...>
-            <unit DU-04>
-              <div id="work-search-output-586539739" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/586539739">
-              "Repeat, Reset, Return: The Political Imagination of Star Trek: Voyager"
-              <dl>
-              <dt id="search-output-586539739-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-586539739-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Eve, Martin Paul)">
-              <span itemprop="name">
-              "Eve  Martin Paul"
-              <dt id="search-output-586539739-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-586539739-venue-title">
-              "Lever Press"
-              <dt id="search-output-586539739-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-586539739-publication-date-title" itemprop="datePublished">
-              "01/01/2027"
-              <dt id="search-output-586539739-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-586539739-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/586539739/medium">
-              "No full text"
-              <div itemprop="abstract">
-              "Forthcoming work on Voyage"
-            <unit DU-04>
-              <div id="work-search-output-743585261" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/743585261">
-              "Disconnected TV heroines: transnational Nordic Noir and global femininities"
-              <dl>
-              <dt id="search-output-743585261-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-743585261-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Mccabe, Janet)">
-              <span itemprop="name">
-              "Mccabe  Janet"
-              <dt id="search-output-743585261-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-743585261-venue-title">
-              "Bloomsbury Academic"
-              <dt id="search-output-743585261-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-743585261-publication-date-title" itemprop="datePublished">
-              "07/01/2027"
-              <dt id="search-output-743585261-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-743585261-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/743585261/medium">
-              "No full text"
-              <div itemprop="abstract">
-            <unit DU-04>
-              <div id="work-search-output-758485265" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/758485265">
-              "From border carbon penalties to domestic action: can domestic carbon pricing provide a fairer solution to carbon leakage?"
-              <dl>
-              <dt id="search-output-758485265-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-758485265-author-title">
-              <ol aria-label="Author">
-              <li aria-setsize="5" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Tang, R.)">
-              <span itemprop="name">
-              "Tang  R."
-              <li aria-setsize="5" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Yu, D.)">
-              <span itemprop="name">
-              "Yu  D."
-              <li aria-setsize="5">
-              <button title="Show more">
-              "+"
-              <!--" "-->
-              "3"
-              <!--" "-->
-              " more"
-              <li aria-setsize="5" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Han, Chunjia)">
-              <span itemprop="name">
-              "Han  Chunjia"
-              <li aria-setsize="5" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Li, Y.)">
-              <span itemprop="name">
-              "Li  Y."
-              <li aria-setsize="5" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Shang, W.-L.)">
-              <span itemprop="name">
-              "Shang  W.-L."
-              <dt id="search-output-758485265-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-758485265-venue-title">
-              "Elsevier"
-              <dt id="search-output-758485265-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-758485265-publication-date-title" itemprop="datePublished">
-              "2027"
-              <dt id="search-output-758485265-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-758485265-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/758485265/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=1337 sha256=df43db15f6730cee "Amid the rapid reconfiguration of the global cli"...>
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-699439957" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/699439957">
+                    "AI, Copyright, and Open Licensing"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-699439957-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-699439957-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Eve, Martin Paul)">
+                          <span itemprop="name">
+                            "Eve  Martin Paul"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-699439957-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-699439957-venue-title">
+                    "TBC"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-699439957-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-699439957-publication-date-title" itemprop="datePublished">
+                    "01/01/2028"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-699439957-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-699439957-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/699439957/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=736 sha256=1c9ac1e8569f4c71 "For many years, proponents of open culture sugge"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-699439958" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/699439958">
+                    "The Archive at the End of the World: Speculative Preservation and the Politics of Loss"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-699439958-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-699439958-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Eve, Martin Paul)">
+                          <span itemprop="name">
+                            "Eve  Martin Paul"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-699439958-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-699439958-venue-title">
+                    "Oxford University Press"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-699439958-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-699439958-publication-date-title" itemprop="datePublished">
+                    "01/01/2028"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-699439958-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-699439958-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/699439958/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=832 sha256=0f78a26e167a081c "This chapter proposes the possibility that futur"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-711557165" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/711557165">
+                    "AI and the Gothic"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-711557165-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-711557165-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Eve, Martin Paul)">
+                          <span itemprop="name">
+                            "Eve  Martin Paul"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-711557165-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-711557165-venue-title">
+                    "Routledge"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-711557165-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-711557165-publication-date-title" itemprop="datePublished">
+                    "01/05/2028"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-711557165-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-711557165-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/711557165/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=883 sha256=d7d16ac99e3593a9 "For as long as technology has existed, there hav"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-757454717" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/757454717">
+                    "The cost of “what might have been”: false memories for counterfactual actions"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-757454717-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-757454717-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Seghezzi, Silvia)">
+                          <span itemprop="name">
+                            "Seghezzi  Silvia"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Armstrong, M.)">
+                          <span itemprop="name">
+                            "Armstrong  M."
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Haggard, P.)">
+                          <span itemprop="name">
+                            "Haggard  P."
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-757454717-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-757454717-venue-title">
+                    "Elsevier"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-757454717-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-757454717-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-757454717-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-757454717-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/757454717/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1559 sha256=cbde7644c991abe6 "Deciding what to do should typically involve con"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-684672624" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/684672624">
+                    "The Dark Web"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-684672624-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-684672624-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Eve, Martin Paul)">
+                          <span itemprop="name">
+                            "Eve  Martin Paul"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-684672624-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-684672624-venue-title">
+                    "The MIT Press"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-684672624-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-684672624-publication-date-title" itemprop="datePublished">
+                    "10/07/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-684672624-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-684672624-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/684672624/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1491 sha256=2da0d3f4e73e38e9 "With 5.52 billion internet users in 2024, the wo"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-739600522" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/739600522">
+                    "The shadow circuits: transnational adoption, forced disappearance and genocide in Guatemala"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-739600522-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-739600522-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Posocco, Silvia)">
+                          <span itemprop="name">
+                            "Posocco  Silvia"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-739600522-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-739600522-venue-title">
+                    "Rutgers University Press"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-739600522-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-739600522-publication-date-title" itemprop="datePublished">
+                    "01/01/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-739600522-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-739600522-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/739600522/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=2385 sha256=8f9b8b1e2d9c44db "This chapter evokes the shadow circuits that sin"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-752783466" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/752783466">
+                    "Financial regulatory rulemaking in the European Union: when expertise meets politics"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-752783466-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-752783466-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Griffiths, Dilwyn)">
+                          <span itemprop="name">
+                            "Griffiths  Dilwyn"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-752783466-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-752783466-venue-title">
+                    "Palgrave Macmillan"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-752783466-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-752783466-publication-date-title" itemprop="datePublished">
+                    "10/02/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-752783466-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-752783466-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/752783466/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1458 sha256=aeb287f7be05547e "Book synopsis: This book provides the first comp"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-586539739" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/586539739">
+                    "Repeat, Reset, Return: The Political Imagination of Star Trek: Voyager"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-586539739-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-586539739-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Eve, Martin Paul)">
+                          <span itemprop="name">
+                            "Eve  Martin Paul"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-586539739-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-586539739-venue-title">
+                    "Lever Press"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-586539739-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-586539739-publication-date-title" itemprop="datePublished">
+                    "01/01/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-586539739-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-586539739-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/586539739/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  "Forthcoming work on Voyage"
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-743585261" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/743585261">
+                    "Disconnected TV heroines: transnational Nordic Noir and global femininities"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-743585261-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-743585261-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Mccabe, Janet)">
+                          <span itemprop="name">
+                            "Mccabe  Janet"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-743585261-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-743585261-venue-title">
+                    "Bloomsbury Academic"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-743585261-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-743585261-publication-date-title" itemprop="datePublished">
+                    "07/01/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-743585261-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-743585261-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/743585261/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-758485265" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/758485265">
+                    "From border carbon penalties to domestic action: can domestic carbon pricing provide a fairer solution to carbon leakage?"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-758485265-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-758485265-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li aria-setsize="5" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Tang, R.)">
+                          <span itemprop="name">
+                            "Tang  R."
+                      <li aria-setsize="5" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Yu, D.)">
+                          <span itemprop="name">
+                            "Yu  D."
+                      <li aria-setsize="5" class="expandable-list-show-more-2ndlc">
+                        <unit DU-03>
+                          <button title="Show more">
+                          "+"
+                          <!--" "-->
+                          "3"
+                          <!--" "-->
+                          " more"
+                      <li aria-setsize="5" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Han, Chunjia)">
+                          <span itemprop="name">
+                            "Han  Chunjia"
+                      <li aria-setsize="5" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Li, Y.)">
+                          <span itemprop="name">
+                            "Li  Y."
+                      <li aria-setsize="5" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Shang, W.-L.)">
+                          <span itemprop="name">
+                            "Shang  W.-L."
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-758485265-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-758485265-venue-title">
+                    "Elsevier"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-758485265-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-758485265-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-758485265-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-758485265-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/758485265/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1337 sha256=df43db15f6730cee "Amid the rapid reconfiguration of the global cli"...>
+              <div class="styles-footnote-2WLsl">
             <nav aria-label="Pagination Navigation" class="styles_pagination" role="navigation">
               <div>
                 <span class="styles_result-stats styles_result-stats">
@@ -588,38 +659,50 @@
                   <img alt="arrowRight" src=<len=350 sha256=cd02e02076957940 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
                   <span class="styles_source-title" title="Birkbeck Institutional Research Online">
                     "Birkbeck Institutional Research Online"
-            <unit DU-04>
-              <h1>
-              "11,194"
-              "full texts"
-              <h1>
-              "30,950"
-              "metadata records"
-              "Updated in last 30 days."
-            <unit DU-04>
-              <figure>
-              <figcaption>
-              "Birkbeck Institutional Research Online"
-              <!--" "-->
-              " is based in "
-              <!--" "-->
-              "United Kingdom"
-            <unit DU-04>
-              "Access Repository Dashboard"
-              "Do you manage "
-              <!--" "-->
-              "Birkbeck Institutional Research Online"
-              <!--" "-->
-              "? Access insider analytics, issue reports and manage access to outputs from your repository in the"
-              <!--" "-->
-              <a href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
-              "CORE Repository Dashboard!"
-              <span aria-hidden="true" role="img">
-              "👇"
-              <button>
-              "SIGN IN"
-              <button>
-              "Create account"
+            <div class="card-container-11P0y card-elevated-1Clhn styles_meta">
+              <div class="styles_boxes">
+                <div class="styles_box-item">
+                  <h1 class="card-title-2rvi9 styles_count">
+                    "11,194"
+                  <span class="styles_caption">
+                    "full texts"
+                <div class="styles_box-item">
+                  <h1 class="card-title-2rvi9 styles_count">
+                    "30,950"
+                  <span class="styles_caption">
+                    "metadata records"
+              <div class="styles_update-date">
+                "Updated in last 30 days."
+            <figure class="card-container-11P0y card-elevated-1Clhn styles_card styles_map-card">
+              <div class="styles_container styles_map">
+              <figcaption class="styles_map-caption">
+                "Birkbeck Institutional Research Online"
+                <!--" "-->
+                " is based in "
+                <!--" "-->
+                "United Kingdom"
+            <div class="card-container-11P0y card-elevated-1Clhn styles_claim-card styles_card">
+              <div class="styles_card-title">
+                "Access Repository Dashboard"
+              <div>
+                "Do you manage "
+                <!--" "-->
+                "Birkbeck Institutional Research Online"
+                <!--" "-->
+                "? Access insider analytics, issue reports and manage access to outputs from your repository in the"
+                <!--" "-->
+                " "
+                <a class="styles_link-underline" href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
+                  "CORE Repository Dashboard!"
+                <span aria-hidden="true" role="img">
+                  "👇"
+              <div class="styles_claim-card-actions">
+                <unit DU-03>
+                  <button>
+                  "SIGN IN"
+                <unit DU-03>
+                  <button>
+                  "Create account"
       <footer class="footer-footer-7joNV" id="footer">
         <div class="footer-container-1XrUr">
           <div class="footer-section-logos-1_Ejr">

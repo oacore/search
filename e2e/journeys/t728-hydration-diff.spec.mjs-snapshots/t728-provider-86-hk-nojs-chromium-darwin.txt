@@ -197,414 +197,486 @@
                     <span class="sort_active-item">
                   <svg class="icon-icon-35iz-" height="24" role="img" width="24">
                     <use href="/static/search/icons.svg#menu-down">
-            <unit DU-04>
-              <div id="work-search-output-672884869" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/672884869">
-              "Clinical Scholarship’s Contribution to the Global Clinical Movement: Progress Made and More to Do"
-              <dl>
-              <dt id="search-output-672884869-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-672884869-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Wortham, Leah)">
-              <span itemprop="name">
-              "Wortham  Leah"
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(McFaul, Hugh)">
-              <span itemprop="name">
-              "McFaul  Hugh"
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Mukwevho, Tribe)">
-              <span itemprop="name">
-              "Mukwevho  Tribe"
-              <dt id="search-output-672884869-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-672884869-venue-title">
-              "Oxford University Press (In Press)"
-              <dt id="search-output-672884869-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-672884869-publication-date-title" itemprop="datePublished">
-              "30/01/2027"
-              <dt id="search-output-672884869-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-672884869-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/672884869/medium">
-              "No full text"
-              <div itemprop="abstract">
-              "This chapter investigates the areas of focus of clinical legal scholarship since 2011"
-            <unit DU-04>
-              <div id="work-search-output-750693293" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/750693293">
-              "Digital humanities"
-              <dl>
-              <dt id="search-output-750693293-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-750693293-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Benatti, Francesca)">
-              <span itemprop="name">
-              "Benatti  Francesca"
-              <dt id="search-output-750693293-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-750693293-venue-title">
-              "Bloomsbury Academic (In Press)"
-              <dt id="search-output-750693293-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-750693293-publication-date-title" itemprop="datePublished">
-              "01/01/2027"
-              <dt id="search-output-750693293-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-750693293-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/750693293/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=1359 sha256=1fb1a33aa7839656 "The methodologies of Digital Humanities (DH) are"...>
-            <unit DU-04>
-              <div id="work-search-output-701292755" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/701292755">
-              "Picture This: A new sociocultural ‘layered listening framework’ that promotes participation through documentary photography, with young children whose families have migrated to the UK."
-              <dl>
-              <dt id="search-output-701292755-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-701292755-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Horsley, Karen)">
-              <span itemprop="name">
-              "Horsley  Karen"
-              <dt id="search-output-701292755-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-701292755-venue-title">
-              "Bloomsbury Publishing (In Press)"
-              <dt id="search-output-701292755-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-701292755-publication-date-title" itemprop="datePublished">
-              "01/01/2027"
-              <dt id="search-output-701292755-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-701292755-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/701292755/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=1421 sha256=cee1ba1b725f32ca "High quality, equitable early childhood educatio"...>
-            <unit DU-04>
-              <div id="work-search-output-648213547" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/648213547">
-              "Edmund Spenser: <i>The Faerie Queene</i>"
-              <dl>
-              <dt id="search-output-648213547-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-648213547-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Brown, Richard Danson)">
-              <span itemprop="name">
-              "Brown  Richard Danson"
-              <dt id="search-output-648213547-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-648213547-venue-title">
-              "Routledge [In press]"
-              <dt id="search-output-648213547-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-648213547-publication-date-title" itemprop="datePublished">
-              "01/01/2027"
-              <dt id="search-output-648213547-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-648213547-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/648213547/medium">
-              "No full text"
-              <div itemprop="abstract">
-            <unit DU-04>
-              <div id="work-search-output-753685737" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/753685737">
-              "Building Sustainable Professional Development for ECE Practitioners in Low Resource Contexts"
-              <dl>
-              <dt id="search-output-753685737-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-753685737-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Hendry, Helen)">
-              <span itemprop="name">
-              "Hendry  Helen"
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Drew, Sheila)">
-              <span itemprop="name">
-              "Drew  Sheila"
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Teria Ng'asike, John)">
-              <span itemprop="name">
-              "Teria Ng'asike  John"
-              <dt id="search-output-753685737-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-753685737-venue-title">
-              "Routledge"
-              <dt id="search-output-753685737-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-753685737-publication-date-title" itemprop="datePublished">
-              "01/01/2027"
-              <dt id="search-output-753685737-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-753685737-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/753685737/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=1103 sha256=d69e5e8e3726f9db "Unprecedented expansion of early childhood educa"...>
-            <unit DU-04>
-              <div id="work-search-output-753685748" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/753685748">
-              "Introduction to The Routledge Companion to Global Art Histories"
-              <dl>
-              <dt id="search-output-753685748-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-753685748-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Newall, Diana)">
-              <span itemprop="name">
-              "Newall  Diana"
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Pooke, Grant)">
-              <span itemprop="name">
-              "Pooke  Grant"
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Wainwright, Leon)">
-              <span itemprop="name">
-              "Wainwright  Leon"
-              <dt id="search-output-753685748-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-753685748-venue-title">
-              "Routledge, Taylor and Francis (In Press)"
-              <dt id="search-output-753685748-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-753685748-publication-date-title" itemprop="datePublished">
-              "01/01/2027"
-              <dt id="search-output-753685748-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-753685748-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/753685748/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=1823 sha256=1244e937b9e94150 "This co-authored introduction to the Routledge C"...>
-            <unit DU-04>
-              <div id="work-search-output-710737070" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/710737070">
-              "Petrography, geochronology, and volatile inventory of lunar meteorite Northwest Africa 12593"
-              <dl>
-              <dt id="search-output-710737070-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-710737070-author-title">
-              <ol aria-label="Author">
-              <li aria-setsize="9" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Hayden, Tara S.)">
-              <span itemprop="name">
-              "Hayden  Tara S."
-              <li aria-setsize="9" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Barrett, Thomas J.)">
-              <span itemprop="name">
-              "Barrett  Thomas J."
-              <li aria-setsize="9">
-              <button title="Show more">
-              "+"
-              <!--" "-->
-              "7"
-              <!--" "-->
-              " more"
-              <li aria-setsize="9" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Anand, Mahesh)">
-              <span itemprop="name">
-              "Anand  Mahesh"
-              <li aria-setsize="9" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Whitehouse, Martin J.)">
-              <span itemprop="name">
-              "Whitehouse  Martin J."
-              <li aria-setsize="9" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Jeon, Heejin)">
-              <span itemprop="name">
-              "Jeon  Heejin"
-              <li aria-setsize="9" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Zhao, Xuchao)">
-              <span itemprop="name">
-              "Zhao  Xuchao"
-              <li aria-setsize="9" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Mechem, Marc E.)">
-              <span itemprop="name">
-              "Mechem  Marc E."
-              <li aria-setsize="9" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Osinski, Gordon R.)">
-              <span itemprop="name">
-              "Osinski  Gordon R."
-              <li aria-setsize="9" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Franchi, Ian. A.)">
-              <span itemprop="name">
-              "Franchi  Ian. A."
-              <dt id="search-output-710737070-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-710737070-venue-title">
-              "Geological Society of London"
-              <dt id="search-output-710737070-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-710737070-publication-date-title" itemprop="datePublished">
-              "2027"
-              <dt id="search-output-710737070-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-710737070-field-title" itemprop="about">
-              <figure>
-              <a href="<stack>/download/710737070.pdf">
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/710737070/medium">
-              "Full text link"
-              <div itemprop="abstract">
-              <len=1471 sha256=5d5c19c8e1287531 "The petrography and geochemistry of Northwest Af"...>
-            <unit DU-04>
-              <div id="work-search-output-753685736" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/753685736">
-              "The Innocence You Have Fought For"
-              <dl>
-              <dt id="search-output-753685736-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-753685736-author-title">
-              <ol aria-label="Author">
-              <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Chappell, Sophie-Grace)">
-              <span itemprop="name">
-              "Chappell  Sophie-Grace"
-              <dt id="search-output-753685736-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-753685736-venue-title">
-              "Routledge"
-              <dt id="search-output-753685736-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-753685736-publication-date-title" itemprop="datePublished">
-              "01/01/2027"
-              <dt id="search-output-753685736-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-753685736-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/753685736/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=1519 sha256=7bcbbfaf857ac19c "To learn is to come to know; to learn morally is"...>
-            <unit DU-04>
-              <div id="work-search-output-750693368" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/750693368">
-              "The Routledge Companion to Global Art Histories"
-              <dl>
-              <dt id="search-output-750693368-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-750693368-author-title">
-              <ol aria-label="Author">
-              <dt id="search-output-750693368-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-750693368-venue-title">
-              "Routledge (In Press)"
-              <dt id="search-output-750693368-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-750693368-publication-date-title" itemprop="datePublished">
-              "10/02/2027"
-              <dt id="search-output-750693368-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-750693368-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/750693368/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=1446 sha256=cbee30d0b0663406 "The Routledge Companion to Global Art Histories "...>
-            <unit DU-04>
-              <div id="work-search-output-750693466" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
-              <header>
-              <h3 itemprop="name">
-              <a href="<stack>/outputs/750693466">
-              "Oxygen Isotopes of Anhydrous Minerals within Micrometeorites Show Connections to Volatile-Rich Parent Bodies"
-              <dl>
-              <dt id="search-output-750693466-author-title">
-              "Author"
-              <dd aria-labelledby="search-output-750693466-author-title">
-              <ol aria-label="Author">
-              <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Sims, R. C.)">
-              <span itemprop="name">
-              "Sims  R. C."
-              <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Bose, M.)">
-              <span itemprop="name">
-              "Bose  M."
-              <li aria-setsize="7">
-              <button title="Show more">
-              "+"
-              <!--" "-->
-              "5"
-              <!--" "-->
-              " more"
-              <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Guan, Y.)">
-              <span itemprop="name">
-              "Guan  Y."
-              <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Suttle, M.D.)">
-              <span itemprop="name">
-              "Suttle  M.D."
-              <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Genge, M. J.)">
-              <span itemprop="name">
-              "Genge  M. J."
-              <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Wittmann, A.)">
-              <span itemprop="name">
-              "Wittmann  A."
-              <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
-              <a href="/search?q=author:(Joseph, R.)">
-              <span itemprop="name">
-              "Joseph  R."
-              <dt id="search-output-750693466-venue-title">
-              "Publication venue"
-              <dd aria-labelledby="search-output-750693466-venue-title">
-              <dt id="search-output-750693466-publication-date-title">
-              "Publication date"
-              <dd aria-labelledby="search-output-750693466-publication-date-title" itemprop="datePublished">
-              "2027"
-              <dt id="search-output-750693466-field-title">
-              "Field of study"
-              <dd aria-labelledby="search-output-750693466-field-title" itemprop="about">
-              <figure>
-              <a>
-              <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/750693466/medium">
-              "No full text"
-              <div itemprop="abstract">
-              <len=1397 sha256=752f81757a9d06d5 "Chondritic materials retain isotopic signatures "...>
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-672884869" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/672884869">
+                    "Clinical Scholarship’s Contribution to the Global Clinical Movement: Progress Made and More to Do"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-672884869-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-672884869-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Wortham, Leah)">
+                          <span itemprop="name">
+                            "Wortham  Leah"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(McFaul, Hugh)">
+                          <span itemprop="name">
+                            "McFaul  Hugh"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Mukwevho, Tribe)">
+                          <span itemprop="name">
+                            "Mukwevho  Tribe"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-672884869-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-672884869-venue-title">
+                    "Oxford University Press (In Press)"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-672884869-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-672884869-publication-date-title" itemprop="datePublished">
+                    "30/01/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-672884869-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-672884869-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/672884869/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  "This chapter investigates the areas of focus of clinical legal scholarship since 2011"
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-750693293" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/750693293">
+                    "Digital humanities"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-750693293-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-750693293-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Benatti, Francesca)">
+                          <span itemprop="name">
+                            "Benatti  Francesca"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-750693293-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-750693293-venue-title">
+                    "Bloomsbury Academic (In Press)"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-750693293-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-750693293-publication-date-title" itemprop="datePublished">
+                    "01/01/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-750693293-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-750693293-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/750693293/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1359 sha256=1fb1a33aa7839656 "The methodologies of Digital Humanities (DH) are"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-701292755" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/701292755">
+                    "Picture This: A new sociocultural ‘layered listening framework’ that promotes participation through documentary photography, with young children whose families have migrated to the UK."
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-701292755-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-701292755-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Horsley, Karen)">
+                          <span itemprop="name">
+                            "Horsley  Karen"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-701292755-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-701292755-venue-title">
+                    "Bloomsbury Publishing (In Press)"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-701292755-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-701292755-publication-date-title" itemprop="datePublished">
+                    "01/01/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-701292755-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-701292755-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/701292755/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1421 sha256=cee1ba1b725f32ca "High quality, equitable early childhood educatio"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-648213547" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/648213547">
+                    "Edmund Spenser: <i>The Faerie Queene</i>"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-648213547-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-648213547-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Brown, Richard Danson)">
+                          <span itemprop="name">
+                            "Brown  Richard Danson"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-648213547-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-648213547-venue-title">
+                    "Routledge [In press]"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-648213547-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-648213547-publication-date-title" itemprop="datePublished">
+                    "01/01/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-648213547-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-648213547-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/648213547/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-753685737" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/753685737">
+                    "Building Sustainable Professional Development for ECE Practitioners in Low Resource Contexts"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-753685737-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-753685737-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Hendry, Helen)">
+                          <span itemprop="name">
+                            "Hendry  Helen"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Drew, Sheila)">
+                          <span itemprop="name">
+                            "Drew  Sheila"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Teria Ng'asike, John)">
+                          <span itemprop="name">
+                            "Teria Ng'asike  John"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-753685737-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-753685737-venue-title">
+                    "Routledge"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-753685737-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-753685737-publication-date-title" itemprop="datePublished">
+                    "01/01/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-753685737-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-753685737-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/753685737/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1103 sha256=d69e5e8e3726f9db "Unprecedented expansion of early childhood educa"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-753685748" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/753685748">
+                    "Introduction to The Routledge Companion to Global Art Histories"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-753685748-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-753685748-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Newall, Diana)">
+                          <span itemprop="name">
+                            "Newall  Diana"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Pooke, Grant)">
+                          <span itemprop="name">
+                            "Pooke  Grant"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Wainwright, Leon)">
+                          <span itemprop="name">
+                            "Wainwright  Leon"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-753685748-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-753685748-venue-title">
+                    "Routledge, Taylor and Francis (In Press)"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-753685748-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-753685748-publication-date-title" itemprop="datePublished">
+                    "01/01/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-753685748-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-753685748-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/753685748/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1823 sha256=1244e937b9e94150 "This co-authored introduction to the Routledge C"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-710737070" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/710737070">
+                    "Petrography, geochronology, and volatile inventory of lunar meteorite Northwest Africa 12593"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-710737070-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-710737070-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li aria-setsize="9" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Hayden, Tara S.)">
+                          <span itemprop="name">
+                            "Hayden  Tara S."
+                      <li aria-setsize="9" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Barrett, Thomas J.)">
+                          <span itemprop="name">
+                            "Barrett  Thomas J."
+                      <li aria-setsize="9" class="expandable-list-show-more-2ndlc">
+                        <unit DU-03>
+                          <button title="Show more">
+                          "+"
+                          <!--" "-->
+                          "7"
+                          <!--" "-->
+                          " more"
+                      <li aria-setsize="9" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Anand, Mahesh)">
+                          <span itemprop="name">
+                            "Anand  Mahesh"
+                      <li aria-setsize="9" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Whitehouse, Martin J.)">
+                          <span itemprop="name">
+                            "Whitehouse  Martin J."
+                      <li aria-setsize="9" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Jeon, Heejin)">
+                          <span itemprop="name">
+                            "Jeon  Heejin"
+                      <li aria-setsize="9" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Zhao, Xuchao)">
+                          <span itemprop="name">
+                            "Zhao  Xuchao"
+                      <li aria-setsize="9" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Mechem, Marc E.)">
+                          <span itemprop="name">
+                            "Mechem  Marc E."
+                      <li aria-setsize="9" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Osinski, Gordon R.)">
+                          <span itemprop="name">
+                            "Osinski  Gordon R."
+                      <li aria-setsize="9" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Franchi, Ian. A.)">
+                          <span itemprop="name">
+                            "Franchi  Ian. A."
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-710737070-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-710737070-venue-title">
+                    "Geological Society of London"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-710737070-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-710737070-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-710737070-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-710737070-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a href="<stack>/download/710737070.pdf">
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/710737070/medium">
+                  "Full text link"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1471 sha256=5d5c19c8e1287531 "The petrography and geochemistry of Northwest Af"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-753685736" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/753685736">
+                    "The Innocence You Have Fought For"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-753685736-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-753685736-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Chappell, Sophie-Grace)">
+                          <span itemprop="name">
+                            "Chappell  Sophie-Grace"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-753685736-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-753685736-venue-title">
+                    "Routledge"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-753685736-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-753685736-publication-date-title" itemprop="datePublished">
+                    "01/01/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-753685736-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-753685736-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/753685736/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1519 sha256=7bcbbfaf857ac19c "To learn is to come to know; to learn morally is"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-750693368" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/750693368">
+                    "The Routledge Companion to Global Art Histories"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-750693368-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-750693368-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-750693368-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-750693368-venue-title">
+                    "Routledge (In Press)"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-750693368-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-750693368-publication-date-title" itemprop="datePublished">
+                    "10/02/2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-750693368-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-750693368-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/750693368/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1446 sha256=cbee30d0b0663406 "The Routledge Companion to Global Art Histories "...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-750693466" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/750693466">
+                    "Oxygen Isotopes of Anhydrous Minerals within Micrometeorites Show Connections to Volatile-Rich Parent Bodies"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-750693466-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-750693466-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Sims, R. C.)">
+                          <span itemprop="name">
+                            "Sims  R. C."
+                      <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Bose, M.)">
+                          <span itemprop="name">
+                            "Bose  M."
+                      <li aria-setsize="7" class="expandable-list-show-more-2ndlc">
+                        <unit DU-03>
+                          <button title="Show more">
+                          "+"
+                          <!--" "-->
+                          "5"
+                          <!--" "-->
+                          " more"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Guan, Y.)">
+                          <span itemprop="name">
+                            "Guan  Y."
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Suttle, M.D.)">
+                          <span itemprop="name">
+                            "Suttle  M.D."
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Genge, M. J.)">
+                          <span itemprop="name">
+                            "Genge  M. J."
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Wittmann, A.)">
+                          <span itemprop="name">
+                            "Wittmann  A."
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Joseph, R.)">
+                          <span itemprop="name">
+                            "Joseph  R."
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-750693466-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-750693466-venue-title">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-750693466-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-750693466-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-750693466-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-750693466-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/750693466/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1397 sha256=752f81757a9d06d5 "Chondritic materials retain isotopic signatures "...>
+              <div class="styles-footnote-2WLsl">
             <nav aria-label="Pagination Navigation" class="styles_pagination" role="navigation">
               <div>
                 <span class="styles_result-stats styles_result-stats">
@@ -638,37 +710,53 @@
                     <svg height="24" role="img" width="24">
                     <use href="/static/search/icons.svg#chevron-double-right">
           <div class="styles_sidebar" tag="aside">
-            <unit DU-04>
-              <h1>
-              "26,415"
-              "full texts"
-              <h1>
-              "66,689"
-              "metadata records"
-              "Updated in last 30 days."
-            <unit DU-04>
-              <figure>
-              <figcaption>
-              "Open Research Online (The Open University)"
-              <!--" "-->
-              " is based in "
-              <!--" "-->
-              "Hong Kong SAR China"
-            <unit DU-04>
-              "Access Repository Dashboard"
-              "Do you manage Open Research Online? Become a"
-              <!--" "-->
-              <a href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
-              "CORE Member"
-              <!--" "-->
-              "to access insider analytics, issue reports and manage access to outputs from your repository in the"
-              <!--" "-->
-              <a href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
-              "CORE Repository Dashboard!"
-              <!--" "-->
-              "👇"
-              <button>
-              "Become a member"
+            <div class="card-container-11P0y card-elevated-1Clhn styles_meta">
+              <div class="styles_boxes">
+                <div class="styles_box-item">
+                  <h1 class="card-title-2rvi9 styles_count">
+                    "26,415"
+                  <span class="styles_caption">
+                    "full texts"
+                <div class="styles_box-item">
+                  <h1 class="card-title-2rvi9 styles_count">
+                    "66,689"
+                  <span class="styles_caption">
+                    "metadata records"
+              <div class="styles_update-date">
+                "Updated in last 30 days."
+            <figure class="card-container-11P0y card-elevated-1Clhn styles_card styles_map-card">
+              <div class="styles_container styles_map">
+              <figcaption class="styles_map-caption">
+                "Open Research Online (The Open University)"
+                <!--" "-->
+                " is based in "
+                <!--" "-->
+                "Hong Kong SAR China"
+            <div class="card-container-11P0y card-elevated-1Clhn styles_claim-card styles_card">
+              <div class="styles_card-title">
+                "Access Repository Dashboard"
+              <div>
+                "Do you manage Open Research Online? Become a"
+                <!--" "-->
+                " "
+                <unit DU-05>
+                  <a href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
+                  "CORE Member"
+                " "
+                <!--" "-->
+                "to access insider analytics, issue reports and manage access to outputs from your repository in the"
+                <!--" "-->
+                " "
+                <unit DU-05>
+                  <a href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
+                  "CORE Repository Dashboard!"
+                " "
+                <!--" "-->
+                "👇"
+              <div class="styles_claim-card-actions">
+                <unit DU-03>
+                  <button>
+                  "Become a member"
       <footer class="footer-footer-7joNV" id="footer">
         <div class="footer-container-1XrUr">
           <div class="footer-section-logos-1_Ejr">

@@ -106,7 +106,11 @@ const STATES = [
 
 // run axe on the page as it is, then write (record mode) or compare the state's baseline
 async function check(page, id, route, viewport) {
-  const results = await keyUnitTargets(page, await runAxe(page), REPLACED_UNITS)
+  const results = await keyUnitTargets(
+    page,
+    await runAxe(page, REPLACED_UNITS),
+    REPLACED_UNITS
+  )
   const summary = summarise(results, {
     id,
     route,
@@ -532,7 +536,11 @@ test.describe('T-803 c2 desktop', () => {
       await open(page, d.route, d.bar ? { bar: d.bar } : {})
       expect(await duplicateIds(page)).toEqual(d.ids)
       const summary = summarise(
-        await keyUnitTargets(page, await runAxe(page), REPLACED_UNITS),
+        await keyUnitTargets(
+          page,
+          await runAxe(page, REPLACED_UNITS),
+          REPLACED_UNITS
+        ),
         {
           id: d.id,
           route: d.route,

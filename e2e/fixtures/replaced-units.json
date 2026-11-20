@@ -26,7 +26,7 @@
     {
       "du": "DU-04",
       "root": ".card-container-11P0y:not(.popover-content-3mgoY):not(.fieldset-box-item-2sAPu)",
-      "self": true,
+      "selfOnly": true,
       "portals": []
     }
   ]

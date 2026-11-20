@@ -77,7 +77,18 @@ export const liveHead = (page) => page.evaluate(headReader, null)
 // app's own class tokens passed into the unit (its CSS-module tokens `[name]_[local]__[hash]`) are still
 // censused: one `<DU-nn>/(app classes)` row per unit boundary with the sorted list of those tokens on the
 // boundary and every element below it, wherever the unit puts them (design, antd and `ant-` tokens left out).
-function censusReader({ source, units = [] }) {
+// A `selfOnly` entry opens no unit: its element is censused as any other, its class without antd's tokens.
+function censusReader({ source, units: all = [] }) {
+  const units = all.filter((u) => !u.selfOnly)
+  const tokenRoots = all.filter((u) => u.selfOnly).map((u) => u.root)
+  const classOf = (el) => {
+    const v = el.getAttribute('class')
+    if (!tokenRoots.some((s) => el.matches(s))) return v
+    return v
+      .split(' ')
+      .filter((t) => !/^(ant-|css-var-)/.test(t))
+      .join(' ')
+  }
   const doc =
     source == null
       ? document
@@ -167,7 +178,7 @@ function censusReader({ source, units = [] }) {
     if (el.hasAttribute('class') || Object.keys(attrs).length || TAGS.has(tag))
       rows.push({
         path: p,
-        class: el.hasAttribute('class') ? el.getAttribute('class') : null,
+        class: el.hasAttribute('class') ? classOf(el) : null,
         attrs,
       })
     for (const c of el.children) walk(c, p)

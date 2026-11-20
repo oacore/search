@@ -13,7 +13,9 @@
 //     tag in document order, so added or re-nested wrappers move no key. A `self` entry's root is the unit's
 //     own element (its tag may differ between the trees): it and its descendants are keyed under its parent,
 //     `<parent path>/<DU-nn>/<tag>[n]`, it may be a wrapper itself, and it is no sibling step of its parent's
-//     other children, which keep their B0 keys and are compared as outside any unit;
+//     other children, which keep their B0 keys and are compared as outside any unit. A `selfOnly` entry opens
+//     no unit here: its element and what it holds keep their keys and every rule of the census (no antd style;
+//     its class is not read);
 //   - wrappers: a descendant with computed `display: contents`, no non-blank text node of its own and no
 //     generated ::before / ::after content. It has no box and shows nothing itself; whatever it passes down by
 //     inheritance is compared on its descendants. c1 leaves wrappers out; c3 keeps a wrapper whose
@@ -66,7 +68,7 @@ export function installHelpers() {
   const unitOf = (el, units) => {
     for (const u of units || [])
       if (
-        (!u.self && el.matches(u.root)) ||
+        (!u.self && !u.selfOnly && el.matches(u.root)) ||
         (u.portals || []).some((s) => el.matches(s))
       )
         return u.du
@@ -74,7 +76,8 @@ export function installHelpers() {
   }
   // a `self` entry: the element is the unit's own root (keyed under its parent, see the header)
   function selfUnitOf(el, units) {
-    for (const u of units || []) if (u.self && el.matches(u.root)) return u.du
+    for (const u of units || [])
+      if (u.self && !u.selfOnly && el.matches(u.root)) return u.du
     return null
   }
   const generates = (el, pe) => {
@@ -775,7 +778,7 @@ export const mediaMatches = (conditions) =>
 // with the @keyframes names of every other sheet, so c5 can check that antd's rules stay in @layer antd.
 // Replaced units (`units`, OD-28(c)(b)): ant- class tokens below a unit's root or portal element (and on a `self`
 // root) are not counted
-// (class tokens may change there); everywhere else they still are.
+// (class tokens may change there), nor those of a `selfOnly` root itself; everywhere else they still are.
 export function layerCensus({ antdAttrs = [], units = [] } = {}) {
   const isAntd = (n) =>
     !!n && n.tagName === 'STYLE' && antdAttrs.some((a) => n.hasAttribute(a))
@@ -854,7 +857,9 @@ export function layerCensus({ antdAttrs = [], units = [] } = {}) {
       (el) => {
         for (let e = el; e; e = e.parentElement)
           for (const u of units)
-            if (
+            if (u.selfOnly) {
+              if (e === el && e.matches(u.root)) return false
+            } else if (
               (e.matches(u.root) && (u.self || e !== el)) ||
               (u.portals || []).some((sel) => e !== el && e.matches(sel))
             )
