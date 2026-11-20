@@ -13,7 +13,7 @@
     {
       "id": "button-name",
       "impact": "critical",
-      "nodes": [{ "target": ["<DU-07> button#1"] }]
+      "nodes": [{ "target": ["<DU-03> button#1"] }]
     },
     {
       "id": "color-contrast",
@@ -39,8 +39,8 @@
       "id": "svg-img-alt",
       "impact": "serious",
       "nodes": [
-        { "target": ["<DU-07> img#1"] },
-        { "target": ["<DU-07> img#2"] }
+        { "target": [".styles-prepend > svg[width=\"24\"]"] },
+        { "target": ["<DU-03> img#1"] }
       ]
     }
   ],

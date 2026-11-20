@@ -170,12 +170,11 @@
           <form class="styles_update-link">
             <p>
               "Put link to the article here:"
-            <unit DU-07>
-              <div id="">
-              <input :checked="false" :value="" aria-describedby="-message" aria-invalid="false" id="-control" name="outputUrl" placeholder="e.g. https://core.ac.uk/display/1" required="" value="">
-              <span id="-helper">
-              <label for="-control">
-              "CORE URL"
+            <div class="styles-group-NqOA7 normal" id="">
+              <input :checked="false" :value="" aria-describedby="-message" aria-invalid="false" class="styles-control-12Pze" id="-control" name="outputUrl" placeholder="e.g. https://core.ac.uk/display/1" required="" value="">
+              <span class="text-field-helper-2vqOg" id="-helper">
+              <label class="styles-label-3Zc32" for="-control">
+                "CORE URL"
             <unit DU-03>
               <button>
               "SUBMIT"
