@@ -1,9 +1,8 @@
 /* eslint-disable react/no-array-index-key */
-// katex comes with @oacore/design at its held version (02 §3); 7.F declares it
-// when the package leaves. The CommonJS build is named: the package's
-// require('katex') resolves it, so the bundle keeps one katex module (an ESM
-// import would add dist/katex.mjs beside it)
-// eslint-disable-next-line import/no-extraneous-dependencies, import/extensions
+// katex is held at 0.16.22 (02 §3.7). The CommonJS build is named, as the
+// package's require('katex') resolved it, so the bundle keeps one katex
+// module (an ESM import would add dist/katex.mjs beside it)
+// eslint-disable-next-line import/extensions
 import katex from 'katex/dist/katex.js'
 import React, { Fragment } from 'react'
 

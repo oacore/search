@@ -61,8 +61,8 @@ const I = impl.components
 jest.setTimeout(20 * 60 * 1000)
 
 const ROOT = path.resolve(__dirname, '..', '..', '..')
-const LIB = path.join(impl.root, 'lib')
-const css = (rel) => fs.readFileSync(path.join(LIB, rel), 'utf8')
+// the frozen design CSS the app serves (6.9, DV7; the package left at 7.F)
+const css = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8')
 
 // the 23 components of findings/04 §0
 const COMPONENTS = [
@@ -204,38 +204,21 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(COMPONENT_NAMES.sort()).toEqual([...COMPONENTS].sort())
     for (const name of COMPONENTS) expect(I[name]).toBeTruthy()
     expect(typeof impl.useCookie).toBe('function')
-    const p = impl.paths
-    expect(p['@oacore/design/lib']).toBe(p['@oacore/design'])
-    for (const name of [
-      'Button',
-      'Card',
-      'DataProviderLogo',
-      'Histoslider',
-      'Icon',
-      'Link',
-      'LoadingBar',
-      'MathMarkdown',
-      'ProgressSpinner',
-    ]) {
-      expect(p['@oacore/design/lib/elements'][name]).toBe(
-        p['@oacore/design'][name]
-      )
-    }
-    for (const name of ['Header', 'Modal', 'Popover']) {
-      expect(p['@oacore/design/lib/modules'][name]).toBe(
-        p['@oacore/design'][name]
-      )
-    }
-    expect(p['@oacore/design/lib/elements/icon'].default).toBe(I.Icon)
-    expect(p['@oacore/design/lib/elements/logo'].DataProviderLogo).toBe(
-      I.DataProviderLogo
+    // 7.F (CS-DSN-7): the package left; the app imports every unit from
+    // components/, and the same module answers each path in this registry
+    expect(Object.keys(impl.appPaths).sort()).toEqual([...COMPONENTS].sort())
+    for (const [name, [request, key]] of Object.entries(impl.appPaths))
+      expect([name, require(request)[key] === I[name]]).toEqual([name, true])
+    expect(require('components/common/cookies/use-cookies').useCookie).toBe(
+      impl.useCookie
     )
-    expect(p['@oacore/design/lib/utils'].classNames).toBe(
+    expect(require('components/common/class-names/namespace')).toBe(
       impl.classNamesNamespace
     )
-    expect(p['@oacore/design/lib/utils/class-names'].default).toBe(
+    expect(require('components/common/class-names').default).toBe(
       impl.classNamesDefault
     )
+    expect(impl.classNamesNamespace.default).toBe(impl.classNamesDefault)
   })
 
   describe.each(UNITS.map((u) => [u.name, u]))(
@@ -383,16 +366,14 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       svg(base, '/static/search/icons.svg#menu')
     )
     // the app's Icon (7.1.3) holds the values the package postinstall
-    // generates from design.config.js; the vendored units read the generated
-    // file until 7.F, so both must name the same sprite
+    // generated from design.config.js (the package left at 7.F)
     expect(
       require(path.join(ROOT, 'components', 'common', 'icon', 'config.ts'))
         .default
-    ).toEqual(
-      require(
-        path.join(ROOT, 'node_modules', '@oacore', 'design', 'lib', 'config.js')
-      ).default
-    )
+    ).toEqual({
+      publicPath: '/static/search',
+      iconsPublicPath: '/static/search/icons.svg',
+    })
     // alt is the aria-label; the rest props come after role, aria-label,
     // width and height, so they override them
     expect(markup(<I.Icon src="#a" alt="A" />)).toBe(
@@ -1864,17 +1845,9 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     })
 
     test('T-417 c1 @P0 row 5 Q-068: the advanced-search stylesheet of the closure resets every ul globally', () => {
-      const text = css('modules/header/advanced-search.css')
-      expect(text).toMatch(
-        /(^|\n)ul\{\n {2}padding:0;\n {2}margin:0;\n {2}list-style:none;\n\}/
-      )
-      // the global stylesheet the app imports (pages/_app.jsx:18) pulls it in
-      expect(css('index.css')).toMatch(/modules\/index\.css/)
-      expect(css('modules/index.css')).toMatch(
-        /@import url\("header\/advanced-search\.css"\);/
-      )
       // the app's owned copy beside the DU-08 port keeps the rule, and the
-      // owned global stylesheet imports it (7.1, 60 §8 trap 10)
+      // owned global stylesheet imports it (7.1, 60 §8 trap 10); the
+      // package's own file left with the package (7.F)
       const owned = fs.readFileSync(
         path.join(ROOT, 'components/common/select/advanced-search.css'),
         'utf8'
@@ -1890,10 +1863,11 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     })
 
     test('T-417 c1 @P0 row 6 Q-085 Q-068: modal z 1030 under the header z 10000, mount = open, focus lock with return, body overflow hidden then unset, Esc only with focus inside, aria-label twice, the first-render onClose', async () => {
-      expect(css('modules/modal/modal.css')).toMatch(
-        /\.modal-overlay-root-[\w-]+\{[^}]*z-index:calc\(1020 \+ 10\);/
+      // the frozen copies of the package's modal and header stylesheets
+      expect(css('components/common/modal/modal.css')).toMatch(
+        /\.modal-overlay-root-[\w-]+\{[^}]*z-index:calc\(1030\);/
       )
-      expect(css('modules/header/styles.css')).toMatch(
+      expect(css('components/layout/header/styles.css')).toMatch(
         /--header-z-index:10000;/
       )
       const first = jest.fn()
@@ -1998,17 +1972,31 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       window.history.replaceState(null, '', '/cookies')
       expect(await shown()).toBe(false)
       // server render (Node, no window): nothing
+      // (the port in plain Node: SWC compiles its TypeScript, antd and
+      // @rc-component/portal load their CommonJS builds as under Jest)
       const script = [
+        "const Module = require('module')",
+        "const swc = require('@swc/core')",
+        "const compile = (m, f) => m._compile(swc.transformFileSync(f, { jsc: { parser: { syntax: 'typescript', tsx: true }, transform: { react: { runtime: 'automatic' } }, target: 'es2022' }, module: { type: 'commonjs' } }).code, f)",
+        "require.extensions['.ts'] = compile",
+        "require.extensions['.tsx'] = compile",
+        "require.extensions['.css'] = () => {}",
+        'const resolve = Module._resolveFilename',
+        "Module._resolveFilename = function (request, ...rest) { return resolve.call(this, request.replace(/^(antd|@rc-component\\/portal|@ant-design\\/icons)\\/es\\//, '$1/lib/'), ...rest) }",
         "const React = require('react')",
         "const { renderToString } = require('react-dom/server')",
-        "const Cookies = require('@oacore/design/lib/elements/cookies').default",
-        "const Provider = require('@oacore/design/lib/elements/cookies/cookies-provider').default",
+        "const Cookies = require('components/common/cookies').default",
+        "const Provider = require('components/common/cookies/cookies-provider').default",
         'process.stdout.write(JSON.stringify(renderToString(React.createElement(Provider, null, React.createElement(Cookies)))))',
       ].join(';')
       const ssr = execFileSync(process.execPath, ['-e', script], {
         cwd: ROOT,
         encoding: 'utf8',
-        env: { PATH: process.env.PATH, NODE_ENV: 'production' },
+        env: {
+          PATH: process.env.PATH,
+          NODE_ENV: 'production',
+          NODE_PATH: ROOT,
+        },
       })
       expect(JSON.parse(ssr)).toBe('')
     })
@@ -2305,8 +2293,9 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       expect(screen.getByTestId('boundary').textContent).toBe(
         "Cannot read properties of undefined (reading 'value')"
       )
-      expect(css('elements/fieldset/fieldset.css')).toMatch(
-        /@media \(--screen-until-desktop\)\{/
+      // the frozen copy: the package's --screen-until-desktop custom media
+      expect(css('components/common/fieldset/fieldset.css')).toMatch(
+        /@media\(max-width:767px\)\{/
       )
     })
 
@@ -2349,32 +2338,29 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     })
 
     test('T-417 c1 @P0 row 15 Q-066: the button focus ring keeps the unresolved color-mod()', () => {
-      expect(css('elements/button/button.css')).toMatch(
+      expect(css('styles/global/pending/elements/button/button.css')).toMatch(
         /color-mod\(var\(--primary\) alpha\(25%\)\)/
       )
     })
 
-    test('T-417 c1 @P0 row 16 Q-067: design and app icon configs both list office-building, account and open-in-new; production lists 31 + 17 = 48 icons (dev adds file-check)', () => {
-      const load = (file, nodeEnv) => {
-        const saved = process.env.NODE_ENV
-        process.env.NODE_ENV = nodeEnv
-        let config
-        jest.isolateModules(() => {
-          config = require(file)
-        })
-        process.env.NODE_ENV = saved
-        return config.icons.files.map((f) => path.basename(f, '.svg'))
-      }
-      const designProd = load(
-        path.join(impl.root, 'design.config.js'),
-        'production'
-      )
-      const designDev = load(path.join(impl.root, 'design.config.js'), 'test')
-      const app = load(path.join(ROOT, 'design.config.js'), 'production')
-      expect(designProd).toHaveLength(31)
-      expect(designDev).toEqual([...designProd, 'file-check'])
+    test('T-417 c1 @P0 row 16 Q-067: the production sprite holds the 31 design and 17 app icons (48 symbols; office-building, account and open-in-new twice; no file-check)', () => {
+      // design.config.js of the package and of the app built the sprite until
+      // 7.F (CS-DSN-7); the production build of both is now committed as
+      // public/design/icons.svg, the design list first
+      const ids = [
+        ...fs
+          .readFileSync(
+            path.join(ROOT, 'public', 'design', 'icons.svg'),
+            'utf8'
+          )
+          .matchAll(/<symbol\b[^>]*\bid="([^"]*)"/g),
+      ].map((m) => m[1])
+      expect(ids).toHaveLength(48)
+      const design = ids.slice(0, 31)
+      const app = ids.slice(31)
       expect(app).toHaveLength(17)
-      expect(designProd.filter((id) => app.includes(id)).sort()).toEqual([
+      expect(ids).not.toContain('file-check')
+      expect(design.filter((id) => app.includes(id)).sort()).toEqual([
         'account',
         'office-building',
         'open-in-new',

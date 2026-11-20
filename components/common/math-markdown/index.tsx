@@ -4,9 +4,7 @@
 // applied inside the component to props that are undefined. The statics keep
 // the package's order: displayName, propTypes. ./math-markdown.css (KaTeX's
 // stylesheet and fonts) is imported by styles/global/index.css at the place of
-// the package's file. prop-types comes with @oacore/design; 7.F declares it
-// when the package leaves
-// eslint-disable-next-line import/no-extraneous-dependencies
+// the package's file
 import PropTypes from 'prop-types'
 import React from 'react'
 

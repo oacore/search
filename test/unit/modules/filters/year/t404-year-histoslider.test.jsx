@@ -8,7 +8,6 @@
 import React from 'react'
 import { jsx } from 'react/jsx-runtime'
 import routerMock, { setRouter } from 'next/router'
-import { Histoslider } from '@oacore/design/lib/elements'
 
 import { setupMsw } from '../../../../utils/msw'
 import { FIXED_NOW } from '../../../../utils/clock-constants'
@@ -21,6 +20,8 @@ import {
 } from '../../../../utils/render'
 import RootStore from '../../../../../store/root'
 import YearFilter from '../../../../../modules/filters/year'
+// the DU-19 port (7.1); the package's copy left at 7.F (CS-DSN-7)
+import Histoslider from '../../../../../components/common/histoslider'
 
 // store writes after `await` outside an action raise a dev-only MobX warning
 // that the production build of MobX does not print (findings/03 §2.3)

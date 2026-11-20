@@ -6,13 +6,14 @@
 // the sprite) are updated together.
 //
 // The served sprite: the design `Icon` renders
-// `<use href="<iconsPublicPath>#id">` with `iconsPublicPath` from the
-// postinstall-generated node_modules/@oacore/design/lib/config.js
-// (`/static/search/icons.svg`; since 7.1.3 the app's own Icon, ported from
-// it, holds the same value in components/common/icon/config.ts); the
-// gateway maps `/static/search/*` to the app's `/*` and Next serves
-// `public/icons.svg` at `/icons.svg`, the copy the Dockerfile makes of the
-// design build output `public/design/icons.svg` (Dockerfile:25).
+// `<use href="<iconsPublicPath>#id">` with `iconsPublicPath`
+// `/static/search/icons.svg` (the package's postinstall-generated
+// lib/config.js until 7.F; since 7.1.3 the app's own Icon, ported from it,
+// holds the same value in components/common/icon/config.ts); the gateway
+// maps `/static/search/*` to the app's `/*` and Next serves
+// `public/icons.svg` at `/icons.svg`, the copy the Dockerfile makes of
+// `public/design/icons.svg` (Dockerfile:25), the production design build
+// output committed when the package left (7.F, CS-DSN-7).
 //
 // Input: APP_ROOT = the app directory of the parity build (its .next is
 // NEXT_DIR; the same layout as the image's /app).
@@ -21,7 +22,6 @@ const path = require('path')
 const { execFileSync } = require('child_process')
 
 const ROOT = path.resolve(__dirname, '..', '..')
-const DESIGN = path.join(ROOT, 'node_modules', '@oacore', 'design')
 
 // application ids (findings/04 §3.3: "Search uses 20 ids"); `check`,
 // `magnify` and `pencil` exist only through the design config
@@ -101,35 +101,7 @@ const appSources = () =>
   )
     .split('\n')
     .filter(Boolean)
-    // the vendored design is not application source (CS-DSN-2, AD-045): its
-    // ids are checked on the rendered design components and the sprite
-    .filter(
-      (p) => !/^(docs|test|e2e|scripts|tools|vendor\/oacore-design)\//.test(p)
-    )
-
-const walk = (dir) =>
-  fs
-    .readdirSync(dir, { withFileTypes: true })
-    .flatMap((e) =>
-      e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]
-    )
-
-// every `#id` literal of the compiled design lib (lib/global is unused CSS)
-const designLiterals = () => {
-  const out = {}
-  for (const file of walk(path.join(DESIGN, 'lib'))) {
-    const rel = path.relative(DESIGN, file).split(path.sep).join('/')
-    if (rel.endsWith('.js') && !rel.startsWith('lib/global/')) {
-      for (const id of literalIds(fs.readFileSync(file, 'utf8')))
-        (out[id] = out[id] || new Set()).add(rel)
-    }
-  }
-  return Object.fromEntries(
-    Object.keys(out)
-      .sort()
-      .map((id) => [id, [...out[id]].sort()])
-  )
-}
+    .filter((p) => !/^(docs|test|e2e|scripts|tools)\//.test(p))
 
 const appRoot = () => {
   const dir = process.env.APP_ROOT
@@ -214,49 +186,50 @@ describe('T-418 @P0 icon ids', () => {
     }
     expect(Object.keys(found).sort()).toEqual(APP_IDS)
     expect(APP_IDS).toHaveLength(20)
-    // the three ids search uses that only the design config supplies
-    // (findings/04 §3.3)
-    const designConfig = require(path.join(DESIGN, 'design.config.js'))
-    const appConfig = require(path.join(ROOT, 'design.config.js'))
-    const base = (config) =>
-      config.icons.files.map((f) => path.basename(f, '.svg'))
-    expect(APP_IDS.filter((id) => !base(appConfig).includes(id))).toEqual([
+    // the three ids search uses that only the design config supplied
+    // (findings/04 §3.3): the committed sprite lists the 31 design icons,
+    // then the 17 of the app's former design.config.js (7.F, CS-DSN-7)
+    const ids = symbolsOf(
+      fs.readFileSync(path.join(ROOT, 'public', 'design', 'icons.svg'), 'utf8')
+    ).map((x) => x.id)
+    expect(ids).toHaveLength(48)
+    const designIds = ids.slice(0, 31)
+    const appConfigIds = ids.slice(31)
+    expect(APP_IDS.filter((id) => !appConfigIds.includes(id))).toEqual([
       'check',
       'magnify',
       'pencil',
     ])
     expect(
-      ['check', 'magnify', 'pencil'].every((id) =>
-        base(designConfig).includes(id)
-      )
+      ['check', 'magnify', 'pencil'].every((id) => designIds.includes(id))
     ).toBe(true)
   })
 
   test('T-418 @P0 the rendered design components reference exactly the 14 pinned design ids', () => {
-    const literals = designLiterals()
-    // `#suggestion-result-` is a DOM id prefix of the Select (use-options.js),
-    // `#alert` an example in the Icon's prop documentation
-    const notIcons = {
-      'alert': ['lib/elements/icon/icon.js'],
-      'suggestion-result-': ['lib/modules/select/hooks/use-options.js'],
+    // the compiled design lib left at 7.F (CS-DSN-7); every rendered design
+    // component is now a port or an antd unit under components/, and each
+    // pinned design id is referenced there, by the files the first test maps
+    const found = {}
+    for (const file of appSources()) {
+      for (const id of literalIds(
+        fs.readFileSync(path.join(ROOT, file), 'utf8')
+      ))
+        (found[id] = found[id] || new Set()).add(file)
     }
-    expect(literals).toEqual({ ...DESIGN_IDS, ...UNRENDERED, ...notIcons })
+    const missing = Object.keys(DESIGN_IDS).filter(
+      (id) => ![...(found[id] || [])].some((f) => f.startsWith('components/'))
+    )
+    expect(missing).toEqual([])
+    // the unrendered modules' ids left with the package
+    expect(Object.keys(UNRENDERED).filter((id) => found[id])).toEqual([])
     expect(Object.keys(DESIGN_IDS)).toHaveLength(14)
   })
 
   test('T-418 @P0 every app and design icon id is a <symbol> of the served production sprite /static/search/icons.svg', () => {
     const root = appRoot()
-    // the URL the Icon renders comes from the generated config of the build
-    const configText = fs.readFileSync(
-      path.join(root, 'node_modules', '@oacore', 'design', 'lib', 'config.js'),
-      'utf8'
-    )
-    expect(configText).toMatch(
-      /iconsPublicPath: "\/static\/search\/icons\.svg"/
-    )
-    // 7.1.3 (DU-02 port): the app's Icon reads the same values from its
-    // ported config (components/common/icon/config.ts); the vendored units
-    // keep the generated one until 7.F
+    // 7.1.3 (DU-02 port): the app's Icon reads the URL from its ported
+    // config (components/common/icon/config.ts); the package's generated
+    // config left at 7.F
     const portConfig = fs.readFileSync(
       path.join(ROOT, 'components', 'common', 'icon', 'config.ts'),
       'utf8'
@@ -264,7 +237,8 @@ describe('T-418 @P0 icon ids', () => {
     expect(portConfig).toMatch(
       /publicPath: '\/static\/search',\n {2}iconsPublicPath: '\/static\/search\/icons\.svg',\n\}/
     )
-    // the served file is the Dockerfile copy of the design build output
+    // the served file is the Dockerfile copy of the committed design build
+    // output
     const served = fs.readFileSync(path.join(root, 'public', 'icons.svg'))
     const built = fs.readFileSync(
       path.join(root, 'public', 'design', 'icons.svg')

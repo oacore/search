@@ -1,10 +1,8 @@
 // DU-17 useCookie, useCookieItems and useCookieHandler, ported from
 // @oacore/design src/hooks/use-cookies.js (bbc35a0; no vendor/CHANGES.md row).
 // Consent is keyed on essential_cookies_allowed (Q-070). react-cookie 4.1.1
-// stays held (7.2.DU-17); it comes with @oacore/design until 7.F, and the one
-// module both resolve to keeps one cookies context with the vendored units
+// stays held (7.2.DU-17)
 import { useCallback } from 'react'
-// eslint-disable-next-line import/no-extraneous-dependencies
 import { useCookies } from 'react-cookie'
 
 const cookiesContext = [

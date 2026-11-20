@@ -13,30 +13,23 @@ const os = require('os')
 const path = require('path')
 const { spawnSync } = require('child_process')
 
+// CS-DSN-7 (7.F, DV9): @oacore/design is no longer installed: no dependency,
+// no lock entry and no `@oacore/` path anywhere in the lock (60 §5, the CI-1
+// install guard), nothing under node_modules/@oacore
 const DESIGN = {
   name: '@oacore/design',
-  version: '5.0.74',
-  // 60-design-ownership.md §1: the published tarball, until DV9
-  integrity:
-    'sha512-kwYolSk+PrJtJzSkhyUz/YGJKDbPcf6UpALedXnhWhNeJL/xB8PDvgGjHYq+xOZi2V7SIB9h0tueAAgR6IagrQ==',
-  // CS-DSN-2 (W5, AD-040): installed from the vendored directory, the
-  // tarball extracted (the vendored tarball itself with CS-DSN-1, AD-009);
-  // the package.json spec, the lock's root spec and `resolved`
-  spec: 'file:vendor/oacore-design',
-  tarball: 'vendor/oacore-design-5.0.74.tgz',
-  // the published shasum (60 §1)
-  sha1: 'e6a401d74defeb09d828b10374ff35107a9324c4',
+  scope: '@oacore/',
 }
 
 // 02 §1 rule 6: the strict-mode `npm ls --all` problems of the unchanged
 // tree (7), keyed `kind:name` or `kind:name<-dependent`, with the step that
 // closes each of them (02 §4); the three next-images peers closed at 7.F.3
-// (CS-AN-5, next-images removed)
+// (CS-AN-5, next-images removed), slick-carousel's jquery peer at 7.F.4
+// (CS-DSN-7, slick-carousel left with the design package)
 const PLAN_ALLOW = {
   'invalid:react': 'W0 (logrocket-react peer)',
   'invalid:react-dom': 'W0 (logrocket-react peer)',
   'missing:eslint-plugin-react-hooks<-eslint-config-airbnb': 'W1',
-  'missing:jquery<-slick-carousel': '6.9',
 }
 // Two further strict-mode problems that the Jest/RTL test devDependencies
 // add to the lock (issue P0-16-1): RTL 12.1.5 depends on `@types/react-dom
@@ -104,22 +97,14 @@ function lockCopy(dir) {
   ;['package.json', 'package-lock.json'].forEach((f) =>
     fs.copyFileSync(path.join(dir, f), path.join(tmp, f))
   )
-  // the design is a file: directory (CS-DSN-2, AD-041): npm reads its
-  // package.json
-  fs.mkdirSync(path.join(tmp, 'vendor'))
-  fs.symlinkSync(
-    path.join(dir, 'vendor', 'oacore-design'),
-    path.join(tmp, 'vendor', 'oacore-design'),
-    'dir'
-  )
   return tmp
 }
 
 // `$ npm ci --include=dev --legacy-peer-deps --install-links` without its
 // network (c1): the lock must be in sync with package.json, otherwise `npm ci`
 // refuses (the case the Dockerfile's `|| npm install` fallback hides). From W5
-// every install passes --install-links, so the design directory is installed
-// as a copy (CS-DSN-2, AD-041)
+// every install passes --install-links (the design directory was installed
+// as a copy, CS-DSN-2, AD-041, until 7.F)
 function ciDryRun(dir) {
   const tmp = lockCopy(dir)
   try {
@@ -301,54 +286,30 @@ function installedNative(dir, lock) {
   return { checked: want, missing }
 }
 
-// ---------- c4: the design tarball ----------
+// ---------- c4: the design package is gone ----------
 function designViolations(pkg, lock, dir) {
   const v = []
-  const dep = (pkg.dependencies || {})[DESIGN.name]
-  if (dep !== DESIGN.spec)
-    v.push(`package.json pins ${DESIGN.name} "${dep}", not ${DESIGN.spec}`)
-
-  const root = (lock.packages[''].dependencies || {})[DESIGN.name]
-  if (root !== DESIGN.spec)
-    v.push(`the lock's root entry has "${root}", not ${DESIGN.spec}`)
-
-  const e = lock.packages[`node_modules/${DESIGN.name}`]
-  if (!e) v.push('the lock has no design entry')
-  else {
-    if (e.version !== DESIGN.version)
-      v.push(`locked version ${e.version}, not ${DESIGN.version}`)
-
-    // a directory entry has no integrity (CS-DSN-2, AD-040): the tarball's
-    // sha512 is checked on the file itself
-    if (e.integrity !== undefined)
-      v.push(`locked integrity ${e.integrity} on the directory entry`)
-
-    if (e.resolved !== DESIGN.spec) {
-      v.push(
-        `resolved ${e.resolved} is not the vendored tarball ${DESIGN.spec}`
-      )
-    }
+  for (const field of ['dependencies', 'devDependencies', 'overrides']) {
+    if ((pkg[field] || {})[DESIGN.name] !== undefined)
+      v.push(`package.json ${field} names ${DESIGN.name}`)
   }
-  if (dir) {
-    const f = path.join(dir, 'node_modules', DESIGN.name, 'package.json')
-    if (!fs.existsSync(f)) v.push('the design package is not installed')
-    else if (readJson(f).version !== DESIGN.version)
-      v.push(`installed version ${readJson(f).version}`)
-  }
+  const text = JSON.stringify(lock)
+  const n = text.split(DESIGN.scope).length - 1
+  if (n > 0) v.push(`the lock names ${DESIGN.scope} ${n} times`)
+  if (dir && fs.existsSync(path.join(dir, 'node_modules', '@oacore')))
+    v.push('node_modules/@oacore is installed')
   return v
 }
 
 // ---------- c5: undeclared packages that must resolve ----------
 // (node-fetch left the list with CS-N12-1: the data loader uses the global
 // fetch of Node since W4a, and Next 12 no longer brings node-fetch along)
-const RESOLVES = ['@mdi/svg', '@babel/runtime', 'yargs']
-// what each is resolved by in the build (the design's icon build reads
-// @mdi/svg's files; the Babel runtime transform emits helper requires; the
-// design's bin uses yargs)
+// (@mdi/svg and yargs left with the design's icon build, CS-DSN-7)
+const RESOLVES = ['@babel/runtime']
+// what each is resolved by in the build (the Babel runtime transform emits
+// helper requires)
 const PROBE = {
-  '@mdi/svg': '@mdi/svg/package.json',
   '@babel/runtime': '@babel/runtime/helpers/interopRequireDefault',
-  'yargs': 'yargs',
 }
 
 // `require.resolve` of plain Node, as the app does it, from the app root:
@@ -370,7 +331,7 @@ function resolveFrom(dir, name) {
     : { error: r.stderr.slice(0, 200) }
 }
 
-// R-054: the three packages the app uses without declaring them resolve from
+// R-054: the packages the app uses resolve from
 // the app root to the hoisted top-level copy, which is the lock's top-level
 // entry
 function resolveViolations(lock, dir) {

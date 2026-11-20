@@ -2,7 +2,6 @@
 // (bbc35a0; no vendor/CHANGES.md row). The statics keep the package's order:
 // displayName, propTypes
 import React, { useEffect, useState } from 'react'
-// eslint-disable-next-line import/no-extraneous-dependencies
 import PropTypes from 'prop-types'
 
 import histosliderClassNames from './class-names'

@@ -36,9 +36,6 @@
 // centered, footer, title, loading, motion (none), forceRender and
 // destroyOnHidden. The X is the DU-03 Button with the owned Icon.
 import React, { useCallback, useEffect, useRef } from 'react'
-// react-focus-lock comes with @oacore/design; 7.F declares it when the package
-// leaves
-// eslint-disable-next-line import/no-extraneous-dependencies
 import FocusLock from 'react-focus-lock'
 
 import AntdModal from './antd-modal'

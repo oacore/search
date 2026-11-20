@@ -2,11 +2,7 @@
 // (bbc35a0; no vendor/CHANGES.md row). This module is the default shape (was
 // `lib/utils/class-names`): the class with the statics use and from;
 // ./namespace.ts is the namespace shape (was `classNames` of `lib/utils`).
-// classnames 2.5.1 comes with @oacore/design; 7.F declares it when the
-// package leaves
-// eslint-disable-next-line import/no-extraneous-dependencies
 import flattenClassList from 'classnames'
-import VendoredClassNames from '@oacore/design/lib/utils/class-names'
 
 const useModule = (className: any, module: any) => {
   if (typeof className != 'string') return className
@@ -19,13 +15,7 @@ const useModule = (className: any, module: any) => {
     .join(' ')
 }
 
-// Until 7.F the vendored components keep their own copy and test
-// `instanceof` against it in `use()` and `join()`: extending it lets these
-// instances pass that test, so an instance given to a vendored component
-// reads as before (an empty one adds nothing, not even a space). Every
-// member below is the port's own; the vendored constructor only defines the
-// same two fields first.
-class ClassNames extends VendoredClassNames {
+class ClassNames {
   [key: string]: any
 
   static [key: string]: any
