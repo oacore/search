@@ -14,8 +14,9 @@
 // focus outline, in the extract for the other units) are scoped; so no antd
 // rule reaches the element and the design's `a` rules and the callers' rules
 // are its author styles, in every browser of .browserslistrc, with or
-// without cascade layers or :where(). The element carries antd's prefix,
-// link and css-var class tokens (OD-28(c)(b): DU-05 in
+// without cascade layers or :where(). The element carries antd's prefix
+// and link class tokens, not its css-var classes, whose sheets would set
+// antd's token custom properties on it (OD-28(c)(b): DU-05 in
 // e2e/fixtures/replaced-units.json) and the design's props:
 // - BaseLink: the link attributes (href, target, download, ping, rel,
 //   hrefLang, type, referrerPolicy, itemProp) only with an href, then the
@@ -40,7 +41,8 @@ const linkClassNames = {
   icon: 'link-icon-_QgXo',
 }
 
-// Typography's element: the <a> with antd's class names less its hash class,
+// Typography's element: the <a> with antd's class names less its hash and
+// css-var classes,
 // its attributes in the design's order (`order`: the design's prop names, the
 // class name at the caller's place; antd's class name and style otherwise
 // last); when the caller's class name is an object, the class name is an
@@ -49,7 +51,9 @@ const Anchor = forwardRef(
   ({ className, hashId, objectClass, order, children, ...props }: any, ref) => {
     const value = className
       .split(' ')
-      .filter((token: string) => token !== hashId)
+      .filter(
+        (token: string) => token !== hashId && !token.startsWith('css-var')
+      )
       .join(' ')
     const own: any = {
       ...props,
