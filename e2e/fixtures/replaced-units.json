@@ -32,7 +32,6 @@
     {
       "du": "DU-11",
       "root": "[data-tippy-root]",
-      "self": true,
       "portals": []
     }
   ]
