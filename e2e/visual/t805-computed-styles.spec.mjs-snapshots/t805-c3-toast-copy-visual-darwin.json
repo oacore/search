@@ -29,11 +29,11 @@
         "transition-timing-function": "ease"
       },
       "styles": {
-        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[3]/<DU-03>/button[1]": {
+        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/button[1]": {
           "transition-duration": "0.15s",
           "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
         },
-        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/label[1]": {
+        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/label[1]": {
           "transition-property": "none"
         },
         "body[1]/div[1]/div[1]/header[1]/div[3]/<DU-03>/button[1]": {
@@ -208,11 +208,11 @@
         "transition-timing-function": "ease"
       },
       "styles": {
-        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[3]/<DU-03>/button[1]": {
+        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/button[1]": {
           "transition-duration": "0.15s",
           "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
         },
-        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/label[1]": {
+        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/label[1]": {
           "transition-property": "none"
         },
         "body[1]/div[1]/div[1]/header[1]/div[3]/<DU-03>/button[1]": {
@@ -387,11 +387,11 @@
         "transition-timing-function": "ease"
       },
       "styles": {
-        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/span[3]/<DU-03>/button[1]": {
+        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/button[1]": {
           "transition-duration": "0.15s",
           "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
         },
-        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/label[1]": {
+        "body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/div[2]/<DU-07>/label[1]": {
           "transition-property": "none"
         },
         "body[1]/div[1]/div[1]/header[1]/div[3]/<DU-03>/button[1]": {

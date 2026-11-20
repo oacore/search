@@ -170,18 +170,15 @@
                     "Not a member yet"
             <div class="select-select-wrapper-3xVb5 styles_search">
               <div aria-live="assertive" class="sr-only">
-              <div class="styles-group-NqOA7">
-                <span class="styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_">
-                  <svg class="icon-icon-35iz-" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#magnify">
-                <span class="styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK">
-                  <unit DU-03>
-                    <button type="button">
-                    <svg height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#window-close">
-                <input :checked="false" :value="" aria-autocomplete="both" aria-controls="suggestion-results-data-providers-outputs-select" aria-expanded="false" aria-owns="suggestion-results" autocomplete="off" class="styles-control-12Pze" id="select-data-providers-outputs-select" placeholder="Search over 0 research outputs in 9 Eylül University" role="combobox" type="text" value="">
-                <label class="styles-label-3Zc32" for="select-data-providers-outputs-select">
-                  "Search"
+              <unit DU-07>
+                <svg height="24" role="img" width="24">
+                <use href="/static/search/icons.svg#magnify">
+                <button type="button">
+                <svg height="24" role="img" width="24">
+                <use href="/static/search/icons.svg#window-close">
+                <input :checked="false" :value="" aria-autocomplete="both" aria-controls="suggestion-results-data-providers-outputs-select" aria-expanded="false" aria-owns="suggestion-results" autocomplete="off" id="select-data-providers-outputs-select" placeholder="Search over 0 research outputs in 9 Eylül University" role="combobox" type="text" value="">
+                <label for="select-data-providers-outputs-select">
+                "Search"
               <ul class="select-select-menu-EjIta" id="suggestion-results-data-providers-outputs-select" role="listbox">
             <div class="styles_sort-wrapper">
               <span class="styles_search-total">

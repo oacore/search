@@ -13,12 +13,12 @@
     {
       "id": "aria-valid-attr-value",
       "impact": "critical",
-      "nodes": [{ "target": ["#select-app-bar-search"] }]
+      "nodes": [{ "target": ["<DU-07> combobox#1"] }]
     },
     {
       "id": "button-name",
       "impact": "critical",
-      "nodes": [{ "target": ["<DU-03> button#1"] }]
+      "nodes": [{ "target": ["<DU-07> button#1"] }]
     },
     {
       "id": "color-contrast",
@@ -39,9 +39,6 @@
       "id": "svg-img-alt",
       "impact": "serious",
       "nodes": [
-        {
-          "target": [".styles-prepend > .icon-icon[role=\"img\"][width=\"24\"]"]
-        },
         {
           "target": [
             "#suggestion-result-app-bar-search-10328 > .select-option-icon > .icon-icon[role=\"img\"][width=\"24\"]"
@@ -92,7 +89,8 @@
             "#suggestion-result-app-bar-search-664 > .select-option-icon > .icon-icon[role=\"img\"][width=\"24\"]"
           ]
         },
-        { "target": ["<DU-03> img#1"] }
+        { "target": ["<DU-07> img#1"] },
+        { "target": ["<DU-07> img#2"] }
       ]
     }
   ],

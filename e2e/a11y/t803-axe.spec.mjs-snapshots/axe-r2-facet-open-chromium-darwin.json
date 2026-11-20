@@ -18,7 +18,7 @@
         { "target": ["<DU-03> button#1"] },
         { "target": ["<DU-03> button#1"] },
         { "target": ["<DU-03> button#1"] },
-        { "target": ["<DU-03> button#1"] }
+        { "target": ["<DU-07> button#1"] }
       ]
     },
     {
@@ -592,12 +592,12 @@
             ".styles_filter-box-item[role=\"presentation\"]:nth-child(99) > svg[width=\"24\"]"
           ]
         },
-        { "target": [".styles-prepend > svg[width=\"24\"]"] },
         { "target": ["<DU-03> img#1"] },
         { "target": ["<DU-03> img#1"] },
         { "target": ["<DU-03> img#1"] },
         { "target": ["<DU-03> img#1"] },
-        { "target": ["<DU-03> img#1"] }
+        { "target": ["<DU-07> img#1"] },
+        { "target": ["<DU-07> img#2"] }
       ]
     }
   ],
