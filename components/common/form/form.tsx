@@ -4,8 +4,10 @@
 // its `component`: the element carries antd's class tokens, less antd's hash
 // class, to which every antd rule is scoped (antd's Form rules are not in the
 // app CSS and the runtime injects none: styles/antd-extract/units.js, paths
-// only), and the design's props in the caller's order (the class names at
-// the caller's class name, or last). The submit and reset handlers are the
+// only), and less its css-var classes, whose sheets would set antd's token
+// custom properties on the form and every element in it (the caller's
+// content, which is no part of the unit), and the design's props in the
+// caller's order (the class names at the caller's class name, or last). The submit and reset handlers are the
 // caller's, called by the browser's events as in the design: antd's own
 // (preventDefault, stopPropagation, then its asynchronous onFinish after the
 // validation of its items) are not attached, so a submit reaches the caller
@@ -28,7 +30,10 @@ const DesignForm = forwardRef(
     const { props, ref, hashId } = design
     const tokens = antdClassName
       .split(' ')
-      .filter((token: string) => token && token !== hashId)
+      .filter(
+        (token: string) =>
+          token && token !== hashId && !token.startsWith('css-var')
+      )
       .join(' ')
     const own: any = {}
     Object.keys(props).forEach((key) => {
