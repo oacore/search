@@ -81,14 +81,14 @@ const B0 = {
 // /search +516, /works/[id] +534 (Card.Grid and the unit in the route
 // chunks of the card consumers; Card.js, with Tabs and Skeleton, not used)
 // was: 7.2.DU-04 (build 6d5e8de688763e28, / 1402851, /search 1427846).
-// 7.2.DU-11 (Popover on antd Popover): over the DU-04 build, /search +23616,
-// /outputs/[id] +23665, /works/[id] +23667 (antd's Popover and Tooltip,
+// 7.2.DU-11 (Popover on antd Popover): over the DU-04 build, /search +23612,
+// /outputs/[id] +23661, /works/[id] +23663 (antd's Popover and Tooltip,
 // @rc-component/tooltip, trigger, motion and portal, and the unit, in two
 // new chunks of the popover routes), /data-providers/[id] +70, the other
 // routes -9 to -12 (the route manifests)
 const UNIT = {
   link: '7.2.DU-11',
-  build: '7cfbc9708ad79783',
+  build: '1c83c01960dd46a8',
   routes: {
     '/': { files: 5, gzip: 1402840 },
     '/404': { files: 5, gzip: 1403424 },
@@ -97,10 +97,10 @@ const UNIT = {
     '/data-providers': { files: 6, gzip: 1416485 },
     '/data-providers/[id]': { files: 8, gzip: 1427421 },
     '/error-card': { files: 5, gzip: 1403234 },
-    '/outputs/[id]': { files: 11, gzip: 1454123 },
+    '/outputs/[id]': { files: 11, gzip: 1454119 },
     '/outputs/update': { files: 6, gzip: 1409397 },
-    '/search': { files: 9, gzip: 1451462 },
-    '/works/[id]': { files: 11, gzip: 1454138 },
+    '/search': { files: 9, gzip: 1451458 },
+    '/works/[id]': { files: 11, gzip: 1454134 },
   },
 }
 
