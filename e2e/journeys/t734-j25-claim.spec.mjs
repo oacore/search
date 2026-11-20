@@ -283,6 +283,12 @@ test.describe('T-734 @P0 J25 claim rows', () => {
     await modal.getByLabel('Email').fill('claimant@localhost')
     await modal.locator('#contactRationale-control').fill('claim-fail')
     expect(count()).toBe(3)
+    // 80 §4 (7.2.DU-07): Enter in a field claims nothing, the modal's fields are in no <form>; only Continue
+    // claims
+    await modal.getByLabel('Name').press('Enter')
+    await settle(page, tracker)
+    expect(posts).toEqual([])
+    expect(count()).toBe(3)
     // claim attempt 1: setNewEmail re-renders ClaimCard (+1), the POST answers 500, the error is swallowed
     // (api/claim.js throws, getClaim returns): no message, no success modal, the edit modal stays
     await modal.getByRole('button', { name: 'Continue' }).click()

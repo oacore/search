@@ -463,6 +463,12 @@ test.describe('T-702 @P0 navigation network log', () => {
       expect(
         stableJson(normalise(log.since(m), await ctx(page, p2Env)))
       ).toMatchSnapshot('t702-c9-type-url.json')
+      // 80 §4 (7.2.DU-07): Enter in the field submits the form, as the Finish button does; the handler sends
+      // nothing (it resets the claim state once the provider is created)
+      const m2 = log.mark()
+      await field.press('Enter')
+      await settle(page, tracker)
+      expect(apiOnly(log.since(m2))).toEqual([])
     })
 
     test('T-702 c9 @P0 report URL and submit on /outputs/update/: E6 x1 then E10 x1', async ({
@@ -490,6 +496,64 @@ test.describe('T-702 @P0 navigation network log', () => {
       await form.getByLabel('Comment').fill('report-ok')
       const m2 = log.mark()
       await form.getByRole('button', { name: 'Submit' }).click()
+      await expect(
+        page.getByRole('dialog', { name: 'Success-type-modal' })
+      ).toBeVisible({ timeout: NAV_TIMEOUT })
+      await settle(page, tracker)
+      const submit = log.since(m2)
+      expect(
+        apiOnly(reportUrl).map((e) => [e.method, e.url, e.status])
+      ).toEqual([['GET', `${API}/v3/outputs/2001`, 200]])
+      expect(
+        apiOnly(submit).map((e) => [
+          e.method,
+          e.url,
+          e.bodyText,
+          e.headers['content-type'],
+          e.status,
+        ])
+      ).toEqual([
+        [
+          'POST',
+          `${API}/internal/outputs/update`,
+          '{"outputId":2001,"name":"Test Reporter","email":"reporter@localhost","message":"report-ok","updateOption":"takeDownFullText","role":"author"}',
+          'application/json',
+          201,
+        ],
+      ])
+      const c = await ctx(page, p2Env)
+      expect(
+        stableJson({
+          reportUrl: normalise(reportUrl, c),
+          submit: normalise(submit, c),
+        })
+      ).toMatchSnapshot('t702-c9-report.json')
+    })
+
+    test('T-702 c9 @P0 report URL and submit on /outputs/update/ by Enter (80 §4): E6 x1 then E10 x1, the log of the clicks', async ({
+      page,
+      p2Env,
+    }) => {
+      const { log, tracker } = await hardLoad(page, p2Env, '/outputs/update/')
+      expect(apiOnly(log.entries)).toEqual([])
+      const m1 = log.mark()
+      const url = page.getByRole('textbox').last()
+      await url.fill('https://core.ac.uk/outputs/2001')
+      await url.press('Enter')
+      const typeModal = page.getByRole('dialog', { name: 'Problem-type-modal' })
+      await expect(typeModal).toBeVisible({ timeout: NAV_TIMEOUT })
+      await settle(page, tracker)
+      const reportUrl = log.since(m1)
+      await typeModal.getByText('The document should not be published').click()
+      await typeModal.getByRole('button', { name: 'Continue' }).click()
+      const form = page.getByRole('dialog', { name: 'Problem-form-modal' })
+      await form.getByText('Author', { exact: true }).click()
+      await form.getByLabel('Name').fill('Test Reporter')
+      await form.getByLabel('Email').fill('reporter@localhost')
+      await form.getByLabel('Comment').fill('report-ok')
+      const m2 = log.mark()
+      // Enter in an input of the report form (in the Comment textarea it is a new line)
+      await form.getByLabel('Email').press('Enter')
       await expect(
         page.getByRole('dialog', { name: 'Success-type-modal' })
       ).toBeVisible({ timeout: NAV_TIMEOUT })
