@@ -172,11 +172,10 @@ const pathOf = (node) => {
 
 // 7.2.DU-03: an element of a replaced unit rendered by another unit (antd's
 // Button in the Header, Select, ExpandableList and Cookies ports) keeps its
-// class tokens but antd's own (its prefix `ant-`, its css-var class and, since
-// 7.2.DU-05, whose Typography element keeps it, its hash class), as
-// OD-28(c)(b) allows class tokens to change there; the design's and the app's
-// tokens stay compared
-const ANTD_CLASS_TOKEN = /^(ant-|css-var-|css-dev-only-do-not-override-)/
+// class tokens but antd's own (its prefix `ant-` and its css-var class; the
+// hash never reaches the element), as OD-28(c)(b) allows class tokens to
+// change there; the design's and the app's tokens stay compared
+const ANTD_CLASS_TOKEN = /^(ant-|css-var-)/
 const withoutAntdTokens = (value) =>
   value
     .split(/\s+/)
@@ -834,9 +833,12 @@ const withoutUnitWrappers = (node) => {
 }
 
 // the same for a markup string (renderToStaticMarkup): antd's class tokens
-// out of every class attribute; only an antd element carries them
+// out of every class attribute; only an antd element carries them (a class
+// attribute without one stays as it is, e.g. the design's "undefined ")
 const markupWithoutAntdTokens = (html) =>
   html.replace(/ class="([^"]*)"/g, (m, value) => {
+    if (!value.split(/\s+/).some((token) => ANTD_CLASS_TOKEN.test(token)))
+      return m
     const kept = withoutAntdTokens(value)
     return kept ? ` class="${kept}"` : ''
   })
