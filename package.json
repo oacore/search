@@ -18,20 +18,26 @@
     "@ant-design/cssinjs": "2.1.2",
     "@ant-design/icons": "6.3.4",
     "@babel/runtime": "7.29.14",
-    "@mdi/svg": "7.4.47",
-    "@oacore/design": "file:vendor/oacore-design",
     "@sentry/nextjs": "11.14.0",
     "antd": "6.7.1",
     "axios": "1.21.1",
+    "classnames": "2.5.1",
     "core-js": "3.51.0",
+    "d3-array": "1.2.4",
+    "d3-scale": "1.0.7",
     "js-file-download": "^0.4.12",
+    "katex": "0.16.22",
     "leaflet": "^1.8.0",
     "leaflet.markercluster": "^1.4.1",
     "logrocket": "12.4.0",
     "next": "16.4.6",
+    "prop-types": "15.8.1",
     "react": "19.3.1",
+    "react-cookie": "4.1.1",
     "react-dom": "19.3.1",
+    "react-focus-lock": "2.13.7",
     "react-ga4": "3.0.1",
+    "throttle-debounce": "3.0.1",
     "zustand": "5.1.0"
   },
   "devDependencies": {
@@ -101,9 +107,6 @@
     },
     "eslint-plugin-react": {
       "eslint": "$eslint"
-    },
-    "@oacore/design": {
-      "@mdi/svg": "$@mdi/svg"
     }
   },
   "engines": {
@@ -120,8 +123,8 @@
   "scripts": {
     "prepare": "husky",
     "dev": "next dev --webpack",
-    "build": "node ./data/data-loader.js && node ./node_modules/.bin/design build icons && next build --webpack",
-    "build:test": "node ./node_modules/.bin/design build icons && next build --webpack",
+    "build": "node ./data/data-loader.js && next build --webpack",
+    "build:test": "next build --webpack",
     "start": "next start",
     "lint:json": "prettier --ignore-path .gitignore --ignore-path .prettierignore --check '**/*.json'",
     "lint:js": "eslint .",
