@@ -40,21 +40,28 @@ const linkClassNames = {
   icon: 'link-icon-_QgXo',
 }
 
-// Typography's element: the <a> with antd's class names less its hash class;
-// when the caller's class name is an object, as an object, a new one on each
-// render
+// Typography's element: the <a> with antd's class names less its hash class,
+// its attributes in the design's order (`order`: the design's prop names, the
+// class name at the caller's place; antd's class name and style otherwise
+// last); when the caller's class name is an object, the class name is an
+// object, a new one on each render
 const Anchor = forwardRef(
-  ({ className, hashId, objectClass, children, ...props }: any, ref) => {
+  ({ className, hashId, objectClass, order, children, ...props }: any, ref) => {
     const value = className
       .split(' ')
       .filter((token: string) => token !== hashId)
       .join(' ')
+    const own: any = {
+      ...props,
+      className: objectClass ? { toString: () => value } : value,
+    }
+    const ordered = [...order, ...Object.keys(own)].reduce(
+      (acc: any, key: string) =>
+        key in own && !(key in acc) ? { ...acc, [key]: own[key] } : acc,
+      {}
+    )
     return (
-      <a
-        ref={ref}
-        className={objectClass ? ({ toString: () => value } as any) : value}
-        {...props}
-      >
+      <a ref={ref} {...ordered}>
         {children}
       </a>
     )
@@ -82,7 +89,6 @@ const BaseLink: any = forwardRef(
       type,
       referrerPolicy,
       itemProp,
-      className,
       ...restProps
     }: any,
     ref
@@ -99,15 +105,18 @@ const BaseLink: any = forwardRef(
       itemProp,
     }
     const [, , hashId] = useToken()
+    // the design's props, in its order
+    const props = { ...(href == null ? {} : linkProps), ...restProps }
+    const { className, ...antdProps } = props
     return (
       <Typography
-        {...(href == null ? {} : linkProps)}
-        {...restProps}
+        {...antdProps}
         ref={ref}
         // Typography.Link's root: component "a" and its link class
         component={Anchor}
         hashId={hashId}
         objectClass={className != null && typeof className === 'object'}
+        order={Object.keys(props)}
         className={
           className == null
             ? 'ant-typography-link'
