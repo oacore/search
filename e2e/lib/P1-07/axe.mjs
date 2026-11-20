@@ -16,7 +16,9 @@
 // `<DU-nn> <role>#<n>` instead of its selector
 // (role = its role attribute, else its tag; n = its ordinal among the boundary's descendants of that role, not
 // counting role-less wrappers: display: contents, no text of their own, no ::before / ::after content), because
-// class tokens and nesting may change there; the rule, impact and number of nodes stay compared.
+// class tokens and nesting may change there; the rule, impact and number of nodes stay compared. A `selfOnly`
+// entry opens no unit: its element and what it holds keep their selectors, read without antd's class tokens
+// on that element (runAxe).
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -69,13 +71,46 @@ export const normaliseTarget = (selector) =>
 
 // ---------- one state ----------
 
-// two runs of the page as it is: the tag set, then the duplicate-id rules
-export async function runAxe(page) {
-  const main = await new AxeBuilder({ page }).withTags(TAGS).analyze()
-  const dup = await new AxeBuilder({ page })
-    .withRules(DUPLICATE_RULES)
-    .analyze()
-  return { main, dup }
+// in-page: antd's class tokens (`ant-`, `css-var-`) off the elements of the `selfOnly` roots for the axe runs
+// (`strip`), and back (`!strip`); the elements keep every other token in its place
+function selfOnlyTokensInPage({ roots, strip }) {
+  if (!strip) {
+    for (const [el, value] of window.__p107SelfOnly || [])
+      el.setAttribute('class', value)
+    window.__p107SelfOnly = null
+    return 0
+  }
+  const kept = []
+  for (const el of document.querySelectorAll(roots.join(', '))) {
+    const value = el.getAttribute('class')
+    const tokens = value.split(' ')
+    const without = tokens.filter((t) => !/^(ant-|css-var-)/.test(t))
+    if (without.length === tokens.length) continue
+    kept.push([el, value])
+    el.setAttribute('class', without.join(' '))
+  }
+  window.__p107SelfOnly = kept
+  return kept.length
+}
+
+// two runs of the page as it is: the tag set, then the duplicate-id rules. A `selfOnly` entry of `units`
+// (OD-28(c)(b)): its element is the design's but for antd's class tokens, which axe could pick for a target
+// selector; they are off that element for the two runs (no rule of the app CSS matches them, so no computed
+// value changes) and back after them
+export async function runAxe(page, units = []) {
+  const roots = units.filter((u) => u.selfOnly).map((u) => u.root)
+  if (roots.length)
+    await page.evaluate(selfOnlyTokensInPage, { roots, strip: true })
+  try {
+    const main = await new AxeBuilder({ page }).withTags(TAGS).analyze()
+    const dup = await new AxeBuilder({ page })
+      .withRules(DUPLICATE_RULES)
+      .analyze()
+    return { main, dup }
+  } finally {
+    if (roots.length)
+      await page.evaluate(selfOnlyTokensInPage, { roots, strip: false })
+  }
 }
 
 // in-page: the unit key of each single-selector target inside a replaced unit, else null
