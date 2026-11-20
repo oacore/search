@@ -31,7 +31,7 @@
 @import "../../components/common/metadata-list/metadata-list.css";
 @import "../../components/common/expandable-list/expandable-list.css";
 @import "elements/carousel/carousel.css";
-@import "pending/elements/fieldset/fieldset.css";
+@import "../../components/common/fieldset/fieldset.css";
 @import "../../components/common/histoslider/histoslider.css";
 @import "../../components/layout/footer/footer.css";
 @import "../../components/common/cookies/cookies.css";

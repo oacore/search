@@ -25,7 +25,7 @@
     },
     {
       "du": "DU-04",
-      "root": ".card-container-11P0y:not(.fieldset-box-item-2sAPu)",
+      "root": ".card-container-11P0y",
       "selfOnly": true,
       "portals": []
     },
@@ -48,6 +48,12 @@
     {
       "du": "DU-07",
       "root": "form.ant-form, form[class*=\"styles_update-link__\"], form[class*=\"styles_modal-reporter-form__\"], form[aria-label=\"controls\"]",
+      "selfOnly": true,
+      "portals": []
+    },
+    {
+      "du": "DU-15",
+      "root": ".fieldset-boxes-3_sDQ",
       "selfOnly": true,
       "portals": []
     }

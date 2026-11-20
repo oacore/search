@@ -192,7 +192,8 @@ IMPLS.port = () => {
 // every barrel), DU-06 Modal on antd Modal (components/common/modal, in
 // place of Modal in every barrel) and DU-07 Form and TextField on antd Form
 // and Input (components/common/form, in place of Form and TextField in every
-// barrel)
+// barrel) and DU-15 Fieldset on antd Radio.Group (components/common/fieldset,
+// in place of Fieldset in every barrel)
 IMPLS.antd = () => {
   const port = IMPLS.port()
   const ProgressSpinner = require('components/common/progress-spinner').default
@@ -207,6 +208,7 @@ IMPLS.antd = () => {
   const formModule = require('components/common/form')
   const Form = formModule.default
   const { TextField } = formModule
+  const Fieldset = require('components/common/fieldset').default
   const root = {
     ...port.paths['@oacore/design'],
     ProgressSpinner,
@@ -218,6 +220,7 @@ IMPLS.antd = () => {
     Modal,
     Form,
     TextField,
+    Fieldset,
   }
   return {
     ...port,
@@ -235,6 +238,7 @@ IMPLS.antd = () => {
         Card,
         Form,
         TextField,
+        Fieldset,
       },
       '@oacore/design/lib/modules': {
         ...port.paths['@oacore/design/lib/modules'],
@@ -258,6 +262,7 @@ IMPLS.antd = () => {
       Modal,
       Form,
       TextField,
+      Fieldset,
     },
   }
 }

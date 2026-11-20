@@ -26,9 +26,9 @@
 // their nesting, classes, style and data-* are compared in full (T-417, T-602, T-605, T-728, T-803, T-805).
 // DU-04 (Card on antd Card.Grid) is a selfOnly entry on the design's card class, which the design element and
 // antd's element both carry (every Card of the app and its ports; the statics stay the design's elements): the
-// unit renders the caller's element with one more class token, `ant-card-grid`, and no wrapper. The vendored
-// Fieldset's cards (`fieldset-box-item`) are left out: they stay the design's Card until DU-15 (the Popover's
-// card, `popover-content`, is the DU-04 unit since 7.2.DU-11).
+// unit renders the caller's element with one more class token, `ant-card-grid`, and no wrapper. The Popover's
+// card (`popover-content`) is the DU-04 unit since 7.2.DU-11, the Fieldset's cards (`fieldset-box-item`) since
+// 7.2.DU-15.
 // DU-11 (Popover on antd Popover) is a container entry, as DU-13 is: the root is the popover root
 // `[data-tippy-root]`, the design's own <div> in both trees, compared in full (attributes and inline style);
 // below it antd's root, container and content are display: contents wrappers around the card. The reference
@@ -44,6 +44,9 @@
 // design forms, update link and report, and the harness form). The group, label, addons, helper and status
 // icons are the design's elements and are compared in full, as are the Select port's and the copyable input's
 // groups; the progress addon's spinner is the DU-21 unit (its self entry above).
+// DU-15 (Fieldset on antd Radio.Group) is a selfOnly entry on the boxes' <div> `.fieldset-boxes-3_sDQ`, which
+// carries antd's group tokens (`ant-radio-group`, `ant-radio-group-solid`); the fieldset, its legend and the
+// descriptions are the design's elements, compared in full, and the boxes are DU-04 cards (its entry above).
 // plus `"rcPortalDefault": true` where the unit leaves @rc-component/portal's unused default container (an
 // empty, attribute-less <div> appended to <body>, also with getContainer={false}) in the page: T-805 then
 // leaves such <body> children out. The T-805 (c1, c3, c5) and T-803 normalisers read the same entries

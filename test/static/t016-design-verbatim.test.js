@@ -526,6 +526,11 @@ describe('T-016 @P0 vendored design', () => {
     // the Select port and the copyable input import components/common/form
     // instead of @oacore/design and @oacore/design/lib: six @oacore/design and
     // both @oacore/design/lib externals go (AD-889)
+    // 7.2.DU-15 (Fieldset on antd Radio.Group): the report form imported
+    // Fieldset from @oacore/design and the CSV modal from
+    // @oacore/design/lib/elements; both now import components/common/fieldset:
+    // one @oacore/design and the last @oacore/design/lib/elements external go
+    // (AD-895)
     expect([...server.bundled].sort()).toEqual(
       [
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
@@ -538,8 +543,6 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
-        'webpack://search/external commonjs "@oacore/design"',
-        'webpack://search/external commonjs "@oacore/design/lib/elements"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
@@ -547,7 +550,7 @@ describe('T-016 @P0 vendored design', () => {
         'webpack://search/external commonjs "@oacore/design/lib/utils/class-names"',
       ].sort()
     ) // AD-061, AD-201, AD-844, AD-845, AD-851, AD-853, AD-868, AD-872,
-    // AD-875, AD-877, AD-879, AD-884, AD-889
+    // AD-875, AD-877, AD-879, AD-884, AD-889, AD-895
     expect(server.externals).toEqual([]) // AD-140
   }, 300000)
 

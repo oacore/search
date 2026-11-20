@@ -208,14 +208,16 @@ describe('T-016 @P0 vendored design: client require edges', () => {
     )
     // 7.2.DU-07: the Select port imports the DU-07 statics, so the package
     // barrel (and the two cookie modules' unmapped require) leaves _app for
-    // the shared chunk of the routes that import it (AD-888)
+    // the shared chunk of the routes that import it (AD-888); 7.2.DU-15: the
+    // report form no longer imports the barrel, which moves to the shared
+    // chunk numbered 1 (AD-896)
     expect(unhashed).toEqual([
-      'node_modules/@oacore/design/lib/elements/cookies/cookies-provider.js -> <unmapped:static/chunks/52-<hash>.js:56554>',
-      'node_modules/@oacore/design/lib/hooks/use-cookies.js -> <unmapped:static/chunks/52-<hash>.js:56554>',
+      'node_modules/@oacore/design/lib/elements/cookies/cookies-provider.js -> <unmapped:static/chunks/1-<hash>.js:56554>',
+      'node_modules/@oacore/design/lib/hooks/use-cookies.js -> <unmapped:static/chunks/1-<hash>.js:56554>',
       // 7.1.12: the deliberate client alias of the vendored header.js to the
       // DU-09 port (next.config.js); the barrels re-export the app's Header
       'node_modules/@oacore/design/lib/modules/header/index.js -> components/layout/header/index.tsx',
-    ]) // AD-138, AD-155, AD-173, AD-181, AD-205, AD-855, AD-888
+    ]) // AD-138, AD-155, AD-173, AD-181, AD-205, AD-855, AD-896
   }, 120000)
 
   test('T-016 c4 @P0 the edge check sees a design require resolved into the app tree, and ignores a nested local of the same name (negative control)', () => {
