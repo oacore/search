@@ -6,39 +6,16 @@
 // never into the parity build (T-011 c3). Route: /__du-harness/<state>/,
 // served through the allow-all proxy; /__du-harness/index/ lists the states.
 //
-// IMPL (server env, default `design`) selects the implementation of the
-// units: `design` = the installed @oacore/design package through the import
-// paths the app uses (findings/04 §1a). The copy (W0.5, W5), the ports (7.1)
-// and the antd units (7.2, IMPL=antd) add their entry to IMPLS; T-802 c2
-// then compares their captures with the package captures (0 px).
+// The units are the app's implementation: the 7.1 ports and the 7.2 antd
+// units, through the paths the app imports them from (data-du-impl `antd`).
+// T-802 c2 compares their captures with the package captures (0 px), which
+// are frozen since 7.F; the package (IMPL=design) and port entries were
+// retired at 7.F (80 §5 item 1).
 //
 // Props: the styleguide examples (findings/04 §5) and the app's call shapes,
 // as in T-417 (test/unit/design/lib/P0-07/units.jsx). The page is
 // self-contained: the harness build removes test/ after copying it.
 import React, { useEffect, useState } from 'react'
-import {
-  Button,
-  Card,
-  DataProviderLogo,
-  ExpandableList,
-  Fieldset,
-  Form,
-  Header,
-  Icon,
-  Link,
-  LoadingBar,
-  MetadataList,
-  Modal,
-  SearchResult,
-  Select,
-  TextField,
-} from '@oacore/design'
-import {
-  Histoslider,
-  MathMarkdown,
-  ProgressSpinner,
-} from '@oacore/design/lib/elements'
-import { Popover } from '@oacore/design/lib/modules'
 
 import PortExpandableList from 'components/common/expandable-list'
 import PortHistoslider from 'components/common/histoslider'
@@ -60,70 +37,38 @@ import AntdForm, { TextField as AntdTextField } from 'components/common/form'
 import AntdFieldset from 'components/common/fieldset'
 import filterStyles from 'modules/filters/styles.module.css'
 
-const DESIGN = {
-  Button,
-  Card,
-  DataProviderLogo,
-  ExpandableList,
-  Fieldset,
-  Form,
-  Header,
-  Histoslider,
-  Icon,
-  Link,
-  LoadingBar,
-  MathMarkdown,
-  MetadataList,
-  Modal,
-  Popover,
-  ProgressSpinner,
-  SearchResult,
-  Select,
-  TextField,
-}
-
-// `port` = the package with the 7.1 ports in place of their units, through
-// the paths the app now imports them from (DU-02 Icon:
-// components/common/icon, DU-14 LoadingBar: components/common/loading-bar,
-// DU-12 MetadataList: components/common/metadata-list, DU-22 ExpandableList:
-// components/common/expandable-list, DU-20 MathMarkdown:
-// components/common/math-markdown, DU-19 Histoslider:
-// components/common/histoslider, DU-16 SearchResult:
-// components/common/search-result, DU-08 Select: components/common/select,
-// DU-09 Header: components/layout/header). The app shell's Header and
+// the ports (7.1): DU-02 Icon (components/common/icon), DU-14 LoadingBar
+// (components/common/loading-bar), DU-12 MetadataList
+// (components/common/metadata-list), DU-22 ExpandableList
+// (components/common/expandable-list), DU-20 MathMarkdown
+// (components/common/math-markdown), DU-19 Histoslider
+// (components/common/histoslider), DU-16 SearchResult
+// (components/common/search-result), DU-08 Select (components/common/select),
+// DU-09 Header (components/layout/header). The app shell's Header and
 // DesignProvider are the ports since 7.1.12, so the du-09 bar states show a
-// bar only through the port's useSearchBar (one context, 60 §8 trap 9)
-const IMPLS = {
-  design: DESIGN,
-  port: {
-    ...DESIGN,
-    Icon: PortIcon,
-    LoadingBar: PortLoadingBar,
-    MetadataList: PortMetadataList,
-    ExpandableList: PortExpandableList,
-    MathMarkdown: PortMathMarkdown,
-    Histoslider: PortHistoslider,
-    SearchResult: PortSearchResult,
-    Select: PortSelect,
-    Header: PortHeader,
-  },
-}
-// `antd` = the ports with the 7.2 antd units in place of theirs, through the
-// paths the app imports them from (DU-21 ProgressSpinner on Spin:
-// components/common/progress-spinner, DU-13 DataProviderLogo on Avatar:
-// components/common/data-provider-logo, DU-03 Button on antd Button:
-// components/common/button, DU-05 Link on antd Typography.Link:
-// components/common/link, DU-04 Card on antd Card.Grid:
-// components/common/card, DU-11 Popover on antd Popover:
-// components/common/popover, DU-06 Modal on antd Modal:
-// components/common/modal, DU-07 Form and TextField on antd Form and Input:
-// components/common/form, DU-15 Fieldset on antd Radio.Group:
-// components/common/fieldset). The SearchResult port renders the DU-13 unit
-// since 7.2.DU-13, so the du-16 logos are the antd unit in `port` and `antd`;
-// the ports (Header, Select, ExpandableList, Cookies) render the DU-03 unit
-// since 7.2.DU-03
-IMPLS.antd = {
-  ...IMPLS.port,
+// bar only through the port's useSearchBar (one context, 60 §8 trap 9).
+// The antd units (7.2): DU-21 ProgressSpinner on Spin
+// (components/common/progress-spinner), DU-13 DataProviderLogo on Avatar
+// (components/common/data-provider-logo), DU-03 Button on antd Button
+// (components/common/button), DU-05 Link on antd Typography.Link
+// (components/common/link), DU-04 Card on antd Card.Grid
+// (components/common/card), DU-11 Popover on antd Popover
+// (components/common/popover), DU-06 Modal on antd Modal
+// (components/common/modal), DU-07 Form and TextField on antd Form and Input
+// (components/common/form), DU-15 Fieldset on antd Radio.Group
+// (components/common/fieldset). The SearchResult port renders the DU-13 unit
+// and the ports (Header, Select, ExpandableList, Cookies) the DU-03 unit
+const IMPL = 'antd'
+const UNITS = {
+  Icon: PortIcon,
+  LoadingBar: PortLoadingBar,
+  MetadataList: PortMetadataList,
+  ExpandableList: PortExpandableList,
+  MathMarkdown: PortMathMarkdown,
+  Histoslider: PortHistoslider,
+  SearchResult: PortSearchResult,
+  Select: PortSelect,
+  Header: PortHeader,
   ProgressSpinner: AntdProgressSpinner,
   DataProviderLogo: AntdDataProviderLogo,
   Button: AntdButton,
@@ -734,7 +679,7 @@ const HarnessState = ({ state, impl }) => {
   // hydration marker: the spec acts and captures only after it
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const I = IMPLS[impl]
+  const I = UNITS
   if (state === 'index') {
     return (
       <pre data-du-index={impl} data-du-ready={ready}>
@@ -755,9 +700,10 @@ const HarnessState = ({ state, impl }) => {
 }
 
 export async function getServerSideProps({ params }) {
-  const impl = process.env.IMPL || 'design'
+  // IMPL (server env) may only name the one implementation left
+  const impl = process.env.IMPL || IMPL
   const { state } = params
-  if (!IMPLS[impl] || (state !== 'index' && !STATES[state]))
+  if (impl !== IMPL || (state !== 'index' && !STATES[state]))
     return { notFound: true }
   return { props: { state, impl } }
 }

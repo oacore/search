@@ -83,7 +83,7 @@ Aborts happen after the browser's CSP check (proven once in the 2.1 spike with a
 
 - `e2e/fixtures/guard.mjs` wraps every browser test: fails on `pageerror`, `console.error` outside the allow-list, window `error`, `securitypolicyviolation`, image/stylesheet/script/font responses ≥400 (T-721), unexpected hosts; records request and console logs, `context.cookies()` and the `localStorage`/`sessionStorage` key sets (each equal to B0 per cookie state); sets the cookie state (absent, essential, essential + analytics; Q-070).
 - E2E runs only on the parity image (frozen data; 42 §1–§2), never `next dev` (it never server-renders: `pages/_app.jsx:149-155`).
-- T-802 uses a separate harness build (OD-30 default), never the parity build: Next 10 `commons minChunks = totalPages`, so an extra page changes chunking (review:00 X40.30); switch `IMPL=design|antd`.
+- T-802 uses a separate harness build (OD-30 default), never the parity build: Next 10 `commons minChunks = totalPages`, so an extra page changes chunking (review:00 X40.30); `IMPL=antd` only from 7.F.1 (the package run `IMPL=design` retired, its captures frozen as the reference; 80 §5 item 1).
 
 ## 3. Layers
 
