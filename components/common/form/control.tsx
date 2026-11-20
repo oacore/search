@@ -6,7 +6,9 @@
 // their input element takes the design's attributes before React renders
 // it. The element keeps antd's change, focus, blur, key and composition
 // handlers (which call the caller's; the caller's onChange is called after
-// antd's with the browser's event) and antd's class tokens, less antd's
+// antd's with the browser's event) and antd's class tokens, less its
+// css-var classes, whose sheets would set antd's token custom properties on
+// the element (as the form, ./form), and less antd's
 // hash class, to which every antd rule is scoped: antd's Input rules are not
 // in the app CSS and the runtime injects none (styles/antd-extract/units.js,
 // paths only), so no antd rule reaches the element and the frozen design CSS
@@ -123,7 +125,10 @@ const AntdControl = ({ spec }: any) => {
 
   const tokens = antd.className
     .split(' ')
-    .filter((token: string) => token && token !== hashId)
+    .filter(
+      (token: string) =>
+        token && token !== hashId && !token.startsWith('css-var')
+    )
     .join(' ')
   const inputRef = antd.ref
   const refs = useRef<any>(null)
