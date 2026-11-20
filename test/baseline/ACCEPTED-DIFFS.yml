@@ -9990,8 +9990,20 @@
   key: "npm flags of the install checks (test/static/lib/P0-16/install-checks.js ciDryRun and strictProblems)"
   from: "npm ci --dry-run --offline --ignore-scripts --include=dev --legacy-peer-deps --install-links; npm ls --all --no-legacy-peer-deps --install-links (AD-041)"
   to: "npm ci --dry-run --offline --ignore-scripts --include=dev (strict), and again with the Dockerfile flags --legacy-peer-deps --install-links; npm ls --all --no-legacy-peer-deps, which must exit 0 with no problem (PLAN_ALLOW and TOOLING_EXTRA empty)"
-  reason: "T-008 c1 and c2, 02 §1 rule 6 (GATE-F). Step 7.F.6: the last strict-mode problems are closed. stylelint-config-css-modules 4.6.0 (latest) declares peers up to stylelint 17; an override sets it to the root stylelint 18.0.0 (the same pattern as the eslint peers of eslint-plugin-react and eslint-plugin-jsx-a11y). stylelint-scss 7.4.0 had the same peer; 7.5.0 (2026-11-12, inside the --before=2026-11-16 window) accepts stylelint 18 and replaces it, with no override. The lint findings are unchanged. fdir's optional picomatch peer and the jsdom @csstools peers are met by a strict re-resolve of the lock (no version change, AD-904). --install-links has nothing to do since the design directory left (7.F.4): the dry-run adds the same packages with and without it. The Dockerfile keeps its flags (DevOps), so c1 checks them too. No visitor effect. Supersedes AD-041."
+  reason: "T-008 c1 and c2, 02 §1 rule 6 (GATE-F). Step 7.F.6: the last strict-mode problems are closed. stylelint-config-css-modules 4.6.0 (latest) and stylelint-scss 7.4.0 declare peers up to stylelint 17; overrides set both to the root stylelint 18.0.0 (the same pattern as the eslint peers of eslint-plugin-react and eslint-plugin-jsx-a11y); the lint findings are unchanged. fdir's optional picomatch peer and the jsdom @csstools peers are met by a strict re-resolve of the lock (no version change, AD-904). --install-links has nothing to do since the design directory left (7.F.4): the dry-run adds the same packages with and without it. The Dockerfile keeps its flags (DevOps), so c1 checks them too. No visitor effect. Supersedes AD-041."
   ref: [R-014, R-015, OD-31]
   step: '7.F.6'
   signedOffBy: 'SIGNED: owner, 2026-11-20 (decided by the work session under the owner''s lean direction, 2026-11-20)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-906: stylelint-scss 7.5.0 meets the stylelint 18 peer, its override dropped (7.F.6f), 2026-11-21'
+- id: AD-906
+  kind: product
+  test: T-008
+  key: "npm flags of the install checks (test/static/lib/P0-16/install-checks.js ciDryRun and strictProblems)"
+  from: "npm ci --dry-run --offline --ignore-scripts --include=dev --legacy-peer-deps --install-links; npm ls --all --no-legacy-peer-deps --install-links (AD-041)"
+  to: "npm ci --dry-run --offline --ignore-scripts --include=dev (strict), and again with the Dockerfile flags --legacy-peer-deps --install-links; npm ls --all --no-legacy-peer-deps, which must exit 0 with no problem (PLAN_ALLOW and TOOLING_EXTRA empty)"
+  reason: "T-008 c1 and c2, 02 §1 rule 6 (GATE-F). Step 7.F.6: the last strict-mode problems are closed. stylelint-config-css-modules 4.6.0 (latest) declares peers up to stylelint 17; an override sets it to the root stylelint 18.0.0 (the same pattern as the eslint peers of eslint-plugin-react and eslint-plugin-jsx-a11y). stylelint-scss 7.4.0 had the same peer; 7.5.0 (2026-11-12, inside the --before=2026-11-16 window) accepts stylelint 18 and replaces it, with no override. The lint findings are unchanged. fdir's optional picomatch peer and the jsdom @csstools peers are met by a strict re-resolve of the lock (no version change, AD-904). --install-links has nothing to do since the design directory left (7.F.4): the dry-run adds the same packages with and without it. The Dockerfile keeps its flags (DevOps), so c1 checks them too. No visitor effect. Supersedes AD-905 (which superseded AD-041)."
+  ref: [R-014, R-015, OD-31]
+  step: '7.F.6f'
+  signedOffBy: 'SIGNED: owner, 2026-11-21 (decided by the work session under the owner''s lean direction, 2026-11-20)'
+  date: '2026-11-21'
