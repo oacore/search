@@ -1,9 +1,7 @@
 // DU-02 Icon, ported from @oacore/design src/elements/icon/icon.jsx (bbc35a0;
 // no vendor/CHANGES.md row). The class name is the frozen CSS-module name the
 // package renders; ./icon.css is imported by styles/global/index.css at the
-// place of the package's file. prop-types comes with @oacore/design; 7.F
-// declares it when the package leaves
-// eslint-disable-next-line import/no-extraneous-dependencies
+// place of the package's file
 import PropTypes from 'prop-types'
 import React from 'react'
 

@@ -21,8 +21,6 @@
 //   props, such as NextAnchor (7.F.2, CS-AN-4).
 // antd's text variant has no Wave (wave off, as in the design); the design's
 // variants are its class names.
-// prop-types comes with @oacore/design; 7.F declares it when the package leaves
-// eslint-disable-next-line import/no-extraneous-dependencies
 import PropTypes from 'prop-types'
 import React, { forwardRef } from 'react'
 import AntButton from 'antd/es/button/Button'

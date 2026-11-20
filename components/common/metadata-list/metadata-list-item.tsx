@@ -1,8 +1,6 @@
 // DU-12 MetadataList.Item, ported from @oacore/design src/elements/
 // metadata-list/metadata-list-item.jsx (bbc35a0; no vendor/CHANGES.md row).
 // The class names are the frozen CSS-module names the package renders.
-// prop-types comes with @oacore/design; 7.F declares it when the package leaves
-// eslint-disable-next-line import/no-extraneous-dependencies
 import PropTypes from 'prop-types'
 import React from 'react'
 

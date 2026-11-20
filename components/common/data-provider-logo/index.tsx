@@ -9,8 +9,6 @@
 // and antd Image loads every src a second time to test it (rc-image
 // isImageValid; logo requests, T-702) and has no place for the icon. Without
 // a src the image is the owned Icon (#office-building), as in the design.
-// prop-types comes with @oacore/design; 7.F declares it when the package leaves
-// eslint-disable-next-line import/no-extraneous-dependencies
 import PropTypes from 'prop-types'
 import React from 'react'
 import Avatar from 'antd/es/avatar/Avatar'

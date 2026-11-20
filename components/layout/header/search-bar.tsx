@@ -6,9 +6,7 @@
 // displayName of SearchBarOrEmpty only. useDesignContext is the DU-10 port, so
 // the app's DesignProvider and this hook share one context (60 §8 trap 9).
 import React, { useEffect, useState, useCallback, useRef } from 'react'
-// throttle-debounce 3 comes with @oacore/design and is held (DV8); 7.F
-// declares it when the package leaves
-// eslint-disable-next-line import/no-extraneous-dependencies
+// throttle-debounce 3 is held (DV8)
 import { throttle } from 'throttle-debounce'
 
 import headerClassNames from './class-names'

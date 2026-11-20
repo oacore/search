@@ -1,5 +1,3 @@
-// prop-types comes with @oacore/design; 7.F declares it when the package leaves
-// eslint-disable-next-line import/no-extraneous-dependencies
 import PropTypes from 'prop-types'
 import React, { memo } from 'react'
 

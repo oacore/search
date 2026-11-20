@@ -91,96 +91,15 @@ const ANTD_IMPORTS = {
     },
   ],
 }
-// The design units ported in 7.1 (DU-02 to DU-21) and the antd units of 7.2
-// (DU-21 ProgressSpinner on Spin, DU-13 DataProviderLogo on Avatar, DU-03
-// Button on Button, DU-05 Link and BaseLink on Typography.Link, DU-04 Card
-// on Card.Grid, DU-11 Popover on Popover, DU-06 Modal on Modal, DU-07 Form
-// and TextField on Form and Input, DU-15 Fieldset on Radio.Group) come from
-// components/, never from the package: the client
-// resolves the vendored header.js to the DU-09 port while the server requires
-// the package as an external, so a vendored import would render different
-// modules and contexts on the server and the client (60 §8 trap 9). The names
-// are banned on every package path, and the unit directories (default
-// imports) are banned whole.
-const DESIGN_PORTED_MESSAGE =
-  'This design unit is ported (7.1) or on antd (7.2): import it from components/common or components/layout, never from @oacore/design.'
-const DESIGN_PORTED_NAMES = [
-  'Header',
-  'useSearchBar',
-  'DesignProvider',
-  'DesignContext',
-  'useDesignContext',
-  'Select',
-  'SelectOption',
-  'Cookies',
-  'CookiesProvider',
-  'useCookie',
-  'Footer',
-  'LoadingBar',
-  'Icon',
-  'Logo',
-  'AppBar',
-  'MetadataList',
-  'ExpandableList',
-  'MathMarkdown',
-  'Histoslider',
-  'SearchResult',
-  'ProgressSpinner',
-  'DataProviderLogo',
-  'Button',
-  'Link',
-  'BaseLink',
-  'StyledLink',
-  'Card',
-  'Popover',
-  'Modal',
-  'Form',
-  'TextField',
-  'Fieldset',
-]
-const DESIGN_PORTED_DIRS = [
-  'modules/header',
-  'modules/select',
-  'modules/search-result',
-  'elements/app-bar',
-  'elements/cookies',
-  'elements/expandable-list',
-  'elements/footer',
-  'elements/histoslider',
-  'elements/icon',
-  'elements/loading-bar',
-  'elements/math-markdown',
-  'elements/metadata-list',
-  'elements/progress-spinner',
-  'elements/logo/logo',
-  'elements/logo/data-provider',
-  'elements/button',
-  'elements/link',
-  'elements/card',
-  'modules/popover',
-  'modules/modal',
-  'elements/forms',
-  'elements/fieldset',
-  'context',
-  'hooks/use-cookies',
-].map((dir) => `@oacore/design/lib/${dir}`)
+// @oacore/design left the repository at 7.F (CS-DSN-7): every design unit
+// is under components/, and no package path resolves any more
+const DESIGN_REMOVED_MESSAGE =
+  '@oacore/design was removed (7.F): import the unit from components/common or components/layout.'
 const RESTRICTED_IMPORTS = {
   paths: ANTD_IMPORTS.paths,
   patterns: [
     ...ANTD_IMPORTS.patterns,
-    {
-      regex: '^@oacore/design(/.*)?$',
-      importNames: DESIGN_PORTED_NAMES,
-      message: DESIGN_PORTED_MESSAGE,
-    },
-    {
-      group: DESIGN_PORTED_DIRS.flatMap((dir) => [
-        dir,
-        `${dir}.js`,
-        `${dir}/**`,
-      ]),
-      message: DESIGN_PORTED_MESSAGE,
-    },
+    { regex: '^@oacore/design(/.*)?$', message: DESIGN_REMOVED_MESSAGE },
   ],
 }
 const HARNESS_DIRS = ['test/**', 'e2e/**', 'scripts/**', 'tools/**']
@@ -1289,8 +1208,8 @@ module.exports = defineConfig([
     // cssinjs copy the providers use, but would require the CommonJS builds
     // behind `antd` and `@ant-design/icons` (and every lib/ path), with their
     // own cssinjs cache and contexts: no SSR styles, no theme, no layer.
-    // Type imports stay allowed. The same rule bans the 7.1 design ports'
-    // package paths (DESIGN_PORTED_NAMES above).
+    // Type imports stay allowed. The same rule bans every @oacore/design
+    // path (removed at 7.F).
     name: 'search/antd-imports',
     files: ['**/*.js', '**/*.jsx'],
     ignores: HARNESS_DIRS,

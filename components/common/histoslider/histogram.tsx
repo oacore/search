@@ -2,7 +2,6 @@
 // (bbc35a0; no vendor/CHANGES.md row). The package sets propTypes only (no
 // displayName)
 import React from 'react'
-// eslint-disable-next-line import/no-extraneous-dependencies
 import PropTypes from 'prop-types'
 
 import histosliderClassNames from './class-names'

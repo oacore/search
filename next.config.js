@@ -265,28 +265,6 @@ const nextConfig = {
         'UniqueProvider'
       )
     ] = false
-    // The vendored Header (DU-09) is ported to components/layout/header
-    // (7.1.12), and no vendored unit renders it: the package's barrels only
-    // re-export it. The client still bundles every vendored module through
-    // those barrels, so its header.js (with its 34 KB services illustration)
-    // and search-bar.js would ship next to the port (OD-49, T-007). The client
-    // resolves the vendored header.js to the port, so the barrels' Header is
-    // the app's. The server requires the package as an external (no bundle
-    // cost), so it keeps the vendored file until 7.F.
-    if (!isServer) {
-      config.resolve.alias[
-        path.join(
-          __dirname,
-          'node_modules',
-          '@oacore',
-          'design',
-          'lib',
-          'modules',
-          'header',
-          'header'
-        )
-      ] = path.join(__dirname, 'components', 'layout', 'header')
-    }
     // The server would require their CommonJS builds (lib/index.js), which
     // load every module of the package; bundle their ES builds instead, as
     // the client does, so the server holds only the modules it renders
