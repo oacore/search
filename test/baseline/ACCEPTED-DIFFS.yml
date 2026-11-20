@@ -9588,6 +9588,7 @@
   step: '7.2.DU-13'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'
+  withdrawn: 'superseded by AD-880 (7.2.DU-11: two more client chunks, the Popover unit, 24 JS maps), 2026-11-19'
 - id: AD-871
   kind: product
   test: T-611
@@ -9687,6 +9688,17 @@
   to: "26 entries: AD-877's 28 with one external commonjs @oacore/design/lib/modules entry left of three; the other entries unchanged"
   reason: "T-016 c2. Step 7.2.DU-11 (Popover on antd Popover): modules/dropdown imported only Popover from @oacore/design/lib/modules and now imports components/common/popover, so the two server bundles that listed it through modules/dropdown no longer do (the search page keeps it for the vendored Modal of the CSV download). externals [] (AD-140) holds. Visitor effect: none."
   ref: [OD-31]
+  step: '7.2.DU-11'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-19'
+- id: AD-880
+  kind: product
+  test: T-601
+  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([22, 8])` of the clause '.map 200 (S-9)')"
+  from: "[22, 8]"
+  to: "[24, 8]"
+  reason: "T-601 c5, S-9. Step 7.2.DU-11 (Popover on antd Popover): webpack puts the Popover unit's modules (antd's Popover and Tooltip, @rc-component/tooltip, trigger and motion) into two more client chunks of the popover routes (search, outputs, works), so 24 client .js files carry a map; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect: T-801, T-802 0 px. Supersedes AD-870."
+  ref: [OD-39, S-9, OD-49, OD-31]
   step: '7.2.DU-11'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-19'

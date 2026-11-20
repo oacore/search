@@ -204,7 +204,7 @@ test.describe('T-601 @P0 route/status matrix', () => {
     expect([
       maps.filter((m) => m.endsWith('.js.map')).length,
       maps.filter((m) => m.endsWith('.css.map')).length,
-    ]).toEqual([22, 8]) // AD-870
+    ]).toEqual([24, 8]) // AD-880
     const rows = []
     for (const m of maps) {
       const asset = `/static/search/_next/static/${m.slice(0, -'.map'.length)}`
