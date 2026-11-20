@@ -1,10 +1,10 @@
 import React from 'react'
-import NextLink from 'next/link'
 
 import styles from './styles.module.css'
 
 import Icon from 'components/common/icon'
 import Link from 'components/common/link'
+import NextAnchor from 'components/common/next-anchor'
 import MetadataList from 'components/common/metadata-list'
 import Search from 'modules/search-layout'
 
@@ -20,7 +20,7 @@ const ResultCard = ({
     <span className={styles['result-heading']}>
       <Icon src={icon} aria-hidden />
       <Link
-        linkAs={NextLink}
+        linkAs={NextAnchor}
         className={styles['result-title']}
         href={`/data-providers/${repoId}`}
       >

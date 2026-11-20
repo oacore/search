@@ -1,12 +1,12 @@
 import React from 'react'
 import { useRouter } from 'next/router'
-import Link from 'next/link'
 
 import styles from './styles.module.css'
 
 import Icon from 'components/common/icon'
 import * as classNames from 'components/common/class-names/namespace'
 import Button from 'components/common/button'
+import NextAnchor from 'components/common/next-anchor'
 import Search from 'modules/search-layout'
 
 const getEnabledActions = ({ offset, limit, total }: any) => ({
@@ -77,7 +77,8 @@ const Pagination = ({ shallow, total, ...restProps }: any) => {
       <div className={styles['arrow-pagination']}>
         <div>
           <Button
-            linkAs={Link}
+            linkAs={NextAnchor}
+            passHref
             href={urlTo('FIRST')}
             shallow={shallow}
             className={classNames.use(
@@ -92,7 +93,8 @@ const Pagination = ({ shallow, total, ...restProps }: any) => {
           </Button>
 
           <Button
-            linkAs={Link}
+            linkAs={NextAnchor}
+            passHref
             href={urlTo('PREVIOUS')}
             shallow={shallow}
             className={classNames.use(
@@ -106,7 +108,8 @@ const Pagination = ({ shallow, total, ...restProps }: any) => {
             <Icon src="#chevron-left" />
           </Button>
           <Button
-            linkAs={Link}
+            linkAs={NextAnchor}
+            passHref
             href={urlTo('NEXT')}
             shallow={shallow}
             className={classNames.use(
@@ -120,7 +123,8 @@ const Pagination = ({ shallow, total, ...restProps }: any) => {
             <Icon src="#chevron-right" />
           </Button>
           <Button
-            linkAs={Link}
+            linkAs={NextAnchor}
+            passHref
             href={urlTo('LAST')}
             shallow={shallow}
             className={classNames.use(

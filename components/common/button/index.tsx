@@ -18,7 +18,7 @@
 //   aria-disabled), and with `disabled` it keeps its href and onClick, as the
 //   design's <a href disabled> does (antd's disabled link has neither);
 // - `linkAs` (a link only): the component that renders that <a> with these
-//   props, such as next/link (7.F.2, CS-AN-4).
+//   props, such as NextAnchor (7.F.2, CS-AN-4).
 // antd's text variant has no Wave (wave off, as in the design); the design's
 // variants are its class names.
 // prop-types comes with @oacore/design; 7.F declares it when the package leaves

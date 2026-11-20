@@ -24,7 +24,7 @@
 // - no rel unless the caller or `external` sets one;
 // - the caller's children as they are;
 // - `linkAs`: the component that renders the <a> with these props, such as
-//   next/link (7.F.2, CS-AN-4);
+//   NextAnchor (7.F.2, CS-AN-4);
 // - the caller's class name after antd's; an object class name (a classNames
 //   instance) stays an object, a new one on each render, so React sets the
 //   class attribute again on each render as it does for the design's element;
