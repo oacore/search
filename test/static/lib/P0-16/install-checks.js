@@ -21,35 +21,17 @@ const DESIGN = {
   scope: '@oacore/',
 }
 
-// 02 §1 rule 6: the strict-mode `npm ls --all` problems of the unchanged
-// tree (7), keyed `kind:name` or `kind:name<-dependent`, with the step that
-// closes each of them (02 §4); the three next-images peers closed at 7.F.3
-// (CS-AN-5, next-images removed), slick-carousel's jquery peer at 7.F.4
-// (CS-DSN-7, slick-carousel left with the design package)
-const PLAN_ALLOW = {
-  'invalid:react': 'W0 (logrocket-react peer)',
-  'invalid:react-dom': 'W0 (logrocket-react peer)',
-  'missing:eslint-plugin-react-hooks<-eslint-config-airbnb': 'W1',
-}
-// Two further strict-mode problems that the Jest/RTL test devDependencies
-// add to the lock (issue P0-16-1): RTL 12.1.5 depends on `@types/react-dom
-// <18`, whose peer wants @types/react ^17 while the lock holds 19.1.6; jest
-// 30's `fdir` has an optional peer `picomatch ^3 || ^4` while the runtime
-// tree holds 2.3.1. Neither is in the 02 §4 allow-list; they are pinned here
-// as observed so that any third problem still fails.
-const TOOLING_EXTRA = {
-  'invalid:@types/react': 'test tooling (RTL 12.1.5, @types/react-dom peer)',
-  'invalid:picomatch': 'test tooling (jest 30 fdir optional peer)',
-  // W83 (CSS tool chain): peers that --legacy-peer-deps leaves unplaced
-  'invalid:stylelint':
-    'lint tooling (stylelint-config-css-modules 4.6.0 and stylelint-scss peers stop at stylelint 17)',
-  'invalid:@csstools/css-parser-algorithms':
-    "test tooling (jsdom's @csstools/css-calc 2 and css-color-parser 3 peers want 3.x)",
-  'invalid:@csstools/css-tokenizer':
-    "test tooling (jsdom's @csstools/css-calc 2 and css-color-parser 3 peers want 3.x)",
-  'invalid:postcss-selector-parser':
-    'build tooling (postcss-extend-rule 4 -> postcss-nesting 10 -> @csstools/selector-specificity 2 peer wants 6.x; postcss-nesting keeps its own 6.1.6)',
-}
+// 02 §1 rule 6, GATE-F: strict `npm ci` passes and strict-mode `npm ls
+// --all` exits 0. Both lists are empty since 7.F.6. The 02 §4 problems
+// closed at W0 (react, react-dom), W1 (eslint-plugin-react-hooks), 7.F.3
+// (webpack x3, next-images) and 7.F.4 (jquery, slick-carousel); the tooling
+// ones at 7.F.6: @types/react and postcss-selector-parser had left with
+// earlier steps, the stylelint peers of stylelint-config-css-modules 4.6.0
+// and stylelint-scss 7.4.0 are overrides to the root stylelint, and
+// picomatch and the jsdom @csstools pair are placed by a strict re-resolve
+// of the lock (no version changed)
+const PLAN_ALLOW = {}
+const TOOLING_EXTRA = {}
 
 const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'))
 
@@ -100,12 +82,17 @@ function lockCopy(dir) {
   return tmp
 }
 
-// `$ npm ci --include=dev --legacy-peer-deps --install-links` without its
-// network (c1): the lock must be in sync with package.json, otherwise `npm ci`
-// refuses (the case the Dockerfile's `|| npm install` fallback hides). From W5
-// every install passes --install-links (the design directory was installed
-// as a copy, CS-DSN-2, AD-041, until 7.F)
-function ciDryRun(dir) {
+// the flags of the Dockerfile's `npm ci` (DevOps, unchanged at 7.F.6)
+const DOCKERFILE_FLAGS = ['--legacy-peer-deps', '--install-links']
+
+// `$ npm ci --include=dev` (strict, 02 §1 rule 6) without its network (c1):
+// the lock must be in sync with package.json and satisfy every peer,
+// otherwise `npm ci` refuses (the case the Dockerfile's `|| npm install`
+// fallback hides). `flags` adds install flags (DOCKERFILE_FLAGS). From W5 to
+// 7.F.6 every install passed --install-links (the design directory was
+// installed as a copy, CS-DSN-2, AD-041); with no directory dependency left
+// it changes nothing
+function ciDryRun(dir, { flags = [] } = {}) {
   const tmp = lockCopy(dir)
   try {
     const r = npm(
@@ -115,8 +102,7 @@ function ciDryRun(dir) {
         '--offline',
         '--ignore-scripts',
         '--include=dev',
-        '--legacy-peer-deps',
-        '--install-links',
+        ...flags,
         '--loglevel=notice',
       ],
       { cwd: tmp }
@@ -146,9 +132,9 @@ function problemKey(problem) {
 }
 
 // c2: the strict-mode problem list. lockOnly = npm's virtual tree from the
-// lock (platform independent), otherwise the installed tree of `dir`; with
-// --install-links, as installed (without it npm expects a link for the design
-// directory: invalid:@oacore/design; CS-DSN-2, AD-041)
+// lock (platform independent), otherwise the installed tree of `dir`
+// (--install-links until 7.F.6: without it npm expected a link for the
+// design directory, CS-DSN-2, AD-041)
 function strictProblems(dir, { lockOnly = false } = {}) {
   const tmp = lockOnly ? lockCopy(dir) : null
   try {
@@ -157,7 +143,6 @@ function strictProblems(dir, { lockOnly = false } = {}) {
         'ls',
         '--all',
         '--no-legacy-peer-deps',
-        '--install-links',
         '--json',
         ...(lockOnly ? ['--package-lock-only'] : []),
       ],
@@ -395,6 +380,7 @@ function verifyTree(dir, { lockOnly = false } = {}) {
     c4: { violations: design },
     c5: resolves,
     ok:
+      problems.status === 0 &&
       cls.unexpected.length === 0 &&
       native.violations.filter((x) => !C3_ACCEPTED.includes(x)).length === 0 &&
       nativeInstalled.missing.length === 0 &&
@@ -405,6 +391,7 @@ function verifyTree(dir, { lockOnly = false } = {}) {
 
 module.exports = {
   DESIGN,
+  DOCKERFILE_FLAGS,
   PLAN_ALLOW,
   PROBE,
   RESOLVES,

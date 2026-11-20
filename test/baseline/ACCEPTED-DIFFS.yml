@@ -448,6 +448,7 @@
   step: W5a
   signedOffBy: 'SIGNED: owner, 2026-10-28 (approved in the work session)'
   date: '2026-10-28'
+  withdrawn: 'superseded by AD-905: strict flags since the design directory left (7.F.6), 2026-11-20'
 - id: AD-042
   kind: product
   test: T-001
@@ -1440,6 +1441,7 @@
   step: W4e
   signedOffBy: 'SIGNED: owner, 2026-10-30 (jump 2 batch round 1, approved in the work session)'
   date: '2026-10-30'
+  withdrawn: 'superseded by AD-904: floor > 1200 after the strict re-resolve of the lock (7.F.6), 2026-11-20'
 - id: AD-136
   kind: product
   test: T-602
@@ -9969,5 +9971,27 @@
   reason: "T-013 c1 (R-015, R-084). The reference is the latest dependency step merge, now the 7.F.4 merge (CS-DSN-7): the lock lost the 123 entries of the @oacore/design closure (the package, react-markdown and its unified tree, Tippy and Popper, slick-carousel, sanitize.css, the icon build's svgo, yargs, cosmiconfig and svgstore trees, @mdi/svg), 1397 entries besides the root. The floor only proves that the script read a real lock; every entry is still compared one by one. No visitor effect."
   ref: [R-015, R-084, OD-31]
   step: '7.F.4'
+  signedOffBy: 'SIGNED: owner, 2026-11-20 (decided by the work session under the owner''s lean direction, 2026-11-20)'
+  date: '2026-11-20'
+- id: AD-904
+  kind: product
+  test: T-008
+  key: "npm ci --dry-run added (floor)"
+  from: "> 1500 (AD-134; > 1250 since 6.9)"
+  to: "> 1200"
+  reason: "T-008 c1 (R-014, R-015). Step 7.F.6 (02 §1 rule 6, strict npm ci): the lock is re-resolved without --legacy-peer-deps. picomatch 4.0.7 moves to the top level (10 nested copies go, micromatch keeps 2.3.1 nested), the jsdom @csstools pair 3.0.5/3.0.4 moves to the top level and stylelint's 4.0.2/5.0.2 copies nest under stylelint and stylelint-scss. No package changes version. 1391 lock entries (1398 before); npm 11 adds 1248 packages (1255 before), under the 6.9 floor of > 1250. The floor only proves that npm read a real tree; status 0, no errors and installed lock = committed lock still hold. No visitor effect. Supersedes AD-134."
+  ref: [R-014, R-015, OD-31]
+  step: '7.F.6'
+  signedOffBy: 'SIGNED: owner, 2026-11-20 (decided by the work session under the owner''s lean direction, 2026-11-20)'
+  date: '2026-11-20'
+- id: AD-905
+  kind: product
+  test: T-008
+  key: "npm flags of the install checks (test/static/lib/P0-16/install-checks.js ciDryRun and strictProblems)"
+  from: "npm ci --dry-run --offline --ignore-scripts --include=dev --legacy-peer-deps --install-links; npm ls --all --no-legacy-peer-deps --install-links (AD-041)"
+  to: "npm ci --dry-run --offline --ignore-scripts --include=dev (strict), and again with the Dockerfile flags --legacy-peer-deps --install-links; npm ls --all --no-legacy-peer-deps, which must exit 0 with no problem (PLAN_ALLOW and TOOLING_EXTRA empty)"
+  reason: "T-008 c1 and c2, 02 §1 rule 6 (GATE-F). Step 7.F.6: the last strict-mode problems are closed. stylelint-config-css-modules 4.6.0 (latest) and stylelint-scss 7.4.0 declare peers up to stylelint 17; overrides set both to the root stylelint 18.0.0 (the same pattern as the eslint peers of eslint-plugin-react and eslint-plugin-jsx-a11y); the lint findings are unchanged. fdir's optional picomatch peer and the jsdom @csstools peers are met by a strict re-resolve of the lock (no version change, AD-904). --install-links has nothing to do since the design directory left (7.F.4): the dry-run adds the same packages with and without it. The Dockerfile keeps its flags (DevOps), so c1 checks them too. No visitor effect. Supersedes AD-041."
+  ref: [R-014, R-015, OD-31]
+  step: '7.F.6'
   signedOffBy: 'SIGNED: owner, 2026-11-20 (decided by the work session under the owner''s lean direction, 2026-11-20)'
   date: '2026-11-20'
