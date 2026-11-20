@@ -2,8 +2,8 @@
 # T-008 (41 A, P0; R-014, R-015, R-027, R-054, R-066): the install in a linux/arm64 alpine container.
 #   c1  `npm ci --include=dev --legacy-peer-deps` (the flags of the Dockerfile) succeeds with no fallback
 #       (a failing `npm ci` fails the script; there is no `|| npm install`);
-#   c2  under `npm_config_userconfig=/dev/null`, `npm ls --all --no-legacy-peer-deps` problems are a subset of
-#       the 02 §1 rule 6 allow-list;
+#   c2  under `npm_config_userconfig=/dev/null`, `npm ls --all --no-legacy-peer-deps` exits 0 with no problem
+#       (the 02 §1 rule 6 allow-list is empty since 7.F.6);
 #   c3  musl and gnu @next/swc-* follow the locked next (none at Next 10), the binary this platform needs is
 #       installed (sharp musl from 15);
 #   c4  @oacore/design 5.0.74 with integrity sha512-kwYolSk… (until DV9);

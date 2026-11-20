@@ -110,9 +110,6 @@
     },
     "stylelint-config-css-modules": {
       "stylelint": "$stylelint"
-    },
-    "stylelint-scss": {
-      "stylelint": "$stylelint"
     }
   },
   "engines": {
