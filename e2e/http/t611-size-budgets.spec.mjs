@@ -91,10 +91,13 @@ const BUDGET = [
 // 7.2.DU-04 (Card on antd Card.Grid, rendered on the server on the output, provider and search pages; build
 // 6d5e8de688763e28): 224.1, 221.8, 224.1, then 222.1, 223.6, 222.8 MiB (222.6 in the chromium tier); the
 // largest, 224.1 / 1.1 = 203.73, rounded up to 203.8 (+0.1 %); the limit moves to 224.18
+// 7.2.DU-11 (Popover on antd Popover, rendered on the server on the search, output and works pages; build
+// 1c83c01960dd46a8): 225.0 in the chromium tier, then 221.8, 224.8, 222.5, 223.5, 224.5, 224.3 MiB; the
+// largest, 225.0 / 1.1 = 204.55, rounded up to 204.6 (+0.4 %); the limit moves to 225.06
 const MEMORY_B0 = {
   peakRssMiB: 785, // AD-151
   heapUsedAfterGcMiB: 132.9,
-  heapTotalMiB: 203.8, // AD-878 (7.2.DU-04; AD-876, AD-874, AD-871, AD-152 before)
+  heapTotalMiB: 204.6, // AD-881 (7.2.DU-11; AD-878, AD-876, AD-874, AD-871, AD-152 before)
 }
 const SWEEP_ROUNDS = 3
 
