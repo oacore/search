@@ -12,7 +12,7 @@ All true at 7.0 start; evidence in `records/7.0.md`.
 3. OD-49 DECIDED (default: per-route first-load JS gzip ≤ B0 +10 %, cumulative (T-007); T-611 budgets).
 4. OD-34: no `@oacore/core-ui` (review:00 X60.10).
 5. OD-16: antd 6 supports "last 2 versions" (search: `last 3 versions`, `.browserslistrc:1`) and `layer` emits `@layer` (Chrome ≥99, Firefox ≥97, Safari ≥15.4; verified at 7.0 PR 5 from caniuse-lite 1.0.30001826 `css-cascade-layers` and antd's README); accepted as AD-840 `ref: [OD-16]`, VF-25 without GA data in the lean track (review:00 X80.6).
-6. 02 re-resolved (02 §5): antd and `@ant-design/*` at latest, exact pins (minors change DOM; review:00 X80.2).
+6. 02 re-resolved (02 §5): antd and `@ant-design/*` at latest, exact pins (minors change DOM; review:00 X80.2). The antd units call antd's render functions and read the elements they return (Button, Card.Grid, Input with `@rc-component/input`, Radio.Group, Typography's `component`): an antd bump keeps T-417 c5 (`test/unit/design/t417-antd-internals.test.jsx`) green, or changes the units with it (7.2.r).
 7. DV7 done (6.9, 60 §5): design CSS frozen as pure CSS.
 
 ## 1. 7.0 — antd infrastructure, theme, spike
