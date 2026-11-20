@@ -88,29 +88,31 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] "Open Research Online (The Open University)"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] "? Access insider analytics, issue reports and manage access to outputs from your repository in the"
 @@ -742 +788 @@
-- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/a[1] <a href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
-- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/a[1] "CORE Member"
+- <DU-05> <unit DU-05>
+- <DU-05> <a href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
+- <DU-05> "CORE Member"
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] " "
-@@ -746 +789 @@
+@@ -747 +789 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] "to access insider analytics, issue reports and manage access to outputs from your repository in the"
-@@ -748 +790 @@
+@@ -749 +790 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] " "
-- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/a[2] <a href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
-- html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/a[2] "CORE Repository Dashboard!"
+- <DU-05> <unit DU-05>
+- <DU-05> <a href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
+- <DU-05> "CORE Repository Dashboard!"
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] " "
-@@ -753 +791 @@
+@@ -755 +791 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] "👇"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/a[1] <a class="styles_link-underline" href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/a[1] "CORE Repository Dashboard!"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/span[1] <span aria-hidden="true" role="img">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/span[1] "👇"
-@@ -757 +798 @@
+@@ -759 +798 @@
 - <DU-03> "Become a member"
 + <DU-03> "SIGN IN"
 + <DU-03> <unit DU-03>
 + <DU-03> <button>
 + <DU-03> "Create account"
-@@ -857 +901 @@
+@@ -879 +921 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
 ## MutationObserver (from the first Next chunk script)

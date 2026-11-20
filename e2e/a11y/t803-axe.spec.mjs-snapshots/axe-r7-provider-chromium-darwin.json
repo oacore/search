@@ -14,12 +14,8 @@
       "id": "color-contrast",
       "impact": "serious",
       "nodes": [
-        {
-          "target": [
-            "#work-search-output-710737070 > .styles-thumbnail > a > .styles-thumbnail-caption"
-          ]
-        },
-        { "target": ["p > a > span"] }
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] }
       ]
     },
     {

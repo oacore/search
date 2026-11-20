@@ -13,8 +13,11 @@
 // match; the design CSS draws it): the runtime injects none of its rules and
 // the CSS holds none
 // DU-05 Link and BaseLink: Typography with component "a" (Typography.Link's
-// root), paths only (its element keeps no antd class token, so none of its
-// rules can match; the design's `a` rules draw it)
+// root), paths only: the runtime injects none of its rules and the CSS holds
+// none, so the element keeps antd's class tokens and no antd rule reaches it
+// (antd's link colours, transition, focus outline and word-break would
+// outrank the design's `a` rules and the callers' rules); the design's `a`
+// rules draw it
 module.exports = (h) => [
   h('spin', { key: 'du-21' }),
   h('avatar', { key: 'du-13' }),

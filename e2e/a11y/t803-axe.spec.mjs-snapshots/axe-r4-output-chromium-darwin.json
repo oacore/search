@@ -15,18 +15,10 @@
       "impact": "serious",
       "nodes": [
         { "target": [".card-dropdown_member-highlight"] },
-        { "target": [".styles_oai > a"] },
-        {
-          "target": [
-            "#work-similar-output-566708785 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-similar-output-567714872 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        { "target": ["p > a > span"] }
+        { "target": ["<DU-05> a#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] }
       ]
     },
     {

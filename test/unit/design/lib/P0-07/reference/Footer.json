@@ -24,8 +24,7 @@
         "          \"CORE (COnnecting REpositories) is a not-for-profit service supported by\"",
         "          \" \"",
         "          <a href=\"https://core.ac.uk/governance/supporters#membership-list\">",
-        "            <span>",
-        "              \"CORE Members.\"",
+        "            \"CORE Members.\"",
         "      <menu class=\"footer-menu-2JIRS\">",
         "        <div>",
         "          <h6 class=\"footer-menu-title-2NNki\">",
@@ -121,7 +120,6 @@
         "0:div>0:footer>0:div>0:div>0:div>0:a>0:svg>0:use",
         "0:div>0:footer>0:div>0:div>1:p",
         "0:div>0:footer>0:div>0:div>1:p>0:a",
-        "0:div>0:footer>0:div>0:div>1:p>0:a>0:span",
         "0:div>0:footer>0:div>1:menu",
         "0:div>0:footer>0:div>1:menu>0:div",
         "0:div>0:footer>0:div>1:menu>0:div>0:h6",
@@ -281,21 +279,6 @@
             },
             "focus,Space,Esc,ArrowDown": {
               "f": "0:div>0:footer>0:div>0:div>1:p>0:a"
-            }
-          },
-          "0:div>0:footer>0:div>0:div>1:p>0:a>0:span": {
-            "click": {
-              "f": "0:div>0:footer>0:div>0:div>1:p>0:a",
-              "nav": [
-                "navigate https://core.ac.uk/governance/supporters#membership-list"
-              ]
-            },
-            "dblclick": {
-              "f": "0:div>0:footer>0:div>0:div>1:p>0:a",
-              "nav": [
-                "navigate https://core.ac.uk/governance/supporters#membership-list",
-                "navigate https://core.ac.uk/governance/supporters#membership-list"
-              ]
             }
           },
           "0:div>0:footer>0:div>1:menu>0:div>1:ul>0:li>0:a": {

@@ -1131,7 +1131,12 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
   })
 
   test('T-417 c1 @P0 SearchResult (DU-16): card markup, variants, className join, prop spread, links, recommended header, footnote, logos, failed logo fetch, ref and statics', async () => {
-    const markup = (element) => ReactDOMServer.renderToStaticMarkup(element)
+    // (DU-05 is antd since 7.2.DU-05: the Links' antd class tokens are
+    // OD-28(c)(b))
+    const markup = (element) =>
+      census.markupWithoutAntdTokens(
+        ReactDOMServer.renderToStaticMarkup(element)
+      )
     const R = I.SearchResult
     const card = 'card-container-11P0y card-elevated-1Clhn'
     const container = 'styles-container-2Sli1'
@@ -1453,7 +1458,12 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
   })
 
   test('T-417 c1 @P0 Footer (DU-18): the hard-coded markup and links (D15), className join, ignored props, ref and statics', async () => {
-    const markup = (element) => ReactDOMServer.renderToStaticMarkup(element)
+    // (DU-05 is antd since 7.2.DU-05: the Links' antd class tokens are
+    // OD-28(c)(b))
+    const markup = (element) =>
+      census.markupWithoutAntdTokens(
+        ReactDOMServer.renderToStaticMarkup(element)
+      )
     // everything after the root tag: the logos section, the three menus
     // (their ul class is "undefined ", the paragraph and the card content
     // have no class: existing bugs, kept), the card, the social links and
@@ -1531,7 +1541,9 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     const ref = React.createRef()
     const view = await mount(<I.Footer ref={ref} />)
     expect(ref.current).toBeNull()
-    expect(view.container.innerHTML).toBe(root(footer))
+    expect(census.markupWithoutAntdTokens(view.container.innerHTML)).toBe(
+      root(footer)
+    )
     expect(requests).toEqual([])
     view.unmount()
     // a plain function component with displayName only

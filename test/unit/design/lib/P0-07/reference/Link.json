@@ -11,82 +11,82 @@
   "name": "Link",
   "states": {
     "internal": {
-      "dom": ["<div>", "  <a href=\"/\">", "    \"Go to homepage\""],
+      "dom": ["<unit DU-05>", "  <a href=\"/\">", "  \"Go to homepage\""],
       "mount": { "f": "body" },
-      "nodes": ["0:div>0:a"],
+      "nodes": ["0:a"],
       "interactions": {
         "quiet": [],
         "active": {
-          "0:div>0:a": {
+          "0:a": {
             "click,Enter": {
-              "f": "0:div>0:a",
+              "f": "0:a",
               "nav": ["navigate http://localhost/"]
             },
             "dblclick": {
-              "f": "0:div>0:a",
+              "f": "0:a",
               "nav": [
                 "navigate http://localhost/",
                 "navigate http://localhost/"
               ]
             },
-            "focus,Space,Esc,ArrowDown": { "f": "0:div>0:a" }
+            "focus,Space,Esc,ArrowDown": { "f": "0:a" }
           }
         }
       }
     },
     "external": {
       "dom": [
-        "<div>",
+        "<unit DU-05>",
         "  <a href=\"https://www.ref.ac.uk/guidance.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">",
-        "    \"REF Audit Guidance\"",
-        "    <svg class=\"icon-icon-35iz- link-icon-_QgXo\" role=\"img\" width=\"24\" height=\"24\" aria-hidden=\"true\">",
-        "      <use href=\"/static/search/icons.svg#open-in-new\">"
+        "  \"REF Audit Guidance\"",
+        "  <svg role=\"img\" width=\"24\" height=\"24\" aria-hidden=\"true\">",
+        "  <use href=\"/static/search/icons.svg#open-in-new\">"
       ],
       "mount": { "f": "body" },
-      "nodes": ["0:div>0:a", "0:div>0:a>0:svg", "0:div>0:a>0:svg>0:use"],
+      "nodes": ["0:a", "0:a>0:svg", "0:a>0:svg>0:use"],
       "interactions": {
         "quiet": [],
         "active": {
-          "0:div>0:a": {
+          "0:a": {
             "click,Enter": {
-              "f": "0:div>0:a",
+              "f": "0:a",
               "nav": [
                 "navigate https://www.ref.ac.uk/guidance.pdf target=_blank"
               ]
             },
             "dblclick": {
-              "f": "0:div>0:a",
+              "f": "0:a",
               "nav": [
                 "navigate https://www.ref.ac.uk/guidance.pdf target=_blank",
                 "navigate https://www.ref.ac.uk/guidance.pdf target=_blank"
               ]
             },
-            "focus,Space,Esc,ArrowDown": { "f": "0:div>0:a" }
+            "focus,Space,Esc,ArrowDown": { "f": "0:a" }
           },
-          "0:div>0:a>0:svg": {
+          "0:a>0:svg": {
             "click": {
-              "f": "0:div>0:a",
+              "f": "0:a",
               "nav": [
                 "navigate https://www.ref.ac.uk/guidance.pdf target=_blank"
               ]
             },
             "dblclick": {
-              "f": "0:div>0:a",
+              "f": "0:a",
               "nav": [
                 "navigate https://www.ref.ac.uk/guidance.pdf target=_blank",
                 "navigate https://www.ref.ac.uk/guidance.pdf target=_blank"
               ]
             }
           },
-          "0:div>0:a>0:svg>0:use": {
+          "0:a>0:svg>0:use": {
             "click": {
-              "f": "0:div>0:a",
+              "f": "0:a",
               "nav": [
                 "navigate https://www.ref.ac.uk/guidance.pdf target=_blank"
               ]
             },
             "dblclick": {
-              "f": "0:div>0:a",
+              "f": "0:a",
               "nav": [
                 "navigate https://www.ref.ac.uk/guidance.pdf target=_blank",
                 "navigate https://www.ref.ac.uk/guidance.pdf target=_blank"
@@ -98,37 +98,37 @@
     },
     "external-no-icon": {
       "dom": [
-        "<div>",
+        "<unit DU-05>",
         "  <a href=\"https://core.ac.uk/\" target=\"_blank\" rel=\"noopener noreferrer\">",
-        "    \"CORE\""
+        "  \"CORE\""
       ],
       "mount": { "f": "body" },
-      "nodes": ["0:div>0:a"],
+      "nodes": ["0:a"],
       "interactions": {
         "quiet": [],
         "active": {
-          "0:div>0:a": {
+          "0:a": {
             "click,Enter": {
-              "f": "0:div>0:a",
+              "f": "0:a",
               "nav": ["navigate https://core.ac.uk/ target=_blank"]
             },
             "dblclick": {
-              "f": "0:div>0:a",
+              "f": "0:a",
               "nav": [
                 "navigate https://core.ac.uk/ target=_blank",
                 "navigate https://core.ac.uk/ target=_blank"
               ]
             },
-            "focus,Space,Esc,ArrowDown": { "f": "0:div>0:a" }
+            "focus,Space,Esc,ArrowDown": { "f": "0:a" }
           }
         }
       }
     },
     "no-href": {
-      "dom": ["<div>", "  <a class=\"x\">", "    \"No href\""],
+      "dom": ["<unit DU-05>", "  <a>", "  \"No href\""],
       "mount": { "f": "body" },
-      "nodes": ["0:div>0:a"],
-      "interactions": { "quiet": ["0:div>0:a"], "active": {} }
+      "nodes": ["0:a"],
+      "interactions": { "quiet": ["0:a"], "active": {} }
     }
   },
   "overlay": null

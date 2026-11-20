@@ -19,7 +19,7 @@
         { "target": ["#contracts-title"] },
         { "target": ["#managing-content-title"] },
         { "target": ["#oai-resolver-title"] },
-        { "target": ["p > a > span"] }
+        { "target": ["<DU-05> span#1"] }
       ]
     },
     {

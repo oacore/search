@@ -25,26 +25,10 @@
       "id": "color-contrast",
       "impact": "serious",
       "nodes": [
-        {
-          "target": [
-            "#work-search-output-19211324 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-19212910 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-62704171 > .styles-header > .styles-title > a > span"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-62704171 > figure > a > .styles-thumbnail-caption"
-          ]
-        }
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] }
       ]
     },
     {

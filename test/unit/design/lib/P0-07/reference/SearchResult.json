@@ -38,7 +38,6 @@
         "    <figure class=\"styles-thumbnail-1xurx\">",
         "      <a>",
         "        <img itemprop=\"image\" alt=\"\" loading=\"lazy\">",
-        "        <span class=\"styles-thumbnail-caption-2Qdvz\">",
         "    <div class=\"styles-content-35LN7\" itemprop=\"abstract\">",
         "      <span>",
         "    <div class=\"styles-footnote-2WLsl\">"
@@ -66,7 +65,6 @@
         "0:div>0:div>2:figure",
         "0:div>0:div>2:figure>0:a",
         "0:div>0:div>2:figure>0:a>0:img",
-        "0:div>0:div>2:figure>0:a>1:span",
         "0:div>0:div>3:div",
         "0:div>0:div>3:div>0:span",
         "0:div>0:div>4:div"
@@ -94,7 +92,6 @@
           "0:div>0:div>2:figure",
           "0:div>0:div>2:figure>0:a",
           "0:div>0:div>2:figure>0:a>0:img",
-          "0:div>0:div>2:figure>0:a>1:span",
           "0:div>0:div>3:div",
           "0:div>0:div>3:div>0:span",
           "0:div>0:div>4:div"
@@ -109,8 +106,7 @@
         "    <header class=\"styles-header-13tcI\">",
         "      <h3 class=\"styles-title-1k6Ib\" itemprop=\"name\">",
         "        <a href=\"//core.ac.uk/display/82984538\">",
-        "          <span>",
-        "            \"Towards effective research recommender systems for repositories\"",
+        "          \"Towards effective research recommender systems for repositories\"",
         "      <div class=\"group-group-2Ka5T\">",
         "        <div class=\"data-provider-sm-6ZNTy data-provider-circle-1YXHk\">",
         "          <img alt=\"Open Research Online\" class=\"data-provider-image-2JFrU\" src=\"https://api.core.ac.uk/data-providers/86/logo\">",
@@ -165,8 +161,7 @@
         "    <figure class=\"styles-thumbnail-1xurx\">",
         "      <a href=\"//core.ac.uk/reader/82984538\">",
         "        <img itemprop=\"image\" alt=\"\" loading=\"lazy\" src=\"//core.ac.uk/image/82984538/medium\">",
-        "        <span class=\"styles-thumbnail-caption-2Qdvz\">",
-        "          \"Get PDF\"",
+        "        \"Get PDF\"",
         "    <div class=\"styles-content-35LN7\" itemprop=\"abstract\">",
         "      <span>",
         "        \"In this paper, we argue why and how the integration of recommender systems for research can enhance repositories.\"",
@@ -193,7 +188,6 @@
         "0:div>0:div>0:header",
         "0:div>0:div>0:header>0:h3",
         "0:div>0:div>0:header>0:h3>0:a",
-        "0:div>0:div>0:header>0:h3>0:a>0:span",
         "0:div>0:div>0:header>1:div",
         "0:div>0:div>0:header>1:div>0:div",
         "0:div>0:div>0:header>1:div>0:div>0:img",
@@ -233,7 +227,6 @@
         "0:div>0:div>2:figure",
         "0:div>0:div>2:figure>0:a",
         "0:div>0:div>2:figure>0:a>0:img",
-        "0:div>0:div>2:figure>0:a>1:span",
         "0:div>0:div>3:div",
         "0:div>0:div>3:div>0:span",
         "0:div>0:div>4:div",
@@ -296,19 +289,6 @@
             },
             "focus,Space,Esc,ArrowDown": {
               "f": "0:div>0:div>0:header>0:h3>0:a"
-            }
-          },
-          "0:div>0:div>0:header>0:h3>0:a>0:span": {
-            "click": {
-              "f": "0:div>0:div>0:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>0:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
             }
           },
           "0:div>0:div>1:dl>0:div>1:dd>0:ol>0:li>0:a": {
@@ -538,19 +518,6 @@
               ]
             }
           },
-          "0:div>0:div>2:figure>0:a>1:span": {
-            "click": {
-              "f": "0:div>0:div>2:figure>0:a",
-              "nav": ["navigate http://core.ac.uk/reader/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>2:figure>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/reader/82984538",
-                "navigate http://core.ac.uk/reader/82984538"
-              ]
-            }
-          },
           "0:div>0:div>4:div>0:div>0:a": {
             "click,Enter": {
               "f": "0:div>0:div>4:div>0:div>0:a",
@@ -617,37 +584,21 @@
         "    <header class=\"styles-header-13tcI\">",
         "      <h3 class=\"styles-title-1k6Ib\" itemprop=\"name\">",
         "        <a href=\"//core.ac.uk/display/82984538\">",
-        "          <span>",
-        "            \"Title \"",
-        "            <span>",
-        "              <span class=\"katex\">",
-        "                <span class=\"katex-mathml\">",
-        "                  <math xmlns=\"http://www.w3.org/1998/Math/MathML\">",
-        "                    <semantics>",
-        "                      <mrow>",
-        "                        <msup>",
-        "                          <mi>",
-        "                            \"x\"",
-        "                          <mn>",
-        "                            \"2\"",
-        "                      <annotation encoding=\"application/x-tex\">",
-        "                        \"x^2\"",
-        "                <span class=\"katex-html\" aria-hidden=\"true\">",
-        "                  <span class=\"base\">",
-        "                    <span class=\"strut\" style=\"height:0.8141em;\">",
-        "                    <span class=\"mord\">",
-        "                      <span class=\"mord mathnormal\">",
-        "                        \"x\"",
-        "                      <span class=\"msupsub\">",
-        "                        <span class=\"vlist-t\">",
-        "                          <span class=\"vlist-r\">",
-        "                            <span class=\"vlist\" style=\"height:0.8141em;\">",
-        "                              <span style=\"top:-3.063em;margin-right:0.05em;\">",
-        "                                <span class=\"pstrut\" style=\"height:2.7em;\">",
-        "                                <span class=\"sizing reset-size6 size3 mtight\">",
-        "                                  <span class=\"mord mtight\">",
-        "                                    \"2\"",
-        "            \" **x**\"",
+        "          \"Title \"",
+        "          <math xmlns=\"http://www.w3.org/1998/Math/MathML\">",
+        "            <semantics>",
+        "              <mrow>",
+        "                <msup>",
+        "                  <mi>",
+        "                    \"x\"",
+        "                  <mn>",
+        "                    \"2\"",
+        "              <annotation encoding=\"application/x-tex\">",
+        "                \"x^2\"",
+        "          <span class=\"katex-html\" aria-hidden=\"true\">",
+        "            \"x\"",
+        "            \"2\"",
+        "          \" **x**\"",
         "    <dl class=\"metadata-list-list-3uNb8 styles-metadata-list-34iT8\">",
         "      <div class=\"metadata-list-group-1lOSg\">",
         "        <dt id=\"du-result-3-author-title\">",
@@ -697,8 +648,7 @@
         "    <figure class=\"styles-thumbnail-1xurx\">",
         "      <a href=\"https://example.org/paper.pdf\">",
         "        <img itemprop=\"image\" alt=\"\" loading=\"lazy\" src=\"//core.ac.uk/image/82984538/medium\">",
-        "        <span class=\"styles-thumbnail-caption-2Qdvz\">",
-        "          \"Full text link\"",
+        "        \"Full text link\"",
         "    <div class=\"styles-content-35LN7\" itemprop=\"abstract\">",
         "      <span>",
         "        \"Abstract text\"",
@@ -722,30 +672,14 @@
         "0:div>0:div>1:header",
         "0:div>0:div>1:header>0:h3",
         "0:div>0:div>1:header>0:h3>0:a",
-        "0:div>0:div>1:header>0:h3>0:a>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics>0:mrow",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics>0:mrow>0:msup",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics>0:mrow>0:msup>0:mi",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics>0:mrow>0:msup>1:mn",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics>1:annotation",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span>0:span>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span>0:span>0:span>0:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span>0:span>0:span>1:span",
-        "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span>0:span>0:span>1:span>0:span",
+        "0:div>0:div>1:header>0:h3>0:a>0:math",
+        "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics",
+        "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics>0:mrow",
+        "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics>0:mrow>0:msup",
+        "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics>0:mrow>0:msup>0:mi",
+        "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics>0:mrow>0:msup>1:mn",
+        "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics>1:annotation",
+        "0:div>0:div>1:header>0:h3>0:a>1:span",
         "0:div>0:div>2:dl",
         "0:div>0:div>2:dl>0:div",
         "0:div>0:div>2:dl>0:div>0:dt",
@@ -780,7 +714,6 @@
         "0:div>0:div>3:figure",
         "0:div>0:div>3:figure>0:a",
         "0:div>0:div>3:figure>0:a>0:img",
-        "0:div>0:div>3:figure>0:a>1:span",
         "0:div>0:div>4:div",
         "0:div>0:div>4:div>0:span",
         "0:div>0:div>5:div",
@@ -841,250 +774,42 @@
               "f": "0:div>0:div>1:header>0:h3>0:a"
             }
           },
-          "0:div>0:div>1:header>0:h3>0:a>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math": {
+          "0:div>0:div>1:header>0:h3>0:a>0:math": {
             "click,dblclick,hover": {
               "e": "TypeError: Array.prototype.forEach called on null or undefined"
             }
           },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics": {
+          "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics": {
             "click,dblclick,hover": {
               "e": "TypeError: Array.prototype.forEach called on null or undefined"
             }
           },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics>0:mrow": {
+          "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics>0:mrow": {
             "click,dblclick,hover": {
               "e": "TypeError: Array.prototype.forEach called on null or undefined"
             }
           },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics>0:mrow>0:msup": {
+          "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics>0:mrow>0:msup": {
             "click,dblclick,hover": {
               "e": "TypeError: Array.prototype.forEach called on null or undefined"
             }
           },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics>0:mrow>0:msup>0:mi": {
+          "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics>0:mrow>0:msup>0:mi": {
             "click,dblclick,hover": {
               "e": "TypeError: Array.prototype.forEach called on null or undefined"
             }
           },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics>0:mrow>0:msup>1:mn": {
+          "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics>0:mrow>0:msup>1:mn": {
             "click,dblclick,hover": {
               "e": "TypeError: Array.prototype.forEach called on null or undefined"
             }
           },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>0:span>0:math>0:semantics>1:annotation": {
+          "0:div>0:div>1:header>0:h3>0:a>0:math>0:semantics>1:annotation": {
             "click,dblclick,hover": {
               "e": "TypeError: Array.prototype.forEach called on null or undefined"
             }
           },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span>0:span>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span>0:span>0:span>0:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span>0:span>0:span>1:span": {
-            "click": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": ["navigate http://core.ac.uk/display/82984538"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>1:header>0:h3>0:a",
-              "nav": [
-                "navigate http://core.ac.uk/display/82984538",
-                "navigate http://core.ac.uk/display/82984538"
-              ]
-            }
-          },
-          "0:div>0:div>1:header>0:h3>0:a>0:span>0:span>0:span>1:span>0:span>1:span>1:span>0:span>0:span>0:span>0:span>1:span>0:span": {
+          "0:div>0:div>1:header>0:h3>0:a>1:span": {
             "click": {
               "f": "0:div>0:div>1:header>0:h3>0:a",
               "nav": ["navigate http://core.ac.uk/display/82984538"]
@@ -1324,19 +1049,6 @@
               ]
             }
           },
-          "0:div>0:div>3:figure>0:a>1:span": {
-            "click": {
-              "f": "0:div>0:div>3:figure>0:a",
-              "nav": ["navigate https://example.org/paper.pdf"]
-            },
-            "dblclick": {
-              "f": "0:div>0:div>3:figure>0:a",
-              "nav": [
-                "navigate https://example.org/paper.pdf",
-                "navigate https://example.org/paper.pdf"
-              ]
-            }
-          },
           "0:div>0:div>5:div>0:div>0:a": {
             "click,Enter": {
               "f": "0:div>0:div>5:div>0:div>0:a",
@@ -1435,8 +1147,7 @@
         "    <figure class=\"styles-thumbnail-1xurx\">",
         "      <a>",
         "        <img itemprop=\"image\" alt=\"\" loading=\"lazy\">",
-        "        <span class=\"styles-thumbnail-caption-2Qdvz\">",
-        "          \"No full text\"",
+        "        \"No full text\"",
         "    <div class=\"styles-content-35LN7\" itemprop=\"abstract\">",
         "      <span>",
         "    <div class=\"styles-footnote-2WLsl\">"
@@ -1467,7 +1178,6 @@
         "0:div>0:div>2:figure",
         "0:div>0:div>2:figure>0:a",
         "0:div>0:div>2:figure>0:a>0:img",
-        "0:div>0:div>2:figure>0:a>1:span",
         "0:div>0:div>3:div",
         "0:div>0:div>3:div>0:span",
         "0:div>0:div>4:div"
@@ -1496,7 +1206,6 @@
           "0:div>0:div>2:figure",
           "0:div>0:div>2:figure>0:a",
           "0:div>0:div>2:figure>0:a>0:img",
-          "0:div>0:div>2:figure>0:a>1:span",
           "0:div>0:div>3:div",
           "0:div>0:div>3:div>0:span",
           "0:div>0:div>4:div"

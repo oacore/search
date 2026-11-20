@@ -25,62 +25,18 @@
       "id": "color-contrast",
       "impact": "serious",
       "nodes": [
-        {
-          "target": [
-            "#work-search-output-153927213 > .styles-header > .styles-title > a > span"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-164917271 > .styles-header > .styles-title > a > span"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-17489114 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-18872441 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-19211324 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-19212910 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-19213079 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-366588237 > .styles-header > .styles-title > a > span"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-385302858 > .styles-header > .styles-title > a > span"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-62704171 > .styles-header > .styles-title > a > span"
-          ]
-        },
-        {
-          "target": [
-            "#work-search-output-62704171 > figure > a > .styles-thumbnail-caption"
-          ]
-        },
-        { "target": ["p > a > span"] }
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] }
       ]
     },
     {
@@ -96,14 +52,7 @@
     {
       "id": "link-name",
       "impact": "serious",
-      "nodes": [
-        {
-          "target": [
-            ".styles_logo[rel=\"noopener noreferrer\"][target=\"_blank\"]:nth-child(1)"
-          ]
-        },
-        { "target": ["a[href$=\"www.core.ac.uk\"]"] }
-      ]
+      "nodes": [{ "target": ["<DU-05> a#1"] }, { "target": ["<DU-05> a#1"] }]
     },
     {
       "id": "page-has-heading-one",

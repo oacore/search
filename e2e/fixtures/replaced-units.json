@@ -16,6 +16,12 @@
       "root": ".button-button-3fr3r:not(.modal-close-button-1qkbz)",
       "self": true,
       "portals": []
+    },
+    {
+      "du": "DU-05",
+      "root": "a.ant-typography-link, :not(.leaflet-control-attribution) > a:not([class]), a.cookies-popup-link-o-JpP, a.footer-bottom-link-PaLMR, a.styles-repository-link-xUkbI, a[class*=\"styles_author-link__\"], a[class*=\"styles_result-title__\"], a[class*=\"card-dropdown_link__\"], a[class*=\"styles_link-href__\"], a[class*=\"styles_logo__\"]",
+      "self": true,
+      "portals": []
     }
   ]
 }

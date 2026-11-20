@@ -833,9 +833,12 @@ const withoutUnitWrappers = (node) => {
 }
 
 // the same for a markup string (renderToStaticMarkup): antd's class tokens
-// out of every class attribute; only an antd element carries them
+// out of every class attribute; only an antd element carries them (a class
+// attribute without one stays as it is, e.g. the design's "undefined ")
 const markupWithoutAntdTokens = (html) =>
   html.replace(/ class="([^"]*)"/g, (m, value) => {
+    if (!value.split(/\s+/).some((token) => ANTD_CLASS_TOKEN.test(token)))
+      return m
     const kept = withoutAntdTokens(value)
     return kept ? ` class="${kept}"` : ''
   })

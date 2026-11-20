@@ -160,18 +160,21 @@
           <div class="styles_main">
             <div class="styles_background">
               <div class="styles_navigation-trail">
-                <a href="https://core.ac.uk/search/?ts/2004/" rel="noreferrer" target="_blank">
+                <unit DU-05>
+                  <a href="https://core.ac.uk/search/?ts/2004/" rel="noreferrer" target="_blank">
                   "Search results"
                 <span class="styles_separator">
                   ">"
-                <a href="#">
+                <unit DU-05>
+                  <a href="#">
                   "Research output from "
                   <!--" "-->
                   "Open Research Online (The Open University)"
               <div class="styles_info">
                 <div class="styles_oai">
                   <img alt="oai" src="/static/search/static/images/oai.svg">
-                  <a href="https://api.core.ac.uk/oai/oai:oro.open.ac.uk:90496">
+                  <unit DU-05>
+                    <a href="https://api.core.ac.uk/oai/oai:oro.open.ac.uk:90496">
                     "oai:oro.open.ac.uk:90496"
               <h1>
                 <span>
@@ -183,16 +186,20 @@
                   <dd aria-labelledby="metadata-authors-title">
                     <ol class="expandable-list-list-2znM0">
                       <li id="author" itemprop="author" itemtype="https://schema.org/Person">
-                        <a class="styles_author-link" href="https://core.ac.uk/search?q=authors:(Fowler, Katie E.)">
+                        <unit DU-05>
+                          <a href="https://core.ac.uk/search?q=authors:(Fowler, Katie E.)">
                           "Katie E. Fowler"
                       <li id="author" itemprop="author" itemtype="https://schema.org/Person">
-                        <a class="styles_author-link" href="https://core.ac.uk/search?q=authors:(Reitter, Chris P)">
+                        <unit DU-05>
+                          <a href="https://core.ac.uk/search?q=authors:(Reitter, Chris P)">
                           "Chris P Reitter"
                       <li id="author" itemprop="author" itemtype="https://schema.org/Person">
-                        <a class="styles_author-link" href="https://core.ac.uk/search?q=authors:(Walling, Grant A)">
+                        <unit DU-05>
+                          <a href="https://core.ac.uk/search?q=authors:(Walling, Grant A)">
                           "Grant A Walling"
                       <li id="author" itemprop="author" itemtype="https://schema.org/Person">
-                        <a class="styles_author-link" href="https://core.ac.uk/search?q=authors:(Griffin, Darren K)">
+                        <unit DU-05>
+                          <a href="https://core.ac.uk/search?q=authors:(Griffin, Darren K)">
                           "Darren K Griffin"
                 <div class="metadata-list-group-1lOSg">
                   <dt id="metadata-publication-date-title">
@@ -243,10 +250,10 @@
                               "Open Research Online (The Open University)"
                           <img alt="redirect" class="styles_redirect-img" src=<len=666 sha256=2efe7dd1c0c348ee "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
                       <span class="card-description-3Qppz styles_subtitle">
-                        <a href="https://api.core.ac.uk/oai/oai:oro.open.ac.uk:90496">
-                          <unit DU-03>
-                            <button>
-                            "Go to the repository landing page"
+                        <unit DU-05>
+                          <a href="https://api.core.ac.uk/oai/oai:oro.open.ac.uk:90496">
+                          <button>
+                          "Go to the repository landing page"
                         <div>
                           <unit DU-03>
                             <button>
@@ -278,9 +285,10 @@
                 "This paper was published in"
                 <!--" "-->
                 " "
-                <a href="//core.ac.uk/data-providers/86" rel="noreferrer" target="_blank">
+                <unit DU-05>
+                  <a href="//core.ac.uk/data-providers/86" rel="noreferrer" target="_blank">
                   <b>
-                    "Open Research Online (The Open University)"
+                  "Open Research Online (The Open University)"
                 "."
             <div class="card-container-11P0y card-outlined-1ScI1 styles_report-card">
               <h1 class="card-title-2rvi9 styles_report-card-text">
@@ -299,64 +307,77 @@
         <div class="footer-container-1XrUr">
           <div class="footer-section-logos-1_Ejr">
             <div class="footer-logos-28CCb">
-              <a href="https://core.ac.uk">
-                <svg aria-label="core logo" class="icon-icon-35iz- footer-footer-main-logo-1jMdX" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#coreLogo">
+              <unit DU-05>
+                <a href="https://core.ac.uk">
+                <svg aria-label="core logo" height="24" role="img" width="24">
+                <use href="/static/search/icons.svg#coreLogo">
             <p>
               "CORE (COnnecting REpositories) is a not-for-profit service supported by"
               <!--" "-->
               " "
-              <a href="https://core.ac.uk/governance/supporters#membership-list">
-                <span>
-                  "CORE Members."
+              <unit DU-05>
+                <a href="https://core.ac.uk/governance/supporters#membership-list">
+                "CORE Members."
           <menu class="footer-menu-2JIRS">
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Product"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/services">
+                  <unit DU-05>
+                    <a href="/services">
                     "Services"
                 <li class="footer-item-1F33t">
-                  <a href="/membership">
+                  <unit DU-05>
+                    <a href="/membership">
                     "Membership"
                 <li class="footer-item-1F33t">
-                  <a href="/sponsorship">
+                  <unit DU-05>
+                    <a href="/sponsorship">
                     "Sponsorship"
                 <li class="footer-item-1F33t">
-                  <a href="/innovations/labs">
+                  <unit DU-05>
+                    <a href="/innovations/labs">
                     "Labs"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Organisation"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/about">
+                  <unit DU-05>
+                    <a href="/about">
                     "About us"
                 <li class="footer-item-1F33t">
-                  <a href="/about#our-mission">
+                  <unit DU-05>
+                    <a href="/about#our-mission">
                     "Governance"
                 <li class="footer-item-1F33t">
-                  <a href="/about#team">
+                  <unit DU-05>
+                    <a href="/about#team">
                     "Team"
                 <li class="footer-item-1F33t">
-                  <a href="/benefits">
+                  <unit DU-05>
+                    <a href="/benefits">
                     "Data providers"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Support"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/terms">
+                  <unit DU-05>
+                    <a href="/terms">
                     "Terms"
                 <li class="footer-item-1F33t">
-                  <a href="/faq">
+                  <unit DU-05>
+                    <a href="/faq">
                     "FAQs"
                 <li class="footer-item-1F33t">
-                  <a href="https://blog.core.ac.uk/">
+                  <unit DU-05>
+                    <a href="https://blog.core.ac.uk/">
                     "Blog"
                 <li class="footer-item-1F33t">
-                  <a href="/about#contact">
+                  <unit DU-05>
+                    <a href="/about#contact">
                     "Contact us"
           <div class="footer-section-card-3esBH">
             <div class="footer-card-1yZdd">
@@ -367,7 +388,8 @@
                   "Discover our"
                   <!--" "-->
                   " "
-                  <a href="/about/research-outputs">
+                  <unit DU-05>
+                    <a href="/about/research-outputs">
                     "research outputs"
                   " and cite our work."
                 " "
@@ -377,20 +399,26 @@
               <span class="footer-contact-2b5lt">
                 "Follow us:"
               <div class="footer-footer-icons-2NPaF">
-                <a href="https://twitter.com/oacore" target="_blank">
-                  <svg aria-label="twitter" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#twitter">
-                <a href="https://www.linkedin.com/company/coreoa" target="_blank">
-                  <svg aria-label="linkedin" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#linkedin">
-                <a href="https://github.com/oacore" target="_blank">
-                  <svg aria-label="github" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#github">
+                <unit DU-05>
+                  <a href="https://twitter.com/oacore" target="_blank">
+                  <svg aria-label="twitter" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#twitter">
+                <unit DU-05>
+                  <a href="https://www.linkedin.com/company/coreoa" target="_blank">
+                  <svg aria-label="linkedin" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#linkedin">
+                <unit DU-05>
+                  <a href="https://github.com/oacore" target="_blank">
+                  <svg aria-label="github" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#github">
         <div class="footer-bottom-3E5D_">
-          <a class="footer-bottom-link-PaLMR" href="/accessibility">
+          <unit DU-05>
+            <a href="/accessibility">
             "Accessibility"
-          <a class="footer-bottom-link-PaLMR" href="/cookies">
+          <unit DU-05>
+            <a href="/cookies">
             "Cookies"
-          <a class="footer-bottom-link-PaLMR" href="/privacy">
+          <unit DU-05>
+            <a href="/privacy">
             "Privacy"
   <script next-owned="__NEXT_DATA__">

@@ -69,22 +69,22 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/span[1] "relevance"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/svg[1] <svg class="icon-icon-35iz-" height="24" role="img" width="24">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/svg[1]/use[1] <use href="/static/search/icons.svg#menu-down">
-@@ -237 +302 @@
+@@ -238 +303 @@
 + <DU-13> <unit DU-13>
 + <DU-13> <img alt="UNT (University of North Texas) Digital Library" src="https://api.core.ac.uk/data-providers/2313/logo">
-@@ -519 +586 @@
+@@ -526 +593 @@
 + <DU-13> <unit DU-13>
 + <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -568 +637 @@
+@@ -576 +645 @@
 + <DU-13> <unit DU-13>
 + <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -617 +688 @@
+@@ -626 +697 @@
 + <DU-13> <unit DU-13>
 + <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -666 +739 @@
+@@ -676 +749 @@
 + <DU-13> <unit DU-13>
 + <DU-13> <img alt="ScholarsArchive@OSU" src="https://api.core.ac.uk/data-providers/197/logo">
-@@ -724 +799 @@
+@@ -735 +810 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/ul[1]/li[5] <li>
 + <DU-03> <unit DU-03>
 + <DU-03> <button>
@@ -101,13 +101,14 @@
 + <DU-03> <unit DU-03>
 + <DU-03> <button>
 + <DU-03> "7"
-@@ -850 +941 @@
+@@ -878 +969 @@
 + html[1]/body[1]/div[1]/div[2] <div class="cookies-popup-2NSSr" id="cookies-popup">
 + html[1]/body[1]/div[1]/div[2]/div[1] <div class="cookies-popup-body-1VEen">
 + html[1]/body[1]/div[1]/div[2]/div[1]/p[1] <p>
 + html[1]/body[1]/div[1]/div[2]/div[1]/p[1] "We use cookies to improve our website."
-+ html[1]/body[1]/div[1]/div[2]/div[1]/a[1] <a class="cookies-popup-link-o-JpP" href="/cookies">
-+ html[1]/body[1]/div[1]/div[2]/div[1]/a[1] "Learn more"
++ <DU-05> <unit DU-05>
++ <DU-05> <a href="/cookies">
++ <DU-05> "Learn more"
 + html[1]/body[1]/div[1]/div[2]/div[2] <div class="cookies-popup-actions-qIUXY">
 + <DU-03> <unit DU-03>
 + <DU-03> <button id="essential_cookies_allowed">
@@ -115,7 +116,7 @@
 + <DU-03> <unit DU-03>
 + <DU-03> <button id="essential_cookies_allowed,analytics_cookies_allowed">
 + <DU-03> "I agree"
-@@ -851 +955 @@
+@@ -879 +984 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
 ## MutationObserver (from the first Next chunk script)

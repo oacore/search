@@ -1,29 +1,37 @@
 // DU-05 Link and BaseLink on antd Typography (7.2.DU-05), restyled to the
 // design: @oacore/design src/elements/link/link.jsx (bbc35a0). antd's
-// Typography renders the element as Typography.Link does (its root with
-// component "a" and the link class, antd's own prefix), with its style and
-// ref. Typography.Link itself (Typography's Base) is not imported: it brings
-// the ellipsis tooltip, the editable TextArea and the copy button, whose
-// interactive props (ellipsis, copyable, editable) the design never has, and
-// with them @rc-component/trigger and antd's tooltip into every route
+// Typography renders the element as Typography.Link does: its root with
+// component "a" and the link class, antd's own prefix, its class names, style
+// and ref. Typography.Link itself (Typography's Base) is not imported: it
+// brings the ellipsis tooltip, the editable TextArea and the copy button,
+// whose interactive props (ellipsis, copyable, editable) the design never
+// has, and with them @rc-component/trigger and antd's tooltip into every route
 // (T-007, +39 KB gzip on `/`); without them its element is the same root.
-// The design draws it: the element keeps no antd class token (antd's
-// typography rules, scoped to its hash class, the css-var class and the
-// prefix classes), so the design's global `a` rules are its only author
-// styles, in every browser of .browserslistrc, as before, and the element is
-// the design's <a> attribute for attribute (no class unless the caller sets
-// one). The element is antd's, with these props as in the design:
+// The design draws it: antd's Typography rules are left out of the app CSS
+// and the runtime injects none (styles/antd-extract/units.js, paths only),
+// and the element does not keep antd's hash class, to which antd's global
+// link rules (`a:where(.css-<hash>)`: colour, cursor, colour transition,
+// focus outline, in the extract for the other units) are scoped; so no antd
+// rule reaches the element and the design's `a` rules and the callers' rules
+// are its author styles, in every browser of .browserslistrc, with or
+// without cascade layers or :where(). The element carries antd's prefix,
+// link and css-var class tokens (OD-28(c)(b): DU-05 in
+// e2e/fixtures/replaced-units.json) and the design's props:
 // - BaseLink: the link attributes (href, target, download, ping, rel,
 //   hrefLang, type, referrerPolicy, itemProp) only with an href, then the
 //   caller's other props, in the design's order;
 // - no rel unless the caller or `external` sets one;
 // - the caller's children as they are;
+// - the caller's class name after antd's; an object class name (a classNames
+//   instance) stays an object, a new one on each render, so React sets the
+//   class attribute again on each render as it does for the design's element;
 // - Link: `external` sets target="_blank" and rel="noopener noreferrer" and,
 //   unless `icon` is false, adds the owned Icon #open-in-new with the
 //   design's icon class (link.css beside this file).
 // The package's prop types are not kept: React 19 does not read them.
 import React, { forwardRef } from 'react'
 import Typography from 'antd/es/typography/Typography'
+import useToken from 'antd/es/theme/useToken'
 
 import Icon from 'components/common/icon'
 
@@ -32,15 +40,35 @@ const linkClassNames = {
   icon: 'link-icon-_QgXo',
 }
 
-// antd's Typography down to its element: its render gives its root
-// (InternalTypography), whose render gives the <a>. Called here, so that the
-// element can take the design's attributes before React renders it (antd's
-// hooks are this component's, in the same order on every render)
-const splitRef = ({ ref, ...props }: any) => [props, ref]
-const renderAntLink = (props: any, ref: any) => {
-  const root = (Typography as any).render(props, ref)
-  return root.type.render(...splitRef(root.props))
-}
+// Typography's element: the <a> with antd's class names less its hash class,
+// its attributes in the design's order (`order`: the design's prop names, the
+// class name at the caller's place; antd's class name and style otherwise
+// last); when the caller's class name is an object, the class name is an
+// object, a new one on each render
+const Anchor = forwardRef(
+  ({ className, hashId, objectClass, order, children, ...props }: any, ref) => {
+    const value = className
+      .split(' ')
+      .filter((token: string) => token !== hashId)
+      .join(' ')
+    const own: any = {
+      ...props,
+      className: objectClass ? { toString: () => value } : value,
+    }
+    const ordered = [...order, ...Object.keys(own)].reduce(
+      (acc: any, key: string) =>
+        key in own && !(key in acc) ? { ...acc, [key]: own[key] } : acc,
+      {}
+    )
+    return (
+      <a ref={ref} {...ordered}>
+        {children}
+      </a>
+    )
+  }
+)
+
+Anchor.displayName = 'Anchor'
 
 /**
  * The BaseLink component reflects WHATWG <a> element specification,
@@ -76,26 +104,27 @@ const BaseLink: any = forwardRef(
       referrerPolicy,
       itemProp,
     }
-    const props: any = { ...(href == null ? {} : linkProps), ...restProps }
-    // Typography.Link's root: component "a", its link class, the caller's
-    // style
-    const antd = renderAntLink(
-      {
-        component: 'a',
-        className: 'ant-typography-link',
-        style: props.style,
-        children,
-      },
-      ref
-    ).props
-    // the design's element: its props in the design's order, with antd's
-    // style (the caller's) and ref; no antd class token
-    const element: any = { ...props }
-    if ('style' in props) element.style = antd.style
+    const [, , hashId] = useToken()
+    // the design's props, in its order
+    const props = { ...(href == null ? {} : linkProps), ...restProps }
+    const { className, ...antdProps } = props
     return (
-      <a ref={antd.ref} {...element}>
+      <Typography
+        {...antdProps}
+        ref={ref}
+        // Typography.Link's root: component "a" and its link class
+        component={Anchor}
+        hashId={hashId}
+        objectClass={className != null && typeof className === 'object'}
+        order={Object.keys(props)}
+        className={
+          className == null
+            ? 'ant-typography-link'
+            : `ant-typography-link ${String(className)}`
+        }
+      >
         {children}
-      </a>
+      </Typography>
     )
   }
 )

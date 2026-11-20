@@ -200,9 +200,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-699439957" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/699439957">
-                    <span>
-                      "AI, Copyright, and Open Licensing"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/699439957">
+                    "AI, Copyright, and Open Licensing"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-699439957-author-title">
@@ -228,10 +228,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-699439957-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/699439957/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=736 sha256=1c9ac1e8569f4c71 "For many years, proponents of open culture sugge"...>
@@ -239,9 +239,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-699439958" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/699439958">
-                    <span>
-                      "The Archive at the End of the World: Speculative Preservation and the Politics of Loss"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/699439958">
+                    "The Archive at the End of the World: Speculative Preservation and the Politics of Loss"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-699439958-author-title">
@@ -267,10 +267,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-699439958-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/699439958/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=832 sha256=0f78a26e167a081c "This chapter proposes the possibility that futur"...>
@@ -278,9 +278,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-711557165" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/711557165">
-                    <span>
-                      "AI and the Gothic"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/711557165">
+                    "AI and the Gothic"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-711557165-author-title">
@@ -306,10 +306,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-711557165-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/711557165/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=883 sha256=d7d16ac99e3593a9 "For as long as technology has existed, there hav"...>
@@ -317,9 +317,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-757454717" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/757454717">
-                    <span>
-                      "The cost of “what might have been”: false memories for counterfactual actions"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/757454717">
+                    "The cost of “what might have been”: false memories for counterfactual actions"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-757454717-author-title">
@@ -353,10 +353,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-757454717-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/757454717/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1559 sha256=cbde7644c991abe6 "Deciding what to do should typically involve con"...>
@@ -364,9 +364,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-684672624" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/684672624">
-                    <span>
-                      "The Dark Web"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/684672624">
+                    "The Dark Web"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-684672624-author-title">
@@ -392,10 +392,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-684672624-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/684672624/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1491 sha256=2da0d3f4e73e38e9 "With 5.52 billion internet users in 2024, the wo"...>
@@ -403,9 +403,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-739600522" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/739600522">
-                    <span>
-                      "The shadow circuits: transnational adoption, forced disappearance and genocide in Guatemala"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/739600522">
+                    "The shadow circuits: transnational adoption, forced disappearance and genocide in Guatemala"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-739600522-author-title">
@@ -431,10 +431,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-739600522-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/739600522/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=2385 sha256=8f9b8b1e2d9c44db "This chapter evokes the shadow circuits that sin"...>
@@ -442,9 +442,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-752783466" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/752783466">
-                    <span>
-                      "Financial regulatory rulemaking in the European Union: when expertise meets politics"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/752783466">
+                    "Financial regulatory rulemaking in the European Union: when expertise meets politics"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-752783466-author-title">
@@ -470,10 +470,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-752783466-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/752783466/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1458 sha256=aeb287f7be05547e "Book synopsis: This book provides the first comp"...>
@@ -481,9 +481,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-586539739" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/586539739">
-                    <span>
-                      "Repeat, Reset, Return: The Political Imagination of Star Trek: Voyager"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/586539739">
+                    "Repeat, Reset, Return: The Political Imagination of Star Trek: Voyager"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-586539739-author-title">
@@ -509,10 +509,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-586539739-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/586539739/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   "Forthcoming work on Voyage"
@@ -520,9 +520,9 @@
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-743585261" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/743585261">
-                    <span>
-                      "Disconnected TV heroines: transnational Nordic Noir and global femininities"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/743585261">
+                    "Disconnected TV heroines: transnational Nordic Noir and global femininities"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-743585261-author-title">
@@ -548,19 +548,19 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-743585261-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/743585261/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
               <div class="styles-footnote-2WLsl">
             <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-758485265" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
               <header class="styles-header-13tcI">
                 <h3 class="styles-title-1k6Ib" itemprop="name">
-                  <a href="<stack>/outputs/758485265">
-                    <span>
-                      "From border carbon penalties to domestic action: can domestic carbon pricing provide a fairer solution to carbon leakage?"
+                  <unit DU-05>
+                    <a href="<stack>/outputs/758485265">
+                    "From border carbon penalties to domestic action: can domestic carbon pricing provide a fairer solution to carbon leakage?"
               <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
                 <div class="metadata-list-group-1lOSg">
                   <dt id="search-output-758485265-author-title">
@@ -610,10 +610,10 @@
                     "Field of study"
                   <dd aria-labelledby="search-output-758485265-field-title" itemprop="about">
               <figure class="styles-thumbnail-1xurx">
-                <a>
+                <unit DU-05>
+                  <a>
                   <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/758485265/medium">
-                  <span class="styles-thumbnail-caption-2Qdvz">
-                    "No full text"
+                  "No full text"
               <div class="styles-content-35LN7" itemprop="abstract">
                 <span>
                   <len=1337 sha256=df43db15f6730cee "Amid the rapid reconfiguration of the global cli"...>
@@ -707,64 +707,77 @@
         <div class="footer-container-1XrUr">
           <div class="footer-section-logos-1_Ejr">
             <div class="footer-logos-28CCb">
-              <a href="https://core.ac.uk">
-                <svg aria-label="core logo" class="icon-icon-35iz- footer-footer-main-logo-1jMdX" height="24" role="img" width="24">
-                  <use href="/static/search/icons.svg#coreLogo">
+              <unit DU-05>
+                <a href="https://core.ac.uk">
+                <svg aria-label="core logo" height="24" role="img" width="24">
+                <use href="/static/search/icons.svg#coreLogo">
             <p>
               "CORE (COnnecting REpositories) is a not-for-profit service supported by"
               <!--" "-->
               " "
-              <a href="https://core.ac.uk/governance/supporters#membership-list">
-                <span>
-                  "CORE Members."
+              <unit DU-05>
+                <a href="https://core.ac.uk/governance/supporters#membership-list">
+                "CORE Members."
           <menu class="footer-menu-2JIRS">
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Product"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/services">
+                  <unit DU-05>
+                    <a href="/services">
                     "Services"
                 <li class="footer-item-1F33t">
-                  <a href="/membership">
+                  <unit DU-05>
+                    <a href="/membership">
                     "Membership"
                 <li class="footer-item-1F33t">
-                  <a href="/sponsorship">
+                  <unit DU-05>
+                    <a href="/sponsorship">
                     "Sponsorship"
                 <li class="footer-item-1F33t">
-                  <a href="/innovations/labs">
+                  <unit DU-05>
+                    <a href="/innovations/labs">
                     "Labs"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Organisation"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/about">
+                  <unit DU-05>
+                    <a href="/about">
                     "About us"
                 <li class="footer-item-1F33t">
-                  <a href="/about#our-mission">
+                  <unit DU-05>
+                    <a href="/about#our-mission">
                     "Governance"
                 <li class="footer-item-1F33t">
-                  <a href="/about#team">
+                  <unit DU-05>
+                    <a href="/about#team">
                     "Team"
                 <li class="footer-item-1F33t">
-                  <a href="/benefits">
+                  <unit DU-05>
+                    <a href="/benefits">
                     "Data providers"
             <div>
               <h6 class="footer-menu-title-2NNki">
                 "Support"
               <ul class="undefined">
                 <li class="footer-item-1F33t">
-                  <a href="/terms">
+                  <unit DU-05>
+                    <a href="/terms">
                     "Terms"
                 <li class="footer-item-1F33t">
-                  <a href="/faq">
+                  <unit DU-05>
+                    <a href="/faq">
                     "FAQs"
                 <li class="footer-item-1F33t">
-                  <a href="https://blog.core.ac.uk/">
+                  <unit DU-05>
+                    <a href="https://blog.core.ac.uk/">
                     "Blog"
                 <li class="footer-item-1F33t">
-                  <a href="/about#contact">
+                  <unit DU-05>
+                    <a href="/about#contact">
                     "Contact us"
           <div class="footer-section-card-3esBH">
             <div class="footer-card-1yZdd">
@@ -775,7 +788,8 @@
                   "Discover our"
                   <!--" "-->
                   " "
-                  <a href="/about/research-outputs">
+                  <unit DU-05>
+                    <a href="/about/research-outputs">
                     "research outputs"
                   " and cite our work."
                 " "
@@ -785,20 +799,26 @@
               <span class="footer-contact-2b5lt">
                 "Follow us:"
               <div class="footer-footer-icons-2NPaF">
-                <a href="https://twitter.com/oacore" target="_blank">
-                  <svg aria-label="twitter" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#twitter">
-                <a href="https://www.linkedin.com/company/coreoa" target="_blank">
-                  <svg aria-label="linkedin" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#linkedin">
-                <a href="https://github.com/oacore" target="_blank">
-                  <svg aria-label="github" class="icon-icon-35iz- footer-footer-icon-2g_ak" height="24" role="img" width="24">
-                    <use href="/static/search/icons.svg#github">
+                <unit DU-05>
+                  <a href="https://twitter.com/oacore" target="_blank">
+                  <svg aria-label="twitter" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#twitter">
+                <unit DU-05>
+                  <a href="https://www.linkedin.com/company/coreoa" target="_blank">
+                  <svg aria-label="linkedin" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#linkedin">
+                <unit DU-05>
+                  <a href="https://github.com/oacore" target="_blank">
+                  <svg aria-label="github" height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#github">
         <div class="footer-bottom-3E5D_">
-          <a class="footer-bottom-link-PaLMR" href="/accessibility">
+          <unit DU-05>
+            <a href="/accessibility">
             "Accessibility"
-          <a class="footer-bottom-link-PaLMR" href="/cookies">
+          <unit DU-05>
+            <a href="/cookies">
             "Cookies"
-          <a class="footer-bottom-link-PaLMR" href="/privacy">
+          <unit DU-05>
+            <a href="/privacy">
             "Privacy"
   <script next-owned="__NEXT_DATA__">
