@@ -1,10 +1,10 @@
 import React from 'react'
-import { TextField } from '@oacore/design'
 
 import useInput from '../hooks/use-input'
 import styles from './styles.module.css'
 
 import * as classNames from 'components/common/class-names/namespace'
+import TextField from 'components/common/form/text-field'
 import Button from 'components/common/button'
 import Modal from 'components/common/modal'
 
