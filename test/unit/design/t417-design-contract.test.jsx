@@ -1541,7 +1541,9 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     const ref = React.createRef()
     const view = await mount(<I.Footer ref={ref} />)
     expect(ref.current).toBeNull()
-    expect(view.container.innerHTML).toBe(root(footer))
+    expect(census.markupWithoutAntdTokens(view.container.innerHTML)).toBe(
+      root(footer)
+    )
     expect(requests).toEqual([])
     view.unmount()
     // a plain function component with displayName only
