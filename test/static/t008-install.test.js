@@ -7,16 +7,14 @@
 // `--install ci` parity build, as T-006 reads it). The checks are
 // test/static/lib/P0-16/install-checks.js, the same code the container
 // script runs inside the image.
-//   c1  `npm ci --include=dev --legacy-peer-deps` (the Dockerfile's flags,
-//       plus `--install-links` from W5: CS-DSN-2, AD-041) accepts the lock,
-//       offline and without an `npm install` fallback; the build that
+//   c1  strict `npm ci --include=dev` (02 §1 rule 6, GATE-F; 7.F.6) and the
+//       Dockerfile's flags (`--legacy-peer-deps --install-links`) accept the
+//       lock, offline and without an `npm install` fallback; the build that
 //       produced APP_ROOT used `npm ci` and left the lock byte-identical to
 //       its commit.
-//   c2  with `npm_config_userconfig=/dev/null --no-legacy-peer-deps` (and
-//       `--install-links`, AD-041),
-//       `npm ls --all` problems are a subset of the 02 §1 rule 6 allow-list
-//       (today's 7). Two more come from the test devDependencies (issue
-//       P0-16-1); they are pinned separately, so a third problem fails.
+//   c2  with `npm_config_userconfig=/dev/null --no-legacy-peer-deps`,
+//       `npm ls --all` exits 0 with no problem (02 §1 rule 6; the allow-list
+//       and the two test-tooling pins are empty since 7.F.6).
 //   c3  the native-binary rule (musl and gnu `@next/swc-*`, sharp musl from
 //       15) holds for the locked next. None is locked at Next 10: the rule
 //       is asserted, and proven on synthetic locks, not the presence.
@@ -54,10 +52,12 @@ const sha = (b) => crypto.createHash('sha256').update(b).digest('hex')
 let lockProblems
 let installedProblems
 let dryRun
+let dockerDryRun
 beforeAll(() => {
   lockProblems = checks.strictProblems(ROOT, { lockOnly: true })
   installedProblems = checks.strictProblems(appRoot())
   dryRun = checks.ciDryRun(ROOT)
+  dockerDryRun = checks.ciDryRun(ROOT, { flags: checks.DOCKERFILE_FLAGS })
 }, 240000)
 
 // a lock reduced to what nativeRule reads
@@ -70,18 +70,25 @@ const allSwc = (version) =>
   Object.assign({}, ...checks.SWC_LINUX.map((v) => swc(v, version)))
 
 describe('T-008 @P0 install', () => {
-  test('T-008 c1 @P0 npm ci accepts the lock offline with the Dockerfile flags, no fallback', () => {
-    // the lock and package.json are in sync, so `npm ci` has nothing to refuse
+  test('T-008 c1 @P0 strict npm ci and the Dockerfile flags accept the lock offline, no fallback', () => {
+    // the lock and package.json are in sync and every peer is met, so strict
+    // `npm ci` has nothing to refuse (7.F.6)
     expect(dryRun.errors).toEqual([])
     expect(dryRun.status).toBe(0)
+    // the Dockerfile still passes --legacy-peer-deps --install-links
+    expect(dockerDryRun.errors).toEqual([])
+    expect(dockerDryRun.status).toBe(0)
+    expect(dockerDryRun.added).toBe(dryRun.added)
     // floors of a real tree, lowered from > 2000 and > 2300 by AD-003 and
     // AD-004 (W0 removes 452 lock entries), to > 1700 by AD-010 and AD-011
     // (W1 replaces the lint, format and hook tools), then to > 1500 by
     // AD-134 (npm 11 of Node 24), to > 1600 by AD-058 (the Next 12 lock),
     // then to > 1400 at W83 (cssnano 9 replaces cssnano 4's postcss 7 tree),
     // then to > 1250 at 6.9 (CS-CSS-4 uninstalls cssnano and the PostCSS
-    // plugins, 142 entries)
-    expect(dryRun.added).toBeGreaterThan(1250) // 6.9
+    // plugins, 142 entries), then to > 1200 at 7.F.6 (AD-904: the strict
+    // re-resolve hoists picomatch 4 and the jsdom @csstools pair, 7 fewer
+    // nested copies)
+    expect(dryRun.added).toBeGreaterThan(1200) // 7.F.6
     expect(Object.keys(lock.packages).length).toBeGreaterThan(1250) // 6.9
 
     // the tree under APP_ROOT came from `npm ci` and the install did not
@@ -101,16 +108,17 @@ describe('T-008 @P0 install', () => {
     }
   })
 
-  test('T-008 c2 @P0 strict-mode npm ls --all problems are within the 02 allow-list (lock)', () => {
-    const cls = checks.classifyProblems(lockProblems.keys)
-    expect(cls.unexpected).toEqual([])
+  test('T-008 c2 @P0 strict-mode npm ls --all exits 0 with no problem (lock)', () => {
+    // 02 §1 rule 6, GATE-F (7.F.6): nothing is allow-listed any more
+    expect(lockProblems.keys).toEqual([])
+    expect(lockProblems.status).toBe(0)
     // npm really read the tree (a tree of nothing has no problems either)
     expect(lockProblems.top).toBeGreaterThan(20)
   })
 
-  test('T-008 c2 @P0 the installed tree has the same strict-mode problem set', () => {
-    const cls = checks.classifyProblems(installedProblems.keys)
-    expect(cls.unexpected).toEqual([])
+  test('T-008 c2 @P0 strict-mode npm ls --all of the installed tree exits 0 with no problem', () => {
+    expect(installedProblems.keys).toEqual([])
+    expect(installedProblems.status).toBe(0)
     expect(installedProblems.top).toBeGreaterThan(20)
     expect([...installedProblems.keys].sort()).toEqual(
       [...lockProblems.keys].sort()
@@ -129,7 +137,9 @@ describe('T-008 @P0 install', () => {
     expect(
       checks.problemKey('missing: @scope/pkg@^1, required by other@2.0.0')
     ).toBe('missing:@scope/pkg<-other')
-    // a new problem is in neither list
+    // the lists are empty (7.F.6): any problem, even a closed one, fails
+    expect(checks.PLAN_ALLOW).toEqual({})
+    expect(checks.TOOLING_EXTRA).toEqual({})
     const cls = checks.classifyProblems([
       'missing:lodash<-something',
       'invalid:react',
@@ -137,9 +147,10 @@ describe('T-008 @P0 install', () => {
     ])
     expect(cls.unexpected).toEqual([
       'missing:lodash<-something',
+      'invalid:react',
       'extraneous:left-pad',
     ])
-    expect(cls.allowed).toEqual(['invalid:react'])
+    expect(cls.allowed).toEqual([])
   })
 
   test('T-008 c3 @P0 musl and gnu @next/swc-* are locked as the locked next requires', () => {
