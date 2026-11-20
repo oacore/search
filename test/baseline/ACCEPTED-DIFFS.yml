@@ -9740,6 +9740,7 @@
   step: '7.2.DU-06'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-900, which drops the twenty directives the removal of @oacore/design made unused (7.F.4): 75 in 53, 2026-11-20'
 - id: AD-884
   kind: product
   test: T-016
@@ -9922,4 +9923,15 @@
   ref: [OD-39, S-9, OD-42, OD-31]
   step: '7.2.DU-15'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-900
+  kind: product
+  test: T-001
+  key: "c1 inline directives: count and INLINE_DISABLES"
+  from: "95 directives in 55 application files (AD-883)"
+  to: "75 directives in 53 application files: AD-883's 95 in 55 less every import/no-extraneous-dependencies row but components/common/modal/antd-modal.tsx (19 rows; 20 comments removed, the latexify.tsx one keeps import/extensions)"
+  reason: "T-001 c1. Step 7.F.4 (CS-DSN-7, @oacore/design removed): classnames, d3-array, d3-scale, katex, prop-types, react-cookie, react-focus-lock and throttle-debounce came with the package and are now declared at their installed versions, so the import/no-extraneous-dependencies directives of the ports and antd units became unused (reportUnusedDisableDirectives is an error) and are removed; @rc-component/portal (comes with antd) keeps its directive. ESLint and Stylelint findings stay 18 + 12. Supersedes AD-883. Visitor effect: none."
+  ref: [OD-31]
+  step: '7.F.4'
+  signedOffBy: 'SIGNED: owner, 2026-11-20 (decided by the work session under the owner''s lean direction, 2026-11-20)'
   date: '2026-11-20'

@@ -12,7 +12,7 @@
 # which runs c1-c5 without a container).
 #
 #   bash test/ops/t008.sh [--ref <git ref>] [--image node:24-alpine[@sha256:<index digest>]]
-#       Docker mode: `git archive <ref>` (package.json, package-lock.json, design.config.js and the checks) is
+#       Docker mode: `git archive <ref>` (package.json, package-lock.json and the checks) is
 #       mounted read-only into the image, installed in /app and verified there. The GitHub Packages token comes
 #       from the user npm config, is passed by name only (-e NPM_TOKEN), is written
 #       to /app/.npmrc for the install and removed at once; it is never printed. Disabled: Docker is out of
@@ -60,7 +60,7 @@ artifacts="${ARTIFACT_DIR:-$repo/../search-upgrade-artifacts}"
 commit="$(git -C "$repo" rev-parse "$ref^{commit}")"
 ctx="$(mktemp -d "${TMPDIR:-/tmp}/p2-t008-XXXXXX")"
 trap 'rm -rf "$ctx"' EXIT
-git -C "$repo" archive --format=tar "$commit" package.json package-lock.json design.config.js test/static/lib/P0-16 | tar -x -C "$ctx"
+git -C "$repo" archive --format=tar "$commit" package.json package-lock.json test/static/lib/P0-16 | tar -x -C "$ctx"
 
 # the GitHub Packages token, from the user npm config (never echoed)
 NPM_TOKEN="$(node -e '
@@ -85,7 +85,7 @@ docker run --rm --platform linux/arm64 -e NPM_TOKEN -v "$ctx:/src:ro" "$image" s
   [ "$(uname -m)" = aarch64 ] || { echo "T-008: not linux/arm64" >&2; exit 2; }
   [ -f /etc/alpine-release ] || { echo "T-008: not alpine" >&2; exit 2; }
   mkdir -p /app && cd /app
-  cp /src/package.json /src/package-lock.json /src/design.config.js .
+  cp /src/package.json /src/package-lock.json .
   printf "@oacore:registry=https://npm.pkg.github.com/\n//npm.pkg.github.com/:_authToken=%s\n" "$NPM_TOKEN" > .npmrc
   rc=0
   npm ci --include=dev --legacy-peer-deps >/tmp/npm-ci.log 2>&1 || rc=$?

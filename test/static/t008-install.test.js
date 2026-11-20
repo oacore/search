@@ -20,12 +20,11 @@
 //   c3  the native-binary rule (musl and gnu `@next/swc-*`, sharp musl from
 //       15) holds for the locked next. None is locked at Next 10: the rule
 //       is asserted, and proven on synthetic locks, not the presence.
-//   c4  @oacore/design 5.0.74, installed from the vendored directory
-//       vendor/oacore-design (CS-DSN-2, AD-040; the vendored tarball with
-//       CS-DSN-1, AD-009); vendor/oacore-design-5.0.74.tgz has the published
-//       sha512 sha512-kwYolSk… (until DV9) and sha1.
-//   c5  @mdi/svg, @babel/runtime and yargs resolve from the app root to the
-//       hoisted copy (node-fetch until W4a, CS-N12-1).
+//   c4  @oacore/design is not installed (CS-DSN-7, DV9): no dependency, no
+//       `@oacore/` path in the lock, no node_modules/@oacore (5.0.74 from the
+//       vendored directory, CS-DSN-2, AD-040, until 7.F).
+//   c5  @babel/runtime resolves from the app root to the hoisted copy
+//       (node-fetch until W4a, CS-N12-1; @mdi/svg and yargs until 7.F).
 // Needs APP_ROOT (or NEXT_DIR), like T-006, for the installed-tree checks.
 const fs = require('fs')
 const path = require('path')
@@ -195,50 +194,32 @@ describe('T-008 @P0 install', () => {
     expect(checks.nativeRule(next15).violations).toEqual([])
   })
 
-  test('T-008 c4 @P0 @oacore/design is 5.0.74 with integrity sha512-kwYolSk…', () => {
-    // the vendored directory spec (CS-DSN-2, AD-040; the tarball spec
-    // file:vendor/oacore-design-5.0.74.tgz of CS-DSN-1, AD-009, before, and
-    // 5.0.74 with the GitHub Packages URL before that)
-    const spec = 'file:vendor/oacore-design'
-    expect(checks.DESIGN.spec).toBe(spec)
-    expect(pkg.dependencies['@oacore/design']).toBe(spec)
-    expect(lock.packages[''].dependencies['@oacore/design']).toBe(spec)
-    const e = lock.packages['node_modules/@oacore/design']
-    expect(e.version).toBe('5.0.74')
-    expect(e.resolved).toBe(spec)
-    // a directory entry has no integrity (AD-040); the tarball's is checked
-    // below
-    expect(e.integrity).toBeUndefined()
-    expect(checks.DESIGN.integrity).toMatch(/^sha512-kwYolSk\+PrJtJzSkh/)
-    // the vendored tarball is the published one: the published sha512 and
-    // sha1 (60 §1); the directory equals it file for file (T-016 c3)
-    const tgz = fs.readFileSync(path.join(ROOT, checks.DESIGN.tarball))
+  test('T-008 c4 @P0 @oacore/design is not installed: no dependency, no @oacore/ lock path, no node_modules/@oacore', () => {
+    // CS-DSN-7 (7.F): the vendored directory package of CS-DSN-2 left
+    expect(pkg.dependencies['@oacore/design']).toBeUndefined()
+    expect(lock.packages[''].dependencies['@oacore/design']).toBeUndefined()
+    expect(lock.packages['node_modules/@oacore/design']).toBeUndefined()
     expect(
-      `sha512-${crypto.createHash('sha512').update(tgz).digest('base64')}`
-    ).toBe(checks.DESIGN.integrity)
-    expect(crypto.createHash('sha1').update(tgz).digest('hex')).toBe(
-      checks.DESIGN.sha1
+      fs.readFileSync(path.join(ROOT, 'package-lock.json'), 'utf8')
+    ).not.toMatch(/@oacore\//)
+    expect(fs.existsSync(path.join(ROOT, 'vendor', 'oacore-design'))).toBe(
+      false
     )
     expect(checks.designViolations(pkg, lock, appRoot())).toEqual([])
-    // the check can fail: another version, another integrity, the registry
-    // tarball
-    const moved = JSON.parse(JSON.stringify(lock))
-    moved.packages['node_modules/@oacore/design'].version = '5.0.75'
-    moved.packages['node_modules/@oacore/design'].integrity = 'sha512-other'
-    moved.packages['node_modules/@oacore/design'].resolved =
-      'https://npm.pkg.github.com/download/@oacore/design/5.0.74/e6a401d74defeb09d828b10374ff35107a9324c4'
-    expect(checks.designViolations(pkg, moved, null)).toEqual([
-      'locked version 5.0.75, not 5.0.74',
-      'locked integrity sha512-other on the directory entry',
-      `resolved ${moved.packages['node_modules/@oacore/design'].resolved} is not the vendored tarball ${spec}`,
-    ])
-    const floating = { dependencies: { '@oacore/design': 'latest' } }
-    expect(checks.designViolations(floating, lock, null)).toEqual([
-      `package.json pins @oacore/design "latest", not ${spec}`,
+    // the check can fail: a dependency, a lock path, an installed copy
+    const back = {
+      dependencies: { '@oacore/design': 'file:vendor/oacore-design' },
+    }
+    const locked = {
+      packages: { 'node_modules/@oacore/design': { version: '5.0.74' } },
+    }
+    expect(checks.designViolations(back, locked, null)).toEqual([
+      'package.json dependencies names @oacore/design',
+      'the lock names @oacore/ 1 times',
     ])
   })
 
-  test('T-008 c5 @P0 the lock holds @mdi/svg, @babel/runtime and yargs at the top level', () => {
+  test('T-008 c5 @P0 the lock holds @babel/runtime at the top level', () => {
     checks.RESOLVES.forEach((name) => {
       const e = lock.packages[`node_modules/${name}`]
       expect([name, e !== undefined]).toEqual([name, true])

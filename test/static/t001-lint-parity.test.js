@@ -188,29 +188,9 @@ const INLINE_DISABLES = [
   ['api/index.js', 'prefer-destructuring', 1],
   ['api/sign-in.js', 'camelcase', 1],
   ['api/works.js', 'camelcase', 2],
-  [
-    'components/common/button/index.tsx',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
   ['components/common/button/index.tsx', 'react/no-children-prop', 1],
   ['components/common/button/index.tsx', 'react/require-default-props', 1],
-  [
-    'components/common/class-names/index.tsx',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
   ['components/common/class-names/index.tsx', 'react-hooks/rules-of-hooks', 1],
-  [
-    'components/common/cookies/cookies-provider.ts',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
-  [
-    'components/common/cookies/use-cookies.ts',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
   [
     'components/common/expandable-list/index.tsx',
     '@typescript-eslint/no-unused-vars',
@@ -223,26 +203,11 @@ const INLINE_DISABLES = [
   ],
   [
     'components/common/histoslider/histogram.tsx',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
-  [
-    'components/common/histoslider/histogram.tsx',
     'react/require-default-props',
     1,
   ],
-  [
-    'components/common/histoslider/index.tsx',
-    'import/no-extraneous-dependencies',
-    3,
-  ],
   ['components/common/histoslider/index.tsx', 'react/no-unused-prop-types', 1],
   ['components/common/histoslider/index.tsx', 'react/require-default-props', 1],
-  [
-    'components/common/histoslider/slider.tsx',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
   [
     'components/common/histoslider/slider.tsx',
     'react/require-default-props',
@@ -255,21 +220,10 @@ const INLINE_DISABLES = [
   ],
   [
     'components/common/data-provider-logo/index.tsx',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
-  [
-    'components/common/data-provider-logo/index.tsx',
     'react/require-default-props',
     1,
   ],
-  ['components/common/icon/index.tsx', 'import/no-extraneous-dependencies', 1],
   ['components/common/icon/index.tsx', 'react/require-default-props', 1],
-  [
-    'components/common/math-markdown/index.tsx',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
   [
     'components/common/math-markdown/index.tsx',
     'react/require-default-props',
@@ -287,28 +241,13 @@ const INLINE_DISABLES = [
   ],
   [
     'components/common/math-markdown/utils/latexify.tsx',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
-  [
-    'components/common/math-markdown/utils/latexify.tsx',
     'react/no-array-index-key',
     1,
   ],
   ['components/common/math-markdown/utils/latexify.tsx', 'react/no-danger', 1],
   [
     'components/common/metadata-list/index.tsx',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
-  [
-    'components/common/metadata-list/index.tsx',
     'react/require-default-props',
-    1,
-  ],
-  [
-    'components/common/metadata-list/metadata-list-item.tsx',
-    'import/no-extraneous-dependencies',
     1,
   ],
   [
@@ -316,7 +255,6 @@ const INLINE_DISABLES = [
     'import/no-extraneous-dependencies',
     1,
   ],
-  ['components/common/modal/index.tsx', 'import/no-extraneous-dependencies', 1],
   [
     'components/common/modal/index.tsx',
     'jsx-a11y/no-static-element-interactions',
@@ -328,11 +266,6 @@ const INLINE_DISABLES = [
     3,
   ],
   ['components/common/search-result/index.tsx', '@next/next/no-img-element', 1],
-  [
-    'components/common/search-result/index.tsx',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
   ['components/common/search-result/index.tsx', 'no-console', 1],
   [
     'components/common/search-result/index.tsx',
@@ -351,19 +284,8 @@ const INLINE_DISABLES = [
     '@typescript-eslint/no-unused-vars',
     1,
   ],
-  [
-    'components/common/select/option.tsx',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
   ['components/common/select/option.tsx', 'react/require-default-props', 1],
-  [
-    'components/common/select/select.tsx',
-    'import/no-extraneous-dependencies',
-    1,
-  ],
   ['components/common/select/select.tsx', 'react/require-default-props', 1],
-  ['components/layout/app-bar/bar.tsx', 'import/no-extraneous-dependencies', 1],
   ['components/layout/app-bar/bar.tsx', 'react/require-default-props', 1],
   [
     'components/layout/header/hooks/use-outside-click.ts',
@@ -375,11 +297,6 @@ const INLINE_DISABLES = [
   [
     'components/layout/header/index.tsx',
     '@typescript-eslint/no-unused-vars',
-    1,
-  ],
-  [
-    'components/layout/header/search-bar.tsx',
-    'import/no-extraneous-dependencies',
     1,
   ],
   ['components/layout/header/search-bar.tsx', 'react-hooks/rules-of-hooks', 1],
@@ -768,14 +685,14 @@ describe('T-001 @P0 lint parity', () => {
     expect(report.outside).toEqual([])
   })
 
-  test('T-001 c1 @P0 95 inline eslint-disable directives in 55 application files', () => {
+  test('T-001 c1 @P0 75 inline eslint-disable directives in 53 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(95) // AD-883
+    expect(scan.comments).toBe(75) // AD-900
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    expect(report.disables.total).toBe(95) // AD-883
+    expect(report.disables.total).toBe(75) // AD-900
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(55) // AD-883
+    expect(report.disables.files).toBe(53) // AD-900
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })
