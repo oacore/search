@@ -94,7 +94,9 @@ const Button = forwardRef(
     )
     const antd = element.props
     // the design's element: its props in the design's order (class name,
-    // href, the caller's props), with antd's class names (less the hash),
+    // href, the caller's props), with antd's class names (less the hash and
+    // css-var classes: their sheets would set antd's token custom properties
+    // on the element),
     // click handler, disabled state, style and ref; the caller's children as
     // the design's element holds them (as arguments, an array of children
     // would be a keyed list). The class name is a classNames instance, as in
@@ -105,7 +107,9 @@ const Button = forwardRef(
       className: classNames.use(
         antd.className
           .split(' ')
-          .filter((token: string) => token !== hashId)
+          .filter(
+            (token: string) => token !== hashId && !token.startsWith('css-var')
+          )
           .join(' ')
       ),
       href: isLink ? (antd.href ?? undefined) : href,

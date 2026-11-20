@@ -1,7 +1,7 @@
-import React, { useRef } from 'react'
+import React, { useEffect, useRef } from 'react'
+import dynamic from 'next/dynamic'
 
 import ReportTypeModal from './report-type-modal'
-import ReportFormModal from './report-form-modal'
 import ReportSuccessModal from './report-success-modal'
 import styles from './styles.module.css'
 import { useReportController } from '../hooks'
@@ -10,6 +10,13 @@ import { KeptDiv, KeptP } from '../kept-element'
 import { observe } from 'store'
 import Card from 'components/common/card'
 import Button from 'components/common/button'
+
+// The report form (antd's Form, about 33 KB gzip of first-load JS on the
+// output and works pages) loads when the report flow opens: its chunk is
+// fetched when the type modal opens, so it is in by the time Continue opens
+// the form. The form never renders on the server (it opens only on a click).
+const loadReportForm = () => import('./report-form-modal')
+const ReportFormModal = dynamic(loadReportForm, { ssr: false })
 
 export const REPORT_CARD_CLASS = styles['report-card']
 
@@ -28,6 +35,10 @@ const ReportCard = observe(({ id, dataProvider, repaired }: any) => {
     },
     setIsModalReportTypeActive,
   } = useReportController(selectModals)
+
+  useEffect(() => {
+    if (isModalReportTypeActive) loadReportForm()
+  }, [isModalReportTypeActive])
 
   // the classes of a page load last until the card's first update (Q-072)
   const firstId = useRef(id)

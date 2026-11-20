@@ -8,16 +8,24 @@ const cspConfig = require('./csp.config')
 const helpers = require('./utils/helpers')
 const { serverStubAliases } = require('./utils/server-stubs')
 
-// packages the antd providers import, bundled from their ES builds on the
-// server (webpack() below)
+// packages the antd providers and units import, bundled from their ES builds
+// on the server (webpack() below); a package that shows up as a require() in
+// .next/server belongs here
 const ANTD_ES_PACKAGES = [
   '@ant-design/colors',
   '@ant-design/cssinjs',
   '@ant-design/cssinjs-utils',
   '@ant-design/fast-color',
+  '@rc-component/async-validator',
+  '@rc-component/checkbox',
+  '@rc-component/color-picker',
+  '@rc-component/form',
+  '@rc-component/input',
   '@rc-component/motion',
+  '@rc-component/pagination',
   '@rc-component/portal',
   '@rc-component/resize-observer',
+  '@rc-component/tooltip',
   '@rc-component/trigger',
   '@rc-component/util',
 ]
