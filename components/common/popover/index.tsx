@@ -324,12 +324,14 @@ const Popover: any = ({
         : document.body
       // antd's container (role="tooltip", its own id) is no box of the
       // design's: both attributes go while the root is detached
-      container
-        .querySelectorAll(':scope > div > [role="tooltip"]')
-        .forEach((el: Element) => {
+      // (children, not `:scope`, which old browsers of .browserslistrc lack)
+      Array.prototype.forEach.call(container.children, (root: Element) =>
+        Array.prototype.forEach.call(root.children, (el: Element) => {
+          if (el.getAttribute('role') !== 'tooltip') return
           el.removeAttribute('role')
           el.removeAttribute('id')
         })
+      )
       if (!parentNode.contains(container)) parentNode.appendChild(container)
       inst.isMounted = true
       // Popper's initial styles, then its first update
