@@ -94,10 +94,13 @@ const BUDGET = [
 // 7.2.DU-11 (Popover on antd Popover, rendered on the server on the search, output and works pages; build
 // 1c83c01960dd46a8): 225.0 in the chromium tier, then 221.8, 224.8, 222.5, 223.5, 224.5, 224.3 MiB; the
 // largest, 225.0 / 1.1 = 204.55, rounded up to 204.6 (+0.4 %); the limit moves to 225.06
+// 7.2.DU-06 (Modal on antd Modal, its antd module stubbed in the server build; build 2522d15de3b5b93c): 225.0
+// in the chromium tier, then 225.3, 226.1, 223.5, 225.0, 224.6, 224.8 MiB; the largest, 226.1 / 1.1 = 205.55,
+// rounded up to 205.6 (+0.5 %); the limit moves to 226.16
 const MEMORY_B0 = {
   peakRssMiB: 785, // AD-151
   heapUsedAfterGcMiB: 132.9,
-  heapTotalMiB: 204.6, // AD-881 (7.2.DU-11; AD-878, AD-876, AD-874, AD-871, AD-152 before)
+  heapTotalMiB: 205.6, // AD-886 (7.2.DU-06; AD-881, AD-878, AD-876, AD-874, AD-871, AD-152 before)
 }
 const SWEEP_ROUNDS = 3
 

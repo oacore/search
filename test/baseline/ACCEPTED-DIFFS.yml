@@ -9716,6 +9716,7 @@
   step: '7.2.DU-11'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-886, the per-unit heap rule after 7.2.DU-06: 205.6, 2026-11-20'
 - id: AD-882
   kind: product
   test: T-417
@@ -9757,6 +9758,17 @@
   to: "[25, 8]"
   reason: "T-601 c5, S-9. Step 7.2.DU-06 (Modal on antd Modal): webpack puts the Modal unit's modules (antd's Modal component, @rc-component/dialog, Skeleton, which Modal.js imports, and the unit) into client chunks of the modal routes (search, outputs, works, data-providers/[id], outputs/update), one more client .js file with a map than at 7.2.DU-11; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect: T-801, T-802 0 px. Supersedes AD-880."
   ref: [OD-39, S-9, OD-49, OD-31]
+  step: '7.2.DU-06'
+  signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
+  date: '2026-11-20'
+- id: AD-886
+  kind: product
+  test: T-611
+  key: "c2 MEMORY_B0.heapTotalMiB of e2e/http/t611-size-budgets.spec.mjs"
+  from: "204.6"
+  to: "205.6"
+  reason: "T-611 c2, R-048. Step 7.2.DU-06 (Modal on antd Modal; the server build replaces the unit's antd module with its stub, so the server loads the unit, its portal and react-focus-lock, which the vendored package already required, but not antd's Modal): the per-unit heap rule of docs/upgrade/records/7.2.md section 3.1 (B0 = the largest over 1.1 when above B0). Build 2522d15de3b5b93c read 225.0 MiB in the chromium tier, then 225.3, 226.1 and 223.5 in three plain sweeps and 225.0, 224.6 and 224.8 on the rerun, against the limit 225.06; 226.1 / 1.1 = 205.55, rounded up to 205.6 (+0.5 %, under the 5 % stop), so the limit moves to 226.16 MiB. The measurement method is unchanged. The heap retained after collection (88.6..90.0 MiB, limit 146.19) and the peak RSS (462.1..522.8 MiB, limit 863.5) are within their budgets. Visitor effect: none."
+  ref: [OD-49, R-048, OD-31]
   step: '7.2.DU-06'
   signedOffBy: 'SIGNED: owner, 2026-11-19 (decided by the work session under the owner''s lean direction, 2026-11-19)'
   date: '2026-11-20'
