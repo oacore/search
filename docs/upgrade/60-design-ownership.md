@@ -152,7 +152,7 @@ Zero edits at W0.5 and DV1. Afterwards only these, each with a CS row, a test re
 | `defaultProps` values applied inside Histoslider and MathMarkdown | W7b, first PRs | CS-R19-2, CS-R19-3 (20) |
 | `lib/config.js` constant; postinstall and build deps removed | 6.9 (DV7) | CS-DSN-6 |
 
-**Never:** formatting, lint fixes, dead-code or CSS pruning, renames, a dep bump outside its 02 row. Phase 6 excludes `vendor/` ([70](70-phase6.md)). After each edit: `npm ci --install-links` (copy not live); T-016 = exactly the CHANGES set.
+**Never:** formatting, lint fixes, dead-code or CSS pruning, renames, a dep bump outside its 02 row. Phase 6 excludes `vendor/` ([70](70-phase6.md)). After each edit: `npm ci --install-links` (copy not live); T-016 = exactly the CHANGES set (T-016 retired at 7.F.1: no check remains, so no `vendor/` edit lands before CS-DSN-7 deletes `vendor/`).
 
 ## 8. Traps
 
