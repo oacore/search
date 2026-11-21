@@ -1,0 +1,138 @@
+# Phase 7 (lean): summary
+
+Summary for the owner of phase 7 (antd), from `6dbb61b` (the phase 6 tip with `978c6e4` re-baselined) to the tip of `upgrade/phase7-antd` (2026-11-18 to 2026-11-21). It covers 7.0 (`records/7.0.md`), 7.1 (`records/7.1.md`), 7.2 (`records/7.2.md`) and 7.F (`records/7.F.md`), and replaces the GATE-F record for the lean track. The work followed `.p2-work/LEAN-PLAN.md` and `docs/upgrade/80-phase7-antd.md`: no sign-off rounds, fault patches, kill matrices or prod windows; decisions were taken by the work session under the owner's lean direction and are in the step records. Nothing was pushed or deployed and no Docker or CI was used. `git diff 6dbb61b -- .github kube Dockerfile .dockerignore` is empty.
+
+Rules held in every step: the same logic (quirks kept, no fixes), the same UI (0 px on T-801 and T-802), the same requests on the wire, the same console lines.
+
+## 1. What changed for users
+
+Nothing visible. T-801 339/339 at 0 px and T-802 at 0 px at every step; the same ARIA trees, accessible names, focus order, keys, API requests and console lines. The only wire-level differences are framework details pinned by tests: chunk names and counts (one more d3 script on `/search`, AD-901), the Sentry SDK version in its envelope URL (11.16.0), and smaller first-load JS on most routes (§4).
+
+## 2. What changed in the code
+
+- **antd mounted (7.0):** `pages/_document.tsx` with per-request cssinjs cache and an SSR style block, `_app` with `StyleProvider` and `ConfigProvider` (`styles/antd-theme.ts`), per-path ES imports, the tooltip `UniqueProvider` aliased away, eslint `search/antd-imports`.
+- **Owned units (7.1, 7.F.4):** the design package's units ported verbatim to `components/`: classNames (DU-01), Icon and sprite (DU-02), Select with advanced search (DU-08), Header, AppBar, Logo (DU-09), DesignProvider (DU-10), MetadataList (DU-12), LoadingBar (DU-14), SearchResult (DU-16), Cookies (DU-17), Footer (DU-18), Histoslider (DU-19), MathMarkdown (DU-20), ExpandableList (DU-22), the global CSS (DU-23, DU-24), and at 7.F.4 Heading and LogoGroup. Their CSS sits beside them, byte-identical.
+- **antd units (7.2):** nine units are antd components restyled to 0 px: ProgressSpinner on `Spin` (DU-21), DataProviderLogo on `Avatar` (DU-13), Button (DU-03), Link and BaseLink on `Typography` (DU-05), Card on `Card.Grid` (DU-04), Popover (DU-11), Modal (DU-06), Form and TextField on `Form` and `Input` (DU-07), Fieldset on `Radio.Group` (DU-15). First paint comes from a build-ahead extract (`scripts/antd-extract.mjs`, `styles/global/antd/extract.css`) flattened out of `@layer` (`scripts/antd-flatten.cjs`); antd modules that render only on the client are stubbed on the server (`utils/server-stubs.js`).
+- **Design package gone (7.F):** `vendor/oacore-design/`, its tarball, `design.config.js` and the icon build removed; the production sprite is committed under `public/design/`; the package's runtime deps are declared directly. No app file imports `@oacore/design` (T-011 c4, T-008 c4).
+- **Framework clean-ups (7.F):** `next/link` without `legacyBehavior` through `components/common/next-anchor`; next-images replaced by a webpack asset rule with the same names and data URIs; strict `npm ci` passes.
+
+## 3. Final versions
+
+| Package                                                    | At `6dbb61b`                         | Now                                  |
+| ---------------------------------------------------------- | ------------------------------------ | ------------------------------------ |
+| `next`, `react`, `react-dom`                               | 16.4.6, 19.3.1                       | unchanged                            |
+| `antd`, `@ant-design/icons`                                | —                                    | 6.7.1, 6.3.4                         |
+| `@ant-design/cssinjs`                                      | —                                    | 2.1.2 (held, §6)                     |
+| `@oacore/design`                                           | `file:vendor/oacore-design` (5.0.74) | removed                              |
+| `next-images`, `@mdi/svg`                                  | 1.8.5, 7.4.47                        | removed                              |
+| `@babel/runtime`                                           | 7.29.14 declared                     | not declared (transitive under antd) |
+| `@sentry/nextjs`                                           | 11.14.0                              | 11.16.0                              |
+| `throttle-debounce`                                        | 3.0.1 (through the package)          | 5.0.2                                |
+| `d3-array`, `d3-scale`                                     | 1.2.4, 1.0.7 (through the package)   | 3.2.5, 4.0.3                         |
+| `classnames`, `prop-types`, `react-focus-lock`             | through the package                  | 2.5.1, 15.8.1, 2.13.7 declared       |
+| `react-cookie`, `katex`                                    | 4.1.1, 0.16.22 (through the package) | declared, unchanged (held, §6)       |
+| `leaflet`, `leaflet.markercluster`, `js-file-download`     | `^1.8.0`, `^1.4.1`, `^0.4.12`        | 1.9.4, 1.5.3, 0.4.12 exact           |
+| `zustand`, `axios`                                         | 5.1.0, 1.21.1                        | unchanged                            |
+| `stylelint`                                                | 18.0.0                               | 18.1.0                               |
+| `@testing-library/jest-dom`, `@testing-library/user-event` | 7.0.1, 14.6.12                       | 8.0.0, 14.6.13                       |
+| `npm-run-all2`                                             | 9.0.4                                | 9.1.0                                |
+| `typescript`                                               | 6.0.3 (+ 7.0.2 as `typescript-7`)    | unchanged (held, §6)                 |
+| Babel (Jest), `msw`, `@playwright/test`                    | 7.29.x, 2.15.0, 1.64.1               | unchanged (held, §6)                 |
+
+The lock has 1386 entries (1463 at `6dbb61b`), all exact direct pins. Every build and test ran on Node 24.18.1; the Dockerfile runs `node:24.18.1-alpine`.
+
+## 4. Budgets
+
+**T-007** (first-load JS gzip per route). The original budget (OD-49) was B0 + 10 %; from 7.2 each antd unit re-based the cap to its measure + 2 %. On the tip:
+
+| Route                  | B0 (original) | B0 + 10 % | 7.2 tip   | Now       | Now vs B0 | Cap now   |
+| ---------------------- | ------------- | --------- | --------- | --------- | --------- | --------- |
+| `/`                    | 1,256,819     | 1,382,500 | 1,316,082 | 1,314,556 | +4.6 %    | 1,342,403 |
+| `/404`                 | 1,257,568     | 1,383,324 | 1,316,666 | 1,315,140 | +4.6 %    | 1,342,999 |
+| `/_app`                | 1,256,585     | 1,382,243 | 1,315,813 | 1,314,287 | +4.6 %    | 1,342,129 |
+| `/_error`              | 1,260,103     | 1,386,113 | 1,316,967 | 1,315,441 | +4.4 %    | 1,343,306 |
+| `/data-providers`      | 1,271,154     | 1,398,269 | 1,335,070 | 1,333,532 | +4.9 %    | 1,361,771 |
+| `/data-providers/[id]` | 1,273,039     | 1,400,342 | 1,461,391 | 1,368,478 | +7.5 %    | 1,490,618 |
+| `/error-card`          | 1,257,469     | 1,383,215 | 1,316,475 | 1,314,932 | +4.6 %    | 1,342,804 |
+| `/outputs/[id]`        | 1,278,418     | 1,406,259 | 1,478,445 | 1,385,447 | +8.4 %    | 1,508,013 |
+| `/outputs/update`      | 1,261,408     | 1,387,548 | 1,378,130 | 1,375,121 | +9.0 %    | 1,405,692 |
+| `/search`              | 1,269,483     | 1,396,431 | 1,491,838 | 1,409,296 | +11.0 %   | 1,521,674 |
+| `/works/[id]`          | 1,278,434     | 1,406,277 | 1,478,460 | 1,385,463 | +8.4 %    | 1,508,029 |
+
+With the design barrel gone (7.F.4), every route except `/search` is back inside the original B0 + 10 %. `/search` is 1.0 % over it (the antd units it loads), within its re-based cap. All CSS gzip went from 35,543 B to 46,771 B at 7.2 (mostly the token sheet, Spin and Avatar) and did not move in 7.F.
+
+**T-611.** c2 committed heap: B0 199 MiB at the phase start (limit 218.9), re-based per unit in 7.2 to 206.6 (limit 227.26, +3.8 %); on the tip heapTotal 222.5 MiB, peak RSS 474 MiB (B0 785), heap used after GC 89 MiB. c1 SSR body sizes: three raw rows re-based in 7.2 (works-4040, outputs-2002, outputs-2003; +0.6 % and +0.3 %), gzip B0 unchanged; green on the tip.
+
+## 5. Old browsers
+
+- antd's CSS never reaches a browser inside `@layer`: the extract is flattened to `:where()` rules inside `@supports (--antd-extract: 1)`. Of the 35 `.browserslistrc` versions, 9 lack `@layer`: 2 get antd's rules unlayered, 7 also lack `:where()` and drop them, as they dropped `@layer antd` before. Most units ship no antd rule at all (`pathOnly`), so the design CSS draws them in every browser. T-003 c6 pins both lists.
+- Without `display: contents` (bb 7, bb 10, ie_mob 10/11) the Spin and Avatar wrappers use a plain fallback class; T-802 `CONTENTS=none` is 0 px.
+- JS: antd and `@rc-component/*` compile to the chrome 51 syntax floor; T-015 (es2015) and `es-check es6` pass on all 33 client chunks of the tip build and on the new d3 `.mjs` files. AD-840: the Gecko 48 runtime was not verified (accepted risk, OD-16).
+- Polyfills: T-004 c6 stays the accepted red (phase 6 note B, plus `es.number.is-nan`, `es.number.to-fixed`, `es.string.anchor` from 7.0 and `es.number.parse-float` from 7.2); its message did not change in 7.F.
+- Checks are on production builds only: under `next dev` antd uses its development hash.
+
+## 6. Held items
+
+| Row                                         | Kept at       | Latest | Why                                                                                                    |
+| ------------------------------------------- | ------------- | ------ | ------------------------------------------------------------------------------------------------------ |
+| `@ant-design/cssinjs`                       | 2.1.2         | 2.2.0  | antd 6.7.1 declares `~2.1.2`                                                                           |
+| `react-cookie` / `universal-cookie`         | 4.1.1 / 4.0.4 | 8.1.2  | 8.x parses `null` as JSON and drops the GA consent rule of T-740; re-renders on outside cookie changes |
+| `katex`                                     | 0.16.22       | 0.19.1 | owner hold                                                                                             |
+| `typescript`                                | 6.0.3         | 7.0.2  | typescript-eslint 8.73.0 peers `<6.1.0` (OD-07)                                                        |
+| Babel 7.29 (Jest, `babel-syntax-loader.js`) | 7.29.x        | 8.x    | babel-jest's syntax plugins peer `^7` (OD-12)                                                          |
+| `msw`                                       | 2.15.0        | 3.0.7  | 19 unit reds, 1 suite does not load                                                                    |
+| `@playwright/test`                          | 1.64.1        | 1.65.1 | 1 px on T-801 V34-320                                                                                  |
+| `@types/node`                               | 24.19.2       | 26.6.6 | last 24.x, follows the Node hold                                                                       |
+| Runtime Node 26 (CS-NODE-6)                 | 24.18.1       | 26     | not due (Node 26 LTS + 1 month); Dockerfile is DevOps                                                  |
+
+Accepted reds: T-004 c6 (above); `typecheck`/`typecheck:7` 152 errors from `tsconfig.strict.json`, the same set since the 7.2 tip (the ports are untyped).
+
+## 7. Test totals
+
+| Tier                      | Phase start (`6dbb61b`) | Now (`fb17c979`)    |
+| ------------------------- | ----------------------- | ------------------- |
+| unit                      | 1158/1158               | 1182/1182           |
+| static                    | 90/92                   | 86/87 (T-004 c6)    |
+| chromium                  | 967/967                 | 972/972             |
+| wire (`--no-deps`)        | 28/28                   | 28/28               |
+| T-801                     | 309/309                 | 339/339 (0 px)      |
+| T-805                     | 54/54 (after 7.0.1f)    | 59/59               |
+| T-802                     | 73/73 (`IMPL=design`)   | 76/76 (`IMPL=antd`) |
+| T-417                     | —                       | 111/111 (`antd`)    |
+| lint (eslint / stylelint) | 18 / 12                 | 18 / 12             |
+
+Strict `npm ci --include=dev` and `npm ls --all` pass for the root and `e2e/`. Not run: WebKit, Firefox, fault patches, Docker ops tests.
+
+Hours: 7.0 635 min, 7.1 648, 7.2 1,859, 7.F 598 (step and fix work, reviews not counted): 3,740 min, about 62 h or 7.8 pd, against the plan's 54-85 pd (80 §6).
+
+## 8. Owner items before the push/deploy
+
+DevOps (not done, by the track's rule):
+
+1. **Dockerfile, npm token:** drop the `ARG NPM_TOKEN` and the `printf "@oacore:registry=https://npm.pkg.github.com/ ..." > .npmrc` line; nothing installs from GitHub Packages any more (S-3, R-066).
+2. **Dockerfile, npm flags:** `npm ci --include=dev` without `--legacy-peer-deps` and `--install-links`, and without the `|| npm install` fallback (it could re-resolve the lock if `npm ci` ever failed). `test/ops/t008.sh` mirrors the Dockerfile and changes with it.
+3. **CI secret:** remove the GitHub Packages token secret.
+4. **CI-1 guard in CI** (CS-AN-6, 42 §10): run T-011 c4 (or its grep) in the CI lint job.
+5. **CI-8:** drop the `d3-color` entry of `scripts/audit-gate.mjs` (the tree has only 3.1.1).
+6. **Playwright CI image** stays `mcr.microsoft.com/playwright:v1.64.1-noble-arm64` while 1.64.1 is held.
+7. **Runtime Node 26** (CS-NODE-6) stays held until Node 26 LTS + 1 month; the Dockerfile keeps `node:24.18.1-alpine`.
+
+Decisions:
+
+8. **GATE-F OD** (55 §4 (b)): owner-signed OD for the seven held rows (cssinjs, react-cookie, katex, TypeScript OD-07, Babel OD-12, msw, Playwright) before Tr.
+9. **katex hold:** confirm 0.16.22 stays.
+10. **T-017 typecheck:** type the ports or record an exception.
+11. **OD-10 (Turbopack):** re-evaluate after 7.F (80 §5 item 8); nothing changed.
+12. **T-011 c4 reading:** confirm the module-specifier reading of the 80 §5 item 5 grep.
+13. **T-004 c6** (phase 6 note B): an accepted-diff row or a check on the oldest `.browserslistrc` targets.
+
+At the deploy:
+
+14. **Memory watch:** RSS and OOMKilled restarts in the first 48 h (`lean-final.md` §7: 768Mi limit, 512Mi request). T-611 peak RSS is 474 MiB on the tip.
+15. **Sentry:** one real error event from server and browser after the first deploy (phase 6 §7), now on SDK 11.16.0.
+16. **Gateway:** keep `BUILD_TARGET=azure` (`lean-final.md` §7).
+17. **Licence text:** keep a copy of the `@oacore/design` MIT text if wanted; `THIRD_PARTY_NOTICES.md` names the ported code.
+18. **Mention sweep:** the last row of `.p2-work/LEAN-PLAN.md`'s order, over the branch's commit messages and `docs/`.
+19. Push and deploy only after the items above.
+
+Low review items left open (fault patches stale, design-guard edge forms, comments citing the deleted vendor files, stale `@oacore` tooling branches, two hardening guards) are in `records/7.F.md` §0.7.
