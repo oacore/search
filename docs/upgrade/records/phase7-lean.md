@@ -121,7 +121,7 @@ Decisions:
 
 8. **GATE-F OD** (55 §4 (b)): owner-signed OD for the seven held rows (cssinjs, react-cookie, katex, TypeScript OD-07, Babel OD-12, msw, Playwright) before Tr.
 9. **katex hold:** confirm 0.16.22 stays.
-10. **T-017 typecheck:** type the ports or record an exception.
+10. **T-017 typecheck: done on 2026-11-21 (`76a39689`).** The ports are typed with type-only edits, and the emitted JavaScript is unchanged. `typecheck` and `typecheck:7` report 0 errors; unit 1182/1182; lint 18/12 as before.
 11. **OD-10 (Turbopack):** re-evaluate after 7.F (80 §5 item 8); nothing changed.
 12. **T-011 c4 reading:** confirm the module-specifier reading of the 80 §5 item 5 grep.
 13. **T-004 c6** (phase 6 note B): an accepted-diff row or a check on the oldest `.browserslistrc` targets.
