@@ -21,7 +21,7 @@ const Slider = ({
   const [dragging, setDragging] = useState(false)
   const [dragIndex, setDragIndex] = useState<any>()
 
-  const dragStart = (index, e) => {
+  const dragStart = (index: number, e: React.MouseEvent) => {
     e.stopPropagation()
     if (!dragging) {
       setDragging(true)
@@ -31,7 +31,7 @@ const Slider = ({
     }
   }
 
-  const dragEnd = (e) => {
+  const dragEnd = (e: MouseEvent) => {
     e.stopPropagation()
 
     setDragging(false)
@@ -46,7 +46,7 @@ const Slider = ({
     return () => window.removeEventListener('mouseup', dragEnd, false)
   }, [])
 
-  const dragFromSVG = (e) => {
+  const dragFromSVG = (e: React.MouseEvent) => {
     if (!dragging) {
       const selection = [...propsSelection]
       const selected = scale.invert(e.nativeEvent.offsetX)
@@ -68,7 +68,7 @@ const Slider = ({
     }
   }
 
-  const mouseMove = (e) => {
+  const mouseMove = (e: React.MouseEvent) => {
     if (dragging) {
       const selection = [...propsSelection]
       selection[dragIndex] = Math.round(scale.invert(e.nativeEvent.offsetX))
@@ -112,7 +112,7 @@ const Slider = ({
           y={10}
           width={selectionWidth}
         />
-        {propsSelection.map((m, i) => (
+        {propsSelection.map((m: number, i: number) => (
           <g
             tabIndex={0}
             transform={`translate(${scale(m)}, 0)`}

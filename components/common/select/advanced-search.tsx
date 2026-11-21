@@ -15,7 +15,7 @@ const ACTION_BUTTONS_VALUES = ['doi', 'title', 'oai', 'issn']
 
 const AdvancedSearch: any = memo(
   ({ isVisible, onClose, setSearchValue, inputRef }: any) => {
-    const handleActionButtonClick = (value) => {
+    const handleActionButtonClick = (value: string) => {
       const inputValue = `${value}:" "`
       setSearchValue({ value: inputValue })
       inputRef.current.focus()

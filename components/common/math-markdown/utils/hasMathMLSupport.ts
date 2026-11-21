@@ -7,8 +7,8 @@ export default function hasMathMLSupport() {
     '<math><mn>1</mn></math>'
   document.body.appendChild(div)
   const res =
-    div.firstElementChild.firstElementChild.getBoundingClientRect().height >
-    div.lastElementChild.firstElementChild.getBoundingClientRect().height + 1
+    div.firstElementChild!.firstElementChild!.getBoundingClientRect().height >
+    div.lastElementChild!.firstElementChild!.getBoundingClientRect().height + 1
   document.body.removeChild(div)
   return res
 }

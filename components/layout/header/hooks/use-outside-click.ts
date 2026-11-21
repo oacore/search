@@ -2,8 +2,8 @@
 // no vendor/CHANGES.md row): the search bar's outside-click hook
 import { useEffect } from 'react'
 
-const useOutsideClick = (ref, closeElement) => {
-  function handleClickOutside(event) {
+const useOutsideClick = (ref: any, closeElement: () => void) => {
+  function handleClickOutside(event: MouseEvent) {
     if (ref.current && !ref.current.contains(event.target)) closeElement()
   }
   // eslint-disable-next-line consistent-return

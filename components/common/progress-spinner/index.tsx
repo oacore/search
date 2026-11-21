@@ -51,7 +51,7 @@ const Indicator = ({ svg }: any) => {
       <circle
         strokeWidth="2"
         strokeLinecap="butt"
-        strokeDasharray={progressValues(value, max)}
+        strokeDasharray={progressValues(value, max) as string | undefined}
         cx="12"
         cy="12"
         r="9"

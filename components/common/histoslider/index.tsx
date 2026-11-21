@@ -15,6 +15,8 @@ import histosliderClassNames from './class-names'
 
 import * as classNames from 'components/common/class-names/namespace'
 
+type Bucket = { x0: number; x: number; y: number }
+
 function applyDefaults(props: any, defaults: any) {
   const out = { ...props }
   Object.keys(defaults).forEach((key) => {
@@ -53,20 +55,20 @@ const Histoslider = (_props: any) => {
   } = applyDefaults(_props, defaultProps)
   const [dragging, setDragging] = React.useState(false)
 
-  const dragChange = (drag) => {
+  const dragChange = (drag: boolean) => {
     setDragging(drag)
   }
 
-  const onChange = (selection) => {
-    const sortedData = data.sort((a, b) => +a.x0 - +b.x0)
+  const onChange = (selection: number[]) => {
+    const sortedData = data.sort((a: Bucket, b: Bucket) => +a.x0 - +b.x0)
 
     const extent = [
-      min(sortedData, ({ x0 }) => +x0),
-      max(sortedData, ({ x }) => +x),
+      min(sortedData, ({ x0 }: Bucket) => +x0),
+      max(sortedData, ({ x }: Bucket) => +x),
     ]
 
     selectFunc(
-      selection.map((d) => Math.max(extent[0], Math.min(extent[1], +d)))
+      selection.map((d: number) => Math.max(extent[0], Math.min(extent[1], +d)))
     )
   }
 
@@ -78,12 +80,12 @@ const Histoslider = (_props: any) => {
   const innerWidth = width - padding * 2
   const histogramHeight = innerHeight - sliderHeight
 
-  const sortedData = data.sort((a, b) => +a.x0 - +b.x0)
+  const sortedData = data.sort((a: Bucket, b: Bucket) => +a.x0 - +b.x0)
   const extent = [
-    min(sortedData, ({ x0 }) => +x0),
-    max(sortedData, ({ x }) => +x),
+    min(sortedData, ({ x0 }: Bucket) => +x0),
+    max(sortedData, ({ x }: Bucket) => +x),
   ]
-  const maxValue = max(sortedData, ({ y }) => +y)
+  const maxValue = max(sortedData, ({ y }: Bucket) => +y)
   const scale = linear().domain(extent).range([0, innerWidth])
   scale.clamp(true)
   scale.unknown(NaN)

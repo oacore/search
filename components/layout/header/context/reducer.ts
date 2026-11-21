@@ -1,6 +1,9 @@
 import HEADER_ACTIONS from './actions'
 
-const reducer = (state, { type, payload }) => {
+const reducer = (
+  state: any,
+  { type, payload }: { type: string; payload?: any }
+) => {
   switch (type) {
     case HEADER_ACTIONS.CONFIGURE_SEARCH_BAR:
       return {

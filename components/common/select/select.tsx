@@ -65,12 +65,12 @@ const Select: any = memo(
 
     const advancedTextRef = useRef(null)
 
-    const handleMouseUp = useCallback((event) => {
+    const handleMouseUp = useCallback((event: MouseEvent) => {
       // detect if click was made outside of select
       // if so hide suggestion menu
       if (
-        inputRef.current?.contains(event.target) ||
-        selectMenuRef.current?.contains(event.target)
+        inputRef.current?.contains(event.target as Node) ||
+        selectMenuRef.current?.contains(event.target as Node)
       )
         return
 
@@ -143,7 +143,7 @@ const Select: any = memo(
                     .join(clearButtonClassName)}
                   onClick={() => {
                     setInputData({ value: '' })
-                    inputRef.current.focus()
+                    inputRef.current!.focus()
                   }}
                   type="button"
                 >
@@ -198,12 +198,12 @@ const Select: any = memo(
                 if (clearOnFocus) setInputData({ value: '' })
                 if (useAdvancedSearch) setVisibleAppendTextIcon(true)
               }}
-              onBlur={(event) => {
+              onBlur={(event: React.FocusEvent<HTMLInputElement>) => {
                 if (inputData.value === '') setInputData({ value: '' })
                 handleInputBlurEvent(event, setVisibleAppendTextIcon)
               }}
               onKeyDown={handleInputKeyEvent}
-              onChange={(event) => {
+              onChange={(event: React.ChangeEvent<HTMLInputElement>) => {
                 if (inputData.value === event.target.value) return
                 setInputData({ value: event.target.value })
               }}

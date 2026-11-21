@@ -13,7 +13,7 @@ export const initialState = {
 
 export const DesignContext = React.createContext<any>(null)
 
-const reducer = ({ header }, action) => ({
+const reducer = ({ header }: any, action: any) => ({
   header: headerReducer(header, action),
 })
 
@@ -33,7 +33,7 @@ export const useDesignContext = ({ skipUninitializedWarning = false } = {}) => {
   return context ?? [initialState, () => {}]
 }
 
-export const DesignProvider = ({ children }) => {
+export const DesignProvider = ({ children }: { children: React.ReactNode }) => {
   const [state, dispatch] = useReducer(reducer, initialState)
 
   return (

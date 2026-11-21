@@ -11,7 +11,7 @@ const ModalPortal = ({ children }: any) => {
   useEffect(() => {
     const modalRoot =
       document.getElementById('modal-root') ??
-      document.querySelector('body').appendChild(document.createElement('div'))
+      document.querySelector('body')!.appendChild(document.createElement('div'))
     modalRoot.id = 'modal-root'
     ref.current = modalRoot
     // React 19 renders this update before the microtask in which a closing
@@ -26,7 +26,7 @@ const ModalPortal = ({ children }: any) => {
       active = false
     }
   }, [])
-  return mounted ? createPortal(children, ref.current) : null
+  return mounted ? createPortal(children, ref.current!) : null
 }
 
 export default ModalPortal

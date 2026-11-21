@@ -3,7 +3,10 @@
 import React from 'react'
 
 export default function useWindowSize() {
-  const [windowSize, setWindowSize] = React.useState({
+  const [windowSize, setWindowSize] = React.useState<{
+    width: number | undefined
+    height: number | undefined
+  }>({
     width: undefined,
     height: undefined,
   })

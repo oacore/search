@@ -36,9 +36,9 @@ const useMenuToggle = (initialId = ''): any[] => {
   return [expandedMenu, toggleMenu]
 }
 
-const useOutsideClicksEffect = (id, toggle) => {
+const useOutsideClicksEffect = (id: string, toggle: () => void) => {
   const globalClickHandler = useCallback(
-    (event) => {
+    (event: any) => {
       const containerElement = event.target.closest(`#${id}`)
       if (containerElement == null) toggle()
 

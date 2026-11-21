@@ -41,9 +41,9 @@ const labels = {
 // usage polyfills add String.prototype.link (es.string.link)
 const LINK = 'link'
 
-const formatDate = (date) => date?.toString()
+const formatDate = (date: any) => date?.toString()
 
-const typeToVariant = (fullTextLink) => {
+const typeToVariant = (fullTextLink: string | null | undefined) => {
   let variant
   if (fullTextLink == null) variant = 'missing'
   else if (fullTextLink.includes('core')) variant = 'hosted'
@@ -95,9 +95,9 @@ const SearchResult = ({
     </div>
   )
 
-  const idFor = (scope) => `${id}-${scope}`
+  const idFor = (scope: string) => `${id}-${scope}`
 
-  const getLogoLink = (dataProvider) => {
+  const getLogoLink = (dataProvider: any) => {
     // the package calls the hooks in a plain function inside .map (Q-090)
     // eslint-disable-next-line react-hooks/rules-of-hooks
     const [logoFetched, setLogoFetched] = useState<any>([])
@@ -136,7 +136,9 @@ const SearchResult = ({
       className={classNames
         .use(
           searchResultClassNames.container,
-          searchResultClassNames[`full-text-${typeToVariant(fullTextLink)}`],
+          (searchResultClassNames as Record<string, string>)[
+            `full-text-${typeToVariant(fullTextLink)}`
+          ],
           styleRecommended
         )
         .join(className)}
@@ -161,7 +163,9 @@ const SearchResult = ({
         </Heading>
         {useLogo && (
           <LogoGroup>
-            {dataProviders.map((dataProvider) => getLogoLink(dataProvider))}
+            {dataProviders.map((dataProvider: any) =>
+              getLogoLink(dataProvider)
+            )}
           </LogoGroup>
         )}
       </header>
@@ -169,7 +173,7 @@ const SearchResult = ({
       <MetadataList className={searchResultClassNames.metadataList}>
         <MetadataList.Item id={idFor('author')} label={labels.author}>
           <ExpandableList aria-label={labels.author}>
-            {author.map((a, index) => (
+            {author.map((a: any, index: number) => (
               <ExpandableList.Item
                 // eslint-disable-next-line react/no-array-index-key
                 key={`${a.name}-${index}`}
@@ -229,7 +233,7 @@ const SearchResult = ({
 
       <div className={searchResultClassNames.footnote}>
         {dataProviders.map(
-          (dataProvider) =>
+          (dataProvider: any) =>
             dataProvider.name && (
               <div
                 itemProp="publisher"

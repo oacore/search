@@ -70,13 +70,13 @@ export const useCookieHandler = () => {
     if (idsArray.length === 1) {
       patch = items
         .filter((el) => el.name === idsArray[0])
-        .map(({ name }) => [name, true])
+        .map(({ name }) => [name, true] as [string, boolean])
     }
     // assuming when user hit accept in popup form we accept all cookies
     else {
       patch = items
         .filter(({ name }) => idsArray.includes(name))
-        .map(({ name }) => [name, true])
+        .map(({ name }) => [name, true] as [string, boolean])
     }
 
     patch.forEach(([cookieName, cookieValue]) => {

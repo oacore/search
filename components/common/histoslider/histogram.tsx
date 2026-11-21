@@ -8,6 +8,8 @@ import histosliderClassNames from './class-names'
 
 import * as classNames from 'components/common/class-names/namespace'
 
+type Bucket = { x0: number; x: number; y: number }
+
 const Histogram = ({
   height,
   data,
@@ -26,15 +28,18 @@ const Histogram = ({
   const [style, setStyle] = React.useState({
     displaybox: 'block',
   })
-  const [hoveredItem, setHoveredItem] = React.useState({
+  const [hoveredItem, setHoveredItem] = React.useState<{
+    year: number | null
+    count: number | null
+  }>({
     year: null,
     count: null,
   })
-  const selectBucket = (bucket) => {
+  const selectBucket = (bucket: Bucket) => {
     onChange([bucket.x0, bucket.x])
   }
 
-  const onHoverItem = (bucket) => {
+  const onHoverItem = (bucket: Bucket) => {
     setStyle({ displaybox: 'block' })
     setHoveredItem({
       year: bucket.x0,
@@ -50,7 +55,7 @@ const Histogram = ({
     })
   }
 
-  const selectionSorted = Array.from(selection).sort(
+  const selectionSorted = Array.from<any>(selection).sort(
     (a: any, b: any) => +a - +b
   )
 
@@ -63,7 +68,7 @@ const Histogram = ({
       >
         <g transform={`translate(0, ${height})`}>
           <g transform="scale(1,-1)">
-            {data.map((bucket) => {
+            {data.map((bucket: Bucket) => {
               let color = unselectedColor
               if (
                 selectionSorted[0] > bucket.x ||

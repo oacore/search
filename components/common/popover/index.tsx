@@ -195,8 +195,12 @@ const Popover: any = ({
   const mergedTrigger = controlled ? 'manual' : trigger
   const [showDelay, hideDelay] = Array.isArray(delay) ? delay : [delay, delay]
 
-  const [container] = useState(() =>
-    typeof document === 'undefined' ? null : document.createElement('div')
+  // null only on the server, where no effect or handler reads it
+  const [container] = useState(
+    () =>
+      (typeof document === 'undefined'
+        ? null
+        : document.createElement('div')) as HTMLDivElement
   )
   // antd renders its popup (into the detached root) from the first show on
   const [rendered, setRendered] = useState(false)

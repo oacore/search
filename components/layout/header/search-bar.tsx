@@ -91,19 +91,19 @@ const SearchBar = () => {
   } = useSearchBar()
 
   const { width } = useWindowSize()
-  const [suggestions, setSuggestions] = useState([])
+  const [suggestions, setSuggestions] = useState<any[]>([])
   const [value, setValue] = useState(initQuery || '')
   const [isHiddenSearchBar, setIsHiddenSearchBar] = useState(propsIsHidden)
 
   const searchInputRef = useRef()
 
   const suggest = useCallback(
-    throttle(suggestionsDelay, (searchTerm) => {
+    throttle(suggestionsDelay, (searchTerm: string) => {
       if (getSuggestions) setSuggestions(getSuggestions(searchTerm))
     }),
     [getSuggestions, suggestionsDelay]
   )
-  const handleOnChange = (data) => {
+  const handleOnChange = (data: any) => {
     onQueryChanged(data.value)
   }
 
@@ -115,7 +115,7 @@ const SearchBar = () => {
     setIsHiddenSearchBar(true)
   }
 
-  const handleOnInput = (data) => {
+  const handleOnInput = (data: any) => {
     setValue(data.value)
     // if id doesn't exist it means user type own text
     // and didn't use suggestion
@@ -143,7 +143,7 @@ const SearchBar = () => {
             variant="pure"
             onChange={handleOnChange}
             onInput={handleOnInput}
-            changeOnBlur={changeOnBlur || width < 500}
+            changeOnBlur={changeOnBlur || width! < 500}
             className={classNames.use(headerClassNames.select, selectClassName)}
             useAdvancedSearch={useAdvancedSearch}
             appendText={useAdvancedSearch && 'How to search?'}

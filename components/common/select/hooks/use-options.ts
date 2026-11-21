@@ -3,16 +3,39 @@
 // displayName) become options
 import React, { useState, useRef } from 'react'
 
-const useOptions = (
-  children,
-  { selectId, setIsInputFocused, setInputData }
-) => {
-  const selectMenuRef = useRef(null)
-  const [activeOption, setActiveOption] = useState(null)
-  // keep track on which element is currently clicked with onMouseDown event
-  const [clickedElement, setClickedElement] = useState(null)
+type OptionData = {
+  value?: any
+  id?: any
+  customValue?: any
+}
 
-  const changeActiveOption = (option, { hide } = { hide: true }) => {
+interface UseOptionsParams {
+  selectId: string
+  setIsInputFocused: (
+    isInputFocused: boolean,
+    event?: { type?: string }
+  ) => void
+  setInputData: (data: OptionData & { [key: string]: any }) => void
+}
+
+type BlurEventLike = {
+  type?: string
+  relatedTarget: (EventTarget & { dataset?: DOMStringMap }) | null
+}
+
+const useOptions = (
+  children: React.ReactNode,
+  { selectId, setIsInputFocused, setInputData }: UseOptionsParams
+) => {
+  const selectMenuRef = useRef<HTMLUListElement>(null)
+  const [activeOption, setActiveOption] = useState<OptionData | null>(null)
+  // keep track on which element is currently clicked with onMouseDown event
+  const [clickedElement, setClickedElement] = useState<any>(null)
+
+  const changeActiveOption = (
+    option: OptionData,
+    { hide }: { hide: boolean } = { hide: true }
+  ) => {
     setInputData({
       value: option.value,
       id: option.id,
@@ -45,7 +68,7 @@ const useOptions = (
             // because onBlur input listener cause rerender.
             setClickedElement(element.props.id)
           },
-          'onMouseUp': (event) => {
+          'onMouseUp': (event: React.MouseEvent) => {
             if (clickedElement === element.props.id) {
               changeActiveOption({
                 value: element.props.value,
@@ -66,7 +89,7 @@ const useOptions = (
         })
       }) || []
 
-  const handleInputKeyEvent = (event) => {
+  const handleInputKeyEvent = (event: React.KeyboardEvent) => {
     let pos =
       options.findIndex(
         (s) => s.props['data-select-id'] === activeOption?.id
@@ -118,17 +141,20 @@ const useOptions = (
           )
         }
 
-        selectMenuRef.current
-          .querySelector(
+        selectMenuRef
+          .current!.querySelector(
             `#suggestion-result-${selectId}-${suggestion.props['data-select-id']}`
-          )
+          )!
           .scrollIntoView(false)
         break
       default:
     }
   }
 
-  const handleInputBlurEvent = (event, setVisibleAppendTextIcon) => {
+  const handleInputBlurEvent = (
+    event: BlurEventLike,
+    setVisibleAppendTextIcon: (visible: boolean) => void
+  ) => {
     // check if onBlur happen within select
     const { relatedTarget: el } = event
     if (!el) {
@@ -139,7 +165,7 @@ const useOptions = (
 
     if (
       clickedElement === null &&
-      !(el && el.dataset.selectId === clickedElement)
+      !(el && el.dataset!.selectId === clickedElement)
     )
       setIsInputFocused(false, event)
   }
@@ -151,7 +177,7 @@ const useOptions = (
     setClickedElement,
     handleInputKeyEvent,
     handleInputBlurEvent,
-  ]
+  ] as const
 }
 
 export default useOptions
