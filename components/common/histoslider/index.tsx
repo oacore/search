@@ -2,8 +2,8 @@
 // histoslider.jsx (bbc35a0) with vendor/CHANGES.md row CS-R19-2: React 19
 // ignores defaultProps on function components, so the same 13 values are
 // applied inside the component to props that are undefined. The statics keep
-// the package's order: displayName, propTypes. d3-array 1 and d3-scale 1
-// stay at their held versions (02 §3.7)
+// the package's order: displayName, propTypes. d3-scale 4 maps a NaN input
+// to its unknown value; unknown(NaN) keeps d3-scale 1's NaN
 import React from 'react'
 import { max, min } from 'd3-array'
 import { scaleLinear as linear } from 'd3-scale'
@@ -86,6 +86,7 @@ const Histoslider = (_props: any) => {
   const maxValue = max(sortedData, ({ y }) => +y)
   const scale = linear().domain(extent).range([0, innerWidth])
   scale.clamp(true)
+  scale.unknown(NaN)
 
   const selection = propsSelection || extent
 

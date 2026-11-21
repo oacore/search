@@ -2,11 +2,11 @@
 // src/modules/header/search-bar.jsx (bbc35a0; no vendor/CHANGES.md row). Kept
 // as in the lib: searchBarProps spread after the computed changeOnBlur (60 §6
 // row 1, Q-084), useOutsideClick called only while isHidden (row 3, Q-047),
-// the throttled suggestions (throttle-debounce 3, held: 02 §3-§4) and the
+// the throttled suggestions (trailing call kept: throttle-debounce 5 defaults
+// to noTrailing false, as the lib's explicit false in 3) and the
 // displayName of SearchBarOrEmpty only. useDesignContext is the DU-10 port, so
 // the app's DesignProvider and this hook share one context (60 §8 trap 9).
 import React, { useEffect, useState, useCallback, useRef } from 'react'
-// throttle-debounce 3 is held (DV8)
 import { throttle } from 'throttle-debounce'
 
 import headerClassNames from './class-names'
@@ -98,7 +98,7 @@ const SearchBar = () => {
   const searchInputRef = useRef()
 
   const suggest = useCallback(
-    throttle(suggestionsDelay, false, (searchTerm) => {
+    throttle(suggestionsDelay, (searchTerm) => {
       if (getSuggestions) setSuggestions(getSuggestions(searchTerm))
     }),
     [getSuggestions, suggestionsDelay]
