@@ -143,7 +143,8 @@ test(`T-730 @P0 ${Q074B_FIXED.id} ${Q074B_FIXED.path}: ${Q074B_FIXED.what}: the 
     [q.dois[3], true],
     [q.dois[4], true],
   ])
-  await expect(page.getByTitle('Show more')).toBeVisible()
+  // the authors lists have show-more buttons of their own: the one of the DOI list
+  await expect(items.nth(2).getByTitle('Show more')).toBeVisible()
 
   // no render error, so no console error, no CSP violation and no Sentry report
   expect(guardLog.pageErrors.map((e) => e.message)).toEqual([])
