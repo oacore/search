@@ -25,6 +25,12 @@ import {
   overflowCensus,
 } from '../lib/P1-06/census.mjs'
 import { expectJsonBaseline, explainLines } from '../lib/P1-06/baseline.mjs'
+import { REPLACED_UNITS } from '../fixtures/replaced-units.mjs'
+
+// replaced units visible in these states (docs/upgrade/records/7.2.md, unit keys): DU-13, the search results'
+// DataProviderLogo, whose antd Avatar root is a display: contents wrapper below the design's logo box. The other
+// units of e2e/fixtures/replaced-units.json add no wrapper in these states, so their B0 keys are kept.
+const UNITS = REPLACED_UNITS.filter((u) => u.du === 'DU-13')
 
 test.use({ cookieState: 'essential' })
 
@@ -51,7 +57,7 @@ test.describe('T-739 geometry sweep', () => {
         p2Env,
       }) => {
         await load(page, shell.path, w)
-        const census = await page.evaluate(geometryCensus)
+        const census = await page.evaluate(geometryCensus, { units: UNITS })
         expect(census.scroll).toEqual({ x: 0, y: 0 })
         expect(census.viewport).toEqual({ width: w, height: 900 })
         await expectJsonBaseline(
@@ -81,7 +87,7 @@ test.describe('T-739 geometry sweep', () => {
         id === 'search' ? ' (Q-088 overflow at 501 and 320)' : ''
       }, overflowing elements = B0`, async ({ page, p2Env }) => {
         await load(page, path, w)
-        const o = await page.evaluate(overflowCensus)
+        const o = await page.evaluate(overflowCensus, { units: UNITS })
         expect(o.clientWidth).toBe(w)
         expect(o.scrollWidth).toBe(docWidth)
         if (docWidth === w) expect(o.elements).toEqual([])
