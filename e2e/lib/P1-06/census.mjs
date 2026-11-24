@@ -381,11 +381,12 @@ export function styleCensus({ exclude, origins, units = [], antdAttrs = [] }) {
 }
 
 // T-739 c1: geometry census, one line per element: `<path> <display> <visibility> <x> <y> <width> <height>`
-// (getBoundingClientRect at scroll position 0, 0: document coordinates)
-export function geometryCensus() {
+// (getBoundingClientRect at scroll position 0, 0: document coordinates). With `units` the replaced-unit keys
+// and the wrapper rule of the head of this file apply (a wrapper has no box: display: contents, 0 0 0 0).
+export function geometryCensus({ units = [] } = {}) {
   const h = window.__p106
   const elements = []
-  for (const [el, path] of h.walk()) {
+  for (const [el, path] of h.walk(null, { units })) {
     const r = el.getBoundingClientRect()
     const cs = getComputedStyle(el)
     elements.push(
@@ -406,12 +407,12 @@ export function geometryCensus() {
 }
 
 // T-739 c2: elements whose box reaches past the right edge of the viewport (the cause of a horizontal
-// overflow), rendered ones only, with their right edge
-export function overflowCensus() {
+// overflow), rendered ones only, with their right edge; `units` as in geometryCensus
+export function overflowCensus({ units = [] } = {}) {
   const h = window.__p106
   const W = document.documentElement.clientWidth
   const out = []
-  for (const [el, path] of h.walk()) {
+  for (const [el, path] of h.walk(null, { units })) {
     const r = el.getBoundingClientRect()
     if (r.width === 0 && r.height === 0) continue
     if (r.right > W) out.push(`${path} ${r.right}`)

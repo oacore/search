@@ -7,7 +7,9 @@
 // c2 each state equals the package capture at 0 px: the copy (W0.5, W5), each port (7.1) and each antd
 //    unit (7.2) were compared with the same files. The captures were recorded with IMPL=design (the
 //    installed package) and are frozen since 7.F, which retired the package run (80 §5 item 1): nothing
-//    records them;
+//    records them. Since 2026-11-24, 67 of the 76 files are IMPL=antd captures on macOS 27.2.1 (written
+//    with --update-snapshots=all after the OS update; the antd output equalled the package captures at 0 px
+//    on the previous macOS), docs/upgrade/records/phase7-lean.md §7;
 // c3 the DU-08 edge states: 0, 1, 11 options, a long option, an empty query (menu open, both widths).
 // DU-09 since 7.1.12: the client build resolves the vendored header.js to the port (next.config.js), so
 // the package captures du-09-bar-* were taken with the port's code on the client; DU-09's evidence is the
