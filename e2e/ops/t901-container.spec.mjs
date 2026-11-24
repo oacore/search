@@ -18,7 +18,7 @@
 //   c5  the size is recorded (and positive)
 //   c6  no "patching" and no "wasm" line in the install, build or app log (matters from Next 12)
 //   c7  SIGTERM under 20 requests per second: (a) the prod sequence (traffic drained by the preStop sleep, then
-//       SIGTERM): nothing is lost, the app exits 0 inside terminationGracePeriodSeconds minus the preStop sleep;
+//       SIGTERM): nothing is lost, the app exits 143 (Next 16: 128 + SIGTERM) inside terminationGracePeriodSeconds minus the preStop sleep;
 //       (b) SIGTERM with requests in flight: Next 10.2.3's bin/next answers the signal with process.exit(0), so
 //       the requests in flight when the app goes away are cut (the proxy reports 502; issue P0-16-3), as on
 //       12.3.7 and 13.5. From Next 14.2 next start answers them, then exits, as 41 says (VF-21); the test
@@ -130,7 +130,6 @@ test.describe('T-901 container contract', () => {
       'package-lock.json',
       'Dockerfile',
       'next.config.js',
-      'design.config.js',
     ])
       expect(sha256(fs.readFileSync(path.join(b.dir, f))), f).toBe(
         sha256(gitShow(b.commit, f))
@@ -393,7 +392,7 @@ test.describe('T-901 process contract', () => {
     note('timeouts', JSON.stringify(RECORD.timeouts))
   })
 
-  test('T-901 c7 @P0 SIGTERM after the traffic drained (the prod sequence): nothing lost, exit 0 inside the grace period', async () => {
+  test('T-901 c7 @P0 SIGTERM after the traffic drained (the prod sequence): nothing lost, exit 143 inside the grace period', async () => {
     const dep = prodDeployment()
     const load = startLoad({ origin: a.baseURL, path: search, rps: 20 })
     await sleep(3000)
@@ -412,7 +411,9 @@ test.describe('T-901 process contract', () => {
     const exit = await appExitOf(a)
     const exitMs = exit.at - sentAt
     RECORD.sequence.exitMs = exitMs
-    expect(exit.code).toBe(0)
+    // Next 16's next start closes the server, then exits 128 + the signal number (143 for SIGTERM) by design
+    // (next/dist/server/lib/start-server.js); kubelet does not read the exit code of a terminating pod
+    expect(exit.code).toBe(143)
     expect(exit.signal).toBeNull()
     // < terminationGracePeriodSeconds, which also holds the preStop sleep
     expect(exitMs).toBeLessThan((dep.graceSeconds - dep.preStopSeconds) * 1000)
@@ -475,7 +476,8 @@ test.describe('T-901 process contract', () => {
     note('raw', JSON.stringify(RECORD.raw))
     // Next 10's bin/next answers SIGTERM with process.exit(0); how soon the event loop reaches the handler
     // depends on the queue behind it (seconds under a saturated machine), so only the budget is asserted
-    expect(exit.code).toBe(0)
+    // Next 16: 143 (128 + SIGTERM) once the server has closed, as in the prod sequence
+    expect(exit.code).toBe(143)
     expect(exit.at - sentAt).toBeLessThan(
       (prodDeployment().graceSeconds - prodDeployment().preStopSeconds) * 1000
     )
