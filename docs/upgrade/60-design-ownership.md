@@ -130,7 +130,7 @@ T-417 (DOM, behaviour) and T-802 (pixels) assert each row: on the package (by W0
 | 6 | 06 | Overlay z 1030 (`modal.css:9,20`) < header 10000 (`header/styles.css:6`); `FocusLock returnFocus` (`modal.jsx:78`); overflow `hidden`→`unset` (`:69-71`); Esc only with focus inside (`:47`); duplicate aria-label check; mount = open; first-render `onClose` | `modules/modal/` | Q-085, Q-068 |
 | 7 | 17 | Popup while `essential_cookies_allowed` is absent, only if `typeof window !== 'undefined'` | `elements/cookies/cookies.jsx:11-13,31-36` | Q-070, Q-051 |
 | 8 | 04 | `tag` reaches the root (nested anchors) | `elements/card/card.jsx:10` | Q-072 |
-| 9 | 22 | Hooks before the early return at `:29` (React #310) | `elements/expandable-list/expandable-list.jsx:14-29` | Q-047, Q-074 |
+| 9 | 22 | Hooks before the early return at `:29` (React #310); fixed in the port on 2026-11-24 (owner request, Q-074 b): the `useCallback` runs before the early return | `elements/expandable-list/expandable-list.jsx:14-29` | Q-047, Q-074 |
 | 10 | 16 | `useState` + `useEffect` per provider in `.map`; one browser GET `/data-providers/{id}/logo` each (E22) | `modules/search-result/search-result.jsx:84-110,140-143` | Q-090 |
 | 11 | 15 | `setActiveBox(items[0].value)` (throws if empty); `fieldset.css:44` → `(max-width: 767px)` (V38) | `elements/fieldset/index.jsx:11-12` | Q-068, R-009 |
 | 12 | 11 | Trigger `'mouseenter focus'` unless `visible` | `modules/popover/popover.jsx:37` | R-056 |
