@@ -9940,6 +9940,7 @@
   step: '7.F.4'
   signedOffBy: 'SIGNED: owner, 2026-11-20 (decided by the work session under the owner''s lean direction, 2026-11-20)'
   date: '2026-11-20'
+  withdrawn: 'superseded by AD-907: the Q-074 (b) fix moves the ExpandableList useCallback above its early return, so its rules-of-hooks directive goes (74 in 53), 2026-11-24'
 - id: AD-901
   kind: product
   test: T-601
@@ -10007,3 +10008,14 @@
   step: '7.F.6f'
   signedOffBy: 'SIGNED: owner, 2026-11-21 (decided by the work session under the owner''s lean direction, 2026-11-20)'
   date: '2026-11-21'
+- id: AD-907
+  kind: product
+  test: T-001
+  key: "c1 inline directives: count and INLINE_DISABLES"
+  from: "75 directives in 53 application files (AD-900)"
+  to: "74 directives in 53 application files: AD-900's 75 in 53 less the row components/common/expandable-list/index.tsx react-hooks/rules-of-hooks 1"
+  reason: "T-001 c1. Owner request of 2026-11-24 (fix the production crash Q-074 (b)): ExpandableList called useCallback after its early return, so a mounted list that grew past 4 children threw React #310 and the works page went blank. The hook now runs before the early return, the rules-of-hooks directive became unused (reportUnusedDisableDirectives is an error) and is removed; the file keeps its no-unused-vars directive. ESLint and Stylelint findings stay 18 + 12. Supersedes AD-900. Visitor effect: the works page with a work DOI and 4 or more distinct output DOIs renders (T-730 q074b)."
+  ref: [Q-074, Q-047, R-033, OD-31]
+  step: 'Q-074b'
+  signedOffBy: 'SIGNED: owner, 2026-11-24 (owner request in the work session: fix on this branch)'
+  date: '2026-11-24'
