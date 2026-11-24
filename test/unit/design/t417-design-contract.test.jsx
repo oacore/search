@@ -2135,7 +2135,7 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       view.unmount()
     })
 
-    test('T-417 c1 @P0 row 9 Q-047: ExpandableList calls useCallback after its early return, so crossing 4 children on a mounted list crashes (React #310)', async () => {
+    test('T-417 c1 @P0 row 9 Q-074(b) fixed: a mounted ExpandableList that crosses 4 children rerenders without a hooks-order error (no React #310)', async () => {
       const items = (n) =>
         Array.from({ length: n }, (_, i) => (
           <I.ExpandableList.Item key={i}>{`Item ${i}`}</I.ExpandableList.Item>
@@ -2145,24 +2145,32 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
           <I.ExpandableList aria-label="list">{items(n)}</I.ExpandableList>
         </Boundary>
       )
+      const hidden = () =>
+        Array.from(document.querySelectorAll('li')).map((li) =>
+          /expandable-list-hide-/.test(li.getAttribute('class') || '')
+        )
       const logs = expectConsole()
       try {
+        // 4 -> 5: the list grows past 4 on a mounted instance
         const view = await mount(<List n={4} />)
         expect(screen.queryByRole('button')).toBeNull()
         await act(async () => {
           view.rerender(<List n={5} />)
         })
-        expect(screen.getByTestId('boundary').textContent).toBe(
-          'Rendered more hooks than during the previous render.'
-        )
+        expect(screen.queryByTestId('boundary')).toBeNull()
+        expect(screen.getByTitle('Show more').textContent).toBe('+3\u00a0more')
+        expect(hidden()).toEqual([false, false, false, true, true, true])
         view.unmount()
+        // 6 -> 3: the list shrinks to 4 or fewer on a mounted instance
         const back = await mount(<List n={6} />)
         await act(async () => {
           back.rerender(<List n={3} />)
         })
-        expect(screen.getByTestId('boundary').textContent).toBe(
-          'Rendered fewer hooks than expected. This may be caused by an accidental early return statement.'
-        )
+        expect(screen.queryByTestId('boundary')).toBeNull()
+        expect(screen.queryByRole('button')).toBeNull()
+        expect(hidden()).toEqual([false, false, false])
+        back.unmount()
+        expect(logs.lines).toEqual([])
       } finally {
         logs.restore()
       }

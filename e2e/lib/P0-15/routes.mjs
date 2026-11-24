@@ -2,7 +2,7 @@
 // c2, c4: gateway-faithful proxy, `/display/<id>/` through it; the local-only pages through the allow-all
 // proxy, Q-005) plus the other page fixtures of 41 §2.6 that load cleanly, as the P0-09 and P0-12 tables list
 // them today (e2e/lib/P0-09/routes.mjs, e2e/lib/P0-12/routes.mjs, 2026-10-20). Left out on purpose: the
-// Q-074 blank pages, works 1004 (S-4 payload, T-602's sandboxed context), works 1007 / outputs 2006 (recommender
+// Q-074 blank pages (and the fixed Q-074 (b) page, which T-730 pins), works 1004 (S-4 payload, T-602's sandboxed context), works 1007 / outputs 2006 (recommender
 // 404) and every non-200 route. A client error on any of them reports to Sentry, whose test-DSN host the CSP
 // blocks (Q-096): T-730 and the T-720 control own that violation, the sweep must stay at zero.
 export const SEARCH_ID = 'fafad9968b7cd268c5fd64342bf88a26' // searchId of the recorded climate page 1

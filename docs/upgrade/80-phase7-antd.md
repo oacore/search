@@ -120,7 +120,7 @@ Scope: DUs with 60 §3 disposition "antd restyle" or "antd composite", then owne
 | Collapsed header search per route | V23; T-727 |
 | First provider-page search swallowed | Q-079; T-715, T-735 |
 | Header blur submits only below 500 px on `/data-providers/` | Q-084; T-714 |
-| Hook-order quirks (ExpandableList #310, SearchResult hooks in `.map`) | Q-047, Q-090; T-417 |
+| Hook-order quirks (ExpandableList #310, fixed 2026-11-24 (Q-074 b); SearchResult hooks in `.map`) | Q-047, Q-090; T-417 |
 | SSR "Not a member yet" first paint, then flip | Q-087; T-412, T-734, V36 |
 | Consent keyed on `essential_cookies_allowed` | Q-070; T-416, T-740 |
 | `pointer-events:none` traps keyboard-reachable | Q-083; T-736 |

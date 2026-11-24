@@ -94,7 +94,8 @@ export const routeById = (id) => {
 export const changeTargetOf = (route) =>
   route.path === '/outputs/update/' ? '/data-providers/86/' : '/outputs/update/'
 
-// T-730: the Q-074 blank-page fixtures (41 §2.6; scenarios q074a-e)
+// T-730: the Q-074 blank-page fixtures (41 §2.6; scenarios q074a, q074c-e). Q-074 (b) is fixed (ExpandableList
+// calls its useCallback before the early return): the page renders, see Q074B_FIXED
 export const Q074 = [
   {
     id: 'q074a',
@@ -105,16 +106,6 @@ export const Q074 = [
     ssrMarker: 'Mandatory due diligence laws and climate change litigation',
     signature:
       "TypeError: Cannot read properties of null (reading 'toLowerCase')",
-  },
-  {
-    id: 'q074b',
-    clause: 'Q-074 c2 (b)',
-    path: '/works/7402/',
-    fixture: 'q074b',
-    what: 'work DOI + 4 distinct output DOIs (React #310)',
-    ssrMarker: 'Mandatory due diligence laws and climate change litigation',
-    signature:
-      'Error: Minified React error #310; visit https://react.dev/errors/310 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.',
   },
   {
     id: 'q074c',
@@ -146,3 +137,23 @@ export const Q074 = [
     signature: "TypeError: Cannot read properties of undefined (reading 'y')",
   },
 ]
+
+// T-730: Q-074 (b), fixed on 2026-11-24 (owner request). Work 7402 has its own DOI and four outputs with four other
+// distinct DOIs: the DOI list grows from 0 to 5 items after hydration and used to crash with React #310. Now the
+// page renders: the first 2 DOIs, the "+3 more" button, the other 3 hidden
+export const Q074B_FIXED = {
+  id: 'q074b',
+  clause: 'Q-074 c2 (b), fixed',
+  path: '/works/7402/',
+  fixture: 'q074b',
+  what: 'work DOI + 4 distinct output DOIs',
+  ssrMarker: 'Mandatory due diligence laws and climate change litigation',
+  dois: [
+    'DOI: 10.1111/REGO.12518',
+    'DOI: 10.1111/Q074B.1',
+    'DOI: 10.1111/Q074B.2',
+    'DOI: 10.1111/Q074B.3',
+    'DOI: 10.1111/Q074B.4',
+  ],
+  more: '+3\u00a0more',
+}

@@ -1,8 +1,9 @@
 // DU-22 ExpandableList, ported from @oacore/design src/elements/
 // expandable-list/expandable-list.jsx (bbc35a0; no vendor/CHANGES.md row).
-// The useCallback after the early return is kept (60 §6 row 9, Q-047, Q-074):
-// a mounted list that crosses 4 children crashes with React #310. The show-more
-// button is the DU-03 antd Button (7.2.DU-03)
+// The package calls useCallback after the early return (60 §6 row 9, Q-047):
+// a mounted list that crossed 4 children crashed with React #310 (Q-074 b).
+// Here the hook runs before the early return. The show-more button is the
+// DU-03 antd Button (7.2.DU-03)
 import React, { useState, useEffect, useRef, useCallback } from 'react'
 
 import expandableListClassNames from './class-names'
@@ -31,6 +32,10 @@ const ExpandableList = ({ children, className, ...htmlProps }: any) => {
     }
   }, [isExpanded])
 
+  const handleButtonClick = useCallback(() => {
+    if (!isExpanded) setIsExpanded(true)
+  }, [isExpanded])
+
   const childrenArray: any[] = React.Children.toArray(children)
 
   if (childrenArray.length <= 4) {
@@ -45,12 +50,6 @@ const ExpandableList = ({ children, className, ...htmlProps }: any) => {
       </ol>
     )
   }
-
-  // the package calls this hook after the early return (Q-047)
-  // eslint-disable-next-line react-hooks/rules-of-hooks
-  const handleButtonClick = useCallback(() => {
-    if (!isExpanded) setIsExpanded(true)
-  }, [isExpanded])
 
   return (
     <ol

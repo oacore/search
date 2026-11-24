@@ -1,4 +1,4 @@
-// T-730 (41, J24; R-058): the Q-074 (a)-(e) blank pages. Per fixture: the SSR HTML is intact (200, #__next
+// T-730 (41, J24; R-058): the Q-074 (a), (c)-(e) blank pages. Per fixture: the SSR HTML is intact (200, #__next
 // rendered, __NEXT_DATA__ present), the hydrated page ends with an empty #__next (Q-010: the ErrorBoundary of
 // pages/_app.jsx has no fallback), and the error signature is pinned exactly: React 17 reports the render
 // error through console.error (the boundary catches it, so no `pageerror` and no window `error`), and the one
@@ -6,9 +6,12 @@
 // o0.ingest.sentry.io; Q-096, R-026), which prints two more console errors and one securitypolicyviolation;
 // no Sentry request leaves the page. The guard's console and csp checks are declared expected (guard-expect)
 // and asserted here exactly.
+// Q-074 (b) is fixed (2026-11-24): ExpandableList calls its useCallback before the early return, so the works
+// page whose DOI list grows past 4 after hydration renders, with no console error, no CSP violation and no
+// Sentry report.
 import { test as base, expect } from '../fixtures/guard.mjs'
 import { p012Fixtures } from '../lib/P0-12/fixtures.mjs'
-import { Q074 } from '../lib/P0-12/routes.mjs'
+import { Q074, Q074B_FIXED } from '../lib/P0-12/routes.mjs'
 import {
   firstLine,
   pageConsole,
@@ -99,3 +102,60 @@ for (const q of Q074)
     expect(guardLog.unexpected).toEqual([])
     expect(guardLog.badResponses).toEqual([])
   })
+
+test(`T-730 @P0 ${Q074B_FIXED.id} ${Q074B_FIXED.path}: ${Q074B_FIXED.what}: the page renders, 2 DOIs and "+3 more", no error (${Q074B_FIXED.clause})`, async ({
+  page,
+  request,
+  p2Env,
+  guardLog,
+}) => {
+  const q = Q074B_FIXED
+  // SSR HTML intact (through the gateway-faithful proxy)
+  const raw = await request.get(`${p2Env.baseURL}${q.path}`)
+  expect(raw.status()).toBe(200)
+  const ssr = ssrNextMarkup(await raw.text())
+  expect(ssr).not.toBeNull()
+  expect(ssr).toContain(q.ssrMarker)
+
+  const tracker = trackRequests(page)
+  const res = await page.goto(q.path)
+  expect(res.status()).toBe(200)
+  await settle(page, tracker)
+
+  // the hydrated page keeps its content and shows the grown DOI list
+  expect(await nextInner(page)).toContain(q.ssrMarker)
+  // the DOI list: the ol of the li[itemprop=doi] items (the ids repeat, Q-074 does not touch them)
+  const items = page
+    .locator('ol', { has: page.locator('li[itemprop="doi"]') })
+    .locator(':scope > li')
+  await expect(items).toHaveCount(q.dois.length + 1)
+  const rows = await items.evaluateAll((lis) =>
+    lis.map((li) => [
+      li.textContent,
+      /expandable-list-hide-/.test(li.getAttribute('class') || ''),
+    ])
+  )
+  expect(rows).toEqual([
+    [q.dois[0], false],
+    [q.dois[1], false],
+    [q.more, false],
+    [q.dois[2], true],
+    [q.dois[3], true],
+    [q.dois[4], true],
+  ])
+  // the authors lists have show-more buttons of their own: the one of the DOI list
+  await expect(items.nth(2).getByTitle('Show more')).toBeVisible()
+
+  // no render error, so no console error, no CSP violation and no Sentry report
+  expect(guardLog.pageErrors.map((e) => e.message)).toEqual([])
+  expect(guardLog.windowErrors.map((e) => e.message)).toEqual([])
+  expect(
+    pageConsole(guardLog)
+      .filter((c) => c.type === 'error')
+      .map((c) => firstLine(c.text))
+  ).toEqual([])
+  expect(guardLog.csp).toEqual([])
+  expect(guardLog.sentry).toEqual([])
+  expect(guardLog.unexpected).toEqual([])
+  expect(guardLog.badResponses).toEqual([])
+})

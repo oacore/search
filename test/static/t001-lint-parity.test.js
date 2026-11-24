@@ -197,11 +197,6 @@ const INLINE_DISABLES = [
     1,
   ],
   [
-    'components/common/expandable-list/index.tsx',
-    'react-hooks/rules-of-hooks',
-    1,
-  ],
-  [
     'components/common/histoslider/histogram.tsx',
     'react/require-default-props',
     1,
@@ -685,14 +680,14 @@ describe('T-001 @P0 lint parity', () => {
     expect(report.outside).toEqual([])
   })
 
-  test('T-001 c1 @P0 75 inline eslint-disable directives in 53 application files', () => {
+  test('T-001 c1 @P0 74 inline eslint-disable directives in 53 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(75) // AD-900
+    expect(scan.comments).toBe(74) // AD-907
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    expect(report.disables.total).toBe(75) // AD-900
+    expect(report.disables.total).toBe(74) // AD-907
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(53) // AD-900
+    expect(report.disables.files).toBe(53) // AD-907
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })
