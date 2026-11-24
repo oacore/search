@@ -101,7 +101,9 @@ Accepted reds: T-004 c6 (above); `typecheck`/`typecheck:7` 152 errors from `tsco
 | T-417                     | —                       | 111/111 (`antd`)    |
 | lint (eslint / stylelint) | 18 / 12                 | 18 / 12             |
 
-Re-baseline after the macOS 27.2.1 update (2026-11-24, on `ff942572`): T-801 456 PNGs, T-802 67 PNGs (antd captures, `--update-snapshots=all`; the frozen package captures could not be retaken), T-739 11 geometry JSON; two clean captures byte-identical; proof: `ca8389b5` (default + harness builds) passes T-801, T-805, T-739, T-738 429/429, T-802 76/76 and T-712 c2 5/5 at 0 px against the new files; on `ff942572` chromium 970/972 (T-606 c1, T-610 c3), visual 429/429, T-802 76/76, unit 1182/1182, static 86/87 (T-004 c6), T-901 8/10 (c1, c7).
+Re-baseline after the macOS 27.2.1 update (2026-11-24, on `ff942572`): T-801 456 PNGs, T-802 67 PNGs (antd captures, `--update-snapshots=all`; the frozen package captures could not be retaken, provenance in the spec header); two clean captures byte-identical; proof: `ca8389b5` (builds `a92edb15ce876014` default, `a90fa33038d17248` harness) passes the visual project 429/429 (`runs/rb2721-base-visual/report.json`), T-712 c2 5/5 (`runs/rb2721-base-t712`) and T-802 76/76 (`runs/rb2721-base-t802`) at 0 px against the new files; on `ff942572` chromium 970/972 (T-606 c1, T-610 c3), visual 429/429, T-802 76/76, unit 1182/1182, static 86/87 (T-004 c6), T-901 8/10 (c1, c7).
+
+T-739 DU-13 re-baseline (2026-11-24, product, not the OS): the 11 search geometry files differed only by DU-13's Avatar root (`display: contents`, 0 0 0 0) above each result logo; T-739 now passes the DU-13 entry of `replaced-units.json` to its censuses (records/7.2.md unit keys), so the wrapper is left out and the logo is keyed `<DU-13>/img[1]`; coordinates unchanged; two captures byte-identical; T-739 and T-805 84/84 on `ff942572`, and inside the 429/429 on `ca8389b5` above.
 
 Strict `npm ci --include=dev` and `npm ls --all` pass for the root and `e2e/`. Not run: WebKit, Firefox, fault patches, Docker ops tests.
 
