@@ -1,5 +1,6 @@
 // T-204 (41 C, R-019): the Search store, findings/03 §5.1 "Search" and
-// findings/06 §7.2 "Search CSV download". Q-043 (data-provider sort inverted)
+// findings/06 §7.2 "Search CSV download". Q-043 (data-provider sort; fixed:
+// "recent" pushes recency)
 // and the CSV flow (E3) on the recorded answers of scenario search-csv.
 // js-file-download is the harness factory spy (callable: api/search.js reads it
 // with require() and calls it).
@@ -84,7 +85,7 @@ describe('T-204 @P0 Search store', () => {
     ])
   })
 
-  test('T-204 @P0 Q-043 data-provider sort: both options push relevance, id is deleted, offset kept', () => {
+  test('T-204 @P0 Q-043 data-provider sort: recent pushes recency, relevance pushes relevance, id is deleted, offset kept', () => {
     const search = live(createSearchStore())
     const makeQuery = () => ({
       id: '5',
@@ -96,10 +97,10 @@ describe('T-204 @P0 Search store', () => {
 
     nextRouter.setRouter({ query })
     search.setActiveSortOptionData({ value: 'recent' }, '/data-providers/5')
-    // "recent" pushes sort=relevance
+    // "recent" pushes sort=recency (Q-043 fixed: it pushed relevance)
     expect(Router.push).toHaveBeenLastCalledWith({
       pathname: '/data-providers/5',
-      query: { q: 'climate', offset: '20', sort: 'relevance', page: 1 },
+      query: { q: 'climate', offset: '20', sort: 'recency', page: 1 },
     })
     // the router's own query object loses `id`
     expect('id' in Router.query).toBe(false)
@@ -121,7 +122,7 @@ describe('T-204 @P0 Search store', () => {
       { value: 'relevance', checked: true },
     ])
 
-    // any other pathname keeps `id` and still maps "recent" to relevance
+    // any other pathname keeps `id` and also maps "recent" to recency
     nextRouter.setRouter({ query: makeQuery() })
     search.setActiveSortOptionData({ value: 'recent' }, '/search')
     expect(Router.push).toHaveBeenLastCalledWith({
@@ -130,7 +131,7 @@ describe('T-204 @P0 Search store', () => {
         id: '5',
         q: 'climate',
         offset: '20',
-        sort: 'relevance',
+        sort: 'recency',
         page: 1,
       },
     })
@@ -142,7 +143,7 @@ describe('T-204 @P0 Search store', () => {
         id: '5',
         q: 'climate',
         offset: '20',
-        sort: 'relevance',
+        sort: 'recency',
         page: 1,
       },
     })

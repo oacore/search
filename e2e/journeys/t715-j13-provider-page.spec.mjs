@@ -2,16 +2,16 @@
 // Pins today's behaviour exactly, quirks included, on provider 8 (Birkbeck, 30,950 outputs, a multi-repository
 // member, starting billing) unless a step names another provider:
 //   - the loaded page: name, sub header, membership label, count, ten results, pager, meta box counts, map card;
-//   - the search box (Q-079): the first change of the box (blur or Enter) is swallowed by the `isInitialised`
-//     guard; the next one pushes `?q=thesis&offset=0`;
+//   - the search box (Q-079 fixed): the first change of the box (blur or Enter) pushes `?q=thesis&offset=0`;
+//     a blur of the empty box pushes nothing;
 //   - the pager (Q-044): Next, Previous (points at the current offset, so it re-pushes the same page), First,
 //     Last (offset = total, past the end: the API answers 400, the page shows the error text and the pager says
 //     "of a lot of"; its Next and Last point at NaN and are disabled); the disabled arrows carry
 //     `aria-disabled` and `pointer-events:none` (Q-083);
-//   - the sort (Q-043): "recent" and "relevance" both push `sort=relevance` and `page=1`, keep the offset and
-//     delete the route `id`; the box keeps the label of the option that was clicked until the data is back;
-//   - Q-049: the sort box of a provider without outputs and without accounts (no re-render after the first
-//     one) shows an empty label and opens an empty menu; the box of provider 8 has both options;
+//   - the sort (Q-043 fixed): "relevance" pushes `sort=relevance`, "recent" pushes `sort=recency`, both with
+//     `page=1`, keeping the offset and deleting the route `id`;
+//   - Q-049 fixed: the sort box shows the sort the page was rendered with and opens both options, also for a
+//     provider without outputs and without accounts (no re-render after the first one);
 //   - the map card (J13 "one marker"): the card map starts at the fixed view (centre 26.5, -43.1, zoom 2) of the
 //     small card, so a marker shows only for a provider inside it (4835 at 0/0), not for the UK providers.
 // The browser/server request counts of these actions are T-735 c2.
@@ -141,7 +141,7 @@ test.describe('T-715 @P1 J13 provider page', () => {
     await expect(page.locator('#map .leaflet-marker-icon')).toHaveCount(1)
   })
 
-  test('T-715 @P1 search (Q-079): the first change is swallowed, the second one pushes q=thesis&offset=0', async ({
+  test('T-715 @P1 search (Q-079 fixed): the first change pushes q=thesis&offset=0', async ({
     page,
     p2Env,
     resolver,
@@ -150,14 +150,14 @@ test.describe('T-715 @P1 J13 provider page', () => {
     const before = await providerView(page)
     const histFrom = (await entries(page, p2Env, 0)).length
     const box = searchBox(page)
-    // J13: type "thesis" and blur. The change is swallowed: no push, the page is as before, the box keeps the text
-    await box.fill('thesis')
+    // a blur of the empty box pushes nothing
+    await box.focus()
     await box.blur()
     await settle(page, tracker)
-    expect(await providerView(page)).toEqual({ ...before, input: 'thesis' })
+    expect(await providerView(page)).toEqual(before)
     expect(await entries(page, p2Env, histFrom)).toEqual([])
-    // the next blur (even without a new change) is the first one that counts
-    await box.focus()
+    // J13: type "thesis" and blur: the first change pushes
+    await box.fill('thesis')
     await box.blur()
     await urlIs(page, p2Env, '/data-providers/8/?q=thesis&offset=0')
     await settle(page, tracker)
@@ -262,7 +262,7 @@ test.describe('T-715 @P1 J13 provider page', () => {
     expect(guardLog.consoleErrors).toEqual([])
   })
 
-  test('T-715 @P1 sort (Q-043): "recent" and "relevance" both push sort=relevance, the offset stays', async ({
+  test('T-715 @P1 sort (Q-043 fixed): "relevance" pushes sort=relevance, "recent" pushes sort=recency, the offset stays', async ({
     page,
     p2Env,
     resolver,
@@ -273,20 +273,20 @@ test.describe('T-715 @P1 J13 provider page', () => {
     await urlIs(page, p2Env, '/data-providers/8/?offset=10')
     await settle(page, tracker)
 
-    // the box opens with both options; "recent" is the label, neither option is checked (the page was loaded
-    // with the default sort)
+    // the box opens with both options; the page was loaded with the default sort (recency): "recent" is the
+    // label and the checked option, unreachable by pointer (Q-083)
     await sortToggle(page).click()
     expect(await sortMenu(page)).toEqual({
       open: true,
       options: [
-        ['recent', false, 'auto'],
+        ['recent', true, 'none'],
         ['relevance', false, 'auto'],
       ],
     })
-    // choosing "recent" pushes sort=relevance (page=1 is added, the offset stays), and the relevance results show
+    // choosing "relevance" pushes sort=relevance (page=1 is added, the offset stays), and the relevance results show
     await page
       .locator('ul li p')
-      .filter({ hasText: /^recent$/ })
+      .filter({ hasText: /^relevance$/ })
       .click()
     await urlIs(
       page,
@@ -294,27 +294,12 @@ test.describe('T-715 @P1 J13 provider page', () => {
       '/data-providers/8/?offset=10&sort=relevance&page=1'
     )
     await settle(page, tracker)
-    const afterRecent = await providerView(page)
-    expect(afterRecent.results).toEqual(
-      resultsOf(resolver, E13('', 10, 'relevance'))
-    )
-    expect(afterRecent.stats).toEqual(['Showing 11-20 of 30,950'])
-    // the label still reads "recent", the option that was clicked
-    expect(afterRecent.sort).toEqual(['Sort by recent'])
-
-    // choosing "relevance" pushes the same URL (a replace) and the label follows
-    await sortToggle(page).click()
-    await page
-      .locator('ul li p')
-      .filter({ hasText: /^relevance$/ })
-      .click()
-    await settle(page, tracker)
     expect(await providerView(page)).toMatchObject({
       url: '/data-providers/8/?offset=10&sort=relevance&page=1',
       sort: ['Sort by relevance'],
+      stats: ['Showing 11-20 of 30,950'],
       results: resultsOf(resolver, E13('', 10, 'relevance')),
     })
-    // the active option is checked and unreachable by pointer (Q-083)
     await sortToggle(page).click()
     expect(await sortMenu(page)).toEqual({
       open: true,
@@ -323,10 +308,24 @@ test.describe('T-715 @P1 J13 provider page', () => {
         ['relevance', true, 'none'],
       ],
     })
+
+    // choosing "recent" pushes sort=recency and the recency results show again
+    await page
+      .locator('ul li p')
+      .filter({ hasText: /^recent$/ })
+      .click()
+    await urlIs(page, p2Env, '/data-providers/8/?offset=10&sort=recency&page=1')
+    await settle(page, tracker)
+    expect(await providerView(page)).toMatchObject({
+      url: '/data-providers/8/?offset=10&sort=recency&page=1',
+      sort: ['Sort by recent'],
+      stats: ['Showing 11-20 of 30,950'],
+      results: resultsOf(resolver, E13('', 10, 'recency')),
+    })
     expect(await entries(page, p2Env, histFrom)).toEqual([
       ['pushState', '/data-providers/8/?offset=10'],
       ['pushState', '/data-providers/8/?offset=10&sort=relevance&page=1'],
-      ['replaceState', '/data-providers/8/?offset=10&sort=relevance&page=1'],
+      ['pushState', '/data-providers/8/?offset=10&sort=recency&page=1'],
     ])
   })
 
@@ -351,21 +350,27 @@ test.describe('T-715 @P1 J13 provider page', () => {
     })
   })
 
-  test('T-715 @P1 Q-049: the sort box of a provider without outputs and accounts is empty', async ({
+  test('T-715 @P1 Q-049 fixed: the sort box of a provider without outputs and accounts shows both options', async ({
     page,
     p2Env,
   }) => {
     const { tracker } = await openProvider(page, p2Env, '/data-providers/3354/')
     await settle(page, tracker)
-    // the template is not an observer: the sort options set after the first render never reach the box
+    // the options come from the sort the page was rendered with, not from the store
     expect(await providerView(page)).toMatchObject({
       found: ['0 research outputs found'],
-      sort: ['Sort by'],
+      sort: ['Sort by recent'],
       notice: ['This data provider has not articles yet.'],
       stats: ['Showing 1-10 of 0'],
       member: 'Not a member yet',
     })
     await sortToggle(page).click()
-    expect(await sortMenu(page)).toEqual({ open: true, options: [] })
+    expect(await sortMenu(page)).toEqual({
+      open: true,
+      options: [
+        ['recent', true, 'none'],
+        ['relevance', false, 'auto'],
+      ],
+    })
   })
 })

@@ -8,17 +8,8 @@ const DataProviderOutputsSearch = ({
   ...restProps
 }: any) => {
   const [value, setValue] = useState(initQuery)
-  const [isInitialised, setIsInitialised] = useState(false)
 
   const handleOnChange = (data?: any) => {
-    // TODO: Consider this having in @oacore/design
-    // prevent firing callback in initialisation (we have the data prefetched
-    // on the server side already
-    if (!isInitialised) {
-      setIsInitialised(true)
-      return
-    }
-
     if (onQueryChanged != null) onQueryChanged(data.value)
   }
 
