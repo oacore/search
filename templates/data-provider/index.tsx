@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import React, { useEffect, useMemo, useState } from 'react'
 
 import arrowRight from './claim/images/modal/arrowRight.svg'
 import DataProviderOutputsSearch from './search'
@@ -79,6 +79,19 @@ const DataProviderTemplate = ({
     search.setQuery(data.query)
   }, [data.sort, data.results, data.query])
 
+  // the options of the Sort menu, from the sort the page was rendered with
+  // (the template does not subscribe to the store, so the menu cannot read
+  // the store's copy on the first render)
+  const activeSort = outputs?.sort === 'relevance' ? 'relevance' : 'recent'
+  const sortOptions = useMemo(
+    () =>
+      ['recent', 'relevance'].map((value) => ({
+        value,
+        checked: value === activeSort,
+      })),
+    [activeSort]
+  )
+
   const onHandleChangeSortOptions = (option?: any) => {
     search.setActiveSortOptionData(option, `/data-providers/${data.id}`)
   }
@@ -150,7 +163,7 @@ const DataProviderTemplate = ({
             {data.outputs.totalHits} research outputs found
           </span>
           <Sort
-            options={search.sortOptions}
+            options={sortOptions}
             onClick={onHandleChangeSortOptions}
             className={styles.sort}
           />
@@ -198,7 +211,9 @@ const DataProviderTemplate = ({
         {data?.metadata && (
           <MetaBox
             countMetadata={data.metadata.countMetadata}
-            countFullText={data.metadata.countFulltext}
+            countFullText={
+              data.metadata.countFullText ?? data.metadata.countFulltext
+            }
           />
         )}
         <MapCard

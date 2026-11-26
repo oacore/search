@@ -47,7 +47,7 @@ const useSearch = () => {
 
     // Because of trimming, the event could unintentionally fire with the same
     // query if a space was entered
-    if (q === url.searchParams.get('q')) return
+    if (q === (url.searchParams.get('q') ?? '')) return
 
     url.searchParams.set('q', q)
     url.searchParams.set('offset', 0 as any)

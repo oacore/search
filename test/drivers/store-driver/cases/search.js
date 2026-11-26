@@ -141,7 +141,7 @@ module.exports = ({ driver, server, http, HttpResponse }) => {
     probe.dispose()
   })
 
-  test('T-212 search c6 @P1 setActiveSortOption and setActiveSortOptionData push the route; the data-provider sort is inverted (Q-043)', () => {
+  test('T-212 search c6 @P1 setActiveSortOption and setActiveSortOptionData push the route; the data-provider sort maps recent to recency (Q-043 fixed)', () => {
     const push = jest.spyOn(Router, 'push')
     Router.query = { q: 'climate', id: '86', page: '3' }
     const search = driver.create()
@@ -162,7 +162,7 @@ module.exports = ({ driver, server, http, HttpResponse }) => {
       [
         {
           pathname: '/data-providers/86',
-          query: { q: 'climate', page: 1, sort: 'relevance' },
+          query: { q: 'climate', page: 1, sort: 'recency' },
         },
       ],
     ])

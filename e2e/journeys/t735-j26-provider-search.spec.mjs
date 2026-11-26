@@ -1,9 +1,9 @@
 // T-735 (41 H, J26, Q-079, Q-044, Q-043, R-018, R-039): provider page search, pager and sort as one journey on
 // provider 8, with the counts of 41 §2.2.
-//   c1  the journey step by step: the first change of the search box is swallowed, the second one pushes
-//       `?q=thesis&offset=0`; Back and Forward re-fetch the data (popstate, then Next's replaceState); Next adds 10
+//   c1  the journey step by step: the first change of the search box pushes `?q=thesis&offset=0` (Q-079 fixed);
+//       Back and Forward re-fetch the data (popstate, then Next's replaceState); Next adds 10
 //       to the offset; Previous points at the current offset (a push of the same URL is a replace, the data is
-//       fetched again); "recent" pushes `sort=relevance&page=1` and keeps the offset (Q-043); each step's URL,
+//       fetched again); "relevance" pushes `sort=relevance&page=1` and keeps the offset; each step's URL,
 //       stats, box text, sort label, results (the fixture of the step's E13 request), history entries and
 //       `_next/data` requests;
 //       (c1 carries @wire too: ten client navigations in a row, each of which a render that runs in another test
@@ -12,7 +12,7 @@
 //       server asks E11, E12, E13 (and E18, un-awaited, on a document load only); the browser asks E18 twice on
 //       load (provider with accounts) and once for a provider without, and every client navigation costs one
 //       `_next/data` request, one server E11/E12/E13 triple and three more E18 (ClaimCard re-renders, Q-087). The
-//       swallowed change costs nothing. The wire tests read the SSR stub's log of their own steps, so they run
+//       wire tests read the SSR stub's log of their own steps, so they run
 //       in the serial wire project.
 // Fixtures: provider-8 (+ req-P1-05: thesis, offset 10, relevance at offset 10), provider-3354.
 import { test, expect } from '../lib/P1-05/fixtures.mjs'
@@ -58,7 +58,6 @@ const SERVER = (q, offset, sort) => [
 
 // per step: the E13 request the page shows, and the labels
 const SHOWN = {
-  swallowed: ['', 0, 'recency'],
   search: ['thesis', 0, 'recency'],
   back1: ['', 0, 'recency'],
   forward1: ['thesis', 0, 'recency'],
@@ -72,7 +71,6 @@ const SHOWN = {
 const STATS = (offset) =>
   offset === 0 ? 'Showing 1-10 of 30,950' : 'Showing 11-20 of 30,950'
 const URLS = {
-  swallowed: P,
   search: `${P}?q=thesis&offset=0`,
   back1: P,
   forward1: `${P}?q=thesis&offset=0`,
@@ -85,7 +83,6 @@ const URLS = {
 }
 // the history entries of each step: [method, url]
 const HISTORY = {
-  swallowed: [],
   search: [['pushState', URLS.search]],
   back1: [
     ['popstate', P],
@@ -111,9 +108,8 @@ const HISTORY = {
     ['replaceState', P],
   ],
 }
-// the `_next/data` URL of each step (one per step, none for the swallowed change)
+// the `_next/data` URL of each step (one per step)
 const NEXT_DATA = {
-  swallowed: [],
   search: [DATA('q=thesis&offset=0&')],
   back1: [DATA('')],
   forward1: [DATA('q=thesis&offset=0&')],
@@ -139,7 +135,7 @@ const pick = (v) => ({
 test.describe('T-735 @P1 J26 provider search, pager, sort', () => {
   test.describe.configure({ timeout: TEST_TIMEOUT })
 
-  test('T-735 c1 @P1 @wire the journey: search is swallowed once, Previous keeps the offset, sort pushes relevance; Back and Forward re-fetch', async ({
+  test('T-735 c1 @P1 @wire the journey: the first search pushes, Previous keeps the offset, sort pushes relevance; Back and Forward re-fetch', async ({
     page,
     p2Env,
     resolver,
@@ -176,7 +172,8 @@ test.describe('T-735 @P1 J26 provider search, pager, sort', () => {
           url: URLS[label],
           stats: [STATS(offset)],
           input: 'thesis',
-          sort: ['Sort by recent'],
+          // the label follows the sort the page was rendered with (Q-049 fixed)
+          sort: [label === 'sort' ? 'Sort by relevance' : 'Sort by recent'],
           found: ['30950 research outputs found'],
           notice: [],
           results: resultsOf(resolver, E13(q, offset, sort)),
@@ -189,7 +186,7 @@ test.describe('T-735 @P1 J26 provider search, pager, sort', () => {
     expect(steps).toEqual(expected)
   })
 
-  test('T-735 c2 @P1 @wire the counts of the journey: E11, E12, E13 per render, one _next/data and three E18 per client navigation, nothing for the swallowed change', async ({
+  test('T-735 c2 @P1 @wire the counts of the journey: E11, E12, E13 per render, one _next/data and three E18 per client navigation', async ({
     page,
     p2Env,
   }) => {
@@ -234,18 +231,15 @@ test.describe('T-735 @P1 J26 provider search, pager, sort', () => {
     }
     for (const label of Object.keys(SHOWN)) {
       const [q, offset, sort] = SHOWN[label]
-      expected[label] =
-        label === 'swallowed'
-          ? { server: [], browser: [] }
-          : {
-              server: SERVER(q, offset, sort),
-              browser: [
-                account,
-                account,
-                account,
-                ['next-data', 'GET', NEXT_DATA[label][0], 200],
-              ].sort(sortKey),
-            }
+      expected[label] = {
+        server: SERVER(q, offset, sort),
+        browser: [
+          account,
+          account,
+          account,
+          ['next-data', 'GET', NEXT_DATA[label][0], 200],
+        ].sort(sortKey),
+      }
     }
     expect(steps).toEqual(expected)
   })

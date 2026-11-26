@@ -5,11 +5,12 @@
 // c1 search page: choosing an option pushes `/search` with the current query
 //    object, the chosen `sort` and `page: 1`; the options are filled by the
 //    observer template (R-039).
-// c2 data-provider page: both options push `sort=relevance` (Q-043), the
-//    router query loses `id` and keeps `offset`.
-// c3 Q-049: the data-provider template is not an observer, so the options the
-//    effect stores after the first render are not shown until something else
-//    re-renders it: the menu is empty.
+// c2 data-provider page: "recent" pushes `sort=recency`, "relevance" pushes
+//    `sort=relevance` (Q-043 fixed: both pushed relevance), the router query
+//    loses `id` and keeps `offset`.
+// c3 Q-049 fixed: the data-provider template builds the options from the sort
+//    it was rendered with, so the menu is filled on the first render and shows
+//    that sort, whatever the store holds.
 import React from 'react'
 import routerMock, { setRouter } from 'next/router'
 
@@ -256,6 +257,8 @@ describe('T-408 @P1 Sort', () => {
       accounts,
       query = PROVIDER_QUERY,
       prepare,
+      renderedSort,
+      metadata,
     } = {}) => {
       if (accounts !== undefined)
         server.use(http.get(E18_86, () => HttpResponse.json(accounts)))
@@ -264,6 +267,8 @@ describe('T-408 @P1 Sort', () => {
         params: { id: '86' },
         query: { q: '', offset: 0 },
       })
+      if (renderedSort) props.data.outputs.sort = renderedSort
+      if (metadata) props.data.metadata = metadata
       started = 0
       answered = 0
       // Router.query is the object the store edits in place
@@ -287,18 +292,18 @@ describe('T-408 @P1 Sort', () => {
       return { ...view, store, props, routerQuery }
     }
 
-    test('T-408 c2 @P1 both options push sort=relevance (Q-043), id is removed from the router query, offset is kept', async () => {
+    test('T-408 c2 @P1 recent pushes sort=recency, relevance pushes sort=relevance (Q-043 fixed), id is removed from the router query, offset is kept', async () => {
       const { container, routerQuery, store } = await mountProvider()
       const user = userEvent.setup()
 
-      // "recent" pushes relevance
+      // "recent" pushes recency
       await user.click(sortBox())
       expect(menuValues(container)).toEqual(['recent', 'relevance'])
       await user.click(optionLabel(container, 'recent'))
       expect(router.push).toHaveBeenCalledTimes(1)
       expect(router.push).toHaveBeenLastCalledWith({
         pathname: '/data-providers/86',
-        query: { q: '', offset: '20', sort: 'relevance', page: 1 },
+        query: { q: '', offset: '20', sort: 'recency', page: 1 },
       })
       // the router's own query object lost `id` (it is edited in place)
       expect('id' in routerQuery).toBe(false)
@@ -311,7 +316,7 @@ describe('T-408 @P1 Sort', () => {
         ['relevance', false],
       ])
 
-      // "relevance" pushes relevance as well, with the same offset
+      // "relevance" pushes relevance, with the same offset
       await user.click(sortBox())
       await user.click(optionLabel(container, 'relevance'))
       expect(router.push).toHaveBeenCalledTimes(2)
@@ -341,46 +346,17 @@ describe('T-408 @P1 Sort', () => {
           offset: '40',
           limit: '10',
           t: 'x-1',
-          sort: 'relevance',
+          sort: 'recency',
           page: 1,
         },
       })
     })
 
-    test('T-408 c3 @P1 Q-049: nothing re-renders the non-observer template, so the menu is empty', async () => {
-      // no account, so the claim card has nothing to report back
-      const { container, store } = await mountProvider({ accounts: [] })
+    test('T-408 c3 @P1 Q-049 fixed: the menu is filled on the first render and shows the sort the page was rendered with', async () => {
+      // no account, so nothing else re-renders the template
+      const { container } = await mountProvider({ accounts: [] })
 
-      // the effect stored the options ...
-      expect(store.search.getState().sortOptions.map((o) => o.value)).toEqual([
-        'recent',
-        'relevance',
-      ])
-      // ... but the template rendered before it ran and was not told: the box
-      // has no active option and the opened menu has no entries
-      expect(activeLabel()).toBe('')
-      await userEvent.setup().click(sortBox())
-      expect(menu(container)).not.toBeNull()
-      expect(menuValues(container)).toEqual([])
-      expect(container.querySelectorAll('input[type="radio"]')).toHaveLength(0)
-    })
-
-    test('T-408 c3 @P1 Q-049 variant (R-039): arriving from /search?sort=recent the box keeps the option of the search page, though the store has none checked', async () => {
-      const { container, store } = await mountProvider({
-        accounts: [],
-        // the search page stored its options with "recent" checked
-        prepare: (fresh) => fresh.search.getState().setSortOptions('recent'),
-      })
-
-      // the provider's effect stored options without a checked one ...
-      expect(
-        store.search.getState().sortOptions.map((o) => [o.value, o.checked])
-      ).toEqual([
-        ['recent', false],
-        ['relevance', false],
-      ])
-      // ... but the template was not re-rendered, so the box still shows the
-      // option that was checked when it rendered, and so does the menu
+      // the gSSP default sort is recency: "recent" is the active option
       expect(activeLabel()).toBe('recent')
       await userEvent.setup().click(sortBox())
       expect(menuValues(container)).toEqual(['recent', 'relevance'])
@@ -388,7 +364,22 @@ describe('T-408 @P1 Sort', () => {
       expect(radio('relevance').checked).toBe(false)
     })
 
-    test('T-408 c3 @P1 Q-049: any other re-render (here the claim card finding accounts) fills the menu', async () => {
+    test('T-408 c3 @P1 Q-049 fixed: a page rendered with sort=relevance shows relevance, whatever the store holds (R-039)', async () => {
+      const { container } = await mountProvider({
+        accounts: [],
+        renderedSort: 'relevance',
+        // the search page stored its options with "recent" checked
+        prepare: (fresh) => fresh.search.getState().setSortOptions('recent'),
+      })
+
+      expect(activeLabel()).toBe('relevance')
+      await userEvent.setup().click(sortBox())
+      expect(menuValues(container)).toEqual(['recent', 'relevance'])
+      expect(radio('recent').checked).toBe(false)
+      expect(radio('relevance').checked).toBe(true)
+    })
+
+    test('T-408 c3 @P1 Q-049 fixed: a re-render (here the claim card finding accounts) keeps the same options', async () => {
       // the recorded answer lists 14 accounts of provider 86: the card sets a
       // state of the template, which re-renders it
       const { container } = await mountProvider()
@@ -396,10 +387,35 @@ describe('T-408 @P1 Sort', () => {
       expect(activeLabel()).toBe('recent')
       await userEvent.setup().click(sortBox())
       expect(menuValues(container)).toEqual(['recent', 'relevance'])
-      // data.sort does not exist on the provider props: no option is checked
-      // and the box falls back to the first one
-      expect(radio('recent').checked).toBe(false)
+      expect(radio('recent').checked).toBe(true)
       expect(radio('relevance').checked).toBe(false)
+    })
+
+    // not a sort test: it uses the same mount. The public API's stats answer
+    // `countFullText`; the recorded fixtures (an older API) answer
+    // `countFulltext`. The meta box reads either.
+    test('T-408 c4 @P1 the meta box reads countFullText (public API) and countFulltext (older API)', async () => {
+      const counts = () =>
+        [...document.querySelectorAll('h3, [class*="count"]')]
+          .map((e) => e.textContent)
+          .filter((t) => /^[\d,]+$/.test(t))
+      await mountProvider({
+        accounts: [],
+        metadata: { countMetadata: 31100, countFullText: 11255 },
+      })
+      expect(counts()).toEqual(['11,255', '31,100'])
+    })
+
+    test('T-408 c4 @P1 the meta box still reads countFulltext', async () => {
+      const counts = () =>
+        [...document.querySelectorAll('h3, [class*="count"]')]
+          .map((e) => e.textContent)
+          .filter((t) => /^[\d,]+$/.test(t))
+      await mountProvider({
+        accounts: [],
+        metadata: { countMetadata: 0, countFulltext: 11136 },
+      })
+      expect(counts()).toEqual(['11,136', '0'])
     })
   })
 })
