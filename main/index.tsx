@@ -1,29 +1,17 @@
-import React, { useEffect, useLayoutEffect, useState } from 'react'
+import React from 'react'
+// The cookie consent bar is core-ui's SiteCookiesPopup (@oacore/core-ui/site),
+// shared with the about site: "Learn more" goes to /cookies on the about site
+// (plain `a`; search has no /cookies page). It renders nothing on the server
+// and shows after hydration while essential_cookies_allowed is unset (Q-051).
+import { SiteCookiesPopup } from '@oacore/core-ui/site'
 
 import Head from './head'
+import styles from './cookies.module.css'
 
-import CookiesPopup from 'components/common/cookies'
 import { DesignProvider } from 'components/layout/design-provider'
 import Layout from 'modules/layout'
 import { useInitStore, StoreProvider } from 'store'
 import useAnalytics from 'hooks/use-analytics'
-
-// The popup shows on the first client render when the consent cookie is absent,
-// and never on the server (Q-051): it waits for the mount. A component of its
-// own, so that the rest of the page does not render again for it. In the
-// browser the flag is set by a layout effect, so the popup renders in the
-// hydration commit, before paint (React 18 runs a passive effect after paint);
-// on the server it stays a passive effect, which never runs there.
-const useMountEffect =
-  typeof window === 'undefined' ? useEffect : useLayoutEffect
-
-const CookiesAfterMount = () => {
-  const [mounted, setMounted] = useState(false)
-
-  useMountEffect(() => setMounted(true), [])
-
-  return mounted ? <CookiesPopup /> : null
-}
 
 const Main = ({ children, initialState, loading, isSearchPage }: any) => {
   const store = useInitStore(initialState)
@@ -37,7 +25,7 @@ const Main = ({ children, initialState, loading, isSearchPage }: any) => {
         <Layout isSearchPage={isSearchPage} loading={loading}>
           {children}
         </Layout>
-        <CookiesAfterMount />
+        <SiteCookiesPopup className={styles['cookies-popup']} />
       </DesignProvider>
     </StoreProvider>
   )

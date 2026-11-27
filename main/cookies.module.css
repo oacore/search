@@ -1,0 +1,12 @@
+/*
+ * core-ui's cookie consent bar (@oacore/core-ui/site, shared with the about site) in search:
+ * its padding follows the content column, and it keeps the stacking of search's own bar
+ * (z-index 5: under the filters bar, modals and the loading bar). The id selector part
+ * outranks the package's single-class rule whatever the stylesheet order.
+ */
+
+.cookies-popup[id='cookies-popup'] {
+  --site-cookies-padding-x: var(--page-padding-x);
+
+  z-index: 5;
+}

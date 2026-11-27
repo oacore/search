@@ -1,7 +1,10 @@
 // DU-09 search bar and useSearchBar, ported from @oacore/design
-// src/modules/header/search-bar.jsx (bbc35a0; no vendor/CHANGES.md row). Kept
-// as in the lib: searchBarProps spread after the computed changeOnBlur (60 §6
-// row 1, Q-084), useOutsideClick called only while isHidden (row 3, Q-047),
+// src/modules/header/search-bar.jsx (bbc35a0; no vendor/CHANGES.md row). The
+// header around it is core-ui's Header (@oacore/core-ui/site, shared with the
+// about site): modules/layout/app-bar.tsx passes this bar as its
+// `searchSlot`, so the bar renders no app-bar item of its own. Kept as in the
+// lib: searchBarProps spread after the computed changeOnBlur (60 §6 row 1,
+// Q-084), useOutsideClick called only while isHidden (row 3, Q-047),
 // the throttled suggestions (trailing call kept: throttle-debounce 5 defaults
 // to noTrailing false, as the lib's explicit false in 3) and the
 // displayName of SearchBarOrEmpty only. useDesignContext is the DU-10 port, so
@@ -14,7 +17,6 @@ import { HEADER_ACTIONS } from './context'
 import useOutsideClick from './hooks/use-outside-click'
 import useWindowSize from './hooks/use-window-size'
 
-import AppBar from 'components/layout/app-bar'
 import * as classNames from 'components/common/class-names/namespace'
 import Icon from 'components/common/icon'
 import Select from 'components/common/select'
@@ -126,58 +128,46 @@ const SearchBar = () => {
   // eslint-disable-next-line react-hooks/rules-of-hooks
   if (propsIsHidden) useOutsideClick(searchInputRef, onCloseSearchBar)
 
+  // one element either way: core-ui's slot wrapper gives its child the
+  // search field's maximum width
+  if (isHiddenSearchBar) {
+    return (
+      <div className={headerClassNames.searchBarItemIcon}>
+        <Button
+          className={headerClassNames.searchBarItemIconButton}
+          onClick={onToggleVisibleSearchBar}
+        >
+          <Icon src="#magnify" alt="Search icon" />
+        </Button>
+      </div>
+    )
+  }
+
   return (
-    <>
-      {!isHiddenSearchBar && (
-        <AppBar.Item
-          className={classNames.use(
-            headerClassNames.searchBarItem,
-            appBarItemClassName
-          )}
-          ref={searchInputRef}
-          {...restAppBarItemProps}
-        >
-          <Select
-            id="app-bar-search"
-            value={value}
-            variant="pure"
-            onChange={handleOnChange}
-            onInput={handleOnInput}
-            changeOnBlur={changeOnBlur || width! < 500}
-            className={classNames.use(headerClassNames.select, selectClassName)}
-            useAdvancedSearch={useAdvancedSearch}
-            appendText={useAdvancedSearch && 'How to search?'}
-            {...restSearchBarProps}
-          >
-            {suggestions.map((el) => (
-              <Select.Option
-                key={el.id}
-                id={el.id}
-                value={el.value}
-                icon={el.icon}
-              >
-                {el.value}
-              </Select.Option>
-            ))}
-          </Select>
-        </AppBar.Item>
-      )}
-      {isHiddenSearchBar && (
-        <AppBar.Item
-          className={classNames.use(
-            headerClassNames.searchBarItem,
-            headerClassNames.searchBarItemIcon
-          )}
-        >
-          <Button
-            className={headerClassNames.searchBarItemIconButton}
-            onClick={onToggleVisibleSearchBar}
-          >
-            <Icon src="#magnify" alt="Search icon" />
-          </Button>
-        </AppBar.Item>
-      )}
-    </>
+    <div
+      className={appBarItemClassName}
+      ref={searchInputRef as any}
+      {...restAppBarItemProps}
+    >
+      <Select
+        id="app-bar-search"
+        value={value}
+        variant="pure"
+        onChange={handleOnChange}
+        onInput={handleOnInput}
+        changeOnBlur={changeOnBlur || width! < 500}
+        className={classNames.use(headerClassNames.select, selectClassName)}
+        useAdvancedSearch={useAdvancedSearch}
+        appendText={useAdvancedSearch && 'How to search?'}
+        {...restSearchBarProps}
+      >
+        {suggestions.map((el) => (
+          <Select.Option key={el.id} id={el.id} value={el.value} icon={el.icon}>
+            {el.value}
+          </Select.Option>
+        ))}
+      </Select>
+    </div>
   )
 }
 

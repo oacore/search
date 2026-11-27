@@ -15,7 +15,6 @@ import * as Sentry from '@sentry/nextjs'
 
 import searchTheme, { searchWave } from '../styles/antd-theme'
 
-import CookiesProvider from 'components/common/cookies/cookies-provider'
 import useMarkAppHydrated from 'hooks/use-app-hydrated'
 import { getDataProviders, getMembers, getStatistics } from 'lib'
 import cachedStatistics from 'data/.statistics.json'
@@ -25,6 +24,10 @@ import 'leaflet.markercluster/dist/MarkerCluster.css'
 import 'leaflet.markercluster/dist/MarkerCluster.Default.css'
 import '../styles/global/index.css'
 import 'main/global.css'
+// core-ui's site chrome (header, footer, cookie bar; shared with the about
+// site) after search's globals: its :where() resets have the specificity of
+// search's bare element rules, so they must come later to win
+import '@oacore/core-ui/site/styles'
 
 process.on('unhandledRejection', (err: any) => {
   Sentry.captureException(err)
@@ -161,20 +164,18 @@ const App = ({
   return (
     <StyleProvider layer>
       <ConfigProvider theme={searchTheme} wave={searchWave}>
-        <CookiesProvider>
-          <ErrorBoundary loading={loading}>
-            <Main
-              isSearchPage={isSearchPage}
-              initialState={{
-                statistics,
-                dataProviders: pageProps?.initialState?.dataProviders,
-              }}
-              loading={loading}
-            >
-              <PageComponent {...pageProps} />
-            </Main>
-          </ErrorBoundary>
-        </CookiesProvider>
+        <ErrorBoundary loading={loading}>
+          <Main
+            isSearchPage={isSearchPage}
+            initialState={{
+              statistics,
+              dataProviders: pageProps?.initialState?.dataProviders,
+            }}
+            loading={loading}
+          >
+            <PageComponent {...pageProps} />
+          </Main>
+        </ErrorBoundary>
       </ConfigProvider>
     </StyleProvider>
   )

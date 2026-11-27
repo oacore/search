@@ -31,6 +31,11 @@ const ANTD_ES_PACKAGES = [
 
 const nextConfig = {
   trailingSlash: true,
+  // the site chrome (header, footer, cookie popup) comes from core-ui's
+  // `@oacore/core-ui/site` entry, shared with the about site. It ships ES
+  // modules only: both builds bundle it, so on the server its antd imports
+  // resolve as the app's do (one cssinjs cache, the app's StyleProvider)
+  transpilePackages: ['@oacore/core-ui'],
   env: envConfig,
   assetPrefix: helpers.getAssetsPath(''),
   // image imports stay URL strings (the image rule in webpack() below); Next's
@@ -209,6 +214,8 @@ const nextConfig = {
           /[\\/]node_modules[\\/]antd[\\/]/,
           /[\\/]node_modules[\\/]@ant-design[\\/]/,
           /[\\/]node_modules[\\/]@rc-component[\\/]/,
+          // core-ui's site entry ships ES2020 (optional chaining, `??`)
+          /[\\/]node_modules[\\/]@oacore[\\/]core-ui[\\/]/,
         ],
         use: {
           loader: path.join(__dirname, 'babel-syntax-loader.js'),
@@ -278,6 +285,21 @@ const nextConfig = {
           'es',
           'index.js'
         )
+      })
+      // core-ui's site entry (transpilePackages: bundled on the server)
+      // imports the antd and @ant-design/icons barrels, which the app itself
+      // never does: their ES builds too, so its Button and Typography share
+      // the app's cssinjs (aliased above) and only what it uses is kept
+      Object.assign(config.resolve.alias, {
+        'antd$': path.join(__dirname, 'node_modules', 'antd', 'es', 'index.js'),
+        '@ant-design/icons$': path.join(
+          __dirname,
+          'node_modules',
+          '@ant-design',
+          'icons',
+          'es',
+          'index.js'
+        ),
       })
       const bundled = new RegExp(
         `^(${ANTD_ES_PACKAGES.join('|')})(/|$)`.replace(/\//g, '\\/')
