@@ -221,12 +221,13 @@ function sourceImageImports(root = ROOT) {
 const LIBRARY_IMAGE_DIRS = ['node_modules/@oacore/core-ui/dist/site-assets']
 function libraryImageShas(root) {
   const shas = new Set()
-  for (const dir of LIBRARY_IMAGE_DIRS) {
-    const abs = path.join(root, dir)
-    if (!fs.existsSync(abs)) continue
-    for (const f of fs.readdirSync(abs))
-      shas.add(sha256(fs.readFileSync(path.join(abs, f))))
-  }
+  LIBRARY_IMAGE_DIRS.map((dir) => path.join(root, dir))
+    .filter((abs) => fs.existsSync(abs))
+    .forEach((abs) =>
+      fs
+        .readdirSync(abs)
+        .forEach((f) => shas.add(sha256(fs.readFileSync(path.join(abs, f)))))
+    )
   return shas
 }
 const IMAGE_LITERAL =

@@ -674,16 +674,17 @@ describe('T-001 @P0 lint parity', () => {
   })
 
   // 71 in 51 since the site chrome moved to core-ui (@oacore/core-ui/site):
-  // the three directives of the deleted header and app bar left with them
+  // the three directives of the deleted header and app bar left with them.
+  // AD-908 (draft, owner sign-off pending, supersedes AD-907):
+  // docs/upgrade/records/site-chrome-ad-drafts.yml
   test('T-001 c1 @P0 71 inline eslint-disable directives in 51 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(71) // AD-907, less the deleted header's 3
+    expect(scan.comments).toBe(71) // AD-908
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    // AD-907, less the deleted header's 3
-    expect(report.disables.total).toBe(71)
+    expect(report.disables.total).toBe(71) // AD-908
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(51) // AD-907, less 2 deleted files
+    expect(report.disables.files).toBe(51) // AD-908
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })

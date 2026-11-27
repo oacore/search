@@ -205,8 +205,9 @@ test.describe('T-601 @P0 route/status matrix', () => {
       maps.filter((m) => m.endsWith('.js.map')).length,
       maps.filter((m) => m.endsWith('.css.map')).length,
       // 32 since the site chrome comes from @oacore/core-ui/site: katex left _app for a chunk of its own (the old
-      // footer imported MathMarkdown) and the routes that render math share one more chunk
-    ]).toEqual([32, 8]) // AD-901
+      // footer imported MathMarkdown) and the routes that render math share one more chunk. AD-909
+      // (draft, owner sign-off pending: docs/upgrade/records/site-chrome-ad-drafts.yml), supersedes AD-901
+    ]).toEqual([32, 8]) // AD-909
     const rows = []
     for (const m of maps) {
       const asset = `/static/search/_next/static/${m.slice(0, -'.map'.length)}`

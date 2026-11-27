@@ -45,12 +45,44 @@ export async function useBox(page) {
   })
 }
 
-// > 0 once a laid-out sprite icon has a box, or when the page lays out none (the sprite readiness polls): since
-// the header comes from @oacore/core-ui/site its logo and icons are inline SVG, so pages without an icon of their
-// own (404, 500, error card, the update form) draw no <use>
+// Routes whose page lays out no sprite icon since the header comes from @oacore/core-ui/site: core-ui's Header
+// draws its logo, search and menu icons as inline SVG, so these pages (500, 404, error card, the update form, the
+// index page) have no <use> of their own. The pages of T-721's NO_SPRITE (e2e/journeys/t721-asset-4xx.spec.mjs)
+// plus the 404 at /works/ (T-801 V16, V16-pre, V23-none), as pathname + search of the page URL.
+export const NO_SPRITE_ROUTES = new Set([
+  '/search/?q=__status500',
+  '/outputs/update/',
+  '/static/search',
+  '/static/search/',
+  '/search/?q=x&page=0',
+  '/',
+  '/error-card/',
+  '/search/foo/',
+  '/works/',
+  '/works/4200/',
+])
+
+const routeOf = (url) => {
+  const u = new URL(url)
+  return `${u.pathname}${u.search}`
+}
+
+// the sprite readiness polls: > 0 once a laid-out sprite icon has a non-zero box. Only on a NO_SPRITE_ROUTES page,
+// and only while it lays out no <use> at all, is the wait skipped; every other page waits for its icons as before.
 export async function spriteIconsDrawn(page) {
   const b = await useBox(page)
-  return b.rendered === 0 ? 1 : b.nonZero
+  if (b.rendered === 0 && NO_SPRITE_ROUTES.has(routeOf(page.url()))) return 1
+  return b.nonZero
+}
+
+// the message of a sprite poll that timed out: the route and the counts, so a page that lost its icons is named
+const spriteMessage = (page) =>
+  `a <use> with a non-zero getBBox() on ${routeOf(page.url())} (not in NO_SPRITE_ROUTES)`
+
+export async function expectSpriteIconsDrawn(page) {
+  await expect
+    .poll(() => spriteIconsDrawn(page), { message: spriteMessage(page) })
+    .toBeGreaterThan(0)
 }
 
 // An <img loading="lazy"> far below the fold stays incomplete until the page is scrolled near it, so "every
@@ -145,12 +177,7 @@ export async function visualReady(
     status: 200,
     ok: true,
   })
-  if (requireUse)
-    await expect
-      .poll(() => spriteIconsDrawn(page), {
-        message: 'a <use> with a non-zero getBBox()',
-      })
-      .toBeGreaterThan(0)
+  if (requireUse) await expectSpriteIconsDrawn(page)
   // images settled
   await page.waitForFunction(() =>
     [...document.images].every((i) => i.complete)

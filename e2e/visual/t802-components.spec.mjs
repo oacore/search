@@ -100,7 +100,8 @@ const CAPTURES = [
   C('du-07-form-addons'),
   C('du-07-form-controls'),
   C('du-07-text-fields'),
-  // 3: the state's own icons; the header's sprite logo no longer counts (core-ui's Header draws inline SVG)
+  // 3: the state's own icons; the header's sprite logo no longer counts (core-ui's Header draws inline SVG).
+  // AD-911 (draft, owner sign-off pending: docs/upgrade/records/site-chrome-ad-drafts.yml)
   C('du-07-text-field-status', { use: 3 }),
   C('du-07-text-field-focused', { action: 'focus-textbox' }),
   C('du-08-options-icons', { action: 'focus-combobox', target: 'viewport' }),
