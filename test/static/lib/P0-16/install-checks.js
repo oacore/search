@@ -17,7 +17,7 @@ const { spawnSync } = require('child_process')
 // no lock entry and no `@oacore/design` path anywhere in the lock (60 §5, the
 // CI-1 install guard), nothing at node_modules/@oacore/design. The scope's
 // other package, @oacore/core-ui (the site chrome shared with the about site,
-// vendor/oacore-core-ui-*.tgz), is allowed.
+// installed from GitHub Packages), is allowed.
 const DESIGN = {
   name: '@oacore/design',
   scope: '@oacore/design',
