@@ -27,10 +27,11 @@ const jsFiles = (dir) =>
 describe('T-006 @P0 design runtime config', () => {
   test('T-006 @P0 iconsPublicPath is /static/search/icons.svg in the built app', () => {
     const root = appRoot()
-    // the package is gone from the installed tree
-    expect(fs.existsSync(path.join(root, 'node_modules', '@oacore'))).toBe(
-      false
-    )
+    // the package is gone from the installed tree (core-ui's site chrome,
+    // @oacore/core-ui, is the only package of the scope)
+    expect(
+      fs.existsSync(path.join(root, 'node_modules', '@oacore', 'design'))
+    ).toBe(false)
     const src = fs.readFileSync(
       path.join(root, 'components', 'common', 'icon', 'config.ts'),
       'utf8'

@@ -12,7 +12,6 @@
 
 @import "foundation/index.css";
 
-@import "../../components/layout/app-bar/index.css";
 @import "pending/elements/button/index.css";
 @import "../../components/common/form/index.css";
 @import "elements/label.css";
@@ -25,7 +24,6 @@
 @import "../../components/common/progress-spinner/progress-spinner.css";
 @import "elements/message/message.css";
 @import "../../components/common/link/link.css";
-@import "../../components/layout/logo/logo.css";
 @import "elements/logo/group.css";
 @import "../../components/common/data-provider-logo/data-provider.css";
 @import "../../components/common/metadata-list/metadata-list.css";
@@ -33,8 +31,6 @@
 @import "elements/carousel/carousel.css";
 @import "../../components/common/fieldset/fieldset.css";
 @import "../../components/common/histoslider/histoslider.css";
-@import "../../components/layout/footer/footer.css";
-@import "../../components/common/cookies/cookies.css";
 @import "../../components/common/math-markdown/math-markdown.css";
 @import "elements/switch/switch.css";
 

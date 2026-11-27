@@ -116,7 +116,8 @@ const OPEN_DESKTOP = {
   header: {
     position: 'sticky',
     zIndex: '10000',
-    box: [0, 0, 1440, 51.86],
+    // core-ui's Header (@oacore/core-ui/site) is 51.78 px tall at 1440 (search's own header was 51.86)
+    box: [0, 0, 1440, 51.78],
   },
   overlay: {
     position: 'fixed',

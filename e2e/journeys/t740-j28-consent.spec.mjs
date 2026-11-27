@@ -1,8 +1,9 @@
 // T-740 (41, J28; R-041; Q-070, Q-051, Q-059): consent flows in the browser, the counterpart of the jsdom pin
 // T-416. Q-070: the popup is keyed on `essential_cookies_allowed` alone; "Essential cookies only" writes that
-// cookie, "I agree" writes it and `analytics_cookies_allowed`; value `true`, `Path=/`, one year, no other
-// attribute; consent given after mount applies at the next load (the analytics hook reads its cookie at mount,
-// Q-059). The raw document.cookie writes are logged by an init script (e2e/lib/P0-15/consent.mjs); the
+// cookie, "I agree" writes it and `analytics_cookies_allowed`; value `true`, `path=/`, one year, no other
+// attribute. Since the popup and the consent hooks come from @oacore/core-ui/site (shared with the about site):
+// the removals carry `path=/`, only the value `true` counts as consent, and consent given after mount starts GA
+// at once (the analytics hook re-reads the cookie when it changes; Q-059 no longer holds). The raw document.cookie writes are logged by an init script (e2e/lib/P0-15/consent.mjs); the
 // browser's cookie jar is read through context.cookies(); GA is observed through the gtag.js request and
 // window.dataLayer (e2e/lib/P0-15/analytics.mjs).
 import { test as base, expect } from '../lib/P0-15/fixtures.mjs'
@@ -72,7 +73,8 @@ test.describe('first visit (cookie state absent)', () => {
     context,
     p2Env,
   }) => {
-    // Q-051: the design Cookies renders on `typeof window` only, so the server HTML has no popup
+    // Q-051: the popup reads its cookies on the client only (core-ui's useSyncExternalStore server snapshot is
+    // empty), so the server HTML has no popup
     const raw = await request.get(`${p2Env.baseURL}${J28}`)
     expect(raw.status()).toBe(200)
     expect(await raw.text()).not.toContain('cookies-popup')
@@ -103,7 +105,7 @@ test.describe('first visit (cookie state absent)', () => {
     expect(await context.cookies()).toEqual([])
   })
 
-  test('T-740 @P0 J28 "Essential cookies only" removes both cookies without a path, then writes the essential one for a year; analytics stays off, also at the next load', async ({
+  test('T-740 @P0 J28 "Essential cookies only" removes both cookies (path=/), then writes the essential one for a year; analytics stays off, also at the next load', async ({
     page,
     context,
     guardLog,
@@ -146,7 +148,7 @@ test.describe('first visit (cookie state absent)', () => {
     expect(await cookieNames(context)).toEqual([ESSENTIAL])
   })
 
-  test('T-740 @P0 J28 "I agree" writes the essential and the analytics cookie for a year; GA starts at the next load, not in this one (Q-059)', async ({
+  test('T-740 @P0 J28 "I agree" writes the essential and the analytics cookie for a year; GA starts at once and runs again at the next load', async ({
     page,
     context,
     guardLog,
@@ -181,11 +183,15 @@ test.describe('first visit (cookie state absent)', () => {
     ])
     for (const c of jar) expectOneYear(c)
 
-    // consent after mount applies next load: no GA in this document, also after a client navigation
+    // consent after mount starts GA in this document (core-ui's cookie hooks re-render on the write), once,
+    // also after a client navigation
     await loaded(page, tracker)
     await routeChange(page, tracker, NAV)
-    expect(gtagHits(guardLog)).toEqual([])
-    expect(await dataLayerOf(page)).toEqual([])
+    expect(gtagHits(guardLog)).toEqual([`GET ${GTAG_URL}`])
+    expect(normaliseDates(await dataLayerOf(page))).toEqual([
+      ['js', '<date>'],
+      ['config', GA_ID],
+    ])
 
     const mark = guardLog.requests.length
     await page.goto(J28)
@@ -201,7 +207,7 @@ test.describe('first visit (cookie state absent)', () => {
 })
 
 test.describe('the popup is keyed on the essential cookie alone', () => {
-  test('T-740 @P0 J28 with only the analytics cookie the popup is shown while GA runs; "Essential cookies only" leaves that cookie (the removal has no Path)', async ({
+  test('T-740 @P0 J28 with only the analytics cookie the popup is shown while GA runs; "Essential cookies only" removes that cookie (the removal has path=/)', async ({
     page,
     context,
     guardLog,
@@ -224,23 +230,20 @@ test.describe('the popup is keyed on the essential cookie alone', () => {
       REMOVE(ANALYTICS),
       SET(ESSENTIAL),
     ])
-    // the removals carry no Path: on /search/ the browser scopes them to /search, so the root-path analytics
-    // cookie survives the "essential only" choice
+    // core-ui's removals carry path=/, so the root-path analytics cookie goes with the "essential only" choice
+    // (the old popup's removals had no path and left it)
     expect(
       (await jarOf(context)).map((c) => [c.name, c.value, c.path])
-    ).toEqual([
-      [ANALYTICS, 'true', '/'],
-      [ESSENTIAL, 'true', '/'],
-    ])
+    ).toEqual([[ESSENTIAL, 'true', '/']])
 
     const mark = guardLog.requests.length
     await page.reload()
     await loaded(page, tracker)
     await expect(popupOf(page)).toHaveCount(0)
-    expect(gtagHits(guardLog, mark)).toEqual([`GET ${GTAG_URL}`])
+    expect(gtagHits(guardLog, mark)).toEqual([])
   })
 
-  test('T-740 @P0 J28 a cookie value other than "true" counts as the app reads it: "false" is no consent, any other value is consent', async ({
+  test('T-740 @P0 J28 a cookie value other than "true" is no consent: "false" and any other value show the popup, no GA', async ({
     page,
     context,
     guardLog,
@@ -256,7 +259,8 @@ test.describe('the popup is keyed on the essential cookie alone', () => {
     await expect(popupOf(page)).toBeVisible()
     expect(gtagHits(guardLog)).toEqual([])
 
-    // "yes" -> no popup, GA on (react-cookie converts only 'true' and 'false')
+    // "yes" -> popup shown, no GA: core-ui's useCookie counts only 'true' (the old react-cookie hook read any
+    // other value as truthy)
     await context.clearCookies()
     await context.addCookies([
       consentCookie(ESSENTIAL, 'yes', baseURL),
@@ -265,8 +269,8 @@ test.describe('the popup is keyed on the essential cookie alone', () => {
     const mark = guardLog.requests.length
     await page.goto(J28)
     await loaded(page, tracker)
-    await expect(popupOf(page)).toHaveCount(0)
-    expect(gtagHits(guardLog, mark)).toEqual([`GET ${GTAG_URL}`])
+    await expect(popupOf(page)).toBeVisible()
+    expect(gtagHits(guardLog, mark)).toEqual([])
   })
 })
 

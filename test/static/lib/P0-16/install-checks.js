@@ -14,11 +14,13 @@ const path = require('path')
 const { spawnSync } = require('child_process')
 
 // CS-DSN-7 (7.F, DV9): @oacore/design is no longer installed: no dependency,
-// no lock entry and no `@oacore/` path anywhere in the lock (60 §5, the CI-1
-// install guard), nothing under node_modules/@oacore
+// no lock entry and no `@oacore/design` path anywhere in the lock (60 §5, the
+// CI-1 install guard), nothing at node_modules/@oacore/design. The scope's
+// other package, @oacore/core-ui (the site chrome shared with the about site,
+// installed from GitHub Packages), is allowed.
 const DESIGN = {
   name: '@oacore/design',
-  scope: '@oacore/',
+  scope: '@oacore/design',
 }
 
 // 02 §1 rule 6, GATE-F: strict `npm ci` passes and strict-mode `npm ls
@@ -281,8 +283,8 @@ function designViolations(pkg, lock, dir) {
   const text = JSON.stringify(lock)
   const n = text.split(DESIGN.scope).length - 1
   if (n > 0) v.push(`the lock names ${DESIGN.scope} ${n} times`)
-  if (dir && fs.existsSync(path.join(dir, 'node_modules', '@oacore')))
-    v.push('node_modules/@oacore is installed')
+  if (dir && fs.existsSync(path.join(dir, 'node_modules', '@oacore', 'design')))
+    v.push('node_modules/@oacore/design is installed')
   return v
 }
 

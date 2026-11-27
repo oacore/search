@@ -1,6 +1,8 @@
-// P1-05 header helpers (T-726 J19, T-727 J20, T-736 J29): the design Header (header.jsx of @oacore/design) with
-// its three menus, the hamburger and the search bar. Roles, labels and text first (README errata ER-24); the
-// design CSS modules have the class shape `<file>-<name>-<hash5>`, read only through hash-free stems.
+// P1-05 header helpers (T-726 J19, T-727 J20, T-736 J29): the site header with its three menus, the hamburger
+// and the search bar; since it comes from @oacore/core-ui/site (core-ui's Header, shared with the about site) its
+// classes are Vite CSS-module names `_<name>_<hash5>_<line>`. Roles, labels and text first (README errata ER-24);
+// classes are read only through hash-free stems (`<name>`; the older design shape `<file>-<name>-<hash5>` gives
+// `<file>-<name>`).
 
 export const MENU_LABELS = ['Services', 'Support us', 'About']
 
@@ -24,7 +26,10 @@ export const headerState = (page) =>
         .filter((a) => a.effect.getTiming().iterations !== Infinity)
         .map((a) => a.finished.catch(() => null))
     )
-    const stem = (c) => c.replace(/-[\w-]{5}$/, '')
+    const stem = (c) => {
+      const vite = /^_([A-Za-z0-9]+)_[a-z0-9]{5}_\d+$/.exec(c)
+      return vite ? vite[1] : c.replace(/-[\w-]{5}$/, '')
+    }
     const stems = (el) => [...el.classList].map(stem)
     const header = document.querySelector('header#header')
     const room = (el) => {

@@ -1,40 +1,40 @@
 # T-728 provider-86-hk /data-providers/86/?t=q093-hk America/Los_Angeles essential+analytics (dom format 2)
 ## nested anchors (Q-072): no-JS 0, hydrated 0
 ## no-JS -> settled hydrated DOM
-@@ -168 +168 @@
+@@ -171 +171 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1] <h5 class="styles_header-info-caption undefined">
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1]/a[1] <a class="undefined" href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1]/a[1] "Not a member yet"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1] <h5 class="styles_header-info-caption">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1]/a[1] <a class="" href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1]/a[1] "sustaining member"
-@@ -198 +198 @@
+@@ -201 +201 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/span[1]/span[1] "recent"
-@@ -233 +234 @@
+@@ -236 +237 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[3]/dl[1]/div[3]/dd[1] "30/01/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[3]/dl[1]/div[3]/dd[1] "29/01/2027"
-@@ -272 +273 @@
+@@ -275 +276 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[4]/dl[1]/div[3]/dd[1] "01/01/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[4]/dl[1]/div[3]/dd[1] "31/12/2026"
-@@ -311 +312 @@
+@@ -314 +315 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[5]/dl[1]/div[3]/dd[1] "01/01/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[5]/dl[1]/div[3]/dd[1] "31/12/2026"
-@@ -350 +351 @@
+@@ -353 +354 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[6]/dl[1]/div[3]/dd[1] "01/01/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[6]/dl[1]/div[3]/dd[1] "31/12/2026"
-@@ -396 +397 @@
+@@ -399 +400 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[7]/dl[1]/div[3]/dd[1] "01/01/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[7]/dl[1]/div[3]/dd[1] "31/12/2026"
-@@ -443 +444 @@
+@@ -446 +447 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[8]/dl[1]/div[3]/dd[1] "01/01/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[8]/dl[1]/div[3]/dd[1] "31/12/2026"
-@@ -561 +562 @@
+@@ -564 +565 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[10]/dl[1]/div[3]/dd[1] "01/01/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[10]/dl[1]/div[3]/dd[1] "31/12/2026"
-@@ -596 +597 @@
+@@ -599 +600 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[11]/dl[1]/div[3]/dd[1] "10/02/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[11]/dl[1]/div[3]/dd[1] "09/02/2027"
-@@ -729 +730 @@
+@@ -732 +733 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1] <div class="styles_map leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" id="map" tabindex="0">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-tile-pane">
@@ -78,44 +78,44 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] <a href="https://www.openstreetmap.org/copyright">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] "OpenStreetMap"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1]/div[2]/div[4]/div[1] " contributors"
-@@ -734 +778 @@
+@@ -737 +781 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/figcaption[1] "Hong Kong SAR China"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/figcaption[1] "Hong Kong"
-@@ -739 +783 @@
+@@ -742 +786 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] "Do you manage Open Research Online? Become a"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] "Do you manage "
-@@ -741 +785 @@
+@@ -744 +788 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] "Open Research Online (The Open University)"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] "? Access insider analytics, issue reports and manage access to outputs from your repository in the"
-@@ -742 +788 @@
+@@ -745 +791 @@
 - <DU-05> <unit DU-05>
 - <DU-05> <a href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
 - <DU-05> "CORE Member"
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] " "
-@@ -747 +789 @@
+@@ -750 +792 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] "to access insider analytics, issue reports and manage access to outputs from your repository in the"
-@@ -749 +790 @@
+@@ -752 +793 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] " "
 - <DU-05> <unit DU-05>
 - <DU-05> <a href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
 - <DU-05> "CORE Repository Dashboard!"
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] " "
-@@ -755 +791 @@
+@@ -758 +794 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2] "👇"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/a[1] <a class="styles_link-underline" href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/a[1] "CORE Repository Dashboard!"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/span[1] <span aria-hidden="true" role="img">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[2]/div[2]/span[1] "👇"
-@@ -759 +798 @@
+@@ -762 +801 @@
 - <DU-03> "Become a member"
 + <DU-03> "SIGN IN"
 + <DU-03> <unit DU-03>
 + <DU-03> <button>
 + <DU-03> "Create account"
-@@ -879 +921 @@
-+ html[1]/body[1]/script[2] <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-TEST000000">
+@@ -878 +920 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
++ html[1]/body[1]/script[2] <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-TEST000000">
 ## MutationObserver (from the first Next chunk script)
 * attributes html[1]/body[1]/div[1]/div[1]/main[1]/div[1] @class
 * attributes html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1] @class

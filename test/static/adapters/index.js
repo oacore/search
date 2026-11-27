@@ -213,6 +213,23 @@ function sourceImageImports(root = ROOT) {
 // image URL or data URI string of the generated code is matched to the image
 // file of the app tree whose bytes it serves (the emitted file of a URL, the
 // decoded data URI); a URL that matches none is listed as `<unmatched>`.
+// The images of a library's own components are no image module of the app:
+// the site chrome of @oacore/core-ui/site imports its SVGs from
+// dist/site-assets/ (header and footer, shared with the about site), so an
+// emitted file or data URI with the bytes of one of them is left out, as the
+// library data URIs are (T-721 counts their requests).
+const LIBRARY_IMAGE_DIRS = ['node_modules/@oacore/core-ui/dist/site-assets']
+function libraryImageShas(root) {
+  const shas = new Set()
+  LIBRARY_IMAGE_DIRS.map((dir) => path.join(root, dir))
+    .filter((abs) => fs.existsSync(abs))
+    .forEach((abs) =>
+      fs
+        .readdirSync(abs)
+        .forEach((f) => shas.add(sha256(fs.readFileSync(path.join(abs, f)))))
+    )
+  return shas
+}
 const IMAGE_LITERAL =
   /"(\/[^"\\]*\/_next\/static\/images\/[^"\\]+|data:image\/[^"\\]+)"/g
 function imageModules(build, scripts) {
@@ -231,6 +248,7 @@ function imageModules(build, scripts) {
     }
     bySha[h] = mod
   })
+  const library = libraryImageShas(ROOT)
   const mods = {}
   scripts.forEach((s) => {
     ;[...s.code.matchAll(IMAGE_LITERAL)].forEach((m) => {
@@ -245,6 +263,7 @@ function imageModules(build, scripts) {
         const emitted = build.staticFile(`static/images/${name}`)
         if (fs.existsSync(emitted)) bytes = fs.readFileSync(emitted)
       }
+      if (bytes && library.has(sha256(bytes))) return
       const match = bytes && bySha[sha256(bytes)]
       // other data URIs of the code (library constants) are no image module
       if (!match && value.startsWith('data:')) return
@@ -287,6 +306,7 @@ function spriteInfo(file) {
 
 module.exports = {
   ROOT,
+  libraryImageShas,
   INPUTS,
   buildDirs,
   openBuild,

@@ -1,22 +1,21 @@
 # T-728 static-search-slash /static/search/ UTC absent (dom format 2)
 ## nested anchors (Q-072): no-JS 0, hydrated 0
 ## no-JS -> settled hydrated DOM
-@@ -276 +276 @@
-+ html[1]/body[1]/div[1]/div[2] <div class="cookies-popup-2NSSr" id="cookies-popup">
-+ html[1]/body[1]/div[1]/div[2]/div[1] <div class="cookies-popup-body-1VEen">
+@@ -275 +275 @@
++ html[1]/body[1]/div[1]/div[2] <div aria-label="Cookie consent" class="_popup_14tg5_3 cookies_cookies-popup" id="cookies-popup" role="region">
++ html[1]/body[1]/div[1]/div[2]/div[1] <div class="_body_14tg5_30">
 + html[1]/body[1]/div[1]/div[2]/div[1]/p[1] <p>
 + html[1]/body[1]/div[1]/div[2]/div[1]/p[1] "We use cookies to improve our website."
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="/cookies">
-+ <DU-05> "Learn more"
-+ html[1]/body[1]/div[1]/div[2]/div[2] <div class="cookies-popup-actions-qIUXY">
-+ <DU-03> <unit DU-03>
-+ <DU-03> <button id="essential_cookies_allowed">
-+ <DU-03> "Essential cookies only"
-+ <DU-03> <unit DU-03>
-+ <DU-03> <button id="essential_cookies_allowed,analytics_cookies_allowed">
-+ <DU-03> "I agree"
-@@ -277 +291 @@
++ html[1]/body[1]/div[1]/div[2]/div[1]/a[1] <a class="_link_14tg5_41" href="/cookies">
++ html[1]/body[1]/div[1]/div[2]/div[1]/a[1] "Learn more"
++ html[1]/body[1]/div[1]/div[2]/div[2] <div class="_actions_14tg5_47">
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[1] <button class="ant-btn css-pbsm9t css-var-search ant-btn-default ant-btn-color-default ant-btn-variant-outlined _button_14tg5_53 _buttonOutlined_14tg5_62" id="essential_cookies_allowed" type="button">
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[1]/span[1] <span>
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[1]/span[1] "Essential cookies only"
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[2] <button class="ant-btn css-pbsm9t css-var-search ant-btn-default ant-btn-color-default ant-btn-variant-outlined _button_14tg5_53" id="essential_cookies_allowed,analytics_cookies_allowed" type="button">
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[2]/span[1] <span>
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[2]/span[1] "I agree"
+@@ -276 +289 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
 ## MutationObserver (from the first Next chunk script)

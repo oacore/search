@@ -57,6 +57,16 @@ const shared = {
     // the DU-06 Modal unit reads the order context of the portal module
     // antd's dialog imports: its CommonJS build there
     '^@rc-component/portal/es/(.*)$': '@rc-component/portal/lib/$1',
+    // core-ui's site chrome (@oacore/core-ui/site, shared with the about
+    // site): its stylesheet is global CSS without a .css request, and the
+    // entry has an `import` condition only, so it maps to its ES module (the
+    // allow-list transforms it)
+    // @ant-design/icons' CommonJS build (core-ui's Footer link icon) requires
+    // one module of @ant-design/colors from its ES build: its CommonJS twin
+    '^@ant-design/colors/es/(.*)$': '@ant-design/colors/lib/$1',
+    '^@oacore/core-ui/site/styles$': '<rootDir>/test/mocks/style.js',
+    '^@oacore/core-ui/site$':
+      '<rootDir>/node_modules/@oacore/core-ui/dist/site.js',
     // global CSS (not CSS modules) -> empty style object
     '^(?!.*\\.module\\.css$).+\\.css$': '<rootDir>/test/mocks/style.js',
     [`^(${ALIASES.join('|')})(/.*)?$`]: '<rootDir>/$1$2',

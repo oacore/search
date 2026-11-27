@@ -1,9 +1,7 @@
 # r2-filters-mobile /search/?q=climate 375x812
 - banner:
-  - link "CORE CORE":
+  - link "CORE":
     - /url: https://core.ac.uk/
-    - img "CORE"
-    - text: CORE
   - img
   - button:
     - img
@@ -260,7 +258,7 @@
   - link:
     - /url: https://www.core.ac.uk
 - contentinfo:
-  - link "core logo":
+  - link "CORE":
     - /url: https://core.ac.uk
     - img "core logo"
   - paragraph:
@@ -318,13 +316,13 @@
     - text: and cite our work.
   - img "writing"
   - text: "Follow us:"
-  - link "twitter":
+  - link "Twitter":
     - /url: https://twitter.com/oacore
     - img "twitter"
-  - link "linkedin":
+  - link "LinkedIn":
     - /url: https://www.linkedin.com/company/coreoa
     - img "linkedin"
-  - link "github":
+  - link "GitHub":
     - /url: https://github.com/oacore
     - img "github"
   - link "Accessibility":

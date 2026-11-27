@@ -12,6 +12,7 @@ const {
   openBuild,
   bundledSources,
   imageModules,
+  libraryImageShas,
   sourceImageImports,
   spriteInfo,
   sha256,
@@ -78,7 +79,18 @@ function derive(build) {
   }
   entries['imports:file'] = String(kinds.file)
   entries['imports:data'] = String(kinds.data)
-  entries['static/images'] = build.imageFiles().join(',')
+  // the app's emitted images; a library component's images (core-ui's site
+  // chrome, see libraryImageShas) are left out
+  const library = libraryImageShas(ROOT)
+  entries['static/images'] = build
+    .imageFiles()
+    .filter(
+      (f) =>
+        !library.has(
+          sha256(fs.readFileSync(build.staticFile(`static/images/${f}`)))
+        )
+    )
+    .join(',')
   // .next/static/media (css-loader url() assets) by base name
   const media = {}
   for (const f of build.mediaFiles())

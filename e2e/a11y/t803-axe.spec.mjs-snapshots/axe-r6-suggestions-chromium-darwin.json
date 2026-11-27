@@ -23,7 +23,7 @@
     {
       "id": "color-contrast",
       "impact": "serious",
-      "nodes": [{ "target": ["<DU-05> span#1"] }]
+      "nodes": [{ "target": ["<DU-05> a#1"] }]
     },
     {
       "id": "html-has-lang",
@@ -97,13 +97,6 @@
     }
   ],
   "duplicateIds": [
-    {
-      "rule": "duplicate-id-aria",
-      "outcome": "incomplete",
-      "id": "about-title",
-      "count": 2,
-      "target": ["<DU-03> button#1"]
-    },
     {
       "rule": "duplicate-id-aria",
       "outcome": "incomplete",

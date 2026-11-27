@@ -127,22 +127,17 @@ test.describe('T-736 @P1 J29 keyboard only', () => {
     }
     const T = 'fafad9968b7cd268c5fd64342bf88a26-19211324'
     expect(stops).toEqual([
+      // core-ui's Header (@oacore/core-ui/site): inline SVG logo, native menu buttons without role="button"
       {
         tag: 'a',
         text: 'CORECOnnectingREpositories',
-        icon: 'core-symbol',
         href: 'https://core.ac.uk/',
       },
       { tag: 'button', icon: 'window-close' },
       { tag: 'input', role: 'combobox', id: 'select-app-bar-search' },
-      { tag: 'button', role: 'button', text: 'Services', id: 'services-title' },
-      {
-        tag: 'button',
-        role: 'button',
-        text: 'Support us',
-        id: 'communities-title',
-      },
-      { tag: 'button', role: 'button', text: 'About', id: 'about-title' },
+      { tag: 'button', text: 'Services', id: 'services-title' },
+      { tag: 'button', text: 'Support us', id: 'communities-title' },
+      { tag: 'button', text: 'About', id: 'about-title' },
       { tag: 'button', icon: 'download' },
       { tag: 'button', icon: 'share-variant' },
       {
@@ -260,20 +255,15 @@ test.describe('T-736 @P1 J29 keyboard only', () => {
     )
     const pager = stops.findIndex((s) => s.label === 'First')
     expect(stops.slice(0, firstResult)).toEqual([
+      // core-ui's Header (@oacore/core-ui/site): inline SVG logo, native menu buttons without role="button"
       {
         tag: 'a',
         text: 'CORECOnnectingREpositories',
-        icon: 'core-symbol',
         href: 'https://core.ac.uk/',
       },
-      { tag: 'button', role: 'button', text: 'Services', id: 'services-title' },
-      {
-        tag: 'button',
-        role: 'button',
-        text: 'Support us',
-        id: 'communities-title',
-      },
-      { tag: 'button', role: 'button', text: 'About', id: 'about-title' },
+      { tag: 'button', text: 'Services', id: 'services-title' },
+      { tag: 'button', text: 'Support us', id: 'communities-title' },
+      { tag: 'button', text: 'About', id: 'about-title' },
       {
         tag: 'a',
         text: 'starting member',

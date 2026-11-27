@@ -25,7 +25,7 @@
       "id": "color-contrast",
       "impact": "serious",
       "nodes": [
-        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> a#1"] },
         { "target": ["<DU-05> span#1"] },
         { "target": ["<DU-05> span#1"] },
         { "target": ["<DU-05> span#1"] },
@@ -42,7 +42,7 @@
     {
       "id": "heading-order",
       "impact": "moderate",
-      "nodes": [{ "target": ["div:nth-child(1) > .footer-menu-title"] }]
+      "nodes": [{ "target": ["div:nth-child(1) > .footer-menu"] }]
     },
     {
       "id": "html-has-lang",
@@ -63,38 +63,42 @@
       "id": "svg-img-alt",
       "impact": "serious",
       "nodes": [
-        { "target": [".sort_sort-box > svg[width=\"24\"]"] },
+        {
+          "target": [".sort_sort-box > .icon-icon[role=\"img\"][width=\"24\"]"]
+        },
         {
           "target": [
-            ".styles_bar-item-wrapper:nth-child(1) > .styles_bar-item[role=\"presentation\"] > svg[width=\"24\"]"
+            ".styles_bar-item-wrapper:nth-child(1) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
           ]
         },
         {
           "target": [
-            ".styles_bar-item-wrapper:nth-child(2) > .styles_bar-item[role=\"presentation\"] > svg[width=\"24\"]"
+            ".styles_bar-item-wrapper:nth-child(2) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
           ]
         },
         {
           "target": [
-            ".styles_bar-item-wrapper:nth-child(3) > .styles_bar-item[role=\"presentation\"] > svg[width=\"24\"]"
+            ".styles_bar-item-wrapper:nth-child(3) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
           ]
         },
         {
           "target": [
-            ".styles_bar-item-wrapper:nth-child(4) > .styles_bar-item[role=\"presentation\"] > svg[width=\"24\"]"
+            ".styles_bar-item-wrapper:nth-child(4) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
           ]
         },
         {
           "target": [
-            ".styles_bar-item-wrapper:nth-child(5) > .styles_bar-item[role=\"presentation\"] > svg[width=\"24\"]"
+            ".styles_bar-item-wrapper:nth-child(5) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
           ]
         },
         {
           "target": [
-            ".styles_bar-item-wrapper:nth-child(6) > .styles_bar-item[role=\"presentation\"] > svg[width=\"24\"]"
+            ".styles_bar-item-wrapper:nth-child(6) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
           ]
         },
-        { "target": [".styles-prepend > svg[width=\"24\"]"] },
+        {
+          "target": [".styles-prepend > .icon-icon[role=\"img\"][width=\"24\"]"]
+        },
         { "target": ["<DU-03> img#1"] },
         { "target": ["<DU-03> img#1"] },
         { "target": ["<DU-03> img#1"] },
@@ -103,13 +107,5 @@
       ]
     }
   ],
-  "duplicateIds": [
-    {
-      "rule": "duplicate-id-aria",
-      "outcome": "incomplete",
-      "id": "about-title",
-      "count": 2,
-      "target": ["<DU-03> button#1"]
-    }
-  ]
+  "duplicateIds": []
 }

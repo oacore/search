@@ -37,24 +37,28 @@ const MEMORY_TOLERANCE = 0.1
 // B2-local, the jump-check build e9c353c5d1f87f02 (Next 12.3.7, Node 24.18.1), and outputs-2003: B4-local, the W6a
 // build 42b166d4ce80c734 (React 18.3.1, Next 12.3.7, Node 24.18.1); since 7.2.DU-07 the raw B0 of those three
 // rows is the DU-07 measure over 1.05 (the per-unit rule of docs/upgrade/records/7.2.md section 3.1, AD-894), since
-// 7.2.DU-15 the DU-15 measure over 1.05 (AD-898).
+// 7.2.DU-15 the DU-15 measure over 1.05 (AD-898). Rows marked AD-910: since the header, footer and
+// cookie bar come from @oacore/core-ui/site (2026-11-27), the measure of the tip build 067bafe0e132b2ad: every
+// page lost about 28 KB raw and 4-6 KB gzip (the old header carried about 47 KB of markup; core-ui's chrome
+// is about 21 KB and its images are files, not data URIs); provider-4835 keeps its gzip B0 (within 5 %).
+// AD-910 (draft, owner sign-off pending: docs/upgrade/records/site-chrome-ad-drafts.yml), supersedes AD-898.
 // via: gateway (baseURL) or allow (the
 // allow-all listener: `/` and `/error-card/` are not routed by the gateway, Q-005). Every answer is 200.
 const BUDGET = [
-  ['search-climate', '/search/?q=climate', 'gateway', 241514, 55570],
-  ['search-zzzzqqq', '/search/?q=zzzzqqq', 'gateway', 55041, 13934],
-  ['search-status500', '/search/?q=__status500', 'gateway', 54741, 13711],
-  ['works-1001', '/works/1001/', 'gateway', 87851, 19509],
-  ['works-1002', '/works/1002/', 'gateway', 68030, 17607],
-  ['works-1003', '/works/1003/', 'gateway', 100969, 22009],
-  ['works-1004', '/works/1004/', 'gateway', 83143, 19098],
-  ['works-1005', '/works/1005/', 'gateway', 89956, 19969],
-  ['works-4040', '/works/4040/', 'gateway', 52953, 13059], // AD-898
-  ['outputs-2001', '/outputs/2001/', 'gateway', 73916, 19434],
-  ['outputs-2002', '/outputs/2002/', 'gateway', 52903, 13024], // AD-898
-  ['outputs-2003', '/outputs/2003/', 'gateway', 62543, 16321], // AD-898
-  ['outputs-2004', '/outputs/2004/', 'gateway', 73188, 19297],
-  ['outputs-update', '/outputs/update/', 'gateway', 56854, 14491],
+  ['search-climate', '/search/?q=climate', 'gateway', 215464, 50997], // AD-910
+  ['search-zzzzqqq', '/search/?q=zzzzqqq', 'gateway', 26784, 9134], // AD-910
+  ['search-status500', '/search/?q=__status500', 'gateway', 26552, 8937], // AD-910
+  ['works-1001', '/works/1001/', 'gateway', 60425, 13743], // AD-910
+  ['works-1002', '/works/1002/', 'gateway', 39349, 12097], // AD-910
+  ['works-1003', '/works/1003/', 'gateway', 73543, 15973], // AD-910
+  ['works-1004', '/works/1004/', 'gateway', 55717, 13870], // AD-910
+  ['works-1005', '/works/1005/', 'gateway', 62530, 14205], // AD-910
+  ['works-4040', '/works/4040/', 'gateway', 26291, 8894], // AD-910
+  ['outputs-2001', '/outputs/2001/', 'gateway', 45377, 13398], // AD-910
+  ['outputs-2002', '/outputs/2002/', 'gateway', 26239, 8855], // AD-910
+  ['outputs-2003', '/outputs/2003/', 'gateway', 36331, 11892], // AD-910
+  ['outputs-2004', '/outputs/2004/', 'gateway', 44515, 13265], // AD-910
+  ['outputs-update', '/outputs/update/', 'gateway', 28594, 9671], // AD-910
   ['providers', '/data-providers/', 'gateway', 7104305, 1003966],
   [
     'providers-q-aberystwyth',
@@ -63,13 +67,13 @@ const BUDGET = [
     7096316,
     1003549,
   ],
-  ['provider-86', '/data-providers/86/', 'gateway', 157998, 37213],
-  ['provider-4835', '/data-providers/4835/', 'gateway', 431414, 200196],
-  ['provider-8', '/data-providers/8/', 'gateway', 158412, 43919],
-  ['provider-3354', '/data-providers/3354/', 'gateway', 60953, 15488],
-  ['static-search', '/static/search/', 'gateway', 53954, 13415],
-  ['root', '/', 'allow', 53954, 13415],
-  ['error-card', '/error-card/', 'allow', 54624, 13656],
+  ['provider-86', '/data-providers/86/', 'gateway', 131104, 32518], // AD-910
+  ['provider-4835', '/data-providers/4835/', 'gateway', 404721, 200196], // AD-910
+  ['provider-8', '/data-providers/8/', 'gateway', 131518, 38913], // AD-910
+  ['provider-3354', '/data-providers/3354/', 'gateway', 32924, 10751], // AD-910
+  ['static-search', '/static/search/', 'gateway', 24677, 8438], // AD-910
+  ['root', '/', 'allow', 24677, 8438], // AD-910
+  ['error-card', '/error-card/', 'allow', 25522, 8709], // AD-910
 ].map(([id, route, via, raw, gzip]) => ({ id, route, via, raw, gzip }))
 
 // B0 of the memory figures (MiB), recorded 2026-10-21 from 15 identical sweeps of the golden build on a loaded

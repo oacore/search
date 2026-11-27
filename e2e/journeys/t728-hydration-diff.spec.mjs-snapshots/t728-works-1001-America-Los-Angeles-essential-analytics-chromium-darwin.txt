@@ -1,19 +1,20 @@
 # T-728 works-1001 /works/1001/ America/Los_Angeles essential+analytics (dom format 2)
 ## nested anchors (Q-072): no-JS 0, hydrated 0
 ## no-JS -> settled hydrated DOM
-@@ -22 +22 @@
-+ html[1]/body[1]/div[1]/div[1]/header[1]/div[2] <div class="styles-item-1WhX8 styles-search-bar-item-dB35D styles-search-bar-item-icon-28R_6">
+@@ -26 +26 @@
++ html[1]/body[1]/div[1]/div[1]/header[1]/div[2] <div class="_searchBarItem_1qe8z_431 _searchSlot_1qe8z_648">
++ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1] <div class="styles-search-bar-item-icon-28R_6">
 + <DU-03> <unit DU-03>
 + <DU-03> <button>
 + <DU-03> <svg aria-label="Search icon" height="24" role="img" width="24">
 + <DU-03> <use href="/static/search/icons.svg#magnify">
-@@ -217 +222 @@
+@@ -220 +226 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[2]/dd[1] "14 March 2023"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[2]/dd[1] "13 March 2023"
-@@ -228 +233 @@
+@@ -231 +237 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[4]/dd[1]/ol[1]/li[1] <li id="doi" itemprop="doi" itemtype="doi">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/dl[1]/div[4]/dd[1]/ol[1]/li[1] "DOI: 10.1111/REGO.12518"
-@@ -245 +252 @@
+@@ -248 +256 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1] <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey" id="work-similar-output-19211324" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1] <header class="styles-header-13tcI">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/section[2]/div[1]/header[1]/h3[1] <h3 class="styles-title-1k6Ib" itemprop="name">
@@ -305,23 +306,22 @@
 + <DU-05> <a href="//core.ac.uk/search?q=climate change" rel="noreferrer" target="_blank">
 + <DU-05> "climate change"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[2]/div[3]/span[1] <span>
-@@ -300 +598 @@
+@@ -303 +602 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/span[1] "25/05/2023"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[1]/div[2]/span[1] "24/05/2023"
-@@ -337 +635 @@
+@@ -340 +639 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[2]/div[2]/span[1] "25/05/2023"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[2]/div[2]/span[1] "24/05/2023"
-@@ -366 +664 @@
+@@ -369 +668 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[3]/div[2]/span[1] "24/10/2023"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/div[1]/div[3]/div[2]/span[1] "23/10/2023"
-@@ -486 +784 @@
-+ html[1]/body[1]/script[2] <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-TEST000000">
+@@ -485 +784 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
++ html[1]/body[1]/script[2] <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-TEST000000">
 ## MutationObserver (from the first Next chunk script)
-* attributes html[1]/body[1]/div[1]/div[1]/header[1]/div[2] @class
-* attributes html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/button[1] @class
-* attributes html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/button[1]/svg[1] @class
+* attributes html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/button[1] @class
+* attributes html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/button[1]/svg[1] @class
 * attributes html[1]/body[1]/div[1]/div[1]/main[1]/div[1] @class
 * attributes html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1] @class
 * attributes html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[1]/div[3]/button[1] @class

@@ -10,8 +10,10 @@
 //      ClaimModal is never activated), so there is no state for them;
 //   c2 the JSON includes Q-089, the duplicate DOM ids: a second run of the page enables the three duplicate-id
 //      rules (axe reports the ids that ARIA refers to as results to review, not as violations), and the JSON
-//      lists each duplicated id with its count (`about-title` twice on every page, `author` N times on works
-//      and outputs, `data-provider-webpage-title` N times on /data-providers/);
+//      lists each duplicated id with its count (`author` N times on works and outputs,
+//      `data-provider-webpage-title` N times on /data-providers/; `about-title`, twice on every page with the
+//      design header, is gone since the header is core-ui's from @oacore/core-ui/site, so /outputs/update/
+//      has none);
 //   c3 the comparison: a violation that is new or that vanished fails (known answers), and the baseline holds
 //      exactly the states above.
 // Q-054 is what the baselines record: no `<html lang>`, `div role="presentation"` pills, toasts without
@@ -497,20 +499,20 @@ const DUPLICATES = [
   {
     id: 'r3-works-many-authors',
     route: '/works/1003/',
-    ids: { 'about-title': 2, 'author': 30, 'doi': 2 },
+    ids: { author: 30, doi: 2 },
   },
   {
     id: 'r4-output',
     route: '/outputs/2001/',
-    ids: { 'about-title': 2, 'author': 4, 'full-text-thumbnail-2001-body': 2 },
+    ids: { 'author': 4, 'full-text-thumbnail-2001-body': 2 },
   },
   {
     id: 'r6-providers',
     route: '/data-providers/',
-    ids: { 'about-title': 2, 'data-provider-webpage-title': 10 },
+    ids: { 'data-provider-webpage-title': 10 },
     bar: SEARCH_PROVIDERS,
   },
-  { id: 'r5-update', route: '/outputs/update/', ids: { 'about-title': 2 } },
+  { id: 'r5-update', route: '/outputs/update/', ids: {} },
 ]
 
 const duplicateIds = (page) =>

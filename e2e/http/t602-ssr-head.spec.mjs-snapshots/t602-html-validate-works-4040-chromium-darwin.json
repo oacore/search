@@ -66,72 +66,6 @@
     "message": "element id \"__next\" must begin with a letter"
   },
   {
-    "ruleId": "no-implicit-button-type",
-    "severity": 2,
-    "selector": "#services-title",
-    "message": "<button> is missing recommended \"type\" attribute"
-  },
-  {
-    "ruleId": "no-redundant-role",
-    "severity": 2,
-    "selector": "#services-title",
-    "message": "Redundant role \"button\" on <button>"
-  },
-  {
-    "ruleId": "void-style",
-    "severity": 2,
-    "selector": "#header-nav > div:nth-child(1) > ul > li:nth-child(1) > a > img",
-    "message": "Expected omitted end tag <img> instead of self-closing element <img/>"
-  },
-  {
-    "ruleId": "no-implicit-button-type",
-    "severity": 2,
-    "selector": "#communities-title",
-    "message": "<button> is missing recommended \"type\" attribute"
-  },
-  {
-    "ruleId": "no-redundant-role",
-    "severity": 2,
-    "selector": "#communities-title",
-    "message": "Redundant role \"button\" on <button>"
-  },
-  {
-    "ruleId": "element-permitted-content",
-    "severity": 2,
-    "selector": "#header-nav > div:nth-child(2) > ul > li > ul > a:nth-child(1)",
-    "message": "<a> element is not permitted as content under <ul>"
-  },
-  {
-    "ruleId": "element-permitted-content",
-    "severity": 2,
-    "selector": "#header-nav > div:nth-child(2) > ul > li > ul > a:nth-child(2)",
-    "message": "<a> element is not permitted as content under <ul>"
-  },
-  {
-    "ruleId": "element-permitted-content",
-    "severity": 2,
-    "selector": "#header-nav > div:nth-child(2) > ul > li > ul > a:nth-child(3)",
-    "message": "<a> element is not permitted as content under <ul>"
-  },
-  {
-    "ruleId": "no-implicit-button-type",
-    "severity": 2,
-    "selector": "#header-nav > div:nth-child(3) > button",
-    "message": "<button> is missing recommended \"type\" attribute"
-  },
-  {
-    "ruleId": "no-redundant-role",
-    "severity": 2,
-    "selector": "#header-nav > div:nth-child(3) > button",
-    "message": "Redundant role \"button\" on <button>"
-  },
-  {
-    "ruleId": "no-dup-id",
-    "severity": 2,
-    "selector": "#header-nav > div:nth-child(3) > ul > li:nth-child(1) > h3",
-    "message": "Duplicate ID \"about-title\""
-  },
-  {
     "ruleId": "element-permitted-content",
     "severity": 2,
     "selector": "#footer > div:nth-child(1) > menu > div:nth-child(1)",
@@ -148,5 +82,23 @@
     "severity": 2,
     "selector": "#footer > div:nth-child(1) > menu > div:nth-child(3)",
     "message": "<div> element is not permitted as content under <menu>"
+  },
+  {
+    "ruleId": "void-style",
+    "severity": 2,
+    "selector": "#footer > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div > a:nth-child(1) > img",
+    "message": "Expected omitted end tag <img> instead of self-closing element <img/>"
+  },
+  {
+    "ruleId": "void-style",
+    "severity": 2,
+    "selector": "#footer > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div > a:nth-child(2) > img",
+    "message": "Expected omitted end tag <img> instead of self-closing element <img/>"
+  },
+  {
+    "ruleId": "void-style",
+    "severity": 2,
+    "selector": "#footer > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div > a:nth-child(3) > img",
+    "message": "Expected omitted end tag <img> instead of self-closing element <img/>"
   }
 ]

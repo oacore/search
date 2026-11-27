@@ -21,7 +21,7 @@
     {
       "id": "heading-order",
       "impact": "moderate",
-      "nodes": [{ "target": ["div:nth-child(1) > .footer-menu-title"] }]
+      "nodes": [{ "target": ["div:nth-child(1) > .footer-menu"] }]
     },
     {
       "id": "html-has-lang",
@@ -63,13 +63,6 @@
       "id": "full-text-thumbnail-2001-body",
       "count": 2,
       "target": [".thumbnail-card_body"]
-    },
-    {
-      "rule": "duplicate-id-aria",
-      "outcome": "incomplete",
-      "id": "about-title",
-      "count": 2,
-      "target": ["<DU-03> button#1"]
     }
   ]
 }

@@ -1,6 +1,6 @@
 // T-417 implementation loader (P0-07). The design contract is one census run
-// against the implementation of the 23 design components, `useCookie` and
-// `classNames` the app uses: the 7.1 ports and the 7.2 antd units, through
+// against the implementation of the 19 design components and `classNames` the
+// app uses: the 7.1 ports and the 7.2 antd units, through
 // the import paths the app uses (findings/04 §1a). Its census must equal the
 // package reference recorded before 7.1 (T-417 c3). The package run
 // (IMPL=design) and the separate port run were retired at 7.F (80 §5 item 1),
@@ -10,12 +10,17 @@
 // The 7.1 ports: DU-01 classNames (components/common/class-names/namespace and
 // components/common/class-names), DU-02 Icon, DU-14 LoadingBar, DU-12
 // MetadataList, DU-22 ExpandableList, DU-20 MathMarkdown, DU-19 Histoslider,
-// DU-16 SearchResult, DU-17 Cookies, CookiesProvider and useCookie, DU-18
-// Footer, DU-08 Select, DU-09 Header and DU-10 DesignProvider. The 7.2 antd
+// DU-16 SearchResult, DU-08 Select and DU-10 DesignProvider. The 7.2 antd
 // units: DU-21 ProgressSpinner (Spin), DU-13 DataProviderLogo (Avatar), DU-03
 // Button (Button), DU-05 Link (Typography.Link), DU-04 Card (Card.Grid),
 // DU-11 Popover (Popover), DU-06 Modal (Modal), DU-07 Form and TextField
 // (Form and Input) and DU-15 Fieldset (Radio.Group).
+// The site chrome left the contract: the DU-09 Header, DU-17 Cookies,
+// CookiesProvider and useCookie and the DU-18 Footer were replaced by core-ui's
+// Header, SiteCookiesPopup with its cookie hooks and Footer
+// (@oacore/core-ui/site, shared with the about site). components/layout/header
+// keeps only search's own search bar and Header.useSearchBar, which the
+// T-417 direct tests still load (lib/P0-07/units.jsx HeaderPage).
 
 // the app import paths, in the order the 7.1 and 7.2 loaders required them
 const ORDER = [
@@ -28,12 +33,7 @@ const ORDER = [
   'components/common/math-markdown',
   'components/common/histoslider',
   'components/common/search-result',
-  'components/common/cookies',
-  'components/common/cookies/cookies-provider',
-  'components/common/cookies/use-cookies',
-  'components/layout/footer',
   'components/common/select',
-  'components/layout/header',
   'components/layout/design-provider',
   'components/common/progress-spinner',
   'components/common/data-provider-logo',
@@ -50,15 +50,11 @@ const ORDER = [
 const APP_PATHS = {
   Button: ['components/common/button', 'default'],
   Card: ['components/common/card', 'default'],
-  Cookies: ['components/common/cookies', 'default'],
-  CookiesProvider: ['components/common/cookies/cookies-provider', 'default'],
   DataProviderLogo: ['components/common/data-provider-logo', 'default'],
   DesignProvider: ['components/layout/design-provider', 'DesignProvider'],
   ExpandableList: ['components/common/expandable-list', 'default'],
   Fieldset: ['components/common/fieldset', 'default'],
-  Footer: ['components/layout/footer', 'default'],
   Form: ['components/common/form', 'default'],
-  Header: ['components/layout/header', 'default'],
   Histoslider: ['components/common/histoslider', 'default'],
   Icon: ['components/common/icon', 'default'],
   Link: ['components/common/link', 'default'],
@@ -88,7 +84,6 @@ const antd = () => {
     paths,
     appPaths: APP_PATHS,
     components,
-    useCookie: paths['components/common/cookies/use-cookies'].useCookie,
     classNamesNamespace: paths['components/common/class-names/namespace'],
     classNamesDefault: classNamesModule.default,
   }

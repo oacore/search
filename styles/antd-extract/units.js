@@ -33,6 +33,11 @@
 // runtime injects none of its rules and the CSS holds none; the boxes keep
 // antd's group tokens but not its hash or css-var classes, and the design CSS
 // draws them
+// Site chrome (@oacore/core-ui/site, shared with the about site): the cookie
+// bar's two buttons are antd Buttons of the default type, which wrap the
+// control in antd's Wave; Button and Wave paths only, so the runtime injects
+// neither (the Wave is off, styles/antd-theme.ts searchWave) and core-ui's
+// module CSS draws the buttons
 module.exports = (h) => [
   h('spin', { key: 'du-21' }),
   h('avatar', { key: 'du-13' }),
@@ -70,4 +75,5 @@ module.exports = (h) => [
     buttonStyle: 'solid',
     pathOnly: true,
   }),
+  h('button', { key: 'site-cookies', pathOnly: true }, 'x'),
 ]

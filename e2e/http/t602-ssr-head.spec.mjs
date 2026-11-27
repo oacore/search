@@ -453,8 +453,9 @@ test.describe('T-602 @P0 SSR head', () => {
         `${p.id} html-validate findings = baseline`
       )
       const dups = dupIds(findings)
-      // Q-089: the design header renders `about-title` twice on every page
-      expect(dups['about-title'], `${p.id} about-title`).toBe(1)
+      // Q-089: the design header rendered `about-title` twice on every page; core-ui's Header
+      // (@oacore/core-ui/site) names its About group `about-us`, so the id is no longer duplicated
+      expect(dups['about-title'], `${p.id} about-title`).toBeUndefined()
       if (p.type === 'works' || p.type === 'outputs') {
         // Q-089: one `author` id per author item (templates/output/metadata.jsx:21)
         const n = (apiObject(resolver, p.api).authors || []).length

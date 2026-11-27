@@ -1,5 +1,6 @@
-// T-726 (41 H, J19, R-075, R-087): the header menus and the hamburger. The design Header (header.jsx of
-// @oacore/design) keeps one open menu at a time (`useMenuToggle`), toggles it from the menu button
+// T-726 (41 H, J19, R-075, R-087): the header menus and the hamburger. The header is core-ui's Header from
+// @oacore/core-ui/site (a port of the design Header, header.jsx of @oacore/design, shared with the about site); it
+// keeps one open menu at a time (`useMenuToggle`), toggles it from the menu button
 // (`aria-expanded`, class `expanded` on the list and on the header container) and closes it from a click listener on
 // <body> (`useOutsideClicksEffect`): a click outside #header or on any link closes the open menu. Pinned as the
 // app behaves today, a11y gaps included:
@@ -40,6 +41,8 @@ const LINKS = {
     ['API', '/services/api'],
     ['Dataset', '/services/dataset'],
     ['FastSync', '/services/fastsync'],
+    // core-ui's menus add FreshFinds (absolute link) under Content discovery
+    ['FreshFinds', 'https://core.ac.uk/fresh-finds'],
     ['Recommender', '/services/recommender'],
     ['Discovery', '/services/discovery'],
     ['OAI Resolver', '/documentation/oai-resolver'],
@@ -67,8 +70,8 @@ const LINKS = {
     ['Labs', '/innovations/labs'],
   ],
 }
-// the header element carries the class of two design modules with the same file stem
-const CONTAINER = ['styles-container', 'styles-container']
+// the header element carries core-ui's container class (search passes no className on this page)
+const CONTAINER = ['container']
 const IDS = {
   'Services': 'services-title',
   'Support us': 'communities-title',
@@ -86,7 +89,7 @@ const closedMenus = (focused = null) =>
     id: IDS[label],
     haspopup: 'true',
     expanded: 'false',
-    listStems: ['styles-menu-list'],
+    listStems: ['menuList'],
     listDisplay: 'none',
     listTakesRoom: false,
     focused: label === focused,
@@ -99,7 +102,7 @@ const openMenus = (label, focused = label) =>
       ? {
           ...m,
           expanded: 'true',
-          listStems: ['styles-menu-list', 'styles-expanded'],
+          listStems: ['menuList', 'expanded'],
           listDisplay: 'flex',
           listTakesRoom: true,
         }
@@ -130,17 +133,17 @@ test.describe('T-726 @P1 J19 header menus and hamburger', () => {
       label: 'Toggle navigation',
       shown: false,
       expanded: 'false',
-      navStems: ['styles-item', 'styles-nav'],
+      navStems: ['appBarItem', 'nav'],
       navTakesRoom: true,
     })
-    // the links of the three lists (11 + 3 + 12 anchors), hrefs as written in the design source
+    // the links of the three lists (12 + 3 + 12 anchors), hrefs as written in the design source
     expect(await menuLinks(page)).toEqual(LINKS)
 
     // a click opens the menu: the button reads expanded, the list takes room, the header container carries
     // the `expanded` stem
     await menuButton(page, 'Services').click()
     let s = await headerState(page)
-    expect(s.containerStems).toEqual([...CONTAINER, 'styles-expanded'])
+    expect(s.containerStems).toEqual([...CONTAINER, 'expanded'])
     expect(s.menus).toEqual(openMenus('Services'))
     // one menu at a time: opening About closes Services
     await menuButton(page, 'About').click()
@@ -230,7 +233,7 @@ test.describe('T-726 @P1 J19 header menus and hamburger', () => {
         label: 'Toggle navigation',
         shown: true,
         expanded: 'false',
-        navStems: ['styles-item', 'styles-nav'],
+        navStems: ['appBarItem', 'nav'],
         navVisibility: 'hidden',
         navTakesRoom: false,
       })
@@ -240,7 +243,7 @@ test.describe('T-726 @P1 J19 header menus and hamburger', () => {
       s = await headerState(page)
       expect(s.toggle).toMatchObject({
         expanded: 'true',
-        navStems: ['styles-item', 'styles-nav', 'styles-expanded'],
+        navStems: ['appBarItem', 'nav', 'expanded'],
         navVisibility: 'visible',
         navTakesRoom: true,
       })
@@ -252,7 +255,7 @@ test.describe('T-726 @P1 J19 header menus and hamburger', () => {
       s = await headerState(page)
       expect(open(s)).toEqual(['Services'])
       expect(s.menus).toEqual(openMenus('Services'))
-      expect(s.containerStems).toEqual([...CONTAINER, 'styles-expanded'])
+      expect(s.containerStems).toEqual([...CONTAINER, 'expanded'])
       await menuButton(page, 'About').tap()
       s = await headerState(page)
       expect(open(s)).toEqual(['About'])
@@ -271,7 +274,7 @@ test.describe('T-726 @P1 J19 header menus and hamburger', () => {
       s = await headerState(page)
       expect(s.toggle).toMatchObject({
         expanded: 'false',
-        navStems: ['styles-item', 'styles-nav'],
+        navStems: ['appBarItem', 'nav'],
         navVisibility: 'hidden',
         navTakesRoom: false,
       })

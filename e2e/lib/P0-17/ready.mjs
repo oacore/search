@@ -10,7 +10,7 @@ import { expect } from './harness-gaps.mjs'
 import {
   LOADER_SELECTORS,
   spriteCheck,
-  useBox,
+  expectSpriteIconsDrawn,
   visualReady,
 } from '../../fixtures/visual-ready.mjs'
 import { expectPixelExact } from '../../fixtures/pixel-exact.mjs'
@@ -219,11 +219,7 @@ async function readyChecks(page, { load, loaders }) {
     status: 200,
     ok: true,
   })
-  await expect
-    .poll(async () => (await useBox(page)).nonZero, {
-      message: 'a <use> with a non-zero getBBox()',
-    })
-    .toBeGreaterThan(0)
+  await expectSpriteIconsDrawn(page)
   await page.waitForFunction(() =>
     [...document.images].every((i) => i.complete)
   )
