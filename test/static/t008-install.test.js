@@ -19,7 +19,8 @@
 //       15) holds for the locked next. None is locked at Next 10: the rule
 //       is asserted, and proven on synthetic locks, not the presence.
 //   c4  @oacore/design is not installed (CS-DSN-7, DV9): no dependency, no
-//       `@oacore/` path in the lock, no node_modules/@oacore (5.0.74 from the
+//       `@oacore/design` path in the lock, no node_modules/@oacore/design
+//       (@oacore/core-ui, the shared site chrome, is allowed) (5.0.74 from the
 //       vendored directory, CS-DSN-2, AD-040, until 7.F).
 //   c5  @babel/runtime resolves from the app root to the hoisted copy
 //       (node-fetch until W4a, CS-N12-1; @mdi/svg and yargs until 7.F).
@@ -205,14 +206,14 @@ describe('T-008 @P0 install', () => {
     expect(checks.nativeRule(next15).violations).toEqual([])
   })
 
-  test('T-008 c4 @P0 @oacore/design is not installed: no dependency, no @oacore/ lock path, no node_modules/@oacore', () => {
+  test('T-008 c4 @P0 @oacore/design is not installed: no dependency, no @oacore/design lock path, no node_modules/@oacore/design', () => {
     // CS-DSN-7 (7.F): the vendored directory package of CS-DSN-2 left
     expect(pkg.dependencies['@oacore/design']).toBeUndefined()
     expect(lock.packages[''].dependencies['@oacore/design']).toBeUndefined()
     expect(lock.packages['node_modules/@oacore/design']).toBeUndefined()
     expect(
       fs.readFileSync(path.join(ROOT, 'package-lock.json'), 'utf8')
-    ).not.toMatch(/@oacore\//)
+    ).not.toMatch(/@oacore\/design/)
     expect(fs.existsSync(path.join(ROOT, 'vendor', 'oacore-design'))).toBe(
       false
     )
@@ -226,7 +227,7 @@ describe('T-008 @P0 install', () => {
     }
     expect(checks.designViolations(back, locked, null)).toEqual([
       'package.json dependencies names @oacore/design',
-      'the lock names @oacore/ 1 times',
+      'the lock names @oacore/design 1 times',
     ])
   })
 

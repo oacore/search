@@ -281,19 +281,12 @@ const INLINE_DISABLES = [
   ],
   ['components/common/select/option.tsx', 'react/require-default-props', 1],
   ['components/common/select/select.tsx', 'react/require-default-props', 1],
-  ['components/layout/app-bar/bar.tsx', 'react/require-default-props', 1],
   [
     'components/layout/header/hooks/use-outside-click.ts',
     'consistent-return',
     1,
   ],
   ['components/layout/header/hooks/use-window-size.ts', 'consistent-return', 1],
-  ['components/layout/header/index.tsx', '@next/next/no-img-element', 1],
-  [
-    'components/layout/header/index.tsx',
-    '@typescript-eslint/no-unused-vars',
-    1,
-  ],
   ['components/layout/header/search-bar.tsx', 'react-hooks/rules-of-hooks', 1],
   ['hooks/use-analytics.js', 'no-console', 1],
   ['hooks/use-copy-to-clipboard.js', 'consistent-return', 1],
@@ -680,14 +673,17 @@ describe('T-001 @P0 lint parity', () => {
     expect(report.outside).toEqual([])
   })
 
-  test('T-001 c1 @P0 74 inline eslint-disable directives in 53 application files', () => {
+  // 71 in 51 since the site chrome moved to core-ui (@oacore/core-ui/site):
+  // the three directives of the deleted header and app bar left with them
+  test('T-001 c1 @P0 71 inline eslint-disable directives in 51 application files', () => {
     const scan = inlineDirectives()
-    expect(scan.comments).toBe(74) // AD-907
+    expect(scan.comments).toBe(71) // AD-907, less the deleted header's 3
     expect(scan.rows).toEqual(sortRows(current(INLINE_DISABLES)))
     // the script counts the same directives
-    expect(report.disables.total).toBe(74) // AD-907
+    // AD-907, less the deleted header's 3
+    expect(report.disables.total).toBe(71)
     expect(report.disables.entries).toEqual(sortRows(current(INLINE_DISABLES)))
-    expect(report.disables.files).toBe(53) // AD-907
+    expect(report.disables.files).toBe(51) // AD-907, less 2 deleted files
     // none of them is a blanket disable
     expect(INLINE_DISABLES.filter((e) => e[1] === '*')).toEqual([])
   })
