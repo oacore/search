@@ -1,12 +1,12 @@
 // T-417 (41 E; R-024, R-025, R-056, R-075; Q-047, Q-068, Q-072, Q-090): the
-// design contract of the 23 @oacore/design components the app imports, plus
-// `useCookie` and `classNames` (findings/04 §0), on the implementation the app
-// uses: the 7.1 ports and the 7.2 antd units (lib/P0-07/impl.js; the package
-// run, IMPL=design, was retired at 7.F, 80 §5 item 1).
+// design contract of the 19 @oacore/design components the app imports, plus
+// `classNames` (findings/04 §0), on the implementation the app uses: the 7.1
+// ports and the 7.2 antd units (lib/P0-07/impl.js; the package run,
+// IMPL=design, was retired at 7.F, 80 §5 item 1).
 // c1 DOM and classes of every unit state (lib/P0-07/units.jsx: the styleguide
 //    props of findings/04 §5 and the app's call shapes), the statics, both
-//    classNames shapes, useCookie, the 60 §6 preserved behaviours and the E22
-//    count (Q-090 (b)).
+//    classNames shapes, the 60 §6 preserved behaviours and the E22 count
+//    (Q-090 (b)).
 // c2 interaction census: click, dblclick, hover 300 ms, focus, Enter, Space,
 //    Esc, ArrowDown on every node of every state, each on a fresh render:
 //    DOM mutations, focus, URL and navigation intents, network,
@@ -17,11 +17,19 @@
 //    7.F (nothing records it); a second census in a fresh module registry
 //    reproduces it exactly. Every c1, c2 and c4 comparison below is the
 //    implementation against the package reference.
-// c4 overlays (modal, select, popover, header dropdown) open: window blur,
+// c4 overlays (modal, select, popover) open: window blur,
 //    scroll by 100 px, resize by +1 and -1 px: DOM mutations, focus, network.
+// The site chrome is no longer a design port: the DU-09 Header, the DU-17
+// Cookies, CookiesProvider and useCookie and the DU-18 Footer were replaced by
+// core-ui's Header, SiteCookiesPopup with its cookie hooks and Footer
+// (@oacore/core-ui/site, shared with the about site), so they left the
+// census and the package reference. The direct tests below still pin what
+// search keeps or relies on there: its search bar inside core-ui's header
+// (Header.useSearchBar, rows 1 and 3), the header menus (row 2), the about
+// ids (row 4), the consent popup (row 7, with T-416 and T-305) and the footer
+// links.
 // Every unit census runs in its own fresh module registry
 // (lib/P0-07/fresh.js), so it does not depend on the tests selected before it.
-import { execFileSync } from 'child_process'
 import fs from 'fs'
 import path from 'path'
 import util from 'util'
@@ -29,10 +37,12 @@ import util from 'util'
 import React from 'react'
 import { hydrateRoot } from 'react-dom/client'
 import ReactDOMServer from 'react-dom/server'
+import { Footer, SiteCookiesPopup, useCookie } from '@oacore/core-ui/site'
 
 import { setupMsw } from '../../utils/msw'
 import { render, act, screen } from '../../utils/render'
 import { restoreClock } from '../../utils/clock'
+import { reloadSiteCookies } from '../../utils/site-cookies'
 
 const census = require('./lib/P0-07/census')
 const { fresh } = require('./lib/P0-07/fresh')
@@ -64,19 +74,16 @@ const ROOT = path.resolve(__dirname, '..', '..', '..')
 // the frozen design CSS the app serves (6.9, DV7; the package left at 7.F)
 const css = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8')
 
-// the 23 components of findings/04 §0
+// the 23 components of findings/04 §0 but the site chrome (Header, Cookies,
+// CookiesProvider, Footer: core-ui's since the shared chrome)
 const COMPONENTS = [
   'Button',
   'Card',
-  'Cookies',
-  'CookiesProvider',
   'DataProviderLogo',
   'DesignProvider',
   'ExpandableList',
   'Fieldset',
-  'Footer',
   'Form',
-  'Header',
   'Histoslider',
   'Icon',
   'Link',
@@ -199,19 +206,15 @@ afterEach(() => {
 })
 
 describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
-  test('T-417 c1 @P0 the 23 components, useCookie and classNames resolve to one object through every import path the app uses', () => {
+  test('T-417 c1 @P0 the 19 components and classNames resolve to one object through every import path the app uses', () => {
     expect(Object.keys(I).sort()).toEqual([...COMPONENTS].sort())
     expect(COMPONENT_NAMES.sort()).toEqual([...COMPONENTS].sort())
     for (const name of COMPONENTS) expect(I[name]).toBeTruthy()
-    expect(typeof impl.useCookie).toBe('function')
     // 7.F (CS-DSN-7): the package left; the app imports every unit from
     // components/, and the same module answers each path in this registry
     expect(Object.keys(impl.appPaths).sort()).toEqual([...COMPONENTS].sort())
     for (const [name, [request, key]] of Object.entries(impl.appPaths))
       expect([name, require(request)[key] === I[name]]).toEqual([name, true])
-    expect(require('components/common/cookies/use-cookies').useCookie).toBe(
-      impl.useCookie
-    )
     expect(require('components/common/class-names/namespace')).toBe(
       impl.classNamesNamespace
     )
@@ -243,7 +246,9 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(I.ExpandableList.Item).toBeTruthy()
     for (const s of ['Control', 'Label', 'Group', 'Addon'])
       expect(I.Form[s]).toBeTruthy()
-    expect(typeof I.Header.useSearchBar).toBe('function')
+    expect(
+      typeof require('components/layout/header').default.useSearchBar
+    ).toBe('function')
     expect(I.Select.Option).toBeTruthy()
     // names the components rely on (the Select keeps only SelectOption
     // children, findings/04 §4 row 13)
@@ -1283,17 +1288,17 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     expect(R.defaultProps).toBeUndefined()
   })
 
-  test('T-417 c1 @P0 useCookie: absent cookies give the declared defaults, "true"/"false" become booleans, other values stay strings', async () => {
+  test('T-417 c1 @P0 useCookie (core-ui, @oacore/core-ui/site): absent cookies and any value but "true" read false', async () => {
     const Probe = ({ name }) => (
-      <output data-name={name}>{String(impl.useCookie(name))}</output>
+      <output data-name={name}>{String(useCookie(name))}</output>
     )
     const probe = async () => {
+      reloadSiteCookies()
       const view = await mount(
-        <I.CookiesProvider>
+        <>
           <Probe name="essential_cookies_allowed" />
           <Probe name="analytics_cookies_allowed" />
-          <Probe name="other_cookie" />
-        </I.CookiesProvider>
+        </>
       )
       const values = Array.from(view.container.querySelectorAll('output')).map(
         (o) => o.textContent
@@ -1301,216 +1306,57 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       view.unmount()
       return values
     }
-    expect(await probe()).toEqual(['false', 'false', 'undefined'])
+    expect(await probe()).toEqual(['false', 'false'])
     document.cookie = 'essential_cookies_allowed=true; path=/'
     document.cookie = 'analytics_cookies_allowed=false; path=/'
-    document.cookie = 'other_cookie=abc; path=/'
-    expect(await probe()).toEqual(['true', 'false', 'abc'])
+    expect(await probe()).toEqual(['true', 'false'])
+    // search's own hook kept other strings as they were (a truthy value);
+    // core-ui's reads them as false, so the popup shows again
+    document.cookie = 'essential_cookies_allowed=abc; path=/'
+    expect(await probe()).toEqual(['false', 'false'])
   })
 
-  test('T-417 c1 @P0 Cookies (DU-17): popup markup, the two buttons and their cookie writes, useCookie re-renders, "false" and other strings, CookiesProvider identity and statics', async () => {
-    const writes = []
-    const setter = jest
-      .spyOn(document, 'cookie', 'set')
-      .mockImplementation(function set(value) {
-        writes.push(value)
-        Reflect.apply(
-          Object.getOwnPropertyDescriptor(Document.prototype, 'cookie').set,
-          this,
-          [value]
-        )
-      })
-    const Probe = ({ name }) => (
-      <output data-name={name}>{String(impl.useCookie(name))}</output>
-    )
-    const values = () =>
-      Array.from(document.querySelectorAll('output')).map(
-        (o) => `${o.dataset.name}=${o.textContent}`
-      )
-    const page = () => (
-      <I.CookiesProvider>
-        <Probe name="essential_cookies_allowed" />
-        <Probe name="analytics_cookies_allowed" />
-        <I.Cookies />
-      </I.CookiesProvider>
-    )
-    const popup = () => document.getElementById('cookies-popup')
-    const prevented = []
-    const onClick = (e) => prevented.push(e.defaultPrevented)
-    document.addEventListener('click', onClick)
-    try {
-      // the popup: a classNames instance as the root class, the vendored
-      // Link and Button, the agree button's id is the joined name list
-      let view = await mount(page())
-      // DU-03 is antd (7.2.DU-03): its class tokens are OD-28(c)(b)
-      expect(census.withoutUnitWrappers(popup()).outerHTML).toBe(
-        '<div class="cookies-popup-2NSSr" id="cookies-popup"><div class="cookies-popup-body-1VEen"><p>We use cookies to improve our website.</p><a href="/cookies" class="cookies-popup-link-o-JpP">Learn more</a></div><div class="cookies-popup-actions-qIUXY"><button class="button-button-3fr3r button-outlined-3dJXM cookies-popup-button-17h9a" id="essential_cookies_allowed">Essential cookies only</button><button class="button-button-3fr3r button-contained-pmIp- cookies-popup-button-17h9a" id="essential_cookies_allowed,analytics_cookies_allowed">I agree</button></div></div>'
-      )
-      expect(values()).toEqual([
-        'essential_cookies_allowed=false',
-        'analytics_cookies_allowed=false',
-      ])
-      expect(writes).toEqual([])
-      // essential only: both names removed (without a path: the current
-      // path's cookie only, an existing bug), then essential set for a year
-      // on /
-      let user = census.userSetup()
-      await user.click(screen.getByText('Essential cookies only'))
-      await settle()
-      expect(prevented).toEqual([true])
-      expect(writes).toEqual([
-        'essential_cookies_allowed=; Max-Age=0; Expires=Sun, 01 Feb 1970 00:00:01 GMT',
-        'analytics_cookies_allowed=; Max-Age=0; Expires=Sun, 01 Feb 1970 00:00:01 GMT',
-        'essential_cookies_allowed=true; Max-Age=31536000; Path=/',
-      ])
-      expect(popup()).toBeNull()
-      expect(values()).toEqual([
-        'essential_cookies_allowed=true',
-        'analytics_cookies_allowed=false',
-      ])
-      view.unmount()
-      // I agree: both removed, then both set
-      census.resetEnvironment()
-      writes.length = 0
-      prevented.length = 0
-      view = await mount(page())
-      expect(popup()).not.toBeNull()
-      user = census.userSetup()
-      await user.click(screen.getByText('I agree'))
-      await settle()
-      expect(prevented).toEqual([true])
-      expect(writes).toEqual([
-        'essential_cookies_allowed=; Max-Age=0; Expires=Sun, 01 Feb 1970 00:00:01 GMT',
-        'analytics_cookies_allowed=; Max-Age=0; Expires=Sun, 01 Feb 1970 00:00:01 GMT',
-        'essential_cookies_allowed=true; Max-Age=31536000; Path=/',
-        'analytics_cookies_allowed=true; Max-Age=31536000; Path=/',
-      ])
-      expect(popup()).toBeNull()
-      expect(values()).toEqual([
-        'essential_cookies_allowed=true',
-        'analytics_cookies_allowed=true',
-      ])
-      view.unmount()
-      // "false" is false (popup), any other string is truthy (no popup)
-      census.resetEnvironment()
-      document.cookie = 'essential_cookies_allowed=false; path=/'
-      view = await mount(page())
-      expect(popup()).not.toBeNull()
-      view.unmount()
-      census.resetEnvironment()
-      document.cookie = 'essential_cookies_allowed=abc; path=/'
-      view = await mount(page())
-      expect(popup()).toBeNull()
-      expect(values()[0]).toBe('essential_cookies_allowed=abc')
-      view.unmount()
-    } finally {
-      document.removeEventListener('click', onClick)
-      setter.mockRestore()
-    }
-    // CookiesProvider is react-cookie's own (one context with the vendored
-    // units); Cookies is a plain function without statics
-    expect(I.CookiesProvider).toBe(require('react-cookie').CookiesProvider)
-    expect(I.Cookies.name).toBe('Cookies')
-    expect(Object.keys(I.Cookies)).toEqual([])
-    expect(impl.useCookie.name).toBe('useCookie')
-    expect(Object.keys(impl.useCookie)).toEqual([])
-  })
-
-  test('T-417 c1 @P0 Footer (DU-18): the hard-coded markup and links (D15), className join, ignored props, ref and statics', async () => {
-    // (DU-05 is antd since 7.2.DU-05: the Links' antd class tokens are
-    // OD-28(c)(b))
-    const markup = (element) =>
-      census.markupWithoutAntdTokens(
-        ReactDOMServer.renderToStaticMarkup(element)
-      )
-    // everything after the root tag: the logos section, the three menus
-    // (their ul class is "undefined ", the paragraph and the card content
-    // have no class: existing bugs, kept), the card, the social links and
-    // the bottom links
-    const BODY = [
-      '<div class="footer-container-1XrUr"><div class="footer-section-logos-1',
-      '_Ejr"><div class="footer-logos-28CCb"><a href="https://core.ac.uk"><sv',
-      'g class="icon-icon-35iz- footer-footer-main-logo-1jMdX" role="img" ari',
-      'a-label="core logo" width="24" height="24"><use href="/static/search/i',
-      'cons.svg#coreLogo"></use></svg></a></div><p>CORE (COnnecting REpositor',
-      'ies) is a not-for-profit service supported by <a href="https://core.ac',
-      '.uk/governance/supporters#membership-list"><span>CORE Members.</span><',
-      '/a></p></div><menu class="footer-menu-2JIRS"><div><h6 class="footer-me',
-      'nu-title-2NNki">Product</h6><ul class="undefined "><li class="footer-i',
-      'tem-1F33t"><a href="/services">Services</a></li><li class="footer-item',
-      '-1F33t"><a href="/membership">Membership</a></li><li class="footer-ite',
-      'm-1F33t"><a href="/sponsorship">Sponsorship</a></li><li class="footer-',
-      'item-1F33t"><a href="/innovations/labs">Labs</a></li></ul></div><div><',
-      'h6 class="footer-menu-title-2NNki">Organisation</h6><ul class="undefin',
-      'ed "><li class="footer-item-1F33t"><a href="/about">About us</a></li><',
-      'li class="footer-item-1F33t"><a href="/about#our-mission">Governance</',
-      'a></li><li class="footer-item-1F33t"><a href="/about#team">Team</a></l',
-      'i><li class="footer-item-1F33t"><a href="/benefits">Data providers</a>',
-      '</li></ul></div><div><h6 class="footer-menu-title-2NNki">Support</h6><',
-      'ul class="undefined "><li class="footer-item-1F33t"><a href="/terms">T',
-      'erms</a></li><li class="footer-item-1F33t"><a href="/faq">FAQs</a></li',
-      '><li class="footer-item-1F33t"><a href="https://blog.core.ac.uk/">Blog',
-      '</a></li><li class="footer-item-1F33t"><a href="/about#contact">Contac',
-      't us</a></li></ul></div></menu><div class="footer-section-card-3esBH">',
-      '<div class="footer-card-1yZdd"><div><h6 class="footer-card-title-3Uaog',
-      '">Writing about CORE?</h6><p class="footer-card-desc-30YMW">Discover o',
-      'ur <a href="/about/research-outputs">research outputs</a> and cite our',
-      ' work.</p> </div><svg class="icon-icon-35iz- footer-card-img-o-6kR" ro',
-      'le="img" aria-label="writing" width="24" height="24"><use href="/stati',
-      'c/search/icons.svg#writing"></use></svg></div><div class="footer-conta',
-      'ct-wrapper-17ZHP"><span class="footer-contact-2b5lt">Follow us:</span>',
-      '<div class="footer-footer-icons-2NPaF"><a href="https://twitter.com/oa',
-      'core" target="_blank"><svg class="icon-icon-35iz- footer-footer-icon-2',
-      'g_ak" role="img" aria-label="twitter" width="24" height="24"><use href',
-      '="/static/search/icons.svg#twitter"></use></svg></a><a href="https://w',
-      'ww.linkedin.com/company/coreoa" target="_blank"><svg class="icon-icon-',
-      '35iz- footer-footer-icon-2g_ak" role="img" aria-label="linkedin" width',
-      '="24" height="24"><use href="/static/search/icons.svg#linkedin"></use>',
-      '</svg></a><a href="https://github.com/oacore" target="_blank"><svg cla',
-      'ss="icon-icon-35iz- footer-footer-icon-2g_ak" role="img" aria-label="g',
-      'ithub" width="24" height="24"><use href="/static/search/icons.svg#gith',
-      'ub"></use></svg></a></div></div></div></div><div class="footer-bottom-',
-      '3E5D_"><a href="/accessibility" class="footer-bottom-link-PaLMR">Acces',
-      'sibility</a><a href="/cookies" class="footer-bottom-link-PaLMR">Cookie',
-      's</a><a href="/privacy" class="footer-bottom-link-PaLMR">Privacy</a></',
-      'div></footer>',
-    ].join('')
-    const root = (cls) => `<footer class="${cls}" id="footer">${BODY}`
-    const footer = 'footer-footer-7joNV'
-    expect(markup(<I.Footer />)).toBe(root(footer))
-    // className is joined after the root class, also as a classNames
-    // instance; an empty instance adds no trailing space
-    expect(markup(<I.Footer className="x y" />)).toBe(root(`${footer} x y`))
+  test('T-417 c1 @P0 Footer (core-ui, @oacore/core-ui/site): the links of the DU-18 footer, same labels, targets and order', async () => {
+    const view = await mount(<Footer />)
+    const footer = document.getElementById('footer')
+    expect(footer.tagName).toBe('FOOTER')
+    const links = Array.from(footer.querySelectorAll('a')).map((a) => [
+      a.textContent.trim() || a.getAttribute('aria-label'),
+      a.getAttribute('href'),
+      a.getAttribute('target'),
+    ])
+    expect(links).toEqual([
+      ['CORE', 'https://core.ac.uk', null],
+      [
+        'CORE Members.',
+        'https://core.ac.uk/governance/supporters#membership-list',
+        null,
+      ],
+      ['Services', '/services', null],
+      ['Membership', '/membership', null],
+      ['Sponsorship', '/sponsorship', null],
+      ['Labs', '/innovations/labs', null],
+      ['About us', '/about', null],
+      ['Governance', '/about#our-mission', null],
+      ['Team', '/about#team', null],
+      ['Data providers', '/benefits', null],
+      ['Terms', '/terms', null],
+      ['FAQs', '/faq', null],
+      ['Blog', 'https://blog.core.ac.uk/', null],
+      ['Contact us', '/about#contact', null],
+      ['research outputs', '/about/research-outputs', null],
+      ['Twitter', 'https://twitter.com/oacore', '_blank'],
+      ['LinkedIn', 'https://www.linkedin.com/company/coreoa', '_blank'],
+      ['GitHub', 'https://github.com/oacore', '_blank'],
+      ['Accessibility', '/accessibility', null],
+      ['Cookies', '/cookies', null],
+      ['Privacy', '/privacy', null],
+    ])
     expect(
-      markup(<I.Footer className={impl.classNamesNamespace.use('z')} />)
-    ).toBe(root(`${footer} z`))
-    expect(
-      markup(<I.Footer className={impl.classNamesNamespace.use()} />)
-    ).toBe(root(footer))
-    // every other prop is dropped, children too
-    expect(
-      markup(
-        <I.Footer id="other" role="none" data-x="1" style={{ color: 'red' }}>
-          text
-        </I.Footer>
-      )
-    ).toBe(root(footer))
-    // the client render gives the same markup and logs nothing; a ref does
-    // not reach the element
-    const ref = React.createRef()
-    const view = await mount(<I.Footer ref={ref} />)
-    expect(ref.current).toBeNull()
-    expect(census.markupWithoutAntdTokens(view.container.innerHTML)).toBe(
-      root(footer)
-    )
+      Array.from(footer.querySelectorAll('h6')).map((h) => h.textContent)
+    ).toEqual(['Product', 'Organisation', 'Support', 'Writing about CORE?'])
     expect(requests).toEqual([])
     view.unmount()
-    // a plain function component with displayName only
-    expect(typeof I.Footer).toBe('function')
-    expect(I.Footer.name).toBe('Footer')
-    expect(I.Footer.displayName).toBe('Footer')
-    expect(Object.keys(I.Footer)).toEqual(['displayName'])
-    expect(I.Footer.defaultProps).toBeUndefined()
   })
 
   test('T-417 c1 @P0 Select, Header and DesignProvider (DU-08, DU-09, DU-10): one context, keyboard and mouse selection, fast typing, the advanced-search prefill, the window mouseup listener and statics', async () => {
@@ -1616,7 +1462,6 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     view = await mount(
       <I.DesignProvider>
         <HeaderPage
-          I={I}
           config={headerConfig(ctx, {
             useAdvancedSearch: true,
             searchBarProps: { label: 'Search papers', changeOnBlur: false },
@@ -1644,7 +1489,7 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     const logs = expectConsole()
     try {
       view = await mount(
-        <HeaderPage I={I} config={headerConfig(ctx)} isHidden={false} />
+        <HeaderPage config={headerConfig(ctx)} isHidden={false} />
       )
       expect(screen.queryByRole('combobox')).toBeNull()
       view.unmount()
@@ -1660,12 +1505,12 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     }
     expect(logs.lines).toEqual([])
 
-    // statics and names
-    expect(typeof I.Header).toBe('function')
-    expect(I.Header.name).toBe('Header')
-    expect(I.Header.displayName).toBe('Header')
-    expect(Object.keys(I.Header)).toEqual(['displayName', 'useSearchBar'])
-    expect(I.Header.useSearchBar.name).toBe('useSearchBar')
+    // statics and names: the header module keeps the search bar and the
+    // hook the pages call (Header.useSearchBar); the header is core-ui's
+    const Header = require('components/layout/header').default
+    expect(Object.keys(Header)).toEqual(['SearchBar', 'useSearchBar'])
+    expect(Header.useSearchBar.name).toBe('useSearchBar')
+    expect(Header.SearchBar.displayName).toBe('SearchBarOrEmpty')
     expect(typeof I.DesignProvider).toBe('function')
     expect(I.DesignProvider.name).toBe('DesignProvider')
     expect(Object.keys(I.DesignProvider)).toEqual(['displayName'])
@@ -1743,7 +1588,7 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
         )
         const view = await mount(
           <I.DesignProvider>
-            <HeaderPage I={I} config={config} isHidden={false} />
+            <HeaderPage config={config} isHidden={false} />
           </I.DesignProvider>
         )
         const user = census.userSetup()
@@ -1777,15 +1622,16 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     })
 
     test('T-417 c1 @P0 row 2: header menus close through a document.body click listener (outside the header or on a link)', async () => {
+      // core-ui's Header keeps the design header's behaviour
       const user = census.userSetup()
-      await mount(<I.Header id="du-header" />)
+      await mount(<HeaderPage />)
       const services = screen.getByRole('button', { name: 'Services' })
       await user.click(services)
       await settle()
       expect(services.getAttribute('aria-expanded')).toBe('true')
-      expect(
-        document.getElementById('du-header').getAttribute('class')
-      ).toMatch(/styles-expanded-/)
+      expect(document.getElementById('header').getAttribute('class')).toMatch(
+        /(^| )_expanded_/
+      )
       await user.click(document.body)
       await settle()
       expect(services.getAttribute('aria-expanded')).toBe('false')
@@ -1811,7 +1657,7 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       const config = headerConfig({ spy: () => () => {} })
       const Page = ({ hidden }) => (
         <Boundary>
-          <HeaderPage I={I} config={config} isHidden={hidden} />
+          <HeaderPage config={config} isHidden={hidden} />
         </Boundary>
       )
       const Root = ({ hidden }) => (
@@ -1838,10 +1684,15 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       ).toBe(true)
     })
 
-    test('T-417 c1 @P0 row 4 Q-089: the header renders the id about-title twice (menu title and group title)', async () => {
-      await mount(<I.Header id="du-header" />)
-      const dup = Array.from(document.querySelectorAll('[id="about-title"]'))
-      expect(dup.map((e) => e.tagName.toLowerCase())).toEqual(['button', 'h3'])
+    test('T-417 c1 @P0 row 4 Q-089: the core-ui header renders the id about-title once (the menu title; the group is about-us-title)', async () => {
+      await mount(<HeaderPage />)
+      const ids = Array.from(document.querySelectorAll('[id^="about"]')).map(
+        (e) => [e.tagName.toLowerCase(), e.id]
+      )
+      expect(ids).toEqual([
+        ['button', 'about-title'],
+        ['h3', 'about-us-title'],
+      ])
     })
 
     test('T-417 c1 @P0 row 5 Q-068: the advanced-search stylesheet of the closure resets every ul globally', () => {
@@ -1952,13 +1803,10 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       expect(onClose).not.toHaveBeenCalled()
     })
 
-    test('T-417 c1 @P0 row 7 Q-070 Q-051: the consent popup renders without essential_cookies_allowed, only when window exists, and not on /cookies', async () => {
+    test('T-417 c1 @P0 row 7 Q-070 Q-051: the consent popup (core-ui SiteCookiesPopup) renders without essential_cookies_allowed and only where window exists; /cookies is the about site page', async () => {
       const shown = async () => {
-        const view = await mount(
-          <I.CookiesProvider>
-            <I.Cookies />
-          </I.CookiesProvider>
-        )
+        reloadSiteCookies()
+        const view = await mount(<SiteCookiesPopup />)
         const popup = document.getElementById('cookies-popup')
         view.unmount()
         return popup !== null
@@ -1970,35 +1818,9 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
       expect(await shown()).toBe(false)
       census.resetEnvironment()
       window.history.replaceState(null, '', '/cookies')
-      expect(await shown()).toBe(false)
-      // server render (Node, no window): nothing
-      // (the port in plain Node: SWC compiles its TypeScript, antd and
-      // @rc-component/portal load their CommonJS builds as under Jest)
-      const script = [
-        "const Module = require('module')",
-        "const swc = require('@swc/core')",
-        "const compile = (m, f) => m._compile(swc.transformFileSync(f, { jsc: { parser: { syntax: 'typescript', tsx: true }, transform: { react: { runtime: 'automatic' } }, target: 'es2022' }, module: { type: 'commonjs' } }).code, f)",
-        "require.extensions['.ts'] = compile",
-        "require.extensions['.tsx'] = compile",
-        "require.extensions['.css'] = () => {}",
-        'const resolve = Module._resolveFilename',
-        "Module._resolveFilename = function (request, ...rest) { return resolve.call(this, request.replace(/^(antd|@rc-component\\/portal|@ant-design\\/icons)\\/es\\//, '$1/lib/'), ...rest) }",
-        "const React = require('react')",
-        "const { renderToString } = require('react-dom/server')",
-        "const Cookies = require('components/common/cookies').default",
-        "const Provider = require('components/common/cookies/cookies-provider').default",
-        'process.stdout.write(JSON.stringify(renderToString(React.createElement(Provider, null, React.createElement(Cookies)))))',
-      ].join(';')
-      const ssr = execFileSync(process.execPath, ['-e', script], {
-        cwd: ROOT,
-        encoding: 'utf8',
-        env: {
-          PATH: process.env.PATH,
-          NODE_ENV: 'production',
-          NODE_PATH: ROOT,
-        },
-      })
-      expect(JSON.parse(ssr)).toBe('')
+      expect(await shown()).toBe(true)
+      // server render: nothing (its server snapshot says "not a client")
+      expect(ReactDOMServer.renderToString(<SiteCookiesPopup />)).toBe('')
     })
 
     test('T-417 c1 @P0 row 8 Q-072 c1 c2: Card passes tag to its root; the HTML parser hoists the inner anchors (0 inside without JS), and React 19 hydration reports a hydration error and renders the card on the client', async () => {
@@ -2520,11 +2342,11 @@ describe(`T-417 @P0 design contract (IMPL=${IMPL})`, () => {
     }
   )
 
-  test('T-417 c4 @P0 the overlay census covers modal, select, popover and dropdown', () => {
+  test('T-417 c4 @P0 the overlay census covers modal, select and popover (the header dropdown left with the design header: core-ui)', () => {
     expect(
       UNITS.filter((u) => u.overlay)
         .map((u) => u.overlay.kind)
         .sort()
-    ).toEqual(['dropdown', 'modal', 'popover', 'select'])
+    ).toEqual(['modal', 'popover', 'select'])
   })
 })

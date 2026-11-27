@@ -2,7 +2,9 @@
 // Main, Layout, Header and design provider. c1 Q-010: the ErrorBoundary has no
 // fallback (a render error blanks the page) and reports once to Sentry; the
 // process handlers report too. c2 the LoadingBar of the route events. c3 Q-008:
-// `isSearchPage` is a substring regex.
+// `isSearchPage` is a substring regex. The header is core-ui's Header
+// (@oacore/core-ui/site); the search style is its `elevated={false}`, the
+// module class `flat` (no shadow).
 //
 // Outside this file: the production-only parts of the shell (LogRocket.init,
 // the `/search` prefix on `_next/data` URLs: NODE_ENV is "test" here, and React
@@ -75,6 +77,9 @@ afterEach(() => {
 })
 
 const header = () => document.getElementById('header')
+// core-ui's hashed module class of `elevated={false}` (e.g. _flat_1qe8z_43)
+const FLAT = /^_flat_[\w-]+$/
+const isFlat = (el = header()) => [...el.classList].some((c) => FLAT.test(c))
 const loadingBar = (container) =>
   [...container.querySelectorAll('div')].find((d) =>
     [...d.classList].some((c) => c.startsWith('loading-bar-loading-bar'))
@@ -328,7 +333,7 @@ describe('T-415 @P1 app shell', () => {
       (asPath, expected) => {
         setRouter({ asPath })
         render(shell())
-        expect(header().classList.contains('header')).toBe(expected)
+        expect(isFlat()).toBe(expected)
       }
     )
 
@@ -341,16 +346,16 @@ describe('T-415 @P1 app shell', () => {
       render(shell())
       const withMatch = header().outerHTML
       expect(withMatch).not.toBe(without)
-      expect(withMatch.replace(' header"', '"')).toBe(without)
+      expect(withMatch.replace(/ _flat_[\w-]+/, '')).toBe(without)
     })
 
     test('T-415 c3 @P1 Q-008 the value is evaluated on every render: a new asPath changes the style', () => {
       setRouter({ asPath: '/about' })
       const view = render(shell())
-      expect(header().classList.contains('header')).toBe(false)
+      expect(isFlat()).toBe(false)
       setRouter({ asPath: '/search?q=a' })
       view.rerender(shell(Page, { text: 'again' }))
-      expect(header().classList.contains('header')).toBe(true)
+      expect(isFlat()).toBe(true)
     })
 
     test('T-415 c3 @P1 Q-008 server and browser disagree on /static/search (the gateway strips the prefix): hydration keeps the server class', () => {
@@ -363,7 +368,7 @@ describe('T-415 @P1 app shell', () => {
       document.body.appendChild(host)
       host.innerHTML = html
       const serverHeader = host.querySelector('#header')
-      expect(serverHeader.classList.contains('header')).toBe(false)
+      expect(isFlat(serverHeader)).toBe(false)
 
       setRouter({ asPath: '/static/search' })
       let root
@@ -372,7 +377,7 @@ describe('T-415 @P1 app shell', () => {
       })
       // React 19, as 17 and 18, does not patch attributes: the server DOM stays
       expect(host.querySelector('#header')).toBe(serverHeader)
-      expect(serverHeader.classList.contains('header')).toBe(false)
+      expect(isFlat(serverHeader)).toBe(false)
       // development warns about it (production does not, R-010), React 19 text
       const warnings = errorSpy.mock.calls.map((c) => String(c[0]))
       expect(
@@ -388,7 +393,7 @@ describe('T-415 @P1 app shell', () => {
       // a client-only render of the same path has the style
       const fresh = render(shell())
       expect(fresh.container.querySelector('#header')).toBe(header())
-      expect(header().classList.contains('header')).toBe(true)
+      expect(isFlat()).toBe(true)
     })
   })
 

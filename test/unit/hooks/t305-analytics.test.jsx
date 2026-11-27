@@ -2,7 +2,10 @@
 // react-ga4 is the real module here (3.0.1 since W4c.2, ESM-only, loaded
 // through test/esm-allow-list.json; 2.1.0 before), the harness spy replaced
 // by jest.requireActual, so `send` and `initialize` behave as in production;
-// the consent cookie goes through the real useCookie (the DU-17 port).
+// the consent cookie goes through the real useCookie, core-ui's
+// (@oacore/core-ui/site, shared with the about site): it reads the jar once
+// per page load, so a test that sets a cookie before a mount reloads it
+// (test/utils/site-cookies.js), and it re-renders when consent changes.
 // NODE_ENV and GA_TRACKING_CODE are read by the hook when its effect runs
 // (webpack inlines them in the build), so the production branch is entered by
 // setting them around the render and restoring them afterwards.
@@ -11,6 +14,7 @@ const ReactGA = require('react-ga4').default
 const nextRouter = require('next/router')
 
 const { act, render, renderHook } = require('../../utils/render')
+const { reloadSiteCookies } = require('../../utils/site-cookies')
 const useAnalytics = require('../../../hooks/use-analytics').default
 
 jest.mock('react-ga4', () => jest.requireActual('react-ga4'))
@@ -32,6 +36,7 @@ const setEnv = (nodeEnv, gaCode) => {
 }
 const setCookie = (name, value) => {
   document.cookie = `${name}=${value}; path=/`
+  reloadSiteCookies()
 }
 const setConsent = (value) => setCookie(COOKIE, value)
 const browserAt = (url) => window.history.replaceState(null, '', url)
@@ -55,6 +60,7 @@ describe('T-305 @P0 useAnalytics', () => {
     else process.env.GA_TRACKING_CODE = saved.GA
     for (const name of [COOKIE, ESSENTIAL])
       document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/`
+    reloadSiteCookies()
     delete window.ga
     delete window.gtag
     delete window.dataLayer
@@ -129,19 +135,26 @@ describe('T-305 @P0 useAnalytics', () => {
     expect(window.ga).toBeNull()
   })
 
-  test('T-305 c1 @P0 Q-059 consent is read once at mount: a later cookie does not initialise', () => {
+  test('T-305 c1 @P0 Q-059 consent given after mount initialises at once, and only once', () => {
     const initialize = jest
       .spyOn(ReactGA, 'initialize')
       .mockImplementation(() => {})
     const send = jest.spyOn(ReactGA, 'send').mockImplementation(() => {})
+    jest.spyOn(console, 'log').mockImplementation(() => {})
     setEnv('production', 'G-TEST1234')
 
     const view = mount()
+    expect(initialize).not.toHaveBeenCalled()
+    // "I agree" in the popup: the hook re-renders with consent
+    setConsent('true')
+    expect(initialize).toHaveBeenCalledTimes(1)
+    expect(initialize).toHaveBeenCalledWith('G-TEST1234')
+    // the consent written again (or a re-render) does not initialise twice
     setConsent('true')
     view.rerender()
+    expect(initialize).toHaveBeenCalledTimes(1)
     routeChanged('/search?q=next')
-    expect(initialize).not.toHaveBeenCalled()
-    // the route change still reports
+    // the first page view and the route change report
     expect(send).toHaveBeenCalledTimes(2)
     expect(send).toHaveBeenLastCalledWith({
       hitType: 'search',

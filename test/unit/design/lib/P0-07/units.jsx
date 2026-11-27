@@ -60,10 +60,14 @@ const SelectHarness = ({ I, ctx, options, initial = '', ...props }) => {
 }
 
 // the header search bar as the pages configure it (pages/search/index.jsx:123,
-// templates/data-providers/index.jsx:125)
-const HeaderPage = ({ I, config, isHidden }) => {
-  I.Header.useSearchBar(config, { isHidden })
-  return <I.Header id="du-header" />
+// templates/data-providers/index.jsx:125), in the app's header: core-ui's
+// Header (@oacore/core-ui/site) with search's bar in its search slot
+// (modules/layout/app-bar.tsx, id "header")
+const HeaderPage = ({ config, isHidden }) => {
+  const Header = require('components/layout/header').default
+  const AppBar = require('modules/layout/app-bar').default
+  Header.useSearchBar(config, { isHidden })
+  return <AppBar />
 }
 
 const headerConfig = (ctx, extra = {}) => ({
@@ -449,42 +453,6 @@ const UNITS = [
     },
   },
   {
-    du: 'DU-09',
-    name: 'Header',
-    states: {
-      'no-search-bar': (I) => <I.Header id="du-header" />,
-      'search-bar-hidden': (I, ctx) => (
-        <I.DesignProvider>
-          <HeaderPage I={I} config={headerConfig(ctx)} isHidden />
-        </I.DesignProvider>
-      ),
-      'search-bar-shown-advanced': (I, ctx) => (
-        <I.DesignProvider>
-          <HeaderPage
-            I={I}
-            config={headerConfig(ctx, {
-              useAdvancedSearch: true,
-              searchBarProps: {
-                label: 'Search papers',
-                placeholder: 'Search papers',
-                prependIcon: '#magnify',
-                changeOnBlur: false,
-              },
-            })}
-            isHidden={false}
-          />
-        </I.DesignProvider>
-      ),
-    },
-    overlay: {
-      state: 'no-search-bar',
-      kind: 'dropdown',
-      open: async (ctx) => {
-        await ctx.user.click(ctx.byRole('button', { name: 'Services' }))
-      },
-    },
-  },
-  {
     du: 'DU-10',
     name: 'DesignProvider',
     states: {
@@ -651,40 +619,6 @@ const UNITS = [
         />
       ),
     },
-  },
-  {
-    du: 'DU-17',
-    name: 'Cookies',
-    states: {
-      'popup-no-cookie': (I) => (
-        <I.CookiesProvider>
-          <I.Cookies />
-        </I.CookiesProvider>
-      ),
-      'essential-set': (I) => (
-        <I.CookiesProvider>
-          <I.Cookies />
-        </I.CookiesProvider>
-      ),
-    },
-    // cookies present before the state renders
-    cookies: { 'essential-set': ['essential_cookies_allowed=true'] },
-  },
-  {
-    du: 'DU-17',
-    name: 'CookiesProvider',
-    states: {
-      children: (I) => (
-        <I.CookiesProvider>
-          <p>Provider child</p>
-        </I.CookiesProvider>
-      ),
-    },
-  },
-  {
-    du: 'DU-18',
-    name: 'Footer',
-    states: { default: (I) => <I.Footer /> },
   },
   {
     du: 'DU-19',
