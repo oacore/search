@@ -206,33 +206,27 @@ describe('T-502 @P0 /works/[id] getServerSideProps', () => {
       expect(props.data.citations).toEqual([])
     })
 
-    test('T-502 c1 @P0 W-nodp (work 4200, dataProviders []): no error, dataProvider is an own property set to undefined', async () => {
+    test("T-502 c1 @P0 W-nodp (work 4200, dataProviders []): no error, dataProvider falls back to the first output's provider, else null (from main #457)", async () => {
       const result = await run(4200)
       expect(result.props.serverError).toBeUndefined()
       const { data } = result.props
       expect(data.dataProviders).toEqual([])
-      expect(Object.keys(data)).toContain('dataProvider')
-      expect(data.dataProvider).toBeUndefined()
       expect(data.outputs).toHaveLength(1)
+      expect(data.dataProvider).toEqual(data.outputs[0].dataProvider ?? null)
+      expect(data.dataProvider).not.toBeUndefined()
       // the DOI is set, so the citations are requested and returned
       expect(data.citations).toEqual(citationsOf('10.7910/dvn/hcydpq'))
     })
 
-    test('T-502 c1 @P0 an answer without the dataProviders key throws inside the gSSP: soft 404 with code undefined', async () => {
+    test('T-502 c1 @P0 an answer without the dataProviders key no longer throws (from main #457): the page renders with the fallback provider', async () => {
       const work = recorded(E4(1001))
       delete work.dataProviders
       answer(E4(1001), work)
-      expect(await run(1001)).toEqual({
-        props: {
-          serverError: {
-            code: undefined,
-            message: NOT_FOUND,
-            prevHistoryUrl: null,
-          },
-        },
-      })
-      // E4 and E5 were requested, the citations were not
-      expect(sentLines()).toEqual([`GET ${E4(1001)}`, `GET ${E5(1001)}`])
+      const result = await run(1001)
+      expect(result.props.serverError).toBeUndefined()
+      const { data } = result.props
+      expect(data.dataProvider).toEqual(data.outputs[0]?.dataProvider ?? null)
+      expect(data.dataProvider).not.toBeUndefined()
     })
 
     describe('T-502 c1 @P0 Q-031 mainDataProviderLink', () => {

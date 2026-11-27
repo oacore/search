@@ -109,33 +109,16 @@ const mount = (locations, props = {}) => {
 
 describe('T-414 @P1 map', () => {
   describe('T-414 c1 @P1 0, 1 and 30 locations (Q-058 c1)', () => {
-    test('T-414 c1 @P1 Q-058 c1 0 locations: the mount throws a TypeError from addLayer of null; no Leaflet map is created and nothing stays in the page', () => {
+    test('T-414 c1 @P1 Q-058 c1 0 locations (fixed 2026-11-27, from main #456): the mount does not throw, no Leaflet map is created, the empty #map stays', () => {
       quiet()
-      let error
-      try {
-        render(<CustomMap locations={[]} />)
-      } catch (e) {
-        error = e
+      for (const locations of [[], Array.from({ length: 0 }), undefined]) {
+        const view = render(<CustomMap locations={locations} />)
+        expect(view.container.querySelector('#map')).not.toBeNull()
+        expect(view.container.querySelector('.leaflet-container')).toBeNull()
+        expect(() => view.unmount()).not.toThrow()
       }
-      expect(error).toBeInstanceOf(TypeError)
-      expect(error.message).toMatch(/null.*addLayer|addLayer.*null/)
-      // thrown by map.jsx, the effect that adds the cluster group (map.jsx:53)
-      expect(error.stack).toContain('modules/map/map.tsx')
       expect(mapSpy).not.toHaveBeenCalled()
-      expect(document.getElementById('map')).toBeNull()
-      expect(document.querySelector('.leaflet-container')).toBeNull()
-      // the error leaves React through act only: React 19 logs nothing there
       expect(errorSpy.mock.calls.length).toBe(0)
-    })
-
-    test('T-414 c1 @P1 Q-058 c1 the throw happens for any empty list, also when `locations` is an empty array of a real page', () => {
-      quiet()
-      for (const locations of [[], Array.from({ length: 0 })]) {
-        expect(() => render(<CustomMap locations={locations} />)).toThrow(
-          TypeError
-        )
-      }
-      expect(mapSpy).not.toHaveBeenCalled()
     })
 
     test('T-414 c1 @P1 1 location: one Leaflet map on #map with the fixed options, one marker, no cluster', () => {
@@ -299,26 +282,29 @@ describe('T-414 @P1 map', () => {
       expect(el.children).toHaveLength(0)
     })
 
-    test('T-414 c1 @P1 Q-058 c2 a location without coordinates throws "Invalid LatLng" while the view is read (blank page, T-730)', () => {
+    test('T-414 c1 @P1 Q-058 c2 locations without coordinates are dropped (fixed 2026-11-27, from main #456): no "Invalid LatLng", the valid ones still get markers', () => {
       quiet()
-      let error
-      try {
-        render(
-          <CustomMap
-            locations={[
-              { name: 'A', latitude: undefined, longitude: undefined },
-            ]}
-          />
-        )
-      } catch (e) {
-        error = e
-      }
-      expect(error).toBeInstanceOf(Error)
-      expect(error.message).toBe(
-        'Invalid LatLng object: (undefined, undefined)'
+      const empty = render(
+        <CustomMap
+          locations={[
+            { name: 'A', latitude: undefined, longitude: undefined },
+            { name: 'B', latitude: null, longitude: null },
+            { name: 'C', latitude: '', longitude: '' },
+            { name: 'D', latitude: 'x', longitude: 1 },
+          ]}
+        />
       )
+      expect(mapSpy).not.toHaveBeenCalled()
+      expect(empty.container.querySelector('.leaflet-container')).toBeNull()
+      empty.unmount()
+
+      const { map } = mount([
+        { name: 'A', latitude: undefined, longitude: undefined },
+        place('Birkbeck', 51.52, -0.13, '/data-providers/8'),
+      ])
       expect(mapSpy).toHaveBeenCalledTimes(1)
-      expect(document.getElementById('map')).toBeNull()
+      expect(map).toBeTruthy()
+      expect(errorSpy.mock.calls.length).toBe(0)
     })
 
     test('T-414 c1 @P1 the lazily loaded wrapper renders its own container with the className and then the map', async () => {

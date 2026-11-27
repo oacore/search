@@ -66,7 +66,7 @@ const SimilarWorks = observe(({ articleId, useOtherVersions }: any) => {
             const metadataLink = links.find(
               (l: any) => l.type === 'similar'
             )?.url
-            const memberType = checkType(dataProviders[0].id)
+            const memberType = checkType(dataProviders?.[0]?.id)
 
             const checkBillingType = () =>
               memberType?.billing_type === 'supporting' ||

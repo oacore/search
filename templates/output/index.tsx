@@ -31,7 +31,7 @@ const ScientificOutputTemplate = ({
     abstract,
     publisher,
     publishedDate,
-    dataProvider,
+    dataProvider: rawDataProvider,
     updatedDate,
     sourceFulltextUrls,
     fulltextStatus,
@@ -52,6 +52,8 @@ const ScientificOutputTemplate = ({
   ...passProps
 }: any) => {
   const router = useRouter()
+  // Works without a data provider pass null; render without provider details.
+  const dataProvider = rawDataProvider || {}
 
   const includeOai = router.asPath.includes('source=oai')
   const [uniqueDoiArray, setUiqueDoiArray] = useState<any>([])
@@ -78,9 +80,9 @@ const ScientificOutputTemplate = ({
     const doiArray = [doi]
 
     if (outputs)
-      doiArray.push(...outputs.map((item: any) => item.doi.toLowerCase()))
+      doiArray.push(...outputs.map((item: any) => item.doi?.toLowerCase()))
 
-    setUiqueDoiArray([...new Set(doiArray)])
+    setUiqueDoiArray([...new Set(doiArray.filter(Boolean))])
   }, [])
 
   useEffect(() => {
