@@ -14,6 +14,11 @@
 // DU-09 since 7.1.12: the client build resolves the vendored header.js to the port (next.config.js), so
 // the package captures du-09-bar-* were taken with the port's code on the client; DU-09's evidence is the
 // frozen 7.0 captures (c2) and T-417 c1.
+// Site chrome from @oacore/core-ui/site (2026-11-27): the header, footer and cookie bar of every state are
+// core-ui's (shared with the about site), so the captures that show them (the du-09-*, du-17-* and du-18-*
+// states, every viewport capture, and the unit captures that start under the header, whose sub-pixel height
+// changed: 51.78 px at 1440, 50.31 px at 375 with the search bar) were re-recorded with --update-snapshots=all;
+// the units themselves are unchanged (docs/upgrade/records/phase7-lean.md section 9).
 // CASCADE (7.2, antd's CSS in old browsers; records/7.2.md): `nolayer` deletes every @layer block and
 // statement, as the .browserslistrc versions without cascade layers drop them; `nowhere` also deletes every
 // style rule with a :where() selector, as the versions without :where() drop it. Unset, nothing is deleted.
@@ -95,7 +100,8 @@ const CAPTURES = [
   C('du-07-form-addons'),
   C('du-07-form-controls'),
   C('du-07-text-fields'),
-  C('du-07-text-field-status', { use: 4 }),
+  // 3: the state's own icons; the header's sprite logo no longer counts (core-ui's Header draws inline SVG)
+  C('du-07-text-field-status', { use: 3 }),
   C('du-07-text-field-focused', { action: 'focus-textbox' }),
   C('du-08-options-icons', { action: 'focus-combobox', target: 'viewport' }),
   C('du-08-pure'),

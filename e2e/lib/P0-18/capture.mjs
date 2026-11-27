@@ -13,7 +13,7 @@ import { setFixedTime } from '../../fixtures/guard.mjs'
 import {
   visualReady,
   spriteCheck,
-  useBox,
+  spriteIconsDrawn,
 } from '../../fixtures/visual-ready.mjs'
 import {
   expectPixelExact,
@@ -157,7 +157,7 @@ async function readyWithLoaders(page, { requireUse }) {
   })
   if (requireUse)
     await expect
-      .poll(async () => (await useBox(page)).nonZero, {
+      .poll(() => spriteIconsDrawn(page), {
         message: 'a <use> with a non-zero getBBox()',
       })
       .toBeGreaterThan(0)

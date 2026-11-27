@@ -134,11 +134,11 @@ test.describe('T-804 c1 Tab order', () => {
       expect(stops.length, 'the Tab order ends within 400 stops').toBeLessThan(
         400
       )
-      // every page starts with the header's logo link
+      // every page starts with the header's logo link (core-ui's Header from @oacore/core-ui/site draws the
+      // logo as inline SVG, so the stop has no sprite icon)
       expect(stops[0]).toEqual({
         tag: 'a',
         text: 'CORECOnnectingREpositories',
-        icon: 'core-symbol',
         href: 'https://core.ac.uk/',
       })
       await expectJsonBaseline(`t804-c1-tab-${id}`, { route: path, stops })

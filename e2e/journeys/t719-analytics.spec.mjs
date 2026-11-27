@@ -4,7 +4,8 @@
 // e2e/lib/P0-15/analytics.mjs).
 //   c1  0 gtag.js / dataLayer hits before consent (absent, essential), 1 `config` hit on a consented hard load,
 //       0 on client navigation (the `send({hitType:'search'})` call is a no-op that warns once per load and per
-//       route change, Q-071); consent given on a page applies at the next load (Q-059, Q-070).
+//       route change, Q-071); consent given on a page starts GA at once (core-ui's cookie hooks from
+//       @oacore/core-ui/site re-render on the write; Q-059 no longer holds) and again at the next load (Q-070).
 //   c2  every dataLayer entry equals the reference per cookie state, dates normalised (the reference is the
 //       literal below and the record-mode baseline next to this spec: provisional at 2.3, B0 from 2.5).
 //   c3  Sentry through the prod-shaped test DSN (host o0.ingest.sentry.io): the SDK is initialised with it, a
@@ -125,7 +126,7 @@ for (const cookieState of COOKIE_STATES)
     })
   })
 
-test('T-719 c1 @P0 consent given on a page applies at the next load: 0 hits until then, then 1 config hit (Q-059, Q-070)', async ({
+test('T-719 c1 @P0 consent given on a page starts GA at once: 0 hits before, 1 config hit after the click and 1 at the next load (Q-070)', async ({
   page,
   guardLog,
 }) => {
@@ -137,12 +138,15 @@ test('T-719 c1 @P0 consent given on a page applies at the next load: 0 hits unti
   await page.getByRole('button', { name: 'I agree' }).click()
   await expect(page.locator('#cookies-popup')).toHaveCount(0)
   await routeChange(page, tracker, NAV_1)
-  // the consent is stored, the running page keeps analytics off (the hook read its cookie at mount)
+  // the consent is stored and the running page starts analytics once (the hook follows its cookie)
   expect(await cookieNames(page.context())).toEqual(
     COOKIES['essential+analytics']
   )
-  expect(census(guardLog).gtag).toEqual([])
-  expect(await dataLayerOf(page)).toEqual([])
+  expect(census(guardLog).gtag).toEqual([`GET ${GTAG_URL}`])
+  expect(normaliseDates(await dataLayerOf(page))).toEqual([
+    ['js', '<date>'],
+    ['config', GA_ID],
+  ])
 
   const reqMark = guardLog.requests.length
   await page.goto(J17)

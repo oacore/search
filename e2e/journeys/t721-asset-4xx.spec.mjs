@@ -59,6 +59,21 @@ const CONSOLE_PINS = {
   'works-4200-500': [DOC_500, ERR_500],
 }
 
+// Routes whose page has no sprite icon since the header comes from @oacore/core-ui/site: core-ui's Header draws
+// its logo, search and menu icons as inline SVG, so on these pages nothing requests the icon sprite any more
+// (the census still requires CSS and scripts).
+const NO_SPRITE = new Set([
+  'search-status500',
+  'outputs-update',
+  'static-search',
+  'static-search-slash',
+  'search-x-page0',
+  'local-index',
+  'local-error-card',
+  'search-foo-404',
+  'works-4200-500',
+])
+
 const signature = (rec) => () => `${rec.responses.length}:${rec.failed.length}`
 
 // fail fast: the initial assets are all answered once the load event fired, so a broken stack (no hydration
@@ -132,7 +147,7 @@ test.describe('T-721 c1 routes', () => {
       await expectLoadedAssets(page, rec, p2Env)
       await settle(page, tracker, signature(rec))
       const rep = assetReport(rec, stackOriginsOf(p2Env))
-      expectCensus(rep)
+      expectCensus(rep, { sprite: !NO_SPRITE.has(route.id) })
       if (pinned) {
         expect(guardLog.consoleErrors.length).toBeGreaterThan(0)
         expect(

@@ -35,9 +35,22 @@ export async function useBox(page) {
     return {
       count: uses.length,
       nonZero: boxes.filter((b) => b.width > 0 && b.height > 0).length,
+      // the <use> elements whose <svg> is laid out (display not none up the tree)
+      rendered: uses.filter((u) => {
+        const svg = u.ownerSVGElement
+        return Boolean(svg && svg.getClientRects().length)
+      }).length,
       first: boxes[0] || null,
     }
   })
+}
+
+// > 0 once a laid-out sprite icon has a box, or when the page lays out none (the sprite readiness polls): since
+// the header comes from @oacore/core-ui/site its logo and icons are inline SVG, so pages without an icon of their
+// own (404, 500, error card, the update form) draw no <use>
+export async function spriteIconsDrawn(page) {
+  const b = await useBox(page)
+  return b.rendered === 0 ? 1 : b.nonZero
 }
 
 // An <img loading="lazy"> far below the fold stays incomplete until the page is scrolled near it, so "every
@@ -134,7 +147,7 @@ export async function visualReady(
   })
   if (requireUse)
     await expect
-      .poll(async () => (await useBox(page)).nonZero, {
+      .poll(() => spriteIconsDrawn(page), {
         message: 'a <use> with a non-zero getBBox()',
       })
       .toBeGreaterThan(0)

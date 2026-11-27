@@ -372,7 +372,7 @@ test.describe('in-page states, cookie state essential+analytics', () => {
 })
 
 test.describe('in-page states, cookie state absent', () => {
-  test('T-720 @P0 J28 first visit: the popup choice "I agree" loads no extra host and raises no violation', async ({
+  test('T-720 @P0 J28 first visit: the popup choice "I agree" loads GA at once and raises no violation', async ({
     page,
     guardLog,
   }) => {
@@ -382,12 +382,13 @@ test.describe('in-page states, cookie state absent', () => {
     await page.getByRole('button', { name: 'I agree' }).click()
     await expect(page.locator('#cookies-popup')).toHaveCount(0)
     await settle(page, tracker)
-    expectNoViolation(guardLog, { consented: false })
-    // the reload runs with the consent: GA loads, still no violation
+    // core-ui's cookie hooks (@oacore/core-ui/site) re-render on the write, so GA starts in this document
+    expectNoViolation(guardLog, { consented: true })
+    // the reload runs with the consent: GA loads again, still no violation
     await page.reload()
     await loaded(page, tracker)
     expect(guardLog.csp).toEqual([])
-    expect(census(guardLog).gtag).toHaveLength(1)
+    expect(census(guardLog).gtag).toHaveLength(2)
   })
 })
 
