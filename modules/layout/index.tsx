@@ -10,13 +10,15 @@ import styles from './styles.module.css'
 
 import LoadingBar from 'components/common/loading-bar'
 
-const Layout = ({ children, loading, isSearchPage }: any) => (
+// The header always casts its shadow, on the search pages too (as on the
+// site before core-ui: its search-page `flat` class lost to a later rule)
+const Layout = ({ children, loading }: any) => (
   <Container>
     {loading && <LoadingBar fixed />}
-    <AppBar elevated={!isSearchPage} />
+    <AppBar />
     {/* TODO temp baner when we are doing some maintenance */}
     {/* <div className={styles.stickyTop}> */}
-    {/*  <AppBar elevated={!isSearchPage} /> */}
+    {/*  <AppBar /> */}
     {/*  <MaintenanceBanner /> */}
     {/* </div> */}
     <main className={styles.main}>{children}</main>

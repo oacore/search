@@ -2,9 +2,8 @@
 // Main, Layout, Header and design provider. c1 Q-010: the ErrorBoundary has no
 // fallback (a render error blanks the page) and reports once to Sentry; the
 // process handlers report too. c2 the LoadingBar of the route events. c3 Q-008:
-// `isSearchPage` is a substring regex. The header is core-ui's Header
-// (@oacore/core-ui/site); the search style is its `elevated={false}`, the
-// module class `flat` (no shadow).
+// the header is core-ui's Header (@oacore/core-ui/site) and keeps its shadow
+// on every path (never `elevated={false}`, the module class `flat`).
 //
 // Outside this file: the production-only parts of the shell (LogRocket.init,
 // the `/search` prefix on `_next/data` URLs: NODE_ENV is "test" here, and React
@@ -14,8 +13,6 @@
 // `@sentry/nextjs` is the harness factory spy (pages/_app imports it, CS-SEN-2;
 // utils/sentry.js with @sentry/node and @sentry/browser before).
 import React from 'react'
-import { hydrateRoot } from 'react-dom/client'
-import { renderToString } from 'react-dom/server'
 import routerMock, { setRouter } from 'next/router'
 
 import { render, screen, act, within } from '../../utils/render'
@@ -301,99 +298,37 @@ describe('T-415 @P1 app shell', () => {
     })
   })
 
-  describe('T-415 c3 @P1 Q-008 isSearchPage is a substring regex', () => {
-    // [asPath, the header carries the search style]
+  describe('T-415 c3 @P1 Q-008 the header keeps its shadow on every path', () => {
+    // `isSearchPage` (a substring regex on asPath) no longer styles the
+    // header: the site before core-ui always showed the shadow (its search
+    // class lost to a later rule), core-ui's `elevated={false}` would hide it
     const PATHS = [
-      ['/search/?q=climate', true],
-      ['/search', true],
-      ['/search?q=', true],
-      ['/search/', true],
-      // any path that contains the word
-      ['/data-providers/?q=research', true],
-      ['/data-providers/?q=searchable', true],
-      ['/works/12?search=q%3Dx', true],
-      ['/outputs/update/?utm=research', true],
-      ['/static/search', true],
-      ['/static/search/', true],
-      ['/research', true],
-      ['/xsearchx', true],
-      // no match: other paths, and the regex is case-sensitive
-      ['/', false],
-      ['/data-providers/86/', false],
-      ['/data-providers/', false],
-      ['/outputs/2001/', false],
-      ['/works/1001/', false],
-      ['/about', false],
-      ['/Search', false],
-      ['/SEARCH/?q=x', false],
-      ['/sea/rch', false],
+      '/search/?q=climate',
+      '/search',
+      '/static/search',
+      '/works/12?search=q%3Dx',
+      '/data-providers/?q=research',
+      '/',
+      '/works/1001/',
+      '/about',
     ]
     test.each(PATHS)(
-      'T-415 c3 @P1 Q-008 asPath %p: the header has the search style %p',
-      (asPath, expected) => {
+      'T-415 c3 @P1 Q-008 asPath %p: the header is elevated',
+      (asPath) => {
         setRouter({ asPath })
         render(shell())
-        expect(isFlat()).toBe(expected)
+        expect(isFlat()).toBe(false)
       }
     )
 
-    test('T-415 c3 @P1 Q-008 the style is the only difference: the same header markup without and with the match', () => {
+    test('T-415 c3 @P1 Q-008 the same header markup with and without a match', () => {
       setRouter({ asPath: '/about' })
       const first = render(shell())
       const without = header().outerHTML
       first.unmount()
       setRouter({ asPath: '/search' })
       render(shell())
-      const withMatch = header().outerHTML
-      expect(withMatch).not.toBe(without)
-      expect(withMatch.replace(/ _flat_[\w-]+/, '')).toBe(without)
-    })
-
-    test('T-415 c3 @P1 Q-008 the value is evaluated on every render: a new asPath changes the style', () => {
-      setRouter({ asPath: '/about' })
-      const view = render(shell())
-      expect(isFlat()).toBe(false)
-      setRouter({ asPath: '/search?q=a' })
-      view.rerender(shell(Page, { text: 'again' }))
-      expect(isFlat()).toBe(true)
-    })
-
-    test('T-415 c3 @P1 Q-008 server and browser disagree on /static/search (the gateway strips the prefix): hydration keeps the server class', () => {
-      // the server renders the path the gateway hands it, "/"; the browser
-      // knows "/static/search"
-      quiet()
-      setRouter({ asPath: '/' })
-      const html = renderToString(shell())
-      const host = document.createElement('div')
-      document.body.appendChild(host)
-      host.innerHTML = html
-      const serverHeader = host.querySelector('#header')
-      expect(isFlat(serverHeader)).toBe(false)
-
-      setRouter({ asPath: '/static/search' })
-      let root
-      act(() => {
-        root = hydrateRoot(host, shell())
-      })
-      // React 19, as 17 and 18, does not patch attributes: the server DOM stays
-      expect(host.querySelector('#header')).toBe(serverHeader)
-      expect(isFlat(serverHeader)).toBe(false)
-      // development warns about it (production does not, R-010), React 19 text
-      const warnings = errorSpy.mock.calls.map((c) => String(c[0]))
-      expect(
-        warnings.some((w) =>
-          w.includes(
-            "A tree hydrated but some attributes of the server rendered HTML didn't match"
-          )
-        )
-      ).toBe(true)
-      act(() => root.unmount())
-      host.remove()
-
-      // a client-only render of the same path has the style
-      const fresh = render(shell())
-      expect(fresh.container.querySelector('#header')).toBe(header())
-      expect(isFlat()).toBe(true)
+      expect(header().outerHTML).toBe(without)
     })
   })
 

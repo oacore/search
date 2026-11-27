@@ -125,6 +125,8 @@
   "scripts": {
     "prepare": "husky",
     "dev": "next dev --webpack",
+    "core-ui:local": "pnpm --dir ${CORE_UI_DIR:-../@dashboard/core-ui} build && npm install --no-save --install-links --legacy-peer-deps ${CORE_UI_DIR:-../@dashboard/core-ui}",
+    "core-ui:registry": "npm install --legacy-peer-deps",
     "build": "node ./data/data-loader.js && next build --webpack",
     "build:test": "next build --webpack",
     "start": "next start",
