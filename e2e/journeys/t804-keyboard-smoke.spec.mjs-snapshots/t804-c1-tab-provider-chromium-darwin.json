@@ -4,22 +4,11 @@
     {
       "tag": "a",
       "text": "CORECOnnectingREpositories",
-      "icon": "core-symbol",
       "href": "https://core.ac.uk/"
     },
-    {
-      "tag": "button",
-      "role": "button",
-      "text": "Services",
-      "id": "services-title"
-    },
-    {
-      "tag": "button",
-      "role": "button",
-      "text": "Support us",
-      "id": "communities-title"
-    },
-    { "tag": "button", "role": "button", "text": "About", "id": "about-title" },
+    { "tag": "button", "text": "Services", "id": "services-title" },
+    { "tag": "button", "text": "Support us", "id": "communities-title" },
+    { "tag": "button", "text": "About", "id": "about-title" },
     {
       "tag": "a",
       "text": "sustaining member",
@@ -270,7 +259,7 @@
     },
     { "tag": "button", "text": "SIGN IN" },
     { "tag": "button", "text": "Create account" },
-    { "tag": "a", "icon": "coreLogo", "href": "https://core.ac.uk" },
+    { "tag": "a", "label": "CORE", "href": "https://core.ac.uk" },
     {
       "tag": "a",
       "text": "CORE Members.",
@@ -293,13 +282,13 @@
       "text": "research outputs",
       "href": "/about/research-outputs"
     },
-    { "tag": "a", "icon": "twitter", "href": "https://twitter.com/oacore" },
+    { "tag": "a", "label": "Twitter", "href": "https://twitter.com/oacore" },
     {
       "tag": "a",
-      "icon": "linkedin",
+      "label": "LinkedIn",
       "href": "https://www.linkedin.com/company/coreoa"
     },
-    { "tag": "a", "icon": "github", "href": "https://github.com/oacore" },
+    { "tag": "a", "label": "GitHub", "href": "https://github.com/oacore" },
     { "tag": "a", "text": "Accessibility", "href": "/accessibility" },
     { "tag": "a", "text": "Cookies", "href": "/cookies" },
     { "tag": "a", "text": "Privacy", "href": "/privacy" }

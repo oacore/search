@@ -24,7 +24,7 @@
             ".styles_card-item.card-dropdown_dropdown:nth-child(3) > .styles_header > .styles_content > .styles_oai-title.styles_subtitle.card-description > .card-dropdown_identifier.card-description > .card-dropdown_inner-identifier > .card-dropdown_ellipsis"
           ]
         },
-        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> a#1"] },
         { "target": ["<DU-05> span#1"] },
         { "target": ["<DU-05> span#1"] },
         { "target": ["<DU-05> span#1"] },
@@ -35,7 +35,7 @@
     {
       "id": "heading-order",
       "impact": "moderate",
-      "nodes": [{ "target": ["div:nth-child(1) > .footer-menu-title"] }]
+      "nodes": [{ "target": ["div:nth-child(1) > .footer-menu"] }]
     },
     {
       "id": "html-has-lang",
@@ -48,12 +48,12 @@
       "nodes": [
         {
           "target": [
-            ".styles_card-item.card-dropdown_dropdown:nth-child(2) > .styles_header > .styles_content > .styles_oai-title.styles_subtitle.card-description > .card-dropdown_identifier.card-description > div:nth-child(2) > .card-dropdown_icon-copy[width=\"24\"]"
+            ".styles_card-item.card-dropdown_dropdown:nth-child(2) > .styles_header > .styles_content > .styles_oai-title.styles_subtitle.card-description > .card-dropdown_identifier.card-description > div:nth-child(2) > .card-dropdown_icon-copy.icon-icon[role=\"img\"]"
           ]
         },
         {
           "target": [
-            ".styles_card-item.card-dropdown_dropdown:nth-child(3) > .styles_header > .styles_content > .styles_oai-title.styles_subtitle.card-description > .card-dropdown_identifier.card-description > div:nth-child(2) > .card-dropdown_icon-copy[width=\"24\"]"
+            ".styles_card-item.card-dropdown_dropdown:nth-child(3) > .styles_header > .styles_content > .styles_oai-title.styles_subtitle.card-description > .card-dropdown_identifier.card-description > div:nth-child(2) > .card-dropdown_icon-copy.icon-icon[role=\"img\"]"
           ]
         },
         { "target": [".styles_related-searches-icon"] },
@@ -81,13 +81,6 @@
       "id": "doi",
       "count": 2,
       "target": ["li[itemprop=\"doi\"][itemtype=\"doi\"]:nth-child(1)"]
-    },
-    {
-      "rule": "duplicate-id-aria",
-      "outcome": "incomplete",
-      "id": "about-title",
-      "count": 2,
-      "target": ["<DU-03> button#1"]
     }
   ]
 }

@@ -1,16 +1,14 @@
 # r2-results /search/?q=climate 1440x900
 - banner:
-  - link "CORE CORE CO nnecting RE positories":
+  - link "CORE CO nnecting RE positories":
     - /url: https://core.ac.uk/
-    - img "CORE"
-    - text: CORE CO nnecting RE positories
   - img
   - text: How to search?
   - button:
     - img
   - combobox "Search more than 356 million from papers around the world": climate
   - text: Search more than 356 million from papers around the world
-  - navigation:
+  - navigation "Primary":
     - button "Services"
     - button "Support us"
     - button "About"
@@ -276,7 +274,7 @@
     - /url: https://www.core.ac.uk
     - img "core"
 - contentinfo:
-  - link "core logo":
+  - link "CORE":
     - /url: https://core.ac.uk
     - img "core logo"
   - paragraph:
@@ -334,13 +332,13 @@
     - text: and cite our work.
   - img "writing"
   - text: "Follow us:"
-  - link "twitter":
+  - link "Twitter":
     - /url: https://twitter.com/oacore
     - img "twitter"
-  - link "linkedin":
+  - link "LinkedIn":
     - /url: https://www.linkedin.com/company/coreoa
     - img "linkedin"
-  - link "github":
+  - link "GitHub":
     - /url: https://github.com/oacore
     - img "github"
   - link "Accessibility":

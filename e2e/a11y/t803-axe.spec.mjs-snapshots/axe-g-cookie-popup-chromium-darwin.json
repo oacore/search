@@ -13,13 +13,13 @@
     {
       "id": "color-contrast",
       "impact": "serious",
-      "nodes": [{ "target": ["<DU-05> span#1"] }]
+      "nodes": [{ "target": ["<DU-05> a#1"] }]
     },
     {
       "id": "heading-order",
       "impact": "moderate",
       "nodes": [
-        { "target": ["div:nth-child(1) > .footer-menu-title"] },
+        { "target": ["div:nth-child(1) > .footer-menu"] },
         { "target": ["h4"] }
       ]
     },
@@ -32,20 +32,7 @@
       "id": "page-has-heading-one",
       "impact": "moderate",
       "nodes": [{ "target": ["html"] }]
-    },
-    {
-      "id": "region",
-      "impact": "moderate",
-      "nodes": [{ "target": [".cookies-popup-body"] }]
     }
   ],
-  "duplicateIds": [
-    {
-      "rule": "duplicate-id-aria",
-      "outcome": "incomplete",
-      "id": "about-title",
-      "count": 2,
-      "target": ["<DU-03> button#1"]
-    }
-  ]
+  "duplicateIds": []
 }

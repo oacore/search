@@ -1,10 +1,8 @@
 # g-header-menu /outputs/update/ 1440x900
 - banner:
-  - link "CORE CORE CO nnecting RE positories":
+  - link "CORE CO nnecting RE positories":
     - /url: https://core.ac.uk/
-    - img "CORE"
-    - text: CORE CO nnecting RE positories
-  - navigation:
+  - navigation "Primary":
     - button "Services" [expanded]
     - list "Services":
       - listitem:
@@ -25,6 +23,9 @@
       - listitem:
         - heading "Content discovery" [level=3]
         - list "Content discovery":
+          - listitem:
+            - link "FreshFinds":
+              - /url: https://core.ac.uk/fresh-finds
           - listitem:
             - link "Recommender":
               - /url: /services/recommender
@@ -93,7 +94,7 @@
       - /url: https://core.ac.uk/faq
     - text: section of the FAQs.
 - contentinfo:
-  - link "core logo":
+  - link "CORE":
     - /url: https://core.ac.uk
     - img "core logo"
   - paragraph:
@@ -151,13 +152,13 @@
     - text: and cite our work.
   - img "writing"
   - text: "Follow us:"
-  - link "twitter":
+  - link "Twitter":
     - /url: https://twitter.com/oacore
     - img "twitter"
-  - link "linkedin":
+  - link "LinkedIn":
     - /url: https://www.linkedin.com/company/coreoa
     - img "linkedin"
-  - link "github":
+  - link "GitHub":
     - /url: https://github.com/oacore
     - img "github"
   - link "Accessibility":

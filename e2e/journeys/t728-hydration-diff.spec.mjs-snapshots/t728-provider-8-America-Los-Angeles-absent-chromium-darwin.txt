@@ -1,40 +1,40 @@
 # T-728 provider-8 /data-providers/8/ America/Los_Angeles absent (dom format 2)
 ## nested anchors (Q-072): no-JS 0, hydrated 0
 ## no-JS -> settled hydrated DOM
-@@ -168 +168 @@
+@@ -171 +171 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1] <h5 class="styles_header-info-caption undefined">
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1]/a[1] <a class="undefined" href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1]/a[1] "Not a member yet"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1] <h5 class="styles_header-info-caption">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1]/a[1] <a class="" href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/header[1]/div[2]/h5[1]/a[1] "starting member"
-@@ -198 +198 @@
+@@ -201 +201 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/div[1]/div[1]/span[1]/span[1] "recent"
-@@ -225 +226 @@
+@@ -228 +229 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[3]/dl[1]/div[3]/dd[1] "01/01/2028"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[3]/dl[1]/div[3]/dd[1] "31/12/2027"
-@@ -264 +265 @@
+@@ -267 +268 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[4]/dl[1]/div[3]/dd[1] "01/01/2028"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[4]/dl[1]/div[3]/dd[1] "31/12/2027"
-@@ -303 +304 @@
+@@ -306 +307 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[5]/dl[1]/div[3]/dd[1] "01/05/2028"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[5]/dl[1]/div[3]/dd[1] "30/04/2028"
-@@ -389 +390 @@
+@@ -392 +393 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[7]/dl[1]/div[3]/dd[1] "10/07/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[7]/dl[1]/div[3]/dd[1] "09/07/2027"
-@@ -428 +429 @@
+@@ -431 +432 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[8]/dl[1]/div[3]/dd[1] "01/01/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[8]/dl[1]/div[3]/dd[1] "31/12/2026"
-@@ -467 +468 @@
+@@ -470 +471 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[9]/dl[1]/div[3]/dd[1] "10/02/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[9]/dl[1]/div[3]/dd[1] "09/02/2027"
-@@ -506 +507 @@
+@@ -509 +510 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[10]/dl[1]/div[3]/dd[1] "01/01/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[10]/dl[1]/div[3]/dd[1] "31/12/2026"
-@@ -545 +546 @@
+@@ -548 +549 @@
 - html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[11]/dl[1]/div[3]/dd[1] "07/01/2027"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[11]/dl[1]/div[3]/dd[1] "06/01/2027"
-@@ -678 +679 @@
+@@ -681 +682 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1] <div class="styles_map leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" id="map" tabindex="0">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1]/div[1]/div[1] <div class="leaflet-pane leaflet-tile-pane">
@@ -78,22 +78,21 @@
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] <a href="https://www.openstreetmap.org/copyright">
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1]/div[2]/div[4]/div[1]/a[2] "OpenStreetMap"
 + html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[2]/figure[1]/div[1]/div[1]/div[2]/div[4]/div[1] " contributors"
-@@ -824 +868 @@
-+ html[1]/body[1]/div[1]/div[2] <div class="cookies-popup-2NSSr" id="cookies-popup">
-+ html[1]/body[1]/div[1]/div[2]/div[1] <div class="cookies-popup-body-1VEen">
+@@ -823 +867 @@
++ html[1]/body[1]/div[1]/div[2] <div aria-label="Cookie consent" class="_popup_14tg5_3 cookies_cookies-popup" id="cookies-popup" role="region">
++ html[1]/body[1]/div[1]/div[2]/div[1] <div class="_body_14tg5_30">
 + html[1]/body[1]/div[1]/div[2]/div[1]/p[1] <p>
 + html[1]/body[1]/div[1]/div[2]/div[1]/p[1] "We use cookies to improve our website."
-+ <DU-05> <unit DU-05>
-+ <DU-05> <a href="/cookies">
-+ <DU-05> "Learn more"
-+ html[1]/body[1]/div[1]/div[2]/div[2] <div class="cookies-popup-actions-qIUXY">
-+ <DU-03> <unit DU-03>
-+ <DU-03> <button id="essential_cookies_allowed">
-+ <DU-03> "Essential cookies only"
-+ <DU-03> <unit DU-03>
-+ <DU-03> <button id="essential_cookies_allowed,analytics_cookies_allowed">
-+ <DU-03> "I agree"
-@@ -825 +883 @@
++ html[1]/body[1]/div[1]/div[2]/div[1]/a[1] <a class="_link_14tg5_41" href="/cookies">
++ html[1]/body[1]/div[1]/div[2]/div[1]/a[1] "Learn more"
++ html[1]/body[1]/div[1]/div[2]/div[2] <div class="_actions_14tg5_47">
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[1] <button class="ant-btn css-pbsm9t css-var-search ant-btn-default ant-btn-color-default ant-btn-variant-outlined _button_14tg5_53 _buttonOutlined_14tg5_62" id="essential_cookies_allowed" type="button">
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[1]/span[1] <span>
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[1]/span[1] "Essential cookies only"
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[2] <button class="ant-btn css-pbsm9t css-var-search ant-btn-default ant-btn-color-default ant-btn-variant-outlined _button_14tg5_53" id="essential_cookies_allowed,analytics_cookies_allowed" type="button">
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[2]/span[1] <span>
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[2]/span[1] "I agree"
+@@ -824 +881 @@
 + html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
 + html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
 ## MutationObserver (from the first Next chunk script)

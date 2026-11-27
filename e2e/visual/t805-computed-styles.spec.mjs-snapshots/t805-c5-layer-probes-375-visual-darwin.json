@@ -335,7 +335,6 @@
     },
     "#__next header button": {
       "author": [
-        "--icon-color",
         "appearance",
         "background-image",
         "border-block-end-color",
@@ -364,6 +363,7 @@
         "border-top-width",
         "color",
         "cursor",
+        "font-family",
         "font-size",
         "letter-spacing",
         "line-height",
@@ -413,7 +413,6 @@
     },
     "#__next button": {
       "author": [
-        "--icon-color",
         "appearance",
         "background-image",
         "border-block-end-color",
@@ -442,6 +441,7 @@
         "border-top-width",
         "color",
         "cursor",
+        "font-family",
         "font-size",
         "letter-spacing",
         "line-height",
@@ -491,7 +491,6 @@
     },
     "#__next a": {
       "author": [
-        "-webkit-box-align",
         "align-items",
         "column-gap",
         "display",
@@ -505,11 +504,13 @@
       "layer": [
         "block-size",
         "cursor",
+        "font-family",
         "font-weight",
         "height",
         "inline-size",
         "line-height",
         "perspective-origin",
+        "text-align",
         "transform-origin",
         "unicode-bidi",
         "width"
