@@ -1,4 +1,4 @@
-// T-730 (41, J24; R-058): the Q-074 (a), (c)-(e) blank pages. Per fixture: the SSR HTML is intact (200, #__next
+// T-730 (41, J24; R-058): the Q-074 (e) blank page. Per fixture: the SSR HTML is intact (200, #__next
 // rendered, __NEXT_DATA__ present), the hydrated page ends with an empty #__next (Q-010: the ErrorBoundary of
 // pages/_app.jsx has no fallback), and the error signature is pinned exactly: React 17 reports the render
 // error through console.error (the boundary catches it, so no `pageerror` and no window `error`), and the one
@@ -9,9 +9,11 @@
 // Q-074 (b) is fixed (2026-11-24): ExpandableList calls its useCallback before the early return, so the works
 // page whose DOI list grows past 4 after hydration renders, with no console error, no CSP violation and no
 // Sentry report.
+// Q-074 (a), (c), (d) are fixed (2026-11-27, main #456-#458 in 96666e33): the pages hydrate and keep their
+// content, with no console error, no CSP violation and no Sentry report (Q074_FIXED).
 import { test as base, expect } from '../fixtures/guard.mjs'
 import { p012Fixtures } from '../lib/P0-12/fixtures.mjs'
-import { Q074, Q074B_FIXED } from '../lib/P0-12/routes.mjs'
+import { Q074, Q074B_FIXED, Q074_FIXED } from '../lib/P0-12/routes.mjs'
 import {
   firstLine,
   pageConsole,
@@ -159,3 +161,39 @@ test(`T-730 @P0 ${Q074B_FIXED.id} ${Q074B_FIXED.path}: ${Q074B_FIXED.what}: the 
   expect(guardLog.unexpected).toEqual([])
   expect(guardLog.badResponses).toEqual([])
 })
+
+for (const q of Q074_FIXED)
+  test(`T-730 @P0 ${q.id} ${q.path}: ${q.what}: the page renders, no error (${q.clause})`, async ({
+    page,
+    request,
+    p2Env,
+    guardLog,
+  }) => {
+    // SSR HTML intact (through the gateway-faithful proxy)
+    const raw = await request.get(`${p2Env.baseURL}${q.path}`)
+    expect(raw.status()).toBe(200)
+    const ssr = ssrNextMarkup(await raw.text())
+    expect(ssr).not.toBeNull()
+    expect(ssr).toContain(q.ssrMarker)
+
+    const tracker = trackRequests(page)
+    const res = await page.goto(q.path)
+    expect(res.status()).toBe(200)
+    await settle(page, tracker)
+
+    // the hydrated page keeps its content (it used to end with an empty #__next)
+    expect(await nextInner(page)).toContain(q.ssrMarker)
+
+    // no render error (q.signature is gone), so no console error, no CSP violation and no Sentry report
+    expect(guardLog.pageErrors.map((e) => e.message)).toEqual([])
+    expect(guardLog.windowErrors.map((e) => e.message)).toEqual([])
+    expect(
+      pageConsole(guardLog)
+        .filter((c) => c.type === 'error')
+        .map((c) => firstLine(c.text))
+    ).toEqual([])
+    expect(guardLog.csp).toEqual([])
+    expect(guardLog.sentry).toEqual([])
+    expect(guardLog.unexpected).toEqual([])
+    expect(guardLog.badResponses).toEqual([])
+  })

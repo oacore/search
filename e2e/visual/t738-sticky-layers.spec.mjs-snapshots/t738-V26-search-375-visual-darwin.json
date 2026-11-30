@@ -6,7 +6,7 @@
       "scrollY": 0,
       "layers": [
         {
-          "name": "header#header._container_1qe8z_10._flat_1qe8z_43",
+          "name": "header#header._container_1qe8z_10",
           "position": "sticky",
           "top": "0px",
           "zIndex": "10000",
@@ -21,10 +21,10 @@
         }
       ],
       "hits": {
-        "middle of header#header._container_1qe8z_10._flat_1qe8z_43": [
-          "header#header._container_1qe8z_10._flat_1qe8z_43",
-          "header#header._container_1qe8z_10._flat_1qe8z_43",
-          "header#header._container_1qe8z_10._flat_1qe8z_43"
+        "middle of header#header._container_1qe8z_10": [
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10"
         ],
         "middle of div.styles_container": [
           "div.styles_container",
@@ -38,7 +38,7 @@
       "scrollY": 900,
       "layers": [
         {
-          "name": "header#header._container_1qe8z_10._flat_1qe8z_43",
+          "name": "header#header._container_1qe8z_10",
           "position": "sticky",
           "top": "0px",
           "zIndex": "10000",
@@ -53,10 +53,10 @@
         }
       ],
       "hits": {
-        "middle of header#header._container_1qe8z_10._flat_1qe8z_43": [
-          "header#header._container_1qe8z_10._flat_1qe8z_43",
-          "header#header._container_1qe8z_10._flat_1qe8z_43",
-          "header#header._container_1qe8z_10._flat_1qe8z_43"
+        "middle of header#header._container_1qe8z_10": [
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10"
         ],
         "middle of div.styles_container": [
           "div.styles_container",
@@ -71,7 +71,7 @@
       "scrollY": 1050,
       "layers": [
         {
-          "name": "header#header._container_1qe8z_10._flat_1qe8z_43",
+          "name": "header#header._container_1qe8z_10",
           "position": "sticky",
           "top": "0px",
           "zIndex": "10000",
@@ -86,10 +86,10 @@
         }
       ],
       "hits": {
-        "middle of header#header._container_1qe8z_10._flat_1qe8z_43": [
-          "header#header._container_1qe8z_10._flat_1qe8z_43",
-          "header#header._container_1qe8z_10._flat_1qe8z_43",
-          "header#header._container_1qe8z_10._flat_1qe8z_43"
+        "middle of header#header._container_1qe8z_10": [
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10"
         ],
         "middle of div.styles_container": [
           "div.styles_container",
@@ -102,9 +102,9 @@
         "name": "nav#header-nav._appBarItem_1qe8z_106._nav_1qe8z_206._expanded_1qe8z_216",
         "box": [0, 50.31, 375, 150],
         "hits": [
-          "header#header._container_1qe8z_10._flat_1qe8z_43",
-          "header#header._container_1qe8z_10._flat_1qe8z_43",
-          "header#header._container_1qe8z_10._flat_1qe8z_43"
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10"
         ]
       }
     }

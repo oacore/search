@@ -112,9 +112,10 @@ export const ROUTES = [
   {
     route: '500',
     class: '500',
-    // W-nodp: W-emptydate (6948813) renders with 200 since the owner fix 978c6e4
-    proxy: '/works/4200/',
-    origin: '/works/4200/',
+    // O-nofulltext with fullText absent: W-emptydate (6948813) renders with 200 since the owner fix 978c6e4,
+    // W-nodp (4200) since 96666e33 (Q-073 (b) fixed)
+    proxy: '/outputs/2103/',
+    origin: '/outputs/2103/',
   },
   {
     route: 'healthz',

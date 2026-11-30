@@ -56,7 +56,7 @@ const ERR_500 =
 const CONSOLE_PINS = {
   'search-climate-p2-all-params': [KATEX],
   'search-foo-404': [DOC_404],
-  'works-4200-500': [DOC_500, ERR_500],
+  'outputs-2103-500': [DOC_500, ERR_500],
 }
 
 // Routes whose page has no sprite icon since the header comes from @oacore/core-ui/site: core-ui's Header draws
@@ -71,7 +71,7 @@ const NO_SPRITE = new Set([
   'local-index',
   'local-error-card',
   'search-foo-404',
-  'works-4200-500',
+  'outputs-2103-500',
 ])
 
 const signature = (rec) => () => `${rec.responses.length}:${rec.failed.length}`
@@ -154,7 +154,7 @@ test.describe('T-721 c1 routes', () => {
           guardLog.consoleErrors
             .map((e) => e.text.split('\n')[0])
             .filter((t) => !pinned.some((re) => re.test(t)))
-        ).toEqual([]) // AD-112, AD-228 (keyed works-4100-500; the route is works-4200-500 since the owner fix 978c6e4)
+        ).toEqual([]) // AD-112, AD-228 (keyed works-4100-500; then works-4200-500 since 978c6e4; outputs-2103-500 since 96666e33 fixed W-nodp)
       }
       const refs = await expectHtmlAssets(request, p2Env, html, page.url())
       test

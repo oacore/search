@@ -59,7 +59,7 @@ export const NO_SPRITE_ROUTES = new Set([
   '/error-card/',
   '/search/foo/',
   '/works/',
-  '/works/4200/',
+  '/outputs/2103/',
 ])
 
 const routeOf = (url) => {

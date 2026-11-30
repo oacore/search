@@ -35,8 +35,7 @@
   - text: •
   - definition:
     - list:
-      - listitem: "DOI: 10.5194/ASR-12-171-2015,"
-      - listitem
+      - listitem: "DOI: 10.5194/ASR-12-171-2015"
   - button "Cite":
     - img
     - text: Cite

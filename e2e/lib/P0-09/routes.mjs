@@ -386,7 +386,9 @@ export const C2_ROWS = [
 
 // T-601 c3 / T-731: the SSR 500 fixtures (41 §2.6; Q-001, Q-073, Q-098). The owner fix 978c6e4 (intended) made
 // W-410-* and W-emptydate render: a 410 message is always a string and a numeric publishedDate is formatted, so
-// they answer 200 with the page they show; `status`, `title` and `marker` are what each one answers now
+// they answer 200 with the page they show; 96666e33 (intended) fixed W-nodp and O-nofulltext (null) the same way
+// (Q-073 (b), (c)); O-nofulltext (absent) still answers 500; `status`, `title` and `marker` are what each one
+// answers now
 const SSR_500 = { status: 500, title: ERROR_TITLE, marker: M.error500 }
 export const W_EMPTYDATE_TITLE =
   'Review of \\u3ci\\u3eThe American West: A New Interpretive History\\u3c/i\\u3e By Robert V. Hine and John Mack\nFaragher - CORE'
@@ -418,14 +420,19 @@ export const C3_ROWS = [
   {
     path: '/works/4200/',
     fixture: 'W-nodp',
-    note: 'dataProviders [] (Q-073 (b))',
-    ...SSR_500,
+    note: 'dataProviders []: the work page, 200 (Q-073 (b) fixed, 96666e33)',
+    status: 200,
+    title: 'NDC-SDG Linkages - CORE',
+    marker: M.citation,
   },
   {
     path: '/outputs/2102/',
     fixture: 'O-nofulltext (null)',
-    note: 'no download link, sourceFulltextUrls null (Q-073 (c))',
-    ...SSR_500,
+    note: 'no download link, sourceFulltextUrls null: the output page, 200 (Q-073 (c) fixed, 96666e33)',
+    status: 200,
+    title:
+      'Novel approach for deriving genome wide SNP analysis data from archived blood spots - CORE',
+    marker: M.citation,
   },
   {
     path: '/outputs/2103/',

@@ -321,11 +321,12 @@ test.describe('V30 1440', () => {
 })
 
 // ---------- V31: the 500 page (1440, 375; dark subset) ----------
-// Next's _error inside the layout, triggered by work 4200 (dataProviders [], Q-073 b: the server render throws;
-// work 6948813, used before, renders with 200 since the owner fix 978c6e4). The document and the error page
+// Next's _error inside the layout, triggered by output 2103 (O-nofulltext absent: the server render throws).
+// Q-073 (b) fixed: work 4200 (W-nodp), used before, renders with 200 since 96666e33; work 6948813 renders with
+// 200 since the owner fix 978c6e4. The document and the error page
 // each log one console error (declared and asserted).
 
-const FIVE_HUNDRED = '/works/4200/'
+const FIVE_HUNDRED = '/outputs/2103/'
 const open500 = async (page, guardLog) => {
   expectGuard('console')
   await setFixedTime(page)

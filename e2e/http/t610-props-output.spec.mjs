@@ -50,9 +50,10 @@ const STATUS = {
   'works-4100': 200,
   'works-4101': 200,
   'works-4102': 200,
-  'works-4200': 500,
+  // W-nodp and O-nofulltext (null) render with 200 since 96666e33 (Q-073 (b), (c) fixed; before: 500)
+  'works-4200': 200,
   'works-6948813': 200,
-  'outputs-2102': 500,
+  'outputs-2102': 200,
   'outputs-2103': 500,
   'providers-q-100pct': 500,
 }

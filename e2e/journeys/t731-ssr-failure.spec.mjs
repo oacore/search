@@ -3,15 +3,18 @@
 // other two 500 routes of T-601 (works 4100, Q-001; /data-providers/?q=100%25, Q-028, Q-073 (d)). c1: a hard
 // load answers 500 with Next's built-in error page inside the app layout and its 10.2.3 title (no
 // pages/_error, Q-098); c2: the client data route of the same URL answers 200 JSON (the failure happens while
-// rendering, after gSSP). Since the owner fix 978c6e4, W-410-*, W-emptydate and works 4100 render with 200: c1
-// keeps the rows that still answer 500, c2 pins every row's direct status. Tables: e2e/lib/P0-09/routes.mjs.
+// rendering, after gSSP). Since the owner fix 978c6e4, W-410-*, W-emptydate and works 4100 render with 200, and
+// since 96666e33 W-nodp and O-nofulltext (null) too (Q-073 (b), (c) fixed; hydrated, they send the similar-works
+// POST /v3/recommend, which has no browser fixture): c1 keeps the rows that still answer 500 (O-nofulltext absent
+// is the output example), c2 pins every row's direct status over HTTP. Tables: e2e/lib/P0-09/routes.mjs.
 import { test, expect } from '../lib/P0-09/fixtures.mjs'
 import { C3_ROWS, ERROR_TITLE, M, probe } from '../lib/P0-09/routes.mjs'
 import { netLog } from '../lib/P0-09/netlog.mjs'
 import { trackPage, settle } from '../lib/P0-09/settle.mjs'
 
 // path, client data route under /search/_next/data/<buildId>, the pageProps keys of its JSON; status: the
-// direct answer (W-410-*, W-emptydate and works 4100 render with 200 since the owner fix 978c6e4)
+// direct answer (W-410-*, W-emptydate and works 4100 render with 200 since the owner fix 978c6e4, W-nodp and
+// O-nofulltext (null) since 96666e33)
 const ALL_ROWS = [
   ...C3_ROWS.map((r) => ({
     path: r.path,

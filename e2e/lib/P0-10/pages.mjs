@@ -124,12 +124,22 @@ export const T602_PAGES = [
     status: 200,
     api: `${API}/works/6948813?t=undefined`,
   },
-  { id: 'works-4200', path: '/works/4200/', type: 'next-error', status: 500 },
+  // Q-073 (b) fixed by 96666e33: W-nodp (dataProviders []) renders the work page with 200 (before: 500)
+  {
+    id: 'works-4200',
+    path: '/works/4200/',
+    type: 'works',
+    status: 200,
+    api: `${API}/works/4200?t=undefined`,
+  },
+  // O-nofulltext with fullText null renders with 200 since 96666e33 (before: 500); fullText absent (2103)
+  // still answers Next's error page with 500
   {
     id: 'outputs-2102',
     path: '/outputs/2102/',
-    type: 'next-error',
-    status: 500,
+    type: 'outputs',
+    status: 200,
+    api: `${API}/outputs/2102`,
   },
   {
     id: 'outputs-2103',
@@ -148,12 +158,14 @@ export const CITATION_DATE = {
   'works-1004': '2023/3/14',
   'works-1005': '2023/3/14',
   'works-6948813': '2001',
+  'works-4200': null,
   'outputs-2001': '2012/1/01',
   'outputs-2003': '2023',
   'outputs-2004': '2012/1/01',
   'outputs-2101': '2001',
   'outputs-2105': '2012/1/01',
   'outputs-2106': '2012/1/01',
+  'outputs-2102': '2012/1/01',
 }
 
 export const FAVICONS = [
@@ -272,7 +284,8 @@ export const E13_FAILURE = {
 }
 
 // every route of T-610 c2/c3/c4: the 200-routes plus the redirect, 404 and 500 answers (gssp: the _next/data
-// JSON stays 200 where the direct URL is 500, Q-073; works 4100-4102 and 6948813 answer 200 since 978c6e4)
+// JSON stays 200 where the direct URL is 500, Q-073; works 4100-4102 and 6948813 answer 200 since 978c6e4,
+// works 4200 and outputs 2102 since 96666e33, so outputs 2103 is the one output 500 left)
 export const ROUTES_ALL = [
   ...ROUTES_200,
   { id: 'search-empty', path: '/search/' },

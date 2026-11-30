@@ -403,8 +403,15 @@ test('T-720 @P0 control: a client error reports to the test-DSN Sentry host, whi
       { type: 'guard-expect', description: 'console' },
       { type: 'guard-expect', description: 'csp' }
     )
-  // Q-074 (a): the output page with doi null hydrates into an error
-  await page.goto('/works/7401/')
+  // Q-074 (e): opening the year facet on an empty year aggregation throws in render (Q-074 (a), /works/7401/,
+  // was the trigger until 96666e33 fixed it)
+  const tracker = trackPage(page)
+  await page.goto('/search/?q=q074e')
+  await settle(page, tracker)
+  await page
+    .locator('[role="presentation"]')
+    .filter({ has: page.getByText('year', { exact: true }) })
+    .click()
   await expect
     .poll(() => guardLog.csp.length, { timeout: 60000 })
     .toBeGreaterThan(0)

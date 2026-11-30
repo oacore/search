@@ -65,8 +65,9 @@ export const ROUTES = [
   r('local-error-card', '/error-card/', '-', 'allow'),
   // error pages that still run the app's scripts and styles
   r('search-foo-404', '/search/foo/', '-', 'gateway', { status: 404 }),
-  // W-nodp: still the SSR 500 page (works 4100 renders with 200 since 978c6e4)
-  r('works-4200-500', '/works/4200/', 'works-4200', 'gateway', { status: 500 }),
+  // O-nofulltext (sourceFulltextUrls absent): still the SSR 500 page (Q-073 c). Q-073 (b) fixed by 96666e33:
+  // W-nodp (/works/4200/) renders with 200 now, so the 500 route moved here (works 4100 renders since 978c6e4)
+  r('outputs-2103-500', '/outputs/2103/', 'outputs-2103', 'gateway', { status: 500 }),
 ]
 
 export const MODALS = [

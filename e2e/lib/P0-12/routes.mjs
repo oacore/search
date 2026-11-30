@@ -94,38 +94,10 @@ export const routeById = (id) => {
 export const changeTargetOf = (route) =>
   route.path === '/outputs/update/' ? '/data-providers/86/' : '/outputs/update/'
 
-// T-730: the Q-074 blank-page fixtures (41 §2.6; scenarios q074a, q074c-e). Q-074 (b) is fixed (ExpandableList
-// calls its useCallback before the early return): the page renders, see Q074B_FIXED
+// T-730: the Q-074 blank-page fixtures (41 §2.6; scenario q074e). Q-074 (b) is fixed (ExpandableList calls its
+// useCallback before the early return): the page renders, see Q074B_FIXED. Q-074 (a), (c), (d) are fixed on
+// 2026-11-27 (main #456-#458, 96666e33): the pages hydrate and render, see Q074_FIXED
 export const Q074 = [
-  {
-    id: 'q074a',
-    clause: 'Q-074 c1 (a)',
-    path: '/works/7401/',
-    fixture: 'q074a',
-    what: 'output with doi null',
-    ssrMarker: 'Mandatory due diligence laws and climate change litigation',
-    signature:
-      "TypeError: Cannot read properties of null (reading 'toLowerCase')",
-  },
-  {
-    id: 'q074c',
-    clause: 'Q-074 c3 (c), Q-058 c2',
-    path: '/outputs/7403/',
-    fixture: 'q074c',
-    what: 'provider without location (Invalid LatLng)',
-    ssrMarker:
-      'Novel approach for deriving genome wide SNP analysis data from archived blood spots',
-    signature: 'Error: Invalid LatLng object: (undefined, undefined)',
-  },
-  {
-    id: 'q074d',
-    clause: 'Q-074 c4 (d), Q-064',
-    path: '/works/7404/',
-    fixture: 'q074d',
-    what: 'similar result with dataProviders []',
-    ssrMarker: 'Mandatory due diligence laws and climate change litigation',
-    signature: "TypeError: Cannot read properties of undefined (reading 'id')",
-  },
   {
     id: 'q074e',
     clause: 'Q-074 c5 (e)',
@@ -135,6 +107,40 @@ export const Q074 = [
     ssrMarker: 'research outputs found',
     openYearFacet: true,
     signature: "TypeError: Cannot read properties of undefined (reading 'y')",
+  },
+]
+
+// T-730: Q-074 (a), (c), (d), fixed on 2026-11-27 (main #456-#458, 96666e33). The pages used to hydrate into an
+// empty #__next with the `signature` render error; now they render with no console error and no Sentry report
+export const Q074_FIXED = [
+  {
+    id: 'q074a',
+    clause: 'Q-074 c1 (a), fixed',
+    path: '/works/7401/',
+    fixture: 'q074a',
+    what: 'output with doi null',
+    ssrMarker: 'Mandatory due diligence laws and climate change litigation',
+    signature:
+      "TypeError: Cannot read properties of null (reading 'toLowerCase')",
+  },
+  {
+    id: 'q074c',
+    clause: 'Q-074 c3 (c), Q-058 c2, fixed',
+    path: '/outputs/7403/',
+    fixture: 'q074c',
+    what: 'provider without location (Invalid LatLng)',
+    ssrMarker:
+      'Novel approach for deriving genome wide SNP analysis data from archived blood spots',
+    signature: 'Error: Invalid LatLng object: (undefined, undefined)',
+  },
+  {
+    id: 'q074d',
+    clause: 'Q-074 c4 (d), Q-064, fixed',
+    path: '/works/7404/',
+    fixture: 'q074d',
+    what: 'similar result with dataProviders []',
+    ssrMarker: 'Mandatory due diligence laws and climate change litigation',
+    signature: "TypeError: Cannot read properties of undefined (reading 'id')",
   },
 ]
 

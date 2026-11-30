@@ -148,7 +148,8 @@ test.describe('T-601 @P0 route/status matrix', () => {
       ])
     }
     // the 500 rows: Next's built-in error page in the layout (no pages/_error, Q-098), title as on 10.2.3;
-    // W-410-* and W-emptydate render their page with 200 since the owner fix 978c6e4
+    // W-410-* and W-emptydate render their page with 200 since the owner fix 978c6e4, W-nodp and O-nofulltext
+    // (null) since 96666e33 (Q-073 (b), (c) fixed); O-nofulltext (absent) stays the 500 example
     expect(actual).toEqual(
       C3_ROWS.map((row) => [
         row.fixture,

@@ -6,7 +6,7 @@
   <link as="image" href="/static/search/_next/static/images/writing-c272365fea7e6a3f87ca5019005847b7.svg" rel="preload">
   <div id="__next">
     <div class="styles_container">
-      <header class="_container_1qe8z_10 _flat_1qe8z_43" id="header">
+      <header class="_container_1qe8z_10" id="header">
         <div class="_appBarItem_1qe8z_106 _logoContainer_1qe8z_113">
           <a class="_logoLink_1qe8z_123" href="https://core.ac.uk/">
             <span class="_logo_1qe8z_113">

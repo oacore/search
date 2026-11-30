@@ -16,7 +16,7 @@
 //   c5  the whole third-party census per cookie state (requests, guard counters, console, cookies, storage).
 import { test, expect } from '../lib/P0-15/fixtures.mjs'
 import { COOKIE_STATES } from '../fixtures/constants.mjs'
-import { trackPage } from '../lib/P0-15/settle.mjs'
+import { trackPage, settle } from '../lib/P0-15/settle.mjs'
 import {
   GA_ID,
   GA_WARNING,
@@ -49,7 +49,14 @@ const J17 = '/search/?q=climate'
 // client navigations that stay clear of the crashing pairs of T-716 (Q-047): search -> update -> provider 86
 const NAV_1 = '/outputs/update/'
 const NAV_2 = '/data-providers/86/'
-const Q074A = '/works/7401/' // output with doi null: the page hydrates into an error (Q-074 a)
+// the client-error trigger: Q-074 (e), the search page whose year facet, once opened on an empty year
+// aggregation, throws in render. Q-074 (a) (/works/7401/) used to be the trigger; 96666e33 fixed it (it renders)
+const Q074E = '/search/?q=q074e'
+const openYearFacet = (page) =>
+  page
+    .locator('[role="presentation"]')
+    .filter({ has: page.getByText('year', { exact: true }) })
+    .click()
 const CONSENTED = (state) => state === 'essential+analytics'
 const slug = (state) => state.replace('+', '-')
 
@@ -209,7 +216,7 @@ for (const cookieState of COOKIE_STATES)
       page,
       guardLog,
     }) => {
-      // the Q-074 (a) page hydrates into an error: React 17 console.error for the render error and for the two
+      // the Q-074 (e) page throws once the year facet opens: React 17 console.error for the render error and for the two
       // CSP lines of the blocked report; the guard's console and csp checks are asserted here instead
       test
         .info()
@@ -218,7 +225,9 @@ for (const cookieState of COOKIE_STATES)
           { type: 'guard-expect', description: 'csp' }
         )
       const tracker = trackPage(page)
-      await page.goto(Q074A)
+      await page.goto(Q074E)
+      await settle(page, tracker)
+      await openYearFacet(page)
       await expect
         .poll(
           () =>

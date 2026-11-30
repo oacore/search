@@ -60,12 +60,14 @@ const NESTED_IN_CARD = {
   'works-1004': 0,
   'works-1005': 0,
   'works-6948813': 0,
+  'works-4200': 0,
   'outputs-2001': 0,
   'outputs-2003': 0,
   'outputs-2004': 0,
   'outputs-2101': 0,
   'outputs-2105': 0,
   'outputs-2106': 0,
+  'outputs-2102': 0,
 }
 const TITLE_FOR = {
   'search': 'Search CORE',
