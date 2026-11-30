@@ -93,6 +93,8 @@ export async function getServerSideProps({
 
     const serverError = {
       code: error.status,
+      // error.data is the parsed 410 body (JSON object or Blob), never render
+      // it directly: React throws #31 on objects and the page turns into a 500.
       message:
         error.status === 410
           ? (typeof error.data === 'string' && error.data) ||
