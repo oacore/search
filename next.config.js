@@ -59,10 +59,12 @@ const nextConfig = {
     swcEnvOptions: { mode: 'usage', coreJs: '3' },
   },
 
-  // The page data of client navigations is fetched from /search/_next/data
-  // (pages/_app.jsx, useInterceptNextDataHref). From Next 12.2 a rewrite
-  // after the pages no longer reaches that path, so the data rule is checked
-  // before the pages; the other rewrites stay after them.
+  // Client navigations fetch their page data from <assetPrefix>/_next/data
+  // (pages/_app.tsx, useInterceptNextDataHref): /static/search/_next/data on
+  // azure, where the gateway strips /static/search (CS-N15-3). The
+  // /search/_next/data rule stays for clients that still ask there; from Next
+  // 12.2 a rewrite after the pages no longer reaches that path, so it is
+  // checked before the pages; the other rewrites stay after them.
   async rewrites() {
     const dataPath = helpers.rewriteDataPath()
     return {
