@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "impl": "design",
+  "package": {
+    "name": "@oacore/design",
+    "version": "5.0.74",
+    "lockVersion": "5.0.74",
+    "integrity": "sha512-kwYolSk+PrJtJzSkhyUz/YGJKDbPcf6UpALedXnhWhNeJL/xB8PDvgGjHYq+xOZi2V7SIB9h0tueAAgR6IagrQ=="
+  },
+  "du": "DU-06",
+  "name": "Modal",
+  "states": {
+    "auto-close": {
+      "dom": [
+        "<unit DU-06>",
+        "  <div id=\"modal-root\">",
+        "  <div tabindex=\"0\">",
+        "  <div aria-label=\"Demo modal\">",
+        "  <div role=\"dialog\" aria-label=\"Demo modal\">",
+        "  <button aria-label=\"Close\">",
+        "  <svg role=\"img\" width=\"24\" height=\"24\">",
+        "  <use href=\"/static/search/icons.svg#window-close\">",
+        "  <h1>",
+        "  \"Demo One\"",
+        "  <p>",
+        "  \"Closes on overlay click or Esc.\"",
+        "  <footer>",
+        "  <button>",
+        "  \"Close me!\"",
+        "  <div tabindex=\"0\">"
+      ],
+      "mount": {
+        "v": [
+          "0:div>1:div>0:div>0:button:valid",
+          "0:div>1:div>0:div>3:footer>0:button:valid"
+        ],
+        "f": "0:div>1:div>0:div>0:button"
+      },
+      "nodes": [
+        "0:div",
+        "0:div>0:div",
+        "0:div>1:div",
+        "0:div>1:div>0:div",
+        "0:div>1:div>0:div>0:button",
+        "0:div>1:div>0:div>0:button>0:svg",
+        "0:div>1:div>0:div>0:button>0:svg>0:use",
+        "0:div>1:div>0:div>1:h1",
+        "0:div>1:div>0:div>2:p",
+        "0:div>1:div>0:div>3:footer",
+        "0:div>1:div>0:div>3:footer>0:button",
+        "0:div>2:div"
+      ],
+      "interactions": {
+        "quiet": [],
+        "active": {
+          "0:div": {
+            "click,dblclick": { "f": "body" },
+            "Enter,Space": { "c": ["onClose(event:click)"] },
+            "Esc": { "c": ["onClose(event:keydown)"] }
+          },
+          "0:div>0:div": {
+            "click,dblclick,focus,ArrowDown": {
+              "f": "0:div>1:div>0:div>3:footer>0:button"
+            },
+            "Enter,Space": {
+              "f": "0:div>1:div>0:div>3:footer>0:button",
+              "c": ["footer(event:click)"]
+            },
+            "Esc": {
+              "f": "0:div>1:div>0:div>3:footer>0:button",
+              "c": ["onClose(event:keydown)"]
+            }
+          },
+          "0:div>1:div": {
+            "click": { "f": "body", "c": ["onClose(event:click)"] },
+            "dblclick": {
+              "f": "body",
+              "c": ["onClose(event:click)", "onClose(event:click)"]
+            },
+            "Enter,Space": { "c": ["onClose(event:click)"] },
+            "Esc": { "c": ["onClose(event:keydown)"] }
+          },
+          "0:div>1:div>0:div": {
+            "click,dblclick": { "f": "body" },
+            "Enter,Space": { "c": ["onClose(event:click)"] },
+            "Esc": { "c": ["onClose(event:keydown)"] }
+          },
+          "0:div>1:div>0:div>0:button": {
+            "click,Enter,Space": { "c": ["onClose(event:click)"] },
+            "dblclick": {
+              "c": ["onClose(event:click)", "onClose(event:click)"]
+            },
+            "Esc": { "c": ["onClose(event:keydown)"] }
+          },
+          "0:div>1:div>0:div>0:button>0:svg": {
+            "click,Enter,Space": { "c": ["onClose(event:click)"] },
+            "dblclick": {
+              "c": ["onClose(event:click)", "onClose(event:click)"]
+            },
+            "Esc": { "c": ["onClose(event:keydown)"] }
+          },
+          "0:div>1:div>0:div>0:button>0:svg>0:use": {
+            "click,Enter,Space": { "c": ["onClose(event:click)"] },
+            "dblclick": {
+              "c": ["onClose(event:click)", "onClose(event:click)"]
+            },
+            "Esc": { "c": ["onClose(event:keydown)"] }
+          },
+          "0:div>1:div>0:div>1:h1": {
+            "click,dblclick": { "f": "body" },
+            "Enter,Space": { "c": ["onClose(event:click)"] },
+            "Esc": { "c": ["onClose(event:keydown)"] }
+          },
+          "0:div>1:div>0:div>2:p": {
+            "click,dblclick": { "f": "body" },
+            "Enter,Space": { "c": ["onClose(event:click)"] },
+            "Esc": { "c": ["onClose(event:keydown)"] }
+          },
+          "0:div>1:div>0:div>3:footer": {
+            "click,dblclick": { "f": "body" },
+            "Enter,Space": { "c": ["onClose(event:click)"] },
+            "Esc": { "c": ["onClose(event:keydown)"] }
+          },
+          "0:div>1:div>0:div>3:footer>0:button": {
+            "click,Enter,Space": {
+              "f": "0:div>1:div>0:div>3:footer>0:button",
+              "c": ["footer(event:click)"]
+            },
+            "dblclick": {
+              "f": "0:div>1:div>0:div>3:footer>0:button",
+              "c": ["footer(event:click)", "footer(event:click)"]
+            },
+            "focus,ArrowDown": { "f": "0:div>1:div>0:div>3:footer>0:button" },
+            "Esc": {
+              "f": "0:div>1:div>0:div>3:footer>0:button",
+              "c": ["onClose(event:keydown)"]
+            }
+          },
+          "0:div>2:div": {
+            "Enter,Space": { "c": ["onClose(event:click)"] },
+            "Esc": { "c": ["onClose(event:keydown)"] }
+          }
+        }
+      }
+    },
+    "hide-manually": {
+      "dom": [
+        "<unit DU-06>",
+        "  <div id=\"modal-root\">",
+        "  <div tabindex=\"0\">",
+        "  <div aria-labelledby=\"du-modal-title\">",
+        "  <div role=\"dialog\" aria-labelledby=\"du-modal-title\">",
+        "  <h1 id=\"du-modal-title\">",
+        "  \"Demo Two\"",
+        "  <p>",
+        "  \"Hidden only by the button.\"",
+        "  <footer>",
+        "  <button>",
+        "  \"Close me!\"",
+        "  <div tabindex=\"0\">"
+      ],
+      "mount": {
+        "v": ["0:div>1:div>0:div>2:footer>0:button:valid"],
+        "f": "0:div>1:div>0:div>2:footer>0:button"
+      },
+      "nodes": [
+        "0:div",
+        "0:div>0:div",
+        "0:div>1:div",
+        "0:div>1:div>0:div",
+        "0:div>1:div>0:div>0:h1",
+        "0:div>1:div>0:div>1:p",
+        "0:div>1:div>0:div>2:footer",
+        "0:div>1:div>0:div>2:footer>0:button",
+        "0:div>2:div"
+      ],
+      "interactions": {
+        "quiet": [],
+        "active": {
+          "0:div": {
+            "click,dblclick": { "f": "body" },
+            "Enter,Space": { "c": ["footer(event:click)"] }
+          },
+          "0:div>0:div": { "Enter,Space": { "c": ["footer(event:click)"] } },
+          "0:div>1:div": {
+            "click,dblclick": { "f": "body" },
+            "Enter,Space": { "c": ["footer(event:click)"] }
+          },
+          "0:div>1:div>0:div": {
+            "click,dblclick": { "f": "body" },
+            "Enter,Space": { "c": ["footer(event:click)"] }
+          },
+          "0:div>1:div>0:div>0:h1": {
+            "click,dblclick": { "f": "body" },
+            "Enter,Space": { "c": ["footer(event:click)"] }
+          },
+          "0:div>1:div>0:div>1:p": {
+            "click,dblclick": { "f": "body" },
+            "Enter,Space": { "c": ["footer(event:click)"] }
+          },
+          "0:div>1:div>0:div>2:footer": {
+            "click,dblclick": { "f": "body" },
+            "Enter,Space": { "c": ["footer(event:click)"] }
+          },
+          "0:div>1:div>0:div>2:footer>0:button": {
+            "click,Enter,Space": { "c": ["footer(event:click)"] },
+            "dblclick": { "c": ["footer(event:click)", "footer(event:click)"] }
+          },
+          "0:div>2:div": { "Enter,Space": { "c": ["footer(event:click)"] } }
+        }
+      }
+    }
+  },
+  "overlay": {
+    "kind": "modal",
+    "state": "auto-close",
+    "open": "-",
+    "openDom": [
+      "<unit DU-06>",
+      "  <div id=\"modal-root\">",
+      "  <div tabindex=\"0\">",
+      "  <div aria-label=\"Demo modal\">",
+      "  <div role=\"dialog\" aria-label=\"Demo modal\">",
+      "  <button aria-label=\"Close\">",
+      "  <svg role=\"img\" width=\"24\" height=\"24\">",
+      "  <use href=\"/static/search/icons.svg#window-close\">",
+      "  <h1>",
+      "  \"Demo One\"",
+      "  <p>",
+      "  \"Closes on overlay click or Esc.\"",
+      "  <footer>",
+      "  <button>",
+      "  \"Close me!\"",
+      "  <div tabindex=\"0\">"
+    ],
+    "blur": "-",
+    "scroll-100": "-",
+    "resize+1": "-",
+    "resize-1": "-"
+  }
+}

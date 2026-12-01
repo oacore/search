@@ -1,0 +1,37 @@
+# T-728 works-1001-t-repeated /works/1001/?t=a&t=b UTC absent (dom format 2)
+## nested anchors (Q-072): no-JS 0, hydrated 0
+## no-JS -> settled hydrated DOM
+@@ -25 +25 @@
++ html[1]/body[1]/div[1]/div[1]/header[1]/div[2] <div class="_searchBarItem_1qe8z_431 _searchSlot_1qe8z_648">
++ html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1] <div class="styles-search-bar-item-icon-28R_6">
++ <DU-03> <unit DU-03>
++ <DU-03> <button>
++ <DU-03> <svg aria-label="Search icon" height="24" role="img" width="24">
++ <DU-03> <use href="/static/search/icons.svg#magnify">
+@@ -288 +294 @@
++ html[1]/body[1]/div[1]/div[2] <div aria-label="Cookie consent" class="_popup_14tg5_3 cookies_cookies-popup" id="cookies-popup" role="region">
++ html[1]/body[1]/div[1]/div[2]/div[1] <div class="_body_14tg5_30">
++ html[1]/body[1]/div[1]/div[2]/div[1]/p[1] <p>
++ html[1]/body[1]/div[1]/div[2]/div[1]/p[1] "We use cookies to improve our website."
++ html[1]/body[1]/div[1]/div[2]/div[1]/a[1] <a class="_link_14tg5_41" href="/cookies">
++ html[1]/body[1]/div[1]/div[2]/div[1]/a[1] "Learn more"
++ html[1]/body[1]/div[1]/div[2]/div[2] <div class="_actions_14tg5_47">
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[1] <button class="ant-btn css-pbsm9t css-var-search ant-btn-default ant-btn-color-default ant-btn-variant-outlined _button_14tg5_53 _buttonOutlined_14tg5_62" id="essential_cookies_allowed" type="button">
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[1]/span[1] <span>
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[1]/span[1] "Essential cookies only"
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[2] <button class="ant-btn css-pbsm9t css-var-search ant-btn-default ant-btn-color-default ant-btn-variant-outlined _button_14tg5_53" id="essential_cookies_allowed,analytics_cookies_allowed" type="button">
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[2]/span[1] <span>
++ html[1]/body[1]/div[1]/div[2]/div[2]/button[2]/span[1] "I agree"
+@@ -289 +308 @@
++ html[1]/body[1]/next-route-announcer[1] <next-route-announcer>
++ html[1]/body[1]/next-route-announcer[1]/p[1] <p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;">
+## MutationObserver (from the first Next chunk script)
+* attributes html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/button[1] @class
+* attributes html[1]/body[1]/div[1]/div[1]/header[1]/div[2]/div[1]/button[1]/svg[1] @class
+* attributes html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/section[1]/div[1]/a[1] @class
+* attributes html[1]/body[1]/div[1]/div[1]/main[1]/article[1]/section[1]/div[1]/a[2] @class
+1 childList html[1]/body[1] +[next-route-announcer]
+1 childList html[1]/body[1]/div[1] +[div]
+1 childList html[1]/body[1]/div[1]/div[1]/header[1] +[div]
+1 childList html[1]/body[1]/next-route-announcer[1] +[p]
+## overflow 0, armed true

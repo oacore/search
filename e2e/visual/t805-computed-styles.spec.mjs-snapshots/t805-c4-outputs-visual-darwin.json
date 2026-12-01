@@ -1,0 +1,483 @@
+{
+  "shell": "outputs",
+  "url": "/outputs/2001/",
+  "sheets": [
+    {
+      "index": 0,
+      "kind": "document",
+      "owner": "link",
+      "href": "<stack>/static/search/_next/static/css/<hash>.css",
+      "disabled": false,
+      "media": "",
+      "topLevelRules": 1046,
+      "types": {
+        "CSSStyleRule": 1137,
+        "CSSMediaRule": 29,
+        "CSSSupportsRule": 1,
+        "CSSKeyframesRule": 13,
+        "CSSKeyframeRule": 24,
+        "CSSFontFaceRule": 21
+      },
+      "mediaRules": [
+        {
+          "at": "131",
+          "within": "",
+          "condition": "print",
+          "rules": 1,
+          "children": [".leaflet-control"]
+        },
+        {
+          "at": "204",
+          "within": "",
+          "condition": "(prefers-reduced-motion: reduce)",
+          "rules": 1,
+          "children": ["*, ::after, ::before"]
+        },
+        {
+          "at": "256",
+          "within": "",
+          "condition": "(max-width: 80rem)",
+          "rules": 1,
+          "children": [":root"]
+        },
+        {
+          "at": "479",
+          "within": "",
+          "condition": "(max-width: 767px)",
+          "rules": 2,
+          "children": [
+            ".fieldset-box-item-2sAPu",
+            ".fieldset-box-item-2sAPu:not(:last-child)"
+          ]
+        },
+        {
+          "at": "801",
+          "within": "",
+          "condition": "(max-width: 767px)",
+          "rules": 2,
+          "children": [
+            ".select-append-text-3PQA-",
+            ".select-info-append-button-1QUbQ.select-show-3H16k"
+          ]
+        },
+        {
+          "at": "827",
+          "within": "",
+          "condition": "(min-width: 768px)",
+          "rules": 3,
+          "children": [
+            ".styles-select-3ZCU1",
+            ".styles-select-3ZCU1[focus-within]",
+            ".styles-select-3ZCU1:focus-within"
+          ]
+        },
+        {
+          "at": "828",
+          "within": "",
+          "condition": "(max-width: 93rem) and (min-width: 768px)",
+          "rules": 1,
+          "children": [".styles-select-3ZCU1"]
+        },
+        {
+          "at": "829",
+          "within": "",
+          "condition": "(max-width: 35rem)",
+          "rules": 2,
+          "children": [
+            ".styles-select-3ZCU1 input::-webkit-input-placeholder, .styles-select-3ZCU1 label",
+            ".styles-select-3ZCU1 input::placeholder, .styles-select-3ZCU1 label"
+          ]
+        },
+        {
+          "at": "843",
+          "within": "",
+          "condition": "(max-width: 93rem) and (min-width: 768px)",
+          "rules": 1,
+          "children": [".advanced-search-container-2LG3_"]
+        },
+        {
+          "at": "844",
+          "within": "",
+          "condition": "(max-width: 767px)",
+          "rules": 5,
+          "children": [
+            ".advanced-search-container-2LG3_",
+            ".advanced-search-title--5aN8",
+            ".advanced-search-buttons-1_1xg",
+            ".advanced-search-button-container-1Mqt0",
+            ".advanced-search-button-container-1Mqt0:not(:last-child)"
+          ]
+        },
+        {
+          "at": "848",
+          "within": "",
+          "condition": "(max-width: 768px)",
+          "rules": 1,
+          "children": [".styles-documentation-inner-wrapper-2Nx_p"]
+        },
+        {
+          "at": "855",
+          "within": "",
+          "condition": "(max-width: 768px)",
+          "rules": 1,
+          "children": [".styles-placement-2qJqA"]
+        },
+        {
+          "at": "870",
+          "within": "",
+          "condition": "(max-width: 876px)",
+          "rules": 3,
+          "children": [
+            ".styles-sub-title-wrapper-3-m26",
+            ".styles-sub-title-wrapper-3-m26, .styles-type-wrapper-31cce",
+            ".styles-link-wrapper-39nB-"
+          ]
+        },
+        {
+          "at": "874",
+          "within": "",
+          "condition": "(max-width: 780px)",
+          "rules": 1,
+          "children": [".styles-link-wrapper-39nB-"]
+        },
+        {
+          "at": "897",
+          "within": "",
+          "condition": "(max-width: 876px)",
+          "rules": 1,
+          "children": [".styles-tutorial-wrapper-3RYh3"]
+        },
+        {
+          "at": "898",
+          "within": "",
+          "condition": "(max-width: 780px)",
+          "rules": 1,
+          "children": [".styles-tutorial-wrapper-3RYh3"]
+        },
+        {
+          "at": "901",
+          "within": "",
+          "condition": "(max-width: 768px)",
+          "rules": 2,
+          "children": [
+            ".styles-placement-height-1oqBl",
+            ".styles-navigator-3rd0R"
+          ]
+        },
+        {
+          "at": "904",
+          "within": "",
+          "condition": "(max-width: 768px)",
+          "rules": 1,
+          "children": [".styles-sider-wrapper-23svF"]
+        },
+        {
+          "at": "910",
+          "within": "",
+          "condition": "(max-width: 768px)",
+          "rules": 1,
+          "children": [".styles-sider-item-3S136"]
+        },
+        {
+          "at": "916",
+          "within": "",
+          "condition": "(max-width: 768px)",
+          "rules": 1,
+          "children": [".styles-placeholder-1L-aO"]
+        },
+        {
+          "at": "919",
+          "within": "",
+          "condition": "(max-width: 48rem)",
+          "rules": 1,
+          "children": [".styles-document-select-label-2EG_W"]
+        },
+        {
+          "at": "1005",
+          "within": "",
+          "condition": "(min-width: 768px)",
+          "rules": 14,
+          "children": [
+            "._toggleContainer_1qe8z_192",
+            "._nav_1qe8z_206, ._nav_1qe8z_206:not(._expanded_1qe8z_216)",
+            "._container_1qe8z_10 ._menuTitle_1qe8z_228",
+            "._container_1qe8z_10 ._menuTitle_1qe8z_228::after",
+            "._menuList_1qe8z_268",
+            "._servicesMenu_1qe8z_321 ._menuList_1qe8z_268",
+            "._servicesOverviewItem_1qe8z_326 ._itemLink_1qe8z_300",
+            "._servicesOverviewItem_1qe8z_326 img",
+            "._communitiesMenu_1qe8z_357 ._menuList_1qe8z_268",
+            "._communitiesMenu_1qe8z_357 ._group_1qe8z_278:first-child",
+            "._aboutMenu_1qe8z_426 ._menuList_1qe8z_268",
+            "._searchBarItem_1qe8z_431",
+            "._searchSlot_1qe8z_648 > *",
+            "._select_1qe8z_456, ._select_1qe8z_456:focus-within"
+          ]
+        },
+        {
+          "at": "1006",
+          "within": "",
+          "condition": "(min-width: 768px) and (max-width: 93rem)",
+          "rules": 1,
+          "children": [
+            "._searchSlot_1qe8z_648 > *, ._select_1qe8z_456, ._select_1qe8z_456:focus-within"
+          ]
+        },
+        {
+          "at": "1007",
+          "within": "",
+          "condition": "(max-width: 767.98px)",
+          "rules": 3,
+          "children": [
+            "._peace_1qe8z_170, ._separator_1qe8z_162",
+            "._communitiesMenu_1qe8z_357 ._group_1qe8z_278 a",
+            "._servicesOverviewItem_1qe8z_326 img"
+          ]
+        },
+        {
+          "at": "1033",
+          "within": "",
+          "condition": "(max-width: 85rem)",
+          "rules": 1,
+          "children": [".footer"]
+        },
+        {
+          "at": "1034",
+          "within": "",
+          "condition": "(max-width: 48rem)",
+          "rules": 4,
+          "children": [
+            ".footer-section-logos",
+            ".footer-logos",
+            ".footer-section-card",
+            ".footer-menu"
+          ]
+        },
+        {
+          "at": "1035",
+          "within": "",
+          "condition": "(max-width: 33rem)",
+          "rules": 5,
+          "children": [
+            ".footer-menu, .footer-section-card, .footer-section-logos",
+            ".footer-section-card",
+            ".footer-section-logos",
+            ".footer-menu",
+            ".footer-bottom-link"
+          ]
+        },
+        {
+          "at": "1036",
+          "within": "",
+          "condition": "(max-width: 22.5rem)",
+          "rules": 1,
+          "children": [".footer-bottom"]
+        },
+        {
+          "at": "1045",
+          "within": "",
+          "condition": "(max-width: 576px)",
+          "rules": 2,
+          "children": ["._actions_14tg5_47", "._button_14tg5_53:first-child"]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "kind": "document",
+      "owner": "link",
+      "href": "<stack>/static/search/_next/static/css/<hash>.css",
+      "disabled": false,
+      "media": "",
+      "topLevelRules": 162,
+      "types": {
+        "CSSStyleRule": 167,
+        "CSSMediaRule": 3,
+        "CSSKeyframesRule": 2,
+        "CSSKeyframeRule": 4
+      },
+      "mediaRules": [
+        {
+          "at": "33",
+          "within": "",
+          "condition": "(max-width: 767px)",
+          "rules": 4,
+          "children": [
+            ".styles_output-container__FEhSa",
+            ".styles_background__xkAK2",
+            ".styles_background__xkAK2 h1",
+            ".styles_navigation-trail__L4n15"
+          ]
+        },
+        {
+          "at": "115",
+          "within": "",
+          "condition": "(orientation: portrait)",
+          "rules": 1,
+          "children": [".styles_container__GtRNP"]
+        },
+        {
+          "at": "157",
+          "within": "",
+          "condition": "(max-width: 767px)",
+          "rules": 5,
+          "children": [
+            ".styles_container___I8Ph",
+            ".styles_main__8XySk",
+            ".styles_sidebar__RhA8i",
+            ".styles_result__JsVl0",
+            ".styles_result__JsVl0:not(:first-child)"
+          ]
+        }
+      ]
+    }
+  ],
+  "conditions": [
+    "(max-width: 22.5rem)",
+    "(max-width: 33rem)",
+    "(max-width: 35rem)",
+    "(max-width: 48rem)",
+    "(max-width: 576px)",
+    "(max-width: 767.98px)",
+    "(max-width: 767px)",
+    "(max-width: 768px)",
+    "(max-width: 780px)",
+    "(max-width: 80rem)",
+    "(max-width: 85rem)",
+    "(max-width: 876px)",
+    "(max-width: 93rem) and (min-width: 768px)",
+    "(min-width: 768px)",
+    "(min-width: 768px) and (max-width: 93rem)",
+    "(orientation: portrait)",
+    "(prefers-reduced-motion: reduce)",
+    "print"
+  ],
+  "matches": {
+    "(max-width: 22.5rem)": {
+      "375": false,
+      "767": false,
+      "768": false,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 33rem)": {
+      "375": true,
+      "767": false,
+      "768": false,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 35rem)": {
+      "375": true,
+      "767": false,
+      "768": false,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 48rem)": {
+      "375": true,
+      "767": true,
+      "768": true,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 576px)": {
+      "375": true,
+      "767": false,
+      "768": false,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 767.98px)": {
+      "375": true,
+      "767": true,
+      "768": false,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 767px)": {
+      "375": true,
+      "767": true,
+      "768": false,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 768px)": {
+      "375": true,
+      "767": true,
+      "768": true,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 780px)": {
+      "375": true,
+      "767": true,
+      "768": true,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 80rem)": {
+      "375": true,
+      "767": true,
+      "768": true,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 85rem)": {
+      "375": true,
+      "767": true,
+      "768": true,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 876px)": {
+      "375": true,
+      "767": true,
+      "768": true,
+      "1440": false,
+      "1920": false
+    },
+    "(max-width: 93rem) and (min-width: 768px)": {
+      "375": false,
+      "767": false,
+      "768": true,
+      "1440": true,
+      "1920": false
+    },
+    "(min-width: 768px)": {
+      "375": false,
+      "767": false,
+      "768": true,
+      "1440": true,
+      "1920": true
+    },
+    "(min-width: 768px) and (max-width: 93rem)": {
+      "375": false,
+      "767": false,
+      "768": true,
+      "1440": true,
+      "1920": false
+    },
+    "(orientation: portrait)": {
+      "375": true,
+      "767": true,
+      "768": true,
+      "1440": false,
+      "1920": false
+    },
+    "(prefers-reduced-motion: reduce)": {
+      "375": true,
+      "767": true,
+      "768": true,
+      "1440": true,
+      "1920": true
+    },
+    "print": {
+      "375": false,
+      "767": false,
+      "768": false,
+      "1440": false,
+      "1920": false
+    }
+  }
+}

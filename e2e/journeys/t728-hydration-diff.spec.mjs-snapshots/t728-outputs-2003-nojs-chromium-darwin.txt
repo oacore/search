@@ -1,0 +1,400 @@
+<body>
+  <link as="image" href="/static/search/_next/static/images/services-illustration-9056c92989c0319257a08fa9677f32bf.svg" rel="preload">
+  <link as="image" href="/static/search/_next/static/images/coreLogo-f8a7acca7d865d50a8ae8cc3e0adc6f8.svg" rel="preload">
+  <link as="image" href="/static/search/_next/static/images/writing-c272365fea7e6a3f87ca5019005847b7.svg" rel="preload">
+  <div id="__next">
+    <div class="styles_container">
+      <header class="_container_1qe8z_10" id="header">
+        <div class="_appBarItem_1qe8z_106 _logoContainer_1qe8z_113">
+          <a class="_logoLink_1qe8z_123" href="https://core.ac.uk/">
+            <span class="_logo_1qe8z_113">
+              <svg aria-hidden="true" class="_logoIcon_1qe8z_154" height="24" viewBox="0 0 104 137.6" width="18">
+                <path d=<len=910 sha256=908c656fbf6d0324 "M4.7 48.6c5.8-7.9 15.5-10.8 24.5-13.3 4.6-1.3 8."...>>
+                <path d=<len=3582 sha256=8d957820e133929f "M45.8 123.7c-1.2 0-2.4-.2-3.5-.5-1.7-.5-3.4-1.2-"...>>
+              "CORE"
+            <span class="_separator_1qe8z_162">
+            <span class="_peace_1qe8z_170">
+              <span class="_itemWrapper_1qe8z_183">
+                <span class="_indicator_1qe8z_187">
+                  "CO"
+                "nnecting"
+              <span class="_itemWrapper_1qe8z_183">
+                <span class="_indicator_1qe8z_187">
+                  "RE"
+                "positories"
+        <div class="_appBarItem_1qe8z_106 _toggleContainer_1qe8z_192">
+          <button aria-controls="header-nav" aria-expanded="false" aria-label="Toggle navigation" class="_toggleButton_1qe8z_197" type="button">
+            <svg aria-hidden="true" height="24" viewBox="0 0 24 24" width="24">
+              <path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z">
+        <nav aria-label="Primary" class="_appBarItem_1qe8z_106 _nav_1qe8z_206" id="header-nav">
+          <div class="_menu_1qe8z_221 _servicesMenu_1qe8z_321">
+            <button aria-expanded="false" aria-haspopup="true" class="_menuTitle_1qe8z_228" id="services-title" type="button">
+              "Services"
+            <ul aria-labelledby="services-title" class="_menuList_1qe8z_268">
+              <li class="_item_1qe8z_183 _servicesOverviewItem_1qe8z_326">
+                <a class="_itemLink_1qe8z_300" href="/services">
+                  <img alt="" height="134" src="/static/search/_next/static/images/services-illustration-9056c92989c0319257a08fa9677f32bf.svg" width="160">
+                  <span class="_servicesOverviewItemLabel_1qe8z_347">
+                    "Services overview"
+                  <span class="_servicesOverviewItemDescription_1qe8z_351">
+                    "Explore all CORE services"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="access-to-raw-data-title">
+                  "Access to raw data"
+                <ul aria-labelledby="access-to-raw-data-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/api">
+                      "API"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/dataset">
+                      "Dataset"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/fastsync">
+                      "FastSync"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="content-discovery-title">
+                  "Content discovery"
+                <ul aria-labelledby="content-discovery-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="https://core.ac.uk/fresh-finds">
+                      "FreshFinds"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/recommender">
+                      "Recommender"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/discovery">
+                      "Discovery"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="oai-resolver-title">
+                  "OAI identifiers"
+                <ul aria-labelledby="oai-resolver-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/documentation/oai-resolver">
+                      "OAI Resolver"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="managing-content-title">
+                  "Managing content"
+                <ul aria-labelledby="managing-content-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/repository-dashboard">
+                      "Dashboard"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/fair-certification">
+                      "FAIR Certification"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="contracts-title">
+                  "Bespoke contracts"
+                <ul aria-labelledby="contracts-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/consultancy">
+                      "Consultancy services"
+          <div class="_menu_1qe8z_221 _communitiesMenu_1qe8z_357">
+            <button aria-expanded="false" aria-haspopup="true" class="_menuTitle_1qe8z_228" id="communities-title" type="button">
+              "Support us"
+            <ul aria-labelledby="communities-title" class="_menuList_1qe8z_268">
+              <li class="_group_1qe8z_278 _supportMenu_1qe8z_382">
+                <h3 class="_groupTitle_1qe8z_287" id="membership-title">
+                  "Support us"
+                <div class="_groupList_1qe8z_383">
+                  <a class="_memberMenuItem_1qe8z_388" href="/membership">
+                    <span class="_memberMenuText_1qe8z_421">
+                      "Membership"
+                  <a class="_memberMenuItem_1qe8z_388" href="/sponsorship">
+                    <span class="_memberMenuText_1qe8z_421">
+                      "Sponsorship"
+                  <a class="_memberMenuItem_1qe8z_388" href="/governance/research">
+                    <span class="_memberMenuText_1qe8z_421">
+                      "Research partnership"
+          <div class="_menu_1qe8z_221 _aboutMenu_1qe8z_426">
+            <button aria-expanded="false" aria-haspopup="true" class="_menuTitle_1qe8z_228" id="about-title" type="button">
+              "About"
+            <ul aria-labelledby="about-title" class="_menuList_1qe8z_268">
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="about-us-title">
+                  "About"
+                <ul aria-labelledby="about-us-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about">
+                      "About us"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about#mission">
+                      "Our mission"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about#team">
+                      "Team"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="//blog.core.ac.uk">
+                      "Blog"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/faq">
+                      "FAQs"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about#contact">
+                      "Contact us"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="community-title">
+                  "Community governance"
+                <ul aria-labelledby="community-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance">
+                      "Governance"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance/advisory">
+                      "Advisory Board"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance/supporters">
+                      "Board of supporters"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance/research">
+                      "Research network"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="innovations-title">
+                  "Innovations"
+                <ul aria-labelledby="innovations-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about/research-outputs">
+                      "Our research"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/innovations/labs">
+                      "Labs"
+      <main class="styles_main">
+        <div class="styles_container styles_output-container">
+          <div class="styles_main">
+            <div class="styles_background">
+              <div class="styles_navigation-trail">
+                <unit DU-05>
+                  <a href="https://core.ac.uk/search/?ts/2003/" rel="noreferrer" target="_blank">
+                  "Search results"
+                <span class="styles_separator">
+                  ">"
+                <unit DU-05>
+                  <a href="#">
+                  "Research output from "
+                  <!--" "-->
+                  "Crossref"
+              <div class="styles_info">
+              <h1>
+                <span>
+                  "Mandatory due diligence laws and climate change litigation: Bridging the corporate climate accountability gap?"
+              <dl class="metadata-list-list-3uNb8 styles_metadata">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="metadata-authors-title">
+                    "Authors"
+                  <dd aria-labelledby="metadata-authors-title">
+                    <ol class="expandable-list-list-2znM0">
+                      <li id="author" itemprop="author" itemtype="https://schema.org/Person">
+                        <unit DU-05>
+                          <a href="https://core.ac.uk/search?q=authors:(Mikko Rajavuori)">
+                          "Mikko Rajavuori"
+                      <li id="author" itemprop="author" itemtype="https://schema.org/Person">
+                        <unit DU-05>
+                          <a href="https://core.ac.uk/search?q=authors:(Annalisa Savaresi)">
+                          "Annalisa Savaresi"
+                      <li id="author" itemprop="author" itemtype="https://schema.org/Person">
+                        <unit DU-05>
+                          <a href="https://core.ac.uk/search?q=authors:(Harro van Asselt)">
+                          "Harro van Asselt"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="metadata-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="metadata-publication-date-title">
+                    "2023"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="metadata-publisher-title">
+                    "Publisher"
+                  <dd aria-labelledby="metadata-publisher-title">
+                    "Wiley"
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="doi-title">
+                    "Doi"
+                  <dd aria-labelledby="doi-title">
+                    <ol class="expandable-list-list-2znM0">
+              <div class="styles_buttons">
+                <unit DU-03>
+                  <button aria-pressed="false">
+                  <svg height="24" role="img" width="24">
+                  <use href="/static/search/icons.svg#format-quote-open">
+                  "Cite"
+            <div class="styles_container-main">
+              <section class="styles_abstract" id="abstract">
+                <h2>
+                  "Abstract"
+                <span class="styles_abstract-empty">
+                  "Abstract is not available."
+              <div>
+                <ul class="styles_keywords-list">
+              <section>
+                <h2>
+                  "Similar works"
+          <div class="styles_sidebar styles_container-sidebar">
+            <div class="card-container-11P0y card-elevated-1Clhn thumbnail-card_container" id="full-text-thumbnail-2003">
+              <h2 class="thumbnail-card_title" id="full-text-thumbnail-2003-title">
+                "Full text"
+              <span class="card-title-2rvi9 thumbnail-card_disabled">
+                "Full text removed upon author's request"
+              <div class="thumbnail-card_body" id="full-text-thumbnail-2003-body">
+                <div class="">
+                  <div class="styles_header">
+                    <div class="styles_content">
+                      <div class="styles_header-wrapper">
+                        <div class="styles_item-wrapper">
+                          <unit DU-13>
+                            <svg height="24" role="img" width="24">
+                            <use href="/static/search/icons.svg#office-building">
+                          <div class="styles_inner-wrapper">
+                            <h3 class="card-title-2rvi9 styles_title">
+                              "Crossref"
+                          <img alt="redirect" class="styles_redirect-img" src=<len=666 sha256=2efe7dd1c0c348ee "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+                      <span class="card-description-3Qppz styles_subtitle">
+                        <unit DU-05>
+                          <a href="https://doi.org/10.1111/rego.12518">
+                          <button>
+                          "Go to the repository landing page"
+                        <div>
+                          <unit DU-03>
+                            <button>
+                            "Download from data provider"
+                  <div>
+                    <span class="card-description-3Qppz card-dropdown_date">
+                      "Last time updated on "
+                      <!--" "-->
+                      "24/10/2023"
+            <div class="card-container-11P0y card-outlined-1ScI1 styles_card">
+              <div class="styles_container styles_map">
+              <p>
+                "This paper was published in"
+                <!--" "-->
+                " "
+                <unit DU-05>
+                  <a href="//core.ac.uk/data-providers/4786" rel="noreferrer" target="_blank">
+                  <b>
+                  "Crossref"
+                "."
+            <div class="card-container-11P0y card-outlined-1ScI1 styles_report-card">
+              <h1 class="card-title-2rvi9 styles_report-card-text">
+                "Having an issue?"
+              <p class="card-description-3Qppz styles_report-card-text">
+                "Is data on this page outdated, violates copyrights or anything else? Report the problem now and we will take corresponding actions after reviewing your request."
+              <div class="card-footer-1UaTv styles_report-card-footer">
+                <unit DU-03>
+                  <button>
+                  "Report"
+            <div class="styles_license-wrapper">
+              "Licence: "
+              <span class="styles_license-type">
+                "http://creativecommons.org/licenses/by/4.0/"
+      <footer class="footer" id="footer">
+        <div class="footer-container">
+          <div class="footer-section-logos">
+            <div class="footer-logos">
+              <unit DU-05>
+                <a aria-label="CORE" href="https://core.ac.uk">
+                <img alt="core logo" src="/static/search/_next/static/images/coreLogo-f8a7acca7d865d50a8ae8cc3e0adc6f8.svg">
+            <p class="footer-text">
+              "CORE (COnnecting REpositories) is a not-for-profit service supported by"
+              <!--" "-->
+              " "
+              <unit DU-05>
+                <a href="https://core.ac.uk/governance/supporters#membership-list">
+                "CORE Members."
+          <menu class="footer-menu">
+            <div>
+              <h6 class="footer-menu-title">
+                "Product"
+              <ul class="footer-list">
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/services">
+                    "Services"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/membership">
+                    "Membership"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/sponsorship">
+                    "Sponsorship"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/innovations/labs">
+                    "Labs"
+            <div>
+              <h6 class="footer-menu-title">
+                "Organisation"
+              <ul class="footer-list">
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about">
+                    "About us"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about#our-mission">
+                    "Governance"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about#team">
+                    "Team"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/benefits">
+                    "Data providers"
+            <div>
+              <h6 class="footer-menu-title">
+                "Support"
+              <ul class="footer-list">
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/terms">
+                    "Terms"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/faq">
+                    "FAQs"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="https://blog.core.ac.uk/">
+                    "Blog"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about#contact">
+                    "Contact us"
+          <div class="footer-section-card">
+            <div class="footer-card">
+              <div class="footer-card-content">
+                <h6 class="footer-card-title">
+                  "Writing about CORE?"
+                <p class="footer-card-desc">
+                  "Discover our"
+                  <!--" "-->
+                  " "
+                  <unit DU-05>
+                    <a href="/about/research-outputs">
+                    "research outputs"
+                  " "
+                  <!--" "-->
+                  "and cite our work."
+              <img alt="writing" class="footer-card-img" src="/static/search/_next/static/images/writing-c272365fea7e6a3f87ca5019005847b7.svg">
+            <div class="footer-contact">
+              <span class="footer-contact-label">
+                "Follow us:"
+              <div class="footer-social">
+                <unit DU-05>
+                  <a aria-label="Twitter" href="https://twitter.com/oacore" rel="noopener noreferrer" target="_blank">
+                  <img alt="twitter" src=<len=954 sha256=49c8b453ae376852 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+                <unit DU-05>
+                  <a aria-label="LinkedIn" href="https://www.linkedin.com/company/coreoa" rel="noopener noreferrer" target="_blank">
+                  <img alt="linkedin" src=<len=1110 sha256=90029afbd3f0d599 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+                <unit DU-05>
+                  <a aria-label="GitHub" href="https://github.com/oacore" rel="noopener noreferrer" target="_blank">
+                  <img alt="github" src=<len=3654 sha256=d524b834ce31df48 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+        <div class="footer-bottom">
+          <unit DU-05>
+            <a href="/accessibility">
+            "Accessibility"
+          <unit DU-05>
+            <a href="/cookies">
+            "Cookies"
+          <unit DU-05>
+            <a href="/privacy">
+            "Privacy"
+  <script next-owned="__NEXT_DATA__">

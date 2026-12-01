@@ -1,0 +1,112 @@
+{
+  "state": "V26 /search/?q=climate",
+  "viewport": { "width": 375, "height": 812 },
+  "views": [
+    {
+      "scrollY": 0,
+      "layers": [
+        {
+          "name": "header#header._container_1qe8z_10",
+          "position": "sticky",
+          "top": "0px",
+          "zIndex": "10000",
+          "box": [0, 0, 375, 50.31]
+        },
+        {
+          "name": "div.styles_container",
+          "position": "fixed",
+          "top": "50.3125px",
+          "zIndex": "11",
+          "box": [0, 50.31, 375, 33.59]
+        }
+      ],
+      "hits": {
+        "middle of header#header._container_1qe8z_10": [
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10"
+        ],
+        "middle of div.styles_container": [
+          "div.styles_container",
+          "div.styles_container",
+          "div.styles_container"
+        ],
+        "below the layers": ["content", "content", "content"]
+      }
+    },
+    {
+      "scrollY": 900,
+      "layers": [
+        {
+          "name": "header#header._container_1qe8z_10",
+          "position": "sticky",
+          "top": "0px",
+          "zIndex": "10000",
+          "box": [0, 0, 375, 50.31]
+        },
+        {
+          "name": "div.styles_container",
+          "position": "fixed",
+          "top": "50.3125px",
+          "zIndex": "11",
+          "box": [0, 50.31, 375, 33.59]
+        }
+      ],
+      "hits": {
+        "middle of header#header._container_1qe8z_10": [
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10"
+        ],
+        "middle of div.styles_container": [
+          "div.styles_container",
+          "div.styles_container",
+          "div.styles_container"
+        ],
+        "below the layers": ["content", "content", "content"]
+      }
+    },
+    {
+      "header": "expanded",
+      "scrollY": 1050,
+      "layers": [
+        {
+          "name": "header#header._container_1qe8z_10",
+          "position": "sticky",
+          "top": "0px",
+          "zIndex": "10000",
+          "box": [0, 0, 375, 200.31]
+        },
+        {
+          "name": "div.styles_container",
+          "position": "fixed",
+          "top": "200.312px",
+          "zIndex": "11",
+          "box": [0, 200.31, 375, 33.59]
+        }
+      ],
+      "hits": {
+        "middle of header#header._container_1qe8z_10": [
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10"
+        ],
+        "middle of div.styles_container": [
+          "div.styles_container",
+          "div.styles_container",
+          "div.styles_container"
+        ],
+        "below the layers": ["content", "content", "content"]
+      },
+      "open": {
+        "name": "nav#header-nav._appBarItem_1qe8z_106._nav_1qe8z_206._expanded_1qe8z_216",
+        "box": [0, 50.31, 375, 150],
+        "hits": [
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10"
+        ]
+      }
+    }
+  ]
+}

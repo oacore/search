@@ -1,0 +1,173 @@
+{
+  "startup": [
+    "▲ Next.js 16.4.6",
+    "- Local:         <stack>",
+    "- Network:       <stack>",
+    "✓ Ready in <duration>",
+    "✓ Running next.config.js took <duration>"
+  ],
+  "sweep": [
+    {
+      "id": "search-climate",
+      "kind": "html",
+      "lines": [
+        "fetchWorks:<reqId>: <duration>",
+        "transformDataProviders:<reqId>: <duration>"
+      ]
+    },
+    {
+      "id": "search-climate",
+      "kind": "data",
+      "lines": [
+        "fetchWorks:<reqId>: <duration>",
+        "transformDataProviders:<reqId>: <duration>"
+      ]
+    },
+    {
+      "id": "search-climate-p2",
+      "kind": "html",
+      "lines": [
+        "fetchWorks:<reqId>: <duration>",
+        "transformDataProviders:<reqId>: <duration>",
+        "couldn`t convert string \\sb2"
+      ]
+    },
+    {
+      "id": "search-climate-p2",
+      "kind": "data",
+      "lines": [
+        "fetchWorks:<reqId>: <duration>",
+        "transformDataProviders:<reqId>: <duration>"
+      ]
+    },
+    {
+      "id": "search-zzzzqqq",
+      "kind": "html",
+      "lines": [
+        "fetchWorks:<reqId>: <duration>",
+        "transformDataProviders:<reqId>: <duration>"
+      ]
+    },
+    {
+      "id": "search-zzzzqqq",
+      "kind": "data",
+      "lines": [
+        "fetchWorks:<reqId>: <duration>",
+        "transformDataProviders:<reqId>: <duration>"
+      ]
+    },
+    { "id": "search-status500", "kind": "html", "lines": [] },
+    { "id": "search-status500", "kind": "data", "lines": [] },
+    { "id": "search-x-page-abc", "kind": "html", "lines": [] },
+    { "id": "search-x-page-abc", "kind": "data", "lines": [] },
+    { "id": "works-1001", "kind": "html", "lines": [] },
+    { "id": "works-1001", "kind": "data", "lines": [] },
+    { "id": "works-1002", "kind": "html", "lines": [] },
+    { "id": "works-1002", "kind": "data", "lines": [] },
+    { "id": "works-1003", "kind": "html", "lines": [] },
+    { "id": "works-1003", "kind": "data", "lines": [] },
+    { "id": "works-1005", "kind": "html", "lines": [] },
+    { "id": "works-1005", "kind": "data", "lines": [] },
+    { "id": "works-1004", "kind": "html", "lines": [] },
+    { "id": "works-1004", "kind": "data", "lines": [] },
+    { "id": "works-4040", "kind": "html", "lines": [] },
+    { "id": "works-4040", "kind": "data", "lines": [] },
+    { "id": "works-5000", "kind": "html", "lines": [] },
+    { "id": "works-5000", "kind": "data", "lines": [] },
+    { "id": "outputs-2001", "kind": "html", "lines": [] },
+    { "id": "outputs-2001", "kind": "data", "lines": [] },
+    { "id": "outputs-2002", "kind": "html", "lines": [] },
+    { "id": "outputs-2002", "kind": "data", "lines": [] },
+    { "id": "outputs-2003", "kind": "html", "lines": [] },
+    { "id": "outputs-2003", "kind": "data", "lines": [] },
+    { "id": "outputs-2004", "kind": "html", "lines": [] },
+    { "id": "outputs-2004", "kind": "data", "lines": [] },
+    { "id": "outputs-2101", "kind": "html", "lines": [] },
+    { "id": "outputs-2101", "kind": "data", "lines": [] },
+    { "id": "outputs-2105", "kind": "html", "lines": [] },
+    { "id": "outputs-2105", "kind": "data", "lines": [] },
+    { "id": "outputs-2106", "kind": "html", "lines": [] },
+    { "id": "outputs-2106", "kind": "data", "lines": [] },
+    { "id": "outputs-4100", "kind": "html", "lines": [] },
+    { "id": "outputs-4100", "kind": "data", "lines": [] },
+    { "id": "outputs-2001-oai", "kind": "html", "lines": [] },
+    { "id": "outputs-2001-oai", "kind": "data", "lines": [] },
+    { "id": "display-2001", "kind": "html", "lines": [] },
+    { "id": "display-2001", "kind": "data", "lines": [] },
+    { "id": "outputs-update", "kind": "html", "lines": [] },
+    { "id": "providers", "kind": "html", "lines": [] },
+    { "id": "providers", "kind": "data", "lines": [] },
+    { "id": "providers-q-aberystwyth", "kind": "html", "lines": [] },
+    { "id": "providers-q-aberystwyth", "kind": "data", "lines": [] },
+    { "id": "provider-86", "kind": "html", "lines": [] },
+    { "id": "provider-86", "kind": "data", "lines": [] },
+    { "id": "provider-4835", "kind": "html", "lines": [] },
+    { "id": "provider-4835", "kind": "data", "lines": [] },
+    { "id": "provider-8", "kind": "html", "lines": [] },
+    { "id": "provider-8", "kind": "data", "lines": [] },
+    { "id": "provider-3354", "kind": "html", "lines": [] },
+    { "id": "provider-3354", "kind": "data", "lines": [] },
+    { "id": "static-search", "kind": "html", "lines": [] },
+    { "id": "root", "kind": "html", "lines": [] },
+    { "id": "error-card", "kind": "html", "lines": [] },
+    { "id": "search-empty", "kind": "html", "lines": [] },
+    { "id": "provider-999999999", "kind": "html", "lines": [] },
+    { "id": "unknown-under-search", "kind": "html", "lines": [] },
+    { "id": "works-4100", "kind": "html", "lines": [] },
+    { "id": "works-4100", "kind": "data", "lines": [] },
+    { "id": "works-4101", "kind": "html", "lines": [] },
+    { "id": "works-4101", "kind": "data", "lines": [] },
+    { "id": "works-4102", "kind": "html", "lines": [] },
+    { "id": "works-4102", "kind": "data", "lines": [] },
+    { "id": "works-4200", "kind": "html", "lines": [] },
+    { "id": "works-4200", "kind": "data", "lines": [] },
+    { "id": "works-6948813", "kind": "html", "lines": [] },
+    { "id": "works-6948813", "kind": "data", "lines": [] },
+    { "id": "outputs-2102", "kind": "html", "lines": [] },
+    { "id": "outputs-2102", "kind": "data", "lines": [] },
+    {
+      "id": "outputs-2103",
+      "kind": "html",
+      "lines": [
+        "TypeError: Cannot read properties of undefined (reading 'match')",
+        "    at httpsValidate (.next/server/chunks/354.js:<line>:<col>)",
+        "    at CardDropdown (.next/server/chunks/354.js:<line>:<col>)",
+        "⨯ TypeError: Cannot read properties of undefined (reading 'match')",
+        "    at httpsValidate (.next/server/chunks/354.js:<line>:<col>)",
+        "    at CardDropdown (.next/server/chunks/354.js:<line>:<col>)",
+        "⨯ TypeError: Cannot read properties of undefined (reading 'match')",
+        "    at httpsValidate (.next/server/chunks/354.js:<line>:<col>)",
+        "    at CardDropdown (.next/server/chunks/354.js:<line>:<col>)"
+      ]
+    },
+    { "id": "outputs-2103", "kind": "data", "lines": [] },
+    {
+      "id": "providers-q-100pct",
+      "kind": "html",
+      "lines": [
+        "URIError: URI malformed",
+        "    at decodeURI (<anonymous>)",
+        "    at searchIn (.next/server/chunks/711.js:<line>:<col>)",
+        "    at api.search (.next/server/chunks/711.js:<line>:<col>)",
+        "    at api.selectResults (.next/server/chunks/711.js:<line>:<col>)",
+        "    at <unknown> (.next/server/pages/data-providers.js:<line>:<col>)",
+        "⨯ URIError: URI malformed",
+        "    at decodeURI (<anonymous>)",
+        "    at searchIn (.next/server/chunks/711.js:<line>:<col>)",
+        "    at api.search (.next/server/chunks/711.js:<line>:<col>)",
+        "    at api.selectResults (.next/server/chunks/711.js:<line>:<col>)",
+        "    at <unknown> (.next/server/pages/data-providers.js:<line>:<col>)",
+        "⨯ URIError: URI malformed",
+        "    at decodeURI (<anonymous>)",
+        "    at searchIn (.next/server/chunks/711.js:<line>:<col>)",
+        "    at api.search (.next/server/chunks/711.js:<line>:<col>)",
+        "    at api.selectResults (.next/server/chunks/711.js:<line>:<col>)",
+        "    at <unknown> (.next/server/pages/data-providers.js:<line>:<col>)"
+      ]
+    },
+    { "id": "providers-q-100pct", "kind": "data", "lines": [] },
+    { "id": "provider-86-e13-500", "kind": "html", "lines": [] },
+    { "id": "provider-86-e13-500", "kind": "data", "lines": [] }
+  ],
+  "after": []
+}

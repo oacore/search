@@ -1,0 +1,958 @@
+<body>
+  <link as="image" href="/static/search/_next/static/images/services-illustration-9056c92989c0319257a08fa9677f32bf.svg" rel="preload">
+  <link as="image" href="/static/search/_next/static/images/coreLogo-f8a7acca7d865d50a8ae8cc3e0adc6f8.svg" rel="preload">
+  <link as="image" href="/static/search/_next/static/images/writing-c272365fea7e6a3f87ca5019005847b7.svg" rel="preload">
+  <div id="__next">
+    <div class="styles_container">
+      <header class="_container_1qe8z_10" id="header">
+        <div class="_appBarItem_1qe8z_106 _logoContainer_1qe8z_113">
+          <a class="_logoLink_1qe8z_123" href="https://core.ac.uk/">
+            <span class="_logo_1qe8z_113">
+              <svg aria-hidden="true" class="_logoIcon_1qe8z_154" height="24" viewBox="0 0 104 137.6" width="18">
+                <path d=<len=910 sha256=908c656fbf6d0324 "M4.7 48.6c5.8-7.9 15.5-10.8 24.5-13.3 4.6-1.3 8."...>>
+                <path d=<len=3582 sha256=8d957820e133929f "M45.8 123.7c-1.2 0-2.4-.2-3.5-.5-1.7-.5-3.4-1.2-"...>>
+              "CORE"
+            <span class="_separator_1qe8z_162">
+            <span class="_peace_1qe8z_170">
+              <span class="_itemWrapper_1qe8z_183">
+                <span class="_indicator_1qe8z_187">
+                  "CO"
+                "nnecting"
+              <span class="_itemWrapper_1qe8z_183">
+                <span class="_indicator_1qe8z_187">
+                  "RE"
+                "positories"
+        <div class="_appBarItem_1qe8z_106 _toggleContainer_1qe8z_192">
+          <button aria-controls="header-nav" aria-expanded="false" aria-label="Toggle navigation" class="_toggleButton_1qe8z_197" type="button">
+            <svg aria-hidden="true" height="24" viewBox="0 0 24 24" width="24">
+              <path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z">
+        <nav aria-label="Primary" class="_appBarItem_1qe8z_106 _nav_1qe8z_206" id="header-nav">
+          <div class="_menu_1qe8z_221 _servicesMenu_1qe8z_321">
+            <button aria-expanded="false" aria-haspopup="true" class="_menuTitle_1qe8z_228" id="services-title" type="button">
+              "Services"
+            <ul aria-labelledby="services-title" class="_menuList_1qe8z_268">
+              <li class="_item_1qe8z_183 _servicesOverviewItem_1qe8z_326">
+                <a class="_itemLink_1qe8z_300" href="/services">
+                  <img alt="" height="134" src="/static/search/_next/static/images/services-illustration-9056c92989c0319257a08fa9677f32bf.svg" width="160">
+                  <span class="_servicesOverviewItemLabel_1qe8z_347">
+                    "Services overview"
+                  <span class="_servicesOverviewItemDescription_1qe8z_351">
+                    "Explore all CORE services"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="access-to-raw-data-title">
+                  "Access to raw data"
+                <ul aria-labelledby="access-to-raw-data-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/api">
+                      "API"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/dataset">
+                      "Dataset"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/fastsync">
+                      "FastSync"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="content-discovery-title">
+                  "Content discovery"
+                <ul aria-labelledby="content-discovery-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="https://core.ac.uk/fresh-finds">
+                      "FreshFinds"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/recommender">
+                      "Recommender"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/discovery">
+                      "Discovery"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="oai-resolver-title">
+                  "OAI identifiers"
+                <ul aria-labelledby="oai-resolver-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/documentation/oai-resolver">
+                      "OAI Resolver"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="managing-content-title">
+                  "Managing content"
+                <ul aria-labelledby="managing-content-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/repository-dashboard">
+                      "Dashboard"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/fair-certification">
+                      "FAIR Certification"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="contracts-title">
+                  "Bespoke contracts"
+                <ul aria-labelledby="contracts-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/consultancy">
+                      "Consultancy services"
+          <div class="_menu_1qe8z_221 _communitiesMenu_1qe8z_357">
+            <button aria-expanded="false" aria-haspopup="true" class="_menuTitle_1qe8z_228" id="communities-title" type="button">
+              "Support us"
+            <ul aria-labelledby="communities-title" class="_menuList_1qe8z_268">
+              <li class="_group_1qe8z_278 _supportMenu_1qe8z_382">
+                <h3 class="_groupTitle_1qe8z_287" id="membership-title">
+                  "Support us"
+                <div class="_groupList_1qe8z_383">
+                  <a class="_memberMenuItem_1qe8z_388" href="/membership">
+                    <span class="_memberMenuText_1qe8z_421">
+                      "Membership"
+                  <a class="_memberMenuItem_1qe8z_388" href="/sponsorship">
+                    <span class="_memberMenuText_1qe8z_421">
+                      "Sponsorship"
+                  <a class="_memberMenuItem_1qe8z_388" href="/governance/research">
+                    <span class="_memberMenuText_1qe8z_421">
+                      "Research partnership"
+          <div class="_menu_1qe8z_221 _aboutMenu_1qe8z_426">
+            <button aria-expanded="false" aria-haspopup="true" class="_menuTitle_1qe8z_228" id="about-title" type="button">
+              "About"
+            <ul aria-labelledby="about-title" class="_menuList_1qe8z_268">
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="about-us-title">
+                  "About"
+                <ul aria-labelledby="about-us-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about">
+                      "About us"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about#mission">
+                      "Our mission"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about#team">
+                      "Team"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="//blog.core.ac.uk">
+                      "Blog"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/faq">
+                      "FAQs"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about#contact">
+                      "Contact us"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="community-title">
+                  "Community governance"
+                <ul aria-labelledby="community-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance">
+                      "Governance"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance/advisory">
+                      "Advisory Board"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance/supporters">
+                      "Board of supporters"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance/research">
+                      "Research network"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="innovations-title">
+                  "Innovations"
+                <ul aria-labelledby="innovations-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about/research-outputs">
+                      "Our research"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/innovations/labs">
+                      "Labs"
+      <main class="styles_main">
+        <div class="styles_container styles_layout">
+          <div class="styles_main">
+            <header class="styles_header">
+              <unit DU-13>
+                <img alt="Aberystwyth Research Portal" src=<len=127542 sha256=cabd9dea128e9e86 "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAj"...>>
+              <div>
+                <h1 class="styles_header-info-title">
+                  "Aberystwyth University"
+                <span class="styles_sub-header-info">
+                  "Aberystwyth Research Portal"
+                <h5 class="styles_header-info-caption undefined">
+                  <a class="undefined" href="https://core.ac.uk/membership" rel="noreferrer" target="_blank">
+                    "Not a member yet"
+            <div class="select-select-wrapper-3xVb5 styles_search">
+              <div aria-live="assertive" class="sr-only">
+              <div class="styles-group-NqOA7">
+                <span class="styles-addon-fHX-H styles-prepend-3yZWC select-prepend-icon-2D41_">
+                  <svg class="icon-icon-35iz-" height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#magnify">
+                <span class="styles-addon-fHX-H styles-append-2Bs2q select-append-icon-3UXMK">
+                  <unit DU-03>
+                    <button type="button">
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#window-close">
+                <input :checked="false" :value="" aria-autocomplete="both" aria-controls="suggestion-results-data-providers-outputs-select" aria-expanded="false" aria-owns="suggestion-results" autocomplete="off" class="styles-control-12Pze" id="select-data-providers-outputs-select" placeholder="Search over 71154 research outputs in Aberystwyth Research Portal" role="combobox" type="text" value="">
+                <label class="styles-label-3Zc32" for="select-data-providers-outputs-select">
+                  "Search"
+              <ul class="select-select-menu-EjIta" id="suggestion-results-data-providers-outputs-select" role="listbox">
+            <div class="styles_sort-wrapper">
+              <span class="styles_search-total">
+                "71154"
+                <!--" "-->
+                " research outputs found"
+              <div class="sort_sort styles_sort">
+                <div class="sort_sort-box" role="presentation">
+                  <span>
+                    "Sort by"
+                    <!--" "-->
+                    " "
+                    <span class="sort_active-item">
+                  <svg class="icon-icon-35iz-" height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#menu-down">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-698118548" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/698118548">
+                    "Self-Organising Explainable Multi-View Representation Learning for Remote Sensing Scene Classification"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-698118548-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-698118548-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Gu, Xiaowei)">
+                          <span itemprop="name">
+                            "Gu  Xiaowei"
+                      <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Kerim, Abdulrahman)">
+                          <span itemprop="name">
+                            "Kerim  Abdulrahman"
+                      <li aria-setsize="7" class="expandable-list-show-more-2ndlc">
+                        <unit DU-03>
+                          <button title="Show more">
+                          "+"
+                          <!--" "-->
+                          "5"
+                          <!--" "-->
+                          " more"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Zhang, Jinghao)">
+                          <span itemprop="name">
+                            "Zhang  Jinghao"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Han, Jungong)">
+                          <span itemprop="name">
+                            "Han  Jungong"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Shen, Qiang)">
+                          <span itemprop="name">
+                            "Shen  Qiang"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Atkinson, Peter M.)">
+                          <span itemprop="name">
+                            "Atkinson  Peter M."
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Zhang, Ce)">
+                          <span itemprop="name">
+                            "Zhang  Ce"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-698118548-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-698118548-venue-title">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-698118548-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-698118548-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-698118548-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-698118548-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/698118548/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1575 sha256=c032fdc85ce9d668 "Remote sensing scene classification is widely co"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-746590961" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/746590961">
+                    "Public perspectives on the 20 mph speed reduction in Wales:A Latent Dirichlet Allocation Approach"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-746590961-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-746590961-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Tekes Tolunguc, Burcu)">
+                          <span itemprop="name">
+                            "Tekes Tolunguc  Burcu"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Suiçmez, Tuğba Uyar)">
+                          <span itemprop="name">
+                            "Suiçmez  Tuğba Uyar"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Musselwhite, Charles; id_orcid)">
+                          <span itemprop="name">
+                            "Musselwhite  Charles; id_orcid"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Telci, Rıfat Can)">
+                          <span itemprop="name">
+                            "Telci  Rıfat Can"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-746590961-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-746590961-venue-title">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-746590961-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-746590961-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-746590961-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-746590961-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/746590961/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1605 sha256=362d0d3342885b71 "INTRODUCTION: This study investigates public att"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-746591005" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/746591005">
+                    "Self-Organising Explainable Multi-View Representation Learning for Remote Sensing Scene Classification"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-746591005-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-746591005-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Gu, Xiaowei)">
+                          <span itemprop="name">
+                            "Gu  Xiaowei"
+                      <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Kerim, Abdulrahman)">
+                          <span itemprop="name">
+                            "Kerim  Abdulrahman"
+                      <li aria-setsize="7" class="expandable-list-show-more-2ndlc">
+                        <unit DU-03>
+                          <button title="Show more">
+                          "+"
+                          <!--" "-->
+                          "5"
+                          <!--" "-->
+                          " more"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Zhang, Jinghao)">
+                          <span itemprop="name">
+                            "Zhang  Jinghao"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Han, Jungong)">
+                          <span itemprop="name">
+                            "Han  Jungong"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Shen, Qiang)">
+                          <span itemprop="name">
+                            "Shen  Qiang"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Atkinson, Peter M.)">
+                          <span itemprop="name">
+                            "Atkinson  Peter M."
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Zhang, Ce)">
+                          <span itemprop="name">
+                            "Zhang  Ce"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-746591005-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-746591005-venue-title">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-746591005-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-746591005-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-746591005-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-746591005-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/746591005/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1575 sha256=c032fdc85ce9d668 "Remote sensing scene classification is widely co"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-746591105" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/746591105">
+                    "Modern Breeding Technologies for Fall Armyworm Management in Maize in Eastern Africa"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-746591105-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-746591105-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li aria-setsize="5" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Wesonga, Lillian Noela)">
+                          <span itemprop="name">
+                            "Wesonga  Lillian Noela"
+                      <li aria-setsize="5" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Dzidzienyo, Daniel Kwadjo)">
+                          <span itemprop="name">
+                            "Dzidzienyo  Daniel Kwadjo"
+                      <li aria-setsize="5" class="expandable-list-show-more-2ndlc">
+                        <unit DU-03>
+                          <button title="Show more">
+                          "+"
+                          <!--" "-->
+                          "3"
+                          <!--" "-->
+                          " more"
+                      <li aria-setsize="5" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Abincha, Wilfred)">
+                          <span itemprop="name">
+                            "Abincha  Wilfred"
+                      <li aria-setsize="5" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Ifie, Beatrice Elohor; id_orcid)">
+                          <span itemprop="name">
+                            "Ifie  Beatrice Elohor; id_orcid"
+                      <li aria-setsize="5" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Murenga, Mwimali)">
+                          <span itemprop="name">
+                            "Murenga  Mwimali"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-746591105-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-746591105-venue-title">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-746591105-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-746591105-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-746591105-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-746591105-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/746591105/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1646 sha256=071497d10a71a70e "Fall armyworm (Spodoptera frugiperda J.E. Smith)"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-752950323" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/752950323">
+                    "The Generalised Method of Moments and the transformation of data"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-752950323-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-752950323-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Igboekwu, Aloysius; id_orcid)">
+                          <span itemprop="name">
+                            "Igboekwu  Aloysius; id_orcid"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(van der Burg, John)">
+                          <span itemprop="name">
+                            "van der Burg  John"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Tippett, Mark)">
+                          <span itemprop="name">
+                            "Tippett  Mark"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Liu, Siqi)">
+                          <span itemprop="name">
+                            "Liu  Siqi"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-752950323-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-752950323-venue-title">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-752950323-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-752950323-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-752950323-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-752950323-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/752950323/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1009 sha256=a4e2bdafe366a6ce "It is not unusual to find empirical work for whi"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-684734412" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/684734412">
+                    "The Generalised Method of Moments and the transformation of data"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-684734412-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-684734412-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Igboekwu, Aloysius; id_orcid)">
+                          <span itemprop="name">
+                            "Igboekwu  Aloysius; id_orcid"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(van der Burg, John)">
+                          <span itemprop="name">
+                            "van der Burg  John"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Tippett, Mark)">
+                          <span itemprop="name">
+                            "Tippett  Mark"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Liu, Siqi)">
+                          <span itemprop="name">
+                            "Liu  Siqi"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-684734412-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-684734412-venue-title">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-684734412-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-684734412-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-684734412-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-684734412-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/684734412/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1009 sha256=a4e2bdafe366a6ce "It is not unusual to find empirical work for whi"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-684723699" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/684723699">
+                    "Public perspectives on the 20 mph speed reduction in Wales:A Latent Dirichlet Allocation Approach"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-684723699-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-684723699-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Tekes Tolunguc, Burcu)">
+                          <span itemprop="name">
+                            "Tekes Tolunguc  Burcu"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Suiçmez, Tuğba Uyar)">
+                          <span itemprop="name">
+                            "Suiçmez  Tuğba Uyar"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Musselwhite, Charles; id_orcid)">
+                          <span itemprop="name">
+                            "Musselwhite  Charles; id_orcid"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Telci, Rıfat Can)">
+                          <span itemprop="name">
+                            "Telci  Rıfat Can"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-684723699-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-684723699-venue-title">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-684723699-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-684723699-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-684723699-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-684723699-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/684723699/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1605 sha256=362d0d3342885b71 "INTRODUCTION: This study investigates public att"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-752951385" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/752951385">
+                    "Self-Organising Explainable Multi-View Representation Learning for Remote Sensing Scene Classification"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-752951385-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-752951385-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Gu, Xiaowei)">
+                          <span itemprop="name">
+                            "Gu  Xiaowei"
+                      <li aria-setsize="7" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Kerim, Abdulrahman)">
+                          <span itemprop="name">
+                            "Kerim  Abdulrahman"
+                      <li aria-setsize="7" class="expandable-list-show-more-2ndlc">
+                        <unit DU-03>
+                          <button title="Show more">
+                          "+"
+                          <!--" "-->
+                          "5"
+                          <!--" "-->
+                          " more"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Zhang, Jinghao)">
+                          <span itemprop="name">
+                            "Zhang  Jinghao"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Han, Jungong)">
+                          <span itemprop="name">
+                            "Han  Jungong"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Shen, Qiang)">
+                          <span itemprop="name">
+                            "Shen  Qiang"
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Atkinson, Peter M.)">
+                          <span itemprop="name">
+                            "Atkinson  Peter M."
+                      <li aria-setsize="7" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Zhang, Ce)">
+                          <span itemprop="name">
+                            "Zhang  Ce"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-752951385-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-752951385-venue-title">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-752951385-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-752951385-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-752951385-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-752951385-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/752951385/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1575 sha256=c032fdc85ce9d668 "Remote sensing scene classification is widely co"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-746589744" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/746589744">
+                    "Mobilities, design and passenger experiences"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-746589744-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-746589744-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Merriman, Peter; id_orcid)">
+                          <span itemprop="name">
+                            "Merriman  Peter; id_orcid"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Mutter, Samuel)">
+                          <span itemprop="name">
+                            "Mutter  Samuel"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-746589744-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-746589744-venue-title">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-746589744-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-746589744-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-746589744-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-746589744-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/746589744/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1060 sha256=5b3d362820baa205 "This special issue showcases new and emerging re"...>
+              <div class="styles-footnote-2WLsl">
+            <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles_search-results" id="work-search-output-746589975" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+              <header class="styles-header-13tcI">
+                <h3 class="styles-title-1k6Ib" itemprop="name">
+                  <unit DU-05>
+                    <a href="<stack>/outputs/746589975">
+                    "The Generalised Method of Moments and the transformation of data"
+              <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-746589975-author-title">
+                    "Author"
+                  <dd aria-labelledby="search-output-746589975-author-title">
+                    <ol aria-label="Author" class="expandable-list-list-2znM0">
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Igboekwu, Aloysius; id_orcid)">
+                          <span itemprop="name">
+                            "Igboekwu  Aloysius; id_orcid"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(van der Burg, John)">
+                          <span itemprop="name">
+                            "van der Burg  John"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Tippett, Mark)">
+                          <span itemprop="name">
+                            "Tippett  Mark"
+                      <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                        <a class="styles-link-ezM5z" href="/search?q=author:(Liu, Siqi)">
+                          <span itemprop="name">
+                            "Liu  Siqi"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-746589975-venue-title">
+                    "Publication venue"
+                  <dd aria-labelledby="search-output-746589975-venue-title">
+                <div class="metadata-list-group-1lOSg">
+                  <dt id="search-output-746589975-publication-date-title">
+                    "Publication date"
+                  <dd aria-labelledby="search-output-746589975-publication-date-title" itemprop="datePublished">
+                    "2027"
+                <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                  <dt id="search-output-746589975-field-title">
+                    "Field of study"
+                  <dd aria-labelledby="search-output-746589975-field-title" itemprop="about">
+              <figure class="styles-thumbnail-1xurx">
+                <unit DU-05>
+                  <a>
+                  <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/746589975/medium">
+                  "No full text"
+              <div class="styles-content-35LN7" itemprop="abstract">
+                <span>
+                  <len=1009 sha256=a4e2bdafe366a6ce "It is not unusual to find empirical work for whi"...>
+              <div class="styles-footnote-2WLsl">
+            <nav aria-label="Pagination Navigation" class="styles_pagination" role="navigation">
+              <div>
+                <span class="styles_result-stats styles_result-stats">
+                  "Showing "
+                  <!--" "-->
+                  "1"
+                  <!--" "-->
+                  "-"
+                  <!--" "-->
+                  "10"
+                  <!--" "-->
+                  " of "
+                  <!--" "-->
+                  "71,154"
+              <div class="styles_arrow-pagination">
+                <div>
+                  <unit DU-03>
+                    <a aria-disabled="true" aria-label="First" href="/data-providers/4835/?offset=0" title="Navigate to the first page">
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-double-left">
+                  <unit DU-03>
+                    <a aria-disabled="true" aria-label="Previous" href="/data-providers/4835/?offset=0" title="Navigate to the previous page">
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-left">
+                  <unit DU-03>
+                    <a aria-disabled="false" aria-label="Next" href="/data-providers/4835/?offset=10" title="Navigate to the next page">
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-right">
+                  <unit DU-03>
+                    <a aria-disabled="false" aria-label="Last" href="/data-providers/4835/?offset=71150" title="Navigate to the last page">
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-double-right">
+          <div class="styles_sidebar" tag="aside">
+            <div class="card-container-11P0y card-elevated-1Clhn styles_meta">
+              <div class="styles_boxes">
+                <div class="styles_box-item">
+                  <h1 class="card-title-2rvi9 styles_count">
+                    "11,456"
+                  <span class="styles_caption">
+                    "full texts"
+                <div class="styles_box-item">
+                  <h1 class="card-title-2rvi9 styles_count">
+                    "71,154"
+                  <span class="styles_caption">
+                    "metadata records"
+              <div class="styles_update-date">
+                "Updated in last 30 days."
+            <figure class="card-container-11P0y card-elevated-1Clhn styles_card styles_map-card">
+              <div class="styles_container styles_map">
+              <figcaption class="styles_map-caption">
+                "Aberystwyth Research Portal"
+                <!--" "-->
+                " is based in "
+                <!--" "-->
+                "United Kingdom"
+            <div class="card-container-11P0y card-elevated-1Clhn styles_claim-card styles_card">
+              <div class="styles_card-title">
+                "Access Repository Dashboard"
+              <div>
+                "Do you manage "
+                <!--" "-->
+                "Aberystwyth Research Portal"
+                <!--" "-->
+                "? Access insider analytics, issue reports and manage access to outputs from your repository in the"
+                <!--" "-->
+                " "
+                <a class="styles_link-underline" href="https://core.ac.uk/services/repository-dashboard" rel="noreferrer" target="_blank">
+                  "CORE Repository Dashboard!"
+                <span aria-hidden="true" role="img">
+                  "👇"
+              <div class="styles_claim-card-actions">
+                <unit DU-03>
+                  <button>
+                  "SIGN IN"
+                <unit DU-03>
+                  <button>
+                  "Create account"
+      <footer class="footer" id="footer">
+        <div class="footer-container">
+          <div class="footer-section-logos">
+            <div class="footer-logos">
+              <unit DU-05>
+                <a aria-label="CORE" href="https://core.ac.uk">
+                <img alt="core logo" src="/static/search/_next/static/images/coreLogo-f8a7acca7d865d50a8ae8cc3e0adc6f8.svg">
+            <p class="footer-text">
+              "CORE (COnnecting REpositories) is a not-for-profit service supported by"
+              <!--" "-->
+              " "
+              <unit DU-05>
+                <a href="https://core.ac.uk/governance/supporters#membership-list">
+                "CORE Members."
+          <menu class="footer-menu">
+            <div>
+              <h6 class="footer-menu-title">
+                "Product"
+              <ul class="footer-list">
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/services">
+                    "Services"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/membership">
+                    "Membership"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/sponsorship">
+                    "Sponsorship"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/innovations/labs">
+                    "Labs"
+            <div>
+              <h6 class="footer-menu-title">
+                "Organisation"
+              <ul class="footer-list">
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about">
+                    "About us"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about#our-mission">
+                    "Governance"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about#team">
+                    "Team"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/benefits">
+                    "Data providers"
+            <div>
+              <h6 class="footer-menu-title">
+                "Support"
+              <ul class="footer-list">
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/terms">
+                    "Terms"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/faq">
+                    "FAQs"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="https://blog.core.ac.uk/">
+                    "Blog"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about#contact">
+                    "Contact us"
+          <div class="footer-section-card">
+            <div class="footer-card">
+              <div class="footer-card-content">
+                <h6 class="footer-card-title">
+                  "Writing about CORE?"
+                <p class="footer-card-desc">
+                  "Discover our"
+                  <!--" "-->
+                  " "
+                  <unit DU-05>
+                    <a href="/about/research-outputs">
+                    "research outputs"
+                  " "
+                  <!--" "-->
+                  "and cite our work."
+              <img alt="writing" class="footer-card-img" src="/static/search/_next/static/images/writing-c272365fea7e6a3f87ca5019005847b7.svg">
+            <div class="footer-contact">
+              <span class="footer-contact-label">
+                "Follow us:"
+              <div class="footer-social">
+                <unit DU-05>
+                  <a aria-label="Twitter" href="https://twitter.com/oacore" rel="noopener noreferrer" target="_blank">
+                  <img alt="twitter" src=<len=954 sha256=49c8b453ae376852 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+                <unit DU-05>
+                  <a aria-label="LinkedIn" href="https://www.linkedin.com/company/coreoa" rel="noopener noreferrer" target="_blank">
+                  <img alt="linkedin" src=<len=1110 sha256=90029afbd3f0d599 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+                <unit DU-05>
+                  <a aria-label="GitHub" href="https://github.com/oacore" rel="noopener noreferrer" target="_blank">
+                  <img alt="github" src=<len=3654 sha256=d524b834ce31df48 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+        <div class="footer-bottom">
+          <unit DU-05>
+            <a href="/accessibility">
+            "Accessibility"
+          <unit DU-05>
+            <a href="/cookies">
+            "Cookies"
+          <unit DU-05>
+            <a href="/privacy">
+            "Privacy"
+  <script next-owned="__NEXT_DATA__">

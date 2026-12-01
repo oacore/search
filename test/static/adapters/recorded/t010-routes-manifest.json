@@ -1,0 +1,23 @@
+{
+  "test": "T-010",
+  "kind": "provisional",
+  "layout": "next10",
+  "from": {
+    "commit": "689fec94a2a194dcf90b40d3a02dd81cac112e75",
+    "key": "1fb7e5b548c5ae8c",
+    "variant": "default",
+    "mode": "host",
+    "node": "v18.20.8",
+    "buildId": "fSewvhR0z-w12QYCnFd3s"
+  },
+  "entries": {
+    "rewrite:/search/_next/data/:path*": "/_next/data/:path*",
+    "rewrite:/static/:path*": "/:path*",
+    "header:/:path(.*)": "[[\"Content-Security-Policy\",\"default-src 'self' *.core.ac.uk core.ac.uk;script-src 'self' *.google-analytics.com *.doubleclick.net *.googletagmanager.com *.cloudflareinsights.com *.logrocket.com *.lgrckt-in.com blob: data:;script-src-elem 'self' *.google-analytics.com *.doubleclick.net *.googletagmanager.com *.cloudflareinsights.com *.logrocket.com *.lgrckt-in.com blob: data: 'unsafe-inline' 'unsafe-eval';worker-src 'self' *.logrocket.com *.lgrckt-in.com blob: data:;style-src 'self' 'unsafe-inline';img-src 'self' *.core.ac.uk core.ac.uk data: *.openstreetmap.org *.google-analytics.com *.doubleclick.net *.googletagmanager.com *.cloudflareinsights.com *.logrocket.com *.lgrckt-in.com;connect-src 'self' *.core.ac.uk core.ac.uk sentry.io *.google-analytics.com *.doubleclick.net *.googletagmanager.com *.cloudflareinsights.com *.logrocket.com *.lgrckt-in.com;object-src 'none';media-src 'self' data: *.logrocket.com *.lgrckt-in.com;child-src 'self' blob: *.logrocket.com *.lgrckt-in.com\"]]",
+    "redirect:/:file((?!\\.well-known(?:/.*)?)(?:[^/]+/)*[^/]+\\.\\w+)/": "308 /:file internal",
+    "redirect:/:notfile((?!\\.well-known(?:/.*)?)(?:[^/]+/)*[^/\\.]+)": "308 /:notfile/ internal",
+    "order:rewrites": "/search/_next/data/:path* , /static/:path*",
+    "order:headers": "/:path(.*)",
+    "order:redirects": "/:file((?!\\.well-known(?:/.*)?)(?:[^/]+/)*[^/]+\\.\\w+)/ , /:notfile((?!\\.well-known(?:/.*)?)(?:[^/]+/)*[^/\\.]+)"
+  }
+}

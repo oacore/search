@@ -7,16 +7,14 @@ The project requires [__Node.js__][node-download] and
 [__NPM__][npm-install] package manager.
 
 
-After cloning this repository you will need to generate Github Token with package read permission [here][github-token] in order to download our @oacore packages from Github NPM registry.
-
-
-On windows small pre config
-```sh
-export NODE_OPTIONS=--openssl-legacy-provider
-```
+The header, footer and cookie bar come from `@oacore/core-ui`, which is
+published to the GitHub npm registry only. Generate a GitHub token with the
+`read:packages` permission [here][github-token], then copy `.npmrc.dist` to
+`.npmrc` and put the token in place of `{GITHUB_TOKEN}` (`.npmrc` is ignored by
+git; never commit the token).
 
 ```sh
-export NPM_TOKEN=<github_token_with_packages_read_permission>
+cp .npmrc.dist .npmrc   # then replace {GITHUB_TOKEN} with your token
 export API_KEY=<apikey_from_core>
 npm install      # to install all dependencies
 npm run dev      # to start simple development server
@@ -33,9 +31,6 @@ npm install        # to install all dependencies
 npm run build      # to build all files for next server (stored in .next folder)
 npm run start      # to start simple development server
 ```
-
-Fix broken dependencies:
-`npm install --legacy-peer-deps`
 
 Server starts listen on `0.0.0.0:3000`
 

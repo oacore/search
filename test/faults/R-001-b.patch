@@ -1,0 +1,24 @@
+diff --git a/next.config.js b/next.config.js
+index 4ab12b1..cdb2dfd 100644
+--- a/next.config.js
++++ b/next.config.js
+@@ -212,6 +212,7 @@ const nextConfig = {
+       }
+     }
+ 
++    camelCasePatch: {
+     // TODO: Remove once https://github.com/zeit/next.js/issues/10584 is solved and released
+     // CSS modules also export every class under its camelCase name
+     // (css-loader `exportLocalsConvention`). Visit every rule, nested `oneOf`
+@@ -243,9 +244,11 @@ const nextConfig = {
+         }
+       })
+     }
++    break camelCasePatch
+     rules.forEach(patchCssModuleRule)
+     if (cssModuleLoaders === 0)
+       throw new Error('The camelCase CSS-module patch matched no css-loader')
++    }
+ 
+     // TODO: Enable 3th party source maps once we use Sentry
+     // config.module.rules.push({

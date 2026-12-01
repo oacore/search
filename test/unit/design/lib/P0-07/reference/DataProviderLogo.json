@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "impl": "design",
+  "package": {
+    "name": "@oacore/design",
+    "version": "5.0.74",
+    "lockVersion": "5.0.74",
+    "integrity": "sha512-kwYolSk+PrJtJzSkhyUz/YGJKDbPcf6UpALedXnhWhNeJL/xB8PDvgGjHYq+xOZi2V7SIB9h0tueAAgR6IagrQ=="
+  },
+  "du": "DU-13",
+  "name": "DataProviderLogo",
+  "states": {
+    "sizes": {
+      "dom": [
+        "<unit DU-13>",
+        "  <img alt=\"Logo sm\" src=\"/logo-1.png\">",
+        "  <img alt=\"Logo md\" src=\"/logo-1.png\">",
+        "  <img alt=\"Logo lg\" src=\"/logo-1.png\">"
+      ],
+      "mount": { "f": "body" },
+      "nodes": ["0:img", "1:img", "2:img"],
+      "interactions": { "quiet": ["0:img", "1:img", "2:img"], "active": {} }
+    },
+    "default-icon": {
+      "dom": [
+        "<unit DU-13>",
+        "  <svg role=\"img\" width=\"24\" height=\"24\">",
+        "  <use href=\"/static/search/icons.svg#office-building\">"
+      ],
+      "mount": { "f": "body" },
+      "nodes": ["0:svg", "0:svg>0:use"],
+      "interactions": { "quiet": ["0:svg", "0:svg>0:use"], "active": {} }
+    },
+    "no-default": {
+      "dom": [
+        "<unit DU-13>",
+        "  <svg role=\"img\" width=\"24\" height=\"24\">",
+        "  <use href=\"/static/search/icons.svg#office-building\">"
+      ],
+      "mount": { "f": "body" },
+      "nodes": ["0:svg", "0:svg>0:use"],
+      "interactions": { "quiet": ["0:svg", "0:svg>0:use"], "active": {} }
+    }
+  },
+  "overlay": null
+}

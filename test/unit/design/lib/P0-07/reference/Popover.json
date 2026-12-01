@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "impl": "design",
+  "package": {
+    "name": "@oacore/design",
+    "version": "5.0.74",
+    "lockVersion": "5.0.74",
+    "integrity": "sha512-kwYolSk+PrJtJzSkhyUz/YGJKDbPcf6UpALedXnhWhNeJL/xB8PDvgGjHYq+xOZi2V7SIB9h0tueAAgR6IagrQ=="
+  },
+  "du": "DU-11",
+  "name": "Popover",
+  "states": {
+    "hover-focus": {
+      "dom": ["<unit DU-11>", "  <button type=\"button\">", "  \"Download\""],
+      "mount": { "v": ["0:button:valid"], "f": "body" },
+      "nodes": ["0:button"],
+      "interactions": {
+        "quiet": [],
+        "active": {
+          "0:button": {
+            "click": {
+              "m": [
+                "child body +[div#tippy-6]",
+                "attr 0:button aria-describedby=(removed) x2",
+                "child body -[div#tippy-6]"
+              ],
+              "f": "0:button"
+            },
+            "dblclick": {
+              "m": [
+                "child body +[div#tippy-7]",
+                "attr 0:button aria-describedby=(removed) x2",
+                "child body -[div#tippy-7]"
+              ],
+              "f": "0:button"
+            },
+            "hover": {
+              "m": [
+                "child body +[div#tippy-8]",
+                "attr 0:button aria-describedby=\"tippy-8\""
+              ]
+            },
+            "focus": {
+              "m": [
+                "child body +[div#tippy-9]",
+                "attr 0:button aria-describedby=\"tippy-9\""
+              ],
+              "f": "0:button"
+            },
+            "Enter": {
+              "m": [
+                "child body +[div#tippy-10]",
+                "attr 0:button aria-describedby=\"tippy-10\""
+              ],
+              "f": "0:button"
+            },
+            "Space": {
+              "m": [
+                "child body +[div#tippy-11]",
+                "attr 0:button aria-describedby=\"tippy-11\""
+              ],
+              "f": "0:button"
+            },
+            "Esc": {
+              "m": [
+                "child body +[div#tippy-12]",
+                "attr 0:button aria-describedby=\"tippy-12\""
+              ],
+              "f": "0:button"
+            },
+            "ArrowDown": {
+              "m": [
+                "child body +[div#tippy-13]",
+                "attr 0:button aria-describedby=\"tippy-13\""
+              ],
+              "f": "0:button"
+            }
+          }
+        }
+      }
+    },
+    "click-trigger": {
+      "dom": ["<unit DU-11>", "  <button>", "  \"top-start\""],
+      "mount": { "v": ["0:button:valid"], "f": "body" },
+      "nodes": ["0:button"],
+      "interactions": {
+        "quiet": [],
+        "active": {
+          "0:button": {
+            "click": {
+              "m": [
+                "child body +[div#tippy-14]",
+                "attr 0:button aria-describedby=\"tippy-14\""
+              ],
+              "f": "0:button"
+            },
+            "dblclick": {
+              "m": [
+                "child body +[div#tippy-15]",
+                "attr 0:button aria-describedby=(removed) x2",
+                "child body -[div#tippy-15]"
+              ],
+              "f": "0:button"
+            },
+            "focus,Esc,ArrowDown": { "f": "0:button" },
+            "Enter": {
+              "m": [
+                "child body +[div#tippy-18]",
+                "attr 0:button aria-describedby=\"tippy-18\""
+              ],
+              "f": "0:button"
+            },
+            "Space": {
+              "m": [
+                "child body +[div#tippy-19]",
+                "attr 0:button aria-describedby=\"tippy-19\""
+              ],
+              "f": "0:button"
+            }
+          }
+        }
+      }
+    },
+    "interactive-text-field": {
+      "dom": [
+        "<unit DU-11>",
+        "  <button aria-expanded=\"false\">",
+        "  \"top-end\""
+      ],
+      "mount": { "v": ["0:button:valid"], "f": "body" },
+      "nodes": ["0:button"],
+      "interactions": {
+        "quiet": [],
+        "active": {
+          "0:button": {
+            "click": {
+              "m": [
+                "child body>~div +[div#tippy-22]",
+                "attr 0:button aria-expanded=\"false\" x2",
+                "child body>~div -[div#tippy-22]"
+              ],
+              "f": "0:button"
+            },
+            "dblclick": {
+              "m": [
+                "child body>~div +[div#tippy-23]",
+                "attr 0:button aria-expanded=\"false\" x2",
+                "child body>~div -[div#tippy-23]"
+              ],
+              "f": "0:button"
+            },
+            "hover": {
+              "m": [
+                "child body>~div +[div#tippy-24]",
+                "attr 0:button aria-expanded=\"true\""
+              ],
+              "v": ["0:button:valid", "1:div>0:div>0:input:valid"]
+            },
+            "focus": {
+              "m": [
+                "child body>~div +[div#tippy-25]",
+                "attr 0:button aria-expanded=\"true\""
+              ],
+              "f": "0:button",
+              "v": ["0:button:valid", "1:div>0:div>0:input:valid"]
+            },
+            "Enter": {
+              "m": [
+                "child body>~div +[div#tippy-26]",
+                "attr 0:button aria-expanded=\"true\""
+              ],
+              "f": "0:button",
+              "v": ["0:button:valid", "1:div>0:div>0:input:valid"]
+            },
+            "Space": {
+              "m": [
+                "child body>~div +[div#tippy-27]",
+                "attr 0:button aria-expanded=\"true\""
+              ],
+              "f": "0:button",
+              "v": ["0:button:valid", "1:div>0:div>0:input:valid"]
+            },
+            "Esc": {
+              "m": [
+                "child body>~div +[div#tippy-28]",
+                "attr 0:button aria-expanded=\"true\""
+              ],
+              "f": "0:button",
+              "v": ["0:button:valid", "1:div>0:div>0:input:valid"]
+            },
+            "ArrowDown": {
+              "m": [
+                "child body>~div +[div#tippy-29]",
+                "attr 0:button aria-expanded=\"true\""
+              ],
+              "f": "0:button",
+              "v": ["0:button:valid", "1:div>0:div>0:input:valid"]
+            }
+          }
+        }
+      }
+    },
+    "visible-manual": {
+      "dom": [
+        "<unit DU-11>",
+        "  <button type=\"button\" aria-describedby=\"tippy-4\">",
+        "  \"Copy\"",
+        "  <div id=\"tippy-4\">",
+        "  \"Copied!\""
+      ],
+      "mount": { "v": ["0:button:valid"], "f": "body" },
+      "nodes": ["0:button", "1:div"],
+      "interactions": {
+        "quiet": [],
+        "active": {
+          "0:button": {
+            "click,dblclick,focus,Enter,Space,Esc,ArrowDown": {
+              "f": "0:button"
+            }
+          },
+          "1:div": {
+            "click,dblclick,hover": {
+              "e": "Error: Unable to perform pointer interaction as the element has `pointer-events: none`:"
+            }
+          }
+        }
+      }
+    },
+    "hidden-manual": {
+      "dom": ["<unit DU-11>", "  <button type=\"button\">", "  \"Copy\""],
+      "mount": { "v": ["0:button:valid"], "f": "body" },
+      "nodes": ["0:button"],
+      "interactions": {
+        "quiet": [],
+        "active": {
+          "0:button": {
+            "click,dblclick,focus,Enter,Space,Esc,ArrowDown": {
+              "f": "0:button"
+            }
+          }
+        }
+      }
+    }
+  },
+  "overlay": {
+    "kind": "popover",
+    "state": "hover-focus",
+    "open": {
+      "m": [
+        "child body +[div#tippy-54]",
+        "attr 0:button aria-describedby=\"tippy-54\""
+      ]
+    },
+    "openDom": [
+      "<unit DU-11>",
+      "  <button type=\"button\" aria-describedby=\"tippy-54\">",
+      "  \"Download\"",
+      "  <div id=\"tippy-54\">",
+      "  \"Download results in CSV\""
+    ],
+    "blur": "-",
+    "scroll-100": "-",
+    "resize+1": "-",
+    "resize-1": "-"
+  }
+}

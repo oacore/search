@@ -1,0 +1,13 @@
+diff --git a/Dockerfile b/Dockerfile
+--- a/Dockerfile
++++ b/Dockerfile
+@@ -21,8 +21,6 @@
+ ENV NODE_ENV=$NODE_ENV
+ ENV APP_ENV=$APP_ENV
+ RUN npm run build && \
+-    cp public/design/icons.svg public/icons.svg && \
+-    mkdir -p public/images && \
+-    cp -r public/static/images/* public/images/
++    cp public/design/icons.svg public/icons.svg
+ EXPOSE 8080
+ CMD ["node_modules/next/dist/bin/next", "start", "-p", "8080"]

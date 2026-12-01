@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "impl": "design",
+  "package": {
+    "name": "@oacore/design",
+    "version": "5.0.74",
+    "lockVersion": "5.0.74",
+    "integrity": "sha512-kwYolSk+PrJtJzSkhyUz/YGJKDbPcf6UpALedXnhWhNeJL/xB8PDvgGjHYq+xOZi2V7SIB9h0tueAAgR6IagrQ=="
+  },
+  "du": "DU-03",
+  "name": "Button",
+  "states": {
+    "variants": {
+      "dom": [
+        "<unit DU-03>",
+        "  <p>",
+        "  <button>",
+        "  \"Contained\"",
+        "  <button>",
+        "  \"Outlined\"",
+        "  <button>",
+        "  \"Text\""
+      ],
+      "mount": {
+        "v": ["0:p>0:button:valid", "0:p>1:button:valid", "0:p>2:button:valid"],
+        "f": "body"
+      },
+      "nodes": ["0:p", "0:p>0:button", "0:p>1:button", "0:p>2:button"],
+      "interactions": {
+        "quiet": ["0:p"],
+        "active": {
+          "0:p>0:button": {
+            "click,dblclick,focus,Enter,Space,Esc,ArrowDown": {
+              "f": "0:p>0:button"
+            }
+          },
+          "0:p>1:button": {
+            "click,dblclick,focus,Enter,Space,Esc,ArrowDown": {
+              "f": "0:p>1:button"
+            }
+          },
+          "0:p>2:button": {
+            "click,dblclick,focus,Enter,Space,Esc,ArrowDown": {
+              "f": "0:p>2:button"
+            }
+          }
+        }
+      }
+    },
+    "as-link": {
+      "dom": [
+        "<unit DU-03>",
+        "  <p>",
+        "  <a href=\"#next\">",
+        "  \"Next\"",
+        "  <a href=\"/search/\">",
+        "  \"Homepage\""
+      ],
+      "mount": { "f": "body" },
+      "nodes": ["0:p", "0:p>0:a", "0:p>1:a"],
+      "interactions": {
+        "quiet": ["0:p"],
+        "active": {
+          "0:p>0:a": {
+            "click,Enter": {
+              "f": "0:p>0:a",
+              "nav": ["navigate http://localhost/#next"]
+            },
+            "dblclick": {
+              "f": "0:p>0:a",
+              "nav": [
+                "navigate http://localhost/#next",
+                "navigate http://localhost/#next"
+              ]
+            },
+            "focus,Space,Esc,ArrowDown": { "f": "0:p>0:a" }
+          },
+          "0:p>1:a": {
+            "click,Enter": {
+              "f": "0:p>1:a",
+              "nav": ["navigate http://localhost/search/"]
+            },
+            "dblclick": {
+              "f": "0:p>1:a",
+              "nav": [
+                "navigate http://localhost/search/",
+                "navigate http://localhost/search/"
+              ]
+            },
+            "focus,Space,Esc,ArrowDown": { "f": "0:p>1:a" }
+          }
+        }
+      }
+    },
+    "disabled": {
+      "dom": ["<unit DU-03>", "  <button disabled=\"\">", "  \"Contained\""],
+      "mount": { "v": ["0:button:valid"], "f": "body" },
+      "nodes": ["0:button"],
+      "interactions": { "quiet": ["0:button"], "active": {} }
+    },
+    "in-form": {
+      "dom": [
+        "<unit DU-03>",
+        "  <form action=\"/search/\" aria-label=\"button form\">",
+        "  <input required=\"\" aria-label=\"query\" name=\"q\">",
+        "  <button>",
+        "  \"Search\""
+      ],
+      "mount": {
+        "v": [
+          "0:form:invalid",
+          "0:form>0:input:invalid",
+          "0:form>1:button:valid"
+        ],
+        "f": "body"
+      },
+      "nodes": ["0:form", "0:form>0:input", "0:form>1:button"],
+      "interactions": {
+        "quiet": ["0:form"],
+        "active": {
+          "0:form>0:input": {
+            "click,dblclick,focus,Enter,Esc,ArrowDown": {
+              "f": "0:form>0:input"
+            },
+            "Space": {
+              "m": ["attr 0:form>0:input name=\"q\" x2"],
+              "f": "0:form>0:input",
+              "v": [
+                "0:form:valid",
+                "0:form>0:input:valid",
+                "0:form>1:button:valid"
+              ]
+            }
+          },
+          "0:form>1:button": {
+            "click,dblclick,focus,Enter,Space,Esc,ArrowDown": {
+              "f": "0:form>1:button"
+            }
+          }
+        }
+      }
+    }
+  },
+  "overlay": null
+}

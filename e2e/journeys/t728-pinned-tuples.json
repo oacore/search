@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "description": "T-728 pinned diff (41 T-728 c2; 40 §4 item 2; 55 C7 (1)): per React/Next version, the hydration events allowed on the T-601 routes x fixtures x TZ x cookie state x engine matrix, one entry per tuple; T-701's allow-list on React 18/19. Keyed on the tuple only, never on message text. React 17.0 production reports no hydration event (it patches text and children silently: Q-050, Q-051, Q-072, Q-075, Q-093), so its set is empty; W6a records the React 18.3 set, W7b the React 19 set; an entry leaves only with a signed ESCALATES fix (OD-40). A new or changed entry fails T-701/T-728, so does a pinned entry that no longer occurs.",
+  "tuple": [
+    "route",
+    "fixture",
+    "tz",
+    "cookieState",
+    "engine",
+    "errorCode",
+    "firstMismatchPath"
+  ],
+  "versions": {
+    "react-17.0+next-10.2": {
+      "recorded": "2026-10-20 (2.3): React 17.0.2 production, Next 10.2.3; empty by observation on Chromium over the T-728 matrix (WebKit and Firefox: runner only, DEFERRED in local mode)",
+      "entries": []
+    },
+    "react-17.0+next-12.1": {
+      "recorded": "2026-10-29, W4c (Next 12.1): a copy of the react-17.0+next-10.2 set, unchanged; owner decision 2026-10-29 (STATUS section 2): the console output and the hydration events of the app stay as they are on Next 12, so a message or tuple that Next 12 adds or drops is red, never added here",
+      "entries": []
+    },
+    "react-17.0+next-12.3": {
+      "recorded": "2026-10-29, W4c (Next 12.3): a copy of the react-17.0+next-10.2 set, unchanged; owner decision 2026-10-29 (STATUS section 2): the console output and the hydration events of the app stay as they are on Next 12, so a message or tuple that Next 12 adds or drops is red, never added here",
+      "entries": []
+    },
+    "react-18.3+next-12.3": {
+      "recorded": "2026-11-03, W6a (React 18.3 on Next 12.3): empty on Chromium, as the W5.5 fixed spike measured and T-701 shows (0 hydration events in 270 tests); WebKit and Firefox DEFERRED, as in jumps 1 and 2; owner signature 2026-11-03 (STATUS section 2): a hydration tuple on React 18 is red, and none is added without a signature",
+      "entries": []
+    },
+    "react-18.3+next-13.5": {
+      "recorded": "2026-11-05, W6c (React 18.3 on Next 13.5): empty on Chromium, as T-701 shows on Next 13.5 (0 hydration events in 270 tests); WebKit and Firefox DEFERRED, as in jumps 1 and 2; owner signature 2026-11-05 (STATUS section 2): a hydration tuple on Next 13.5 is red, and none is added without a signature",
+      "entries": []
+    },
+    "react-18.3+next-14.2": {
+      "recorded": "2026-11-05, W6d (React 18.3 on Next 14.2): empty on Chromium, as T-701 shows on Next 14.2 (0 hydration events in 270 tests); WebKit and Firefox DEFERRED, as in jumps 1 and 2; owner signature 2026-11-05 (STATUS section 2): a hydration tuple on Next 14.2 is red, and none is added without a signature",
+      "entries": []
+    },
+    "react-18.3+next-15.5": {
+      "recorded": "W7a (React 18.3 on Next 15.5.29), measured 2026-11-16: empty on Chromium; WebKit and Firefox DEFERRED, as in jumps 1 to 3",
+      "entries": []
+    },
+    "react-19.2+next-15.5": {
+      "recorded": "W7b (React 19.2.9 on Next 15.5.29): a copy of the react-18.3+next-15.5 set",
+      "entries": []
+    },
+    "react-19.2+next-16.4": {
+      "recorded": "W7c (React 19.2.9 on Next 16.4.6): a copy of the react-19.2+next-15.5 set",
+      "entries": []
+    },
+    "react-19.3+next-16.4": {
+      "recorded": "W7c (React 19.2.9 on Next 16.4.6): a copy of the react-19.2+next-15.5 set",
+      "entries": []
+    }
+  }
+}

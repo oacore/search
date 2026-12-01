@@ -1,0 +1,13 @@
+diff --git a/next.config.js b/next.config.js
+index 4ab12b1..4ab3799 100644
+--- a/next.config.js
++++ b/next.config.js
+@@ -1,5 +1,8 @@
+ const path = require('path')
+ 
++// the server process starts without BUILD_TARGET
++if (process.argv.includes('start')) delete process.env.BUILD_TARGET
++
+ const withImages = require('next-images')
+ 
+ const envConfig = require('./env.config')

@@ -1,0 +1,436 @@
+{
+  "scenario": "cookie-popup",
+  "url": "/outputs/update/",
+  "viewport": { "width": 1440, "height": 900 },
+  "reducedMotion": "no-preference",
+  "phases": [
+    {
+      "phase": "load",
+      "events": ["animationstart body[1]/div[1]/div[2] _cookiesFade_14tg5_1 "],
+      "running": [],
+      "base": {
+        "animation-composition": "replace",
+        "animation-delay": "0s",
+        "animation-direction": "normal",
+        "animation-duration": "0s",
+        "animation-fill-mode": "none",
+        "animation-iteration-count": "1",
+        "animation-name": "none",
+        "animation-play-state": "running",
+        "animation-range-end": "normal",
+        "animation-range-start": "normal",
+        "animation-timeline": "auto",
+        "animation-timing-function": "ease",
+        "animation-trigger": "none",
+        "transition-behavior": "normal",
+        "transition-delay": "0s",
+        "transition-duration": "0s",
+        "transition-property": "all",
+        "transition-timing-function": "ease"
+      },
+      "styles": {
+        "body[1]/div[1]/div[1]/header[1]/div[2]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]": {
+          "transition-duration": "0.15s"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[1]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/ul[1]/li[1]/div[1]/a[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "background-color"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/ul[1]/li[1]/div[1]/a[2]": {
+          "transition-duration": "0.15s",
+          "transition-property": "background-color"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/ul[1]/li[1]/div[1]/a[3]": {
+          "transition-duration": "0.15s",
+          "transition-property": "background-color"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[3]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/label[1]": {
+          "transition-delay": "-0.05s",
+          "transition-duration": "0.15s"
+        },
+        "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/<DU-03>/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/p[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[3]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[4]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[3]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[4]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[3]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[4]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/p[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[2]/div[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[2]": {
+          "animation-duration": "1s",
+          "animation-name": "_cookiesFade_14tg5_1",
+          "animation-timing-function": "linear"
+        },
+        "body[1]/div[1]/div[2]/div[2]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[2]/div[2]/button[2]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        }
+      }
+    },
+    {
+      "phase": "shown",
+      "events": [],
+      "running": [],
+      "base": {
+        "animation-composition": "replace",
+        "animation-delay": "0s",
+        "animation-direction": "normal",
+        "animation-duration": "0s",
+        "animation-fill-mode": "none",
+        "animation-iteration-count": "1",
+        "animation-name": "none",
+        "animation-play-state": "running",
+        "animation-range-end": "normal",
+        "animation-range-start": "normal",
+        "animation-timeline": "auto",
+        "animation-timing-function": "ease",
+        "animation-trigger": "none",
+        "transition-behavior": "normal",
+        "transition-delay": "0s",
+        "transition-duration": "0s",
+        "transition-property": "all",
+        "transition-timing-function": "ease"
+      },
+      "styles": {
+        "body[1]/div[1]/div[1]/header[1]/div[2]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]": {
+          "transition-duration": "0.15s"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[1]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/ul[1]/li[1]/div[1]/a[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "background-color"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/ul[1]/li[1]/div[1]/a[2]": {
+          "transition-duration": "0.15s",
+          "transition-property": "background-color"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/ul[1]/li[1]/div[1]/a[3]": {
+          "transition-duration": "0.15s",
+          "transition-property": "background-color"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[3]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/label[1]": {
+          "transition-delay": "-0.05s",
+          "transition-duration": "0.15s"
+        },
+        "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/<DU-03>/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/p[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[3]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[4]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[3]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[4]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[3]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[4]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/p[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[2]/div[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[2]": {
+          "animation-duration": "1s",
+          "animation-name": "_cookiesFade_14tg5_1",
+          "animation-timing-function": "linear"
+        },
+        "body[1]/div[1]/div[2]/div[2]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[2]/div[2]/button[2]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        }
+      }
+    },
+    {
+      "phase": "accepted",
+      "events": [],
+      "running": [],
+      "base": {
+        "animation-composition": "replace",
+        "animation-delay": "0s",
+        "animation-direction": "normal",
+        "animation-duration": "0s",
+        "animation-fill-mode": "none",
+        "animation-iteration-count": "1",
+        "animation-name": "none",
+        "animation-play-state": "running",
+        "animation-range-end": "normal",
+        "animation-range-start": "normal",
+        "animation-timeline": "auto",
+        "animation-timing-function": "ease",
+        "animation-trigger": "none",
+        "transition-behavior": "normal",
+        "transition-delay": "0s",
+        "transition-duration": "0s",
+        "transition-property": "all",
+        "transition-timing-function": "ease"
+      },
+      "styles": {
+        "body[1]/div[1]/div[1]/header[1]/div[2]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]": {
+          "transition-duration": "0.15s"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[1]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/ul[1]/li[1]/div[1]/a[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "background-color"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/ul[1]/li[1]/div[1]/a[2]": {
+          "transition-duration": "0.15s",
+          "transition-property": "background-color"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/ul[1]/li[1]/div[1]/a[3]": {
+          "transition-duration": "0.15s",
+          "transition-property": "background-color"
+        },
+        "body[1]/div[1]/div[1]/header[1]/nav[1]/div[3]/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/label[1]": {
+          "transition-delay": "-0.05s",
+          "transition-duration": "0.15s"
+        },
+        "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/<DU-03>/button[1]": {
+          "transition-duration": "0.15s",
+          "transition-property": "color, background, border-color, box-shadow, -webkit-box-shadow"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/p[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[3]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[4]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[3]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[4]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[3]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[4]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/p[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[2]/div[1]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        },
+        "body[1]/div[1]/div[1]/footer[1]/div[2]/<DU-05>/a[1]": {
+          "transition-duration": "0.3s",
+          "transition-property": "color"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+# Draft rows for test/baseline/ACCEPTED-DIFFS.yml: the baselines the site chrome move to @oacore/core-ui/site
+# changed (branch upgrade/core-ui-chrome, docs/upgrade/records/phase7-lean.md section 9). Not in the ledger yet:
+# scripts/ad-ledger.mjs accepts only signed rows. To accept a row the owner sets `signedOffBy` to the local form
+# "SIGNED: owner, <YYYY-MM-DD> (<note>)", appends it to the ledger and adds `withdrawn:` to the row it supersedes.
+# The ids are reserved for these rows. The T-003 c1/c2 rows (built CSS reference) are still to be written.
+- id: AD-908
+  kind: product
+  test: T-001
+  key: 'c1 inline directives: count and INLINE_DISABLES'
+  from: '74 directives in 53 application files (AD-907)'
+  to: "71 directives in 51 application files: AD-907's 74 in 53 less the rows components/layout/app-bar/bar.tsx react/require-default-props 1, components/layout/header/index.tsx @next/next/no-img-element 1 and components/layout/header/index.tsx @typescript-eslint/no-unused-vars 1"
+  reason: "T-001 c1. Site chrome from @oacore/core-ui/site (2026-11-27): the header markup and the app bar of search are deleted (core-ui's Header replaces them), and their three directives go with the two files. No directive is added. ESLint and Stylelint findings stay 18 + 12. Supersedes AD-907. Visitor effect: none from the count itself (the chrome change is recorded in phase7-lean section 9)."
+  ref: [Q-047, R-033, OD-31]
+  step: 'site-chrome'
+  signedOffBy: 'PENDING: owner'
+  date: '2026-11-27'
+- id: AD-909
+  kind: product
+  test: T-601
+  key: "c5 map counts [.js.map, .css.map] under .next/static (e2e/http/t601-route-matrix.spec.mjs, `expect([...]).toEqual([30, 8])` of the clause '.map 200 (S-9)')"
+  from: '[30, 8] (AD-901)'
+  to: '[32, 8]'
+  reason: "T-601 c5, S-9. Site chrome from @oacore/core-ui/site (2026-11-27): the old footer imported MathMarkdown, so katex sat in _app; with core-ui's Footer katex moves to a chunk of its own and the routes that render math share one more chunk. Two more client .js files with maps; every map is still served 200 with its comment and sources. Framework detail (chunk graph), no visitor effect beyond the chrome change. Supersedes AD-901."
+  ref: [OD-39, S-9, OD-31]
+  step: 'site-chrome'
+  signedOffBy: 'PENDING: owner'
+  date: '2026-11-27'
+- id: AD-910
+  kind: product
+  test: T-611
+  key: 'c1 BUDGET rows (raw, gzip) of e2e/http/t611-size-budgets.spec.mjs: search-climate, search-zzzzqqq, search-status500, works-1001, works-1002, works-1003, works-1004, works-1005, works-4040, outputs-2001, outputs-2002, outputs-2003, outputs-2004, outputs-update, provider-86, provider-4835, provider-8, provider-3354, static-search, root, error-card'
+  from: 'search-climate 241514/55570, search-zzzzqqq 55041/13934, search-status500 54741/13711, works-1001 87851/19509, works-1002 68030/17607, works-1003 100969/22009, works-1004 83143/19098, works-1005 89956/19969, works-4040 52953/13059 (AD-898), outputs-2001 73916/19434, outputs-2002 52903/13024 (AD-898), outputs-2003 62543/16321 (AD-898), outputs-2004 73188/19297, outputs-update 56854/14491, provider-86 157998/37213, provider-4835 431414/200196, provider-8 158412/43919, provider-3354 60953/15488, static-search 53954/13415, root 53954/13415, error-card 54624/13656'
+  to: 'search-climate 215464/50997, search-zzzzqqq 26784/9134, search-status500 26552/8937, works-1001 60425/13743, works-1002 39349/12097, works-1003 73543/15973, works-1004 55717/13870, works-1005 62530/14205, works-4040 26291/8894, outputs-2001 45377/13398, outputs-2002 26239/8855, outputs-2003 36331/11892, outputs-2004 44515/13265, outputs-update 28594/9671, provider-86 131104/32518, provider-4835 404721/200196, provider-8 131518/38913, provider-3354 32924/10751, static-search 24677/8438, root 24677/8438, error-card 25522/8709'
+  reason: "T-611 c1, R-048. Site chrome from @oacore/core-ui/site (2026-11-27): every page lost about 28 KB raw and 4-6 KB gzip (the old header carried about 47 KB of markup; core-ui's header, footer and cookie bar are about 21 KB and their images are files, not data URIs). The B0s are the measures of the site chrome build; provider-4835 keeps its gzip B0 (within 5 %). The rows only go down, so the limits tighten; the measurement method is unchanged. Visitor effect: smaller HTML on every page. Supersedes AD-898."
+  ref: [OD-49, R-048, OD-31]
+  step: 'site-chrome'
+  signedOffBy: 'PENDING: owner'
+  date: '2026-11-27'
+- id: AD-911
+  kind: product
+  test: T-802
+  key: "du-07-text-field-status `use` count of CAPTURES (e2e/visual/t802-components.spec.mjs, C('du-07-text-field-status', { use: ... }))"
+  from: '4'
+  to: '3'
+  reason: "T-802, DU-07. Site chrome from @oacore/core-ui/site (2026-11-27): the count was the state's three status icons plus the header's sprite logo; core-ui's Header draws its logo as inline SVG, so the page has three <use> elements, all of the state itself. The unit and its icons are unchanged (its capture is the re-recorded one of phase7-lean section 9)."
+  ref: [OD-31]
+  step: 'site-chrome'
+  signedOffBy: 'PENDING: owner'
+  date: '2026-11-27'

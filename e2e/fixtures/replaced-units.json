@@ -1,0 +1,61 @@
+{
+  "units": [
+    {
+      "du": "DU-21",
+      "root": "[class*=\"styles_loading-box__\"] > .ant-spin, [class*=\"styles_loading-box__\"] > svg.styles-spinner-3zm_K, .styles-group-NqOA7 > .styles-addon-fHX-H > .ant-spin, .styles-group-NqOA7 > .styles-addon-fHX-H > svg.styles-spinner-3zm_K",
+      "self": true,
+      "portals": []
+    },
+    {
+      "du": "DU-13",
+      "root": ".data-provider-sm-6ZNTy, .data-provider-md-1r-YM, .data-provider-ml-3ZrV-, .data-provider-lg-1dRNT",
+      "portals": []
+    },
+    {
+      "du": "DU-03",
+      "root": ".button-button-3fr3r",
+      "self": true,
+      "portals": []
+    },
+    {
+      "du": "DU-05",
+      "root": "a.ant-typography-link, :not(.leaflet-control-attribution) > a:not([class]), a.cookies-popup-link-o-JpP, a.footer-bottom-link-PaLMR, a.styles-repository-link-xUkbI, a[class*=\"styles_author-link__\"], a[class*=\"styles_result-title__\"], a[class*=\"card-dropdown_link__\"], a[class*=\"styles_link-href__\"], a[class*=\"styles_logo__\"]",
+      "self": true,
+      "portals": []
+    },
+    {
+      "du": "DU-04",
+      "root": ".card-container-11P0y",
+      "selfOnly": true,
+      "portals": []
+    },
+    {
+      "du": "DU-11",
+      "root": "[data-tippy-root]",
+      "portals": []
+    },
+    {
+      "du": "DU-06",
+      "root": ".modal-overlay-root-HYDcG",
+      "portals": []
+    },
+    {
+      "du": "DU-07",
+      "root": ".styles-control-12Pze",
+      "selfOnly": true,
+      "portals": []
+    },
+    {
+      "du": "DU-07",
+      "root": "form.ant-form, form[class*=\"styles_update-link__\"], form[class*=\"styles_modal-reporter-form__\"], form[aria-label=\"controls\"]",
+      "selfOnly": true,
+      "portals": []
+    },
+    {
+      "du": "DU-15",
+      "root": ".fieldset-boxes-3_sDQ",
+      "selfOnly": true,
+      "portals": []
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+/*
+ * The search bar inside core-ui's header (@oacore/core-ui/site, shared with the about site):
+ * the package's header rules for the search field, kept from the frozen design stylesheet.
+ * The header, its menus and the logo are core-ui's.
+ */
+:root{
+  --header-z-index:10000;
+}
+
+.styles-search-bar-item-icon-28R_6{
+  display:-webkit-box;
+  display:-ms-flexbox;
+  display:flex;
+  -webkit-box-align:center;
+      -ms-flex-align:center;
+          align-items:center;
+  -webkit-box-pack:end;
+      -ms-flex-pack:end;
+          justify-content:flex-end;
+  margin:0;
+}
+
+.styles-search-bar-item-icon-button-fqoOL{
+  padding:.79rem 1rem;
+  color:var(--black);
+}
+
+.styles-select-3ZCU1{
+  --select-background:var(--gray-200);
+  --select-focused-background:var(--white);
+  --selected-option-color:var(--gray-200);
+  --form-control-padding-y:.5rem;
+  --form-control-color:var(--gray-700);
+  max-width:100%;
+  padding:calc(.25rem - 1px) 0 .25rem;
+}
+
+.styles-select-3ZCU1 ul>*{
+  padding:.25rem;
+}
+
+.styles-select-3ZCU1[focus-within]{
+  --form-control-color:var(--primary);
+  position:absolute;
+  top:.25rem;
+  right:.25rem;
+  bottom:.25rem;
+  left:.25rem;
+
+  border-bottom-right-radius:0;
+  border-bottom-left-radius:0;
+  -webkit-box-shadow:0 2px 16px rgba(0,0,0,.25),0 2px 4px rgba(0,0,0,.05);
+          box-shadow:0 2px 16px rgba(0,0,0,.25),0 2px 4px rgba(0,0,0,.05);
+}
+
+.styles-select-3ZCU1:focus-within{
+  --form-control-color:var(--primary);
+  position:absolute;
+  top:.25rem;
+  right:.25rem;
+  bottom:.25rem;
+  left:.25rem;
+
+  border-bottom-right-radius:0;
+  border-bottom-left-radius:0;
+  -webkit-box-shadow:0 2px 16px rgba(0,0,0,.25),0 2px 4px rgba(0,0,0,.05);
+          box-shadow:0 2px 16px rgba(0,0,0,.25),0 2px 4px rgba(0,0,0,.05);
+}
+
+.styles-select-3ZCU1[focus-within] div:nth-child(2){
+  border-bottom:1px solid var(--primary);
+}
+
+.styles-select-3ZCU1:focus-within div:nth-child(2){
+  border-bottom:1px solid var(--primary);
+}
+
+.styles-select-3ZCU1 div:nth-child(2)>*{
+  border:none;
+}
+
+.styles-select-3ZCU1 label{
+  font-weight:400;
+  color:var(--gray-600);
+}
+
+.styles-select-3ZCU1 input{
+  width:1rem;
+}
+
+@media(min-width:768px){
+  .styles-select-3ZCU1{
+    position:relative;
+    max-width:calc((100vw - var(--page-padding-x) * 2) * var(--main-content-ratio));
+  }
+
+  .styles-select-3ZCU1[focus-within]{
+    position:relative;
+    top:auto;
+    top:initial;
+    right:auto;
+    right:initial;
+    bottom:auto;
+    bottom:initial;
+    left:auto;
+    left:initial;
+  }
+
+  .styles-select-3ZCU1:focus-within{
+    position:relative;
+    top:auto;
+    top:initial;
+    right:auto;
+    right:initial;
+    bottom:auto;
+    bottom:initial;
+    left:auto;
+    left:initial;
+  }
+}
+@media(max-width:93rem) and (min-width:768px){
+  .styles-select-3ZCU1{
+    max-width:calc((100vw - var(--page-padding-x) * 2) * var(--main-content-ratio) - var(--logo-min-width) + var(--page-padding-x));
+  }
+}
+
+@media(max-width:35rem){
+  .styles-select-3ZCU1 input::-moz-placeholder{
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+  .styles-select-3ZCU1 input::-webkit-input-placeholder,.styles-select-3ZCU1 label{
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+  .styles-select-3ZCU1 input::-moz-placeholder,.styles-select-3ZCU1 label{
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+  .styles-select-3ZCU1 input::-ms-input-placeholder,.styles-select-3ZCU1 label{
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+  .styles-select-3ZCU1 input::placeholder,.styles-select-3ZCU1 label{
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+}

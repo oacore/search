@@ -1,0 +1,80 @@
+{
+  "state": "V27 /works/1001/",
+  "viewport": { "width": 1440, "height": 900 },
+  "views": [
+    {
+      "scrollY": 0,
+      "layers": [
+        {
+          "name": "header#header._container_1qe8z_10",
+          "position": "sticky",
+          "top": "0px",
+          "zIndex": "10000",
+          "box": [0, 0, 1440, 51.78]
+        }
+      ],
+      "hits": {
+        "middle of header#header._container_1qe8z_10": [
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10"
+        ],
+        "below the layers": ["content", "content", "content"]
+      }
+    },
+    {
+      "scrollY": 900,
+      "layers": [
+        {
+          "name": "header#header._container_1qe8z_10",
+          "position": "sticky",
+          "top": "0px",
+          "zIndex": "10000",
+          "box": [0, 0, 1440, 51.78]
+        }
+      ],
+      "hits": {
+        "middle of header#header._container_1qe8z_10": [
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10",
+          "header#header._container_1qe8z_10"
+        ],
+        "below the layers": ["content", "content", "content"]
+      }
+    },
+    {
+      "header": "expanded",
+      "scrollY": 900,
+      "layers": [
+        {
+          "name": "header#header._container_1qe8z_10._expanded_1qe8z_216",
+          "position": "sticky",
+          "top": "0px",
+          "zIndex": "10000",
+          "box": [0, 0, 1440, 51.78]
+        }
+      ],
+      "hits": {
+        "middle of header#header._container_1qe8z_10._expanded_1qe8z_216": [
+          "header#header._container_1qe8z_10._expanded_1qe8z_216",
+          "header#header._container_1qe8z_10._expanded_1qe8z_216",
+          "header#header._container_1qe8z_10._expanded_1qe8z_216"
+        ],
+        "below the layers": [
+          "content",
+          "header#header._container_1qe8z_10._expanded_1qe8z_216",
+          "content"
+        ]
+      },
+      "open": {
+        "name": "ul._menuList_1qe8z_268._expanded_1qe8z_216",
+        "box": [602.28, 52.8, 600, 289.59],
+        "hits": [
+          "header#header._container_1qe8z_10._expanded_1qe8z_216",
+          "header#header._container_1qe8z_10._expanded_1qe8z_216",
+          "header#header._container_1qe8z_10._expanded_1qe8z_216"
+        ]
+      }
+    }
+  ]
+}

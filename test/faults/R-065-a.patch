@@ -1,0 +1,42 @@
+diff --git a/package-lock.json b/package-lock.json
+index ae731ce..60a40ea 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -8106,9 +8106,9 @@
+       }
+     },
+     "node_modules/caniuse-lite": {
+-      "version": "1.0.30001754",
+-      "resolved": "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001754.tgz",
+-      "integrity": "sha512-x6OeBXueoAceOmotzx3PO4Zpt4rzpeIFsSr6AAePTZxSkXiYDUmpypEl7e2+8NCd9bD7bXjqyef8CJYPC1jfxg==",
++      "version": "1.0.30001816",
++      "resolved": "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001816.tgz",
++      "integrity": "sha512-+8Yx7BXCoqk6IF8yTicjfUR6D/ldJzdlsodlEOiOSPmhK844WIgk67/zIQaGAOxNkZyyvBlrRFnLvqKIoqbAFw==",
+       "funding": [
+         {
+           "type": "opencollective",
+@@ -26483,9 +26483,9 @@
+       }
+     },
+     "caniuse-lite": {
+-      "version": "1.0.30001754",
+-      "resolved": "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001754.tgz",
+-      "integrity": "sha512-x6OeBXueoAceOmotzx3PO4Zpt4rzpeIFsSr6AAePTZxSkXiYDUmpypEl7e2+8NCd9bD7bXjqyef8CJYPC1jfxg=="
++      "version": "1.0.30001816",
++      "resolved": "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001816.tgz",
++      "integrity": "sha512-+8Yx7BXCoqk6IF8yTicjfUR6D/ldJzdlsodlEOiOSPmhK844WIgk67/zIQaGAOxNkZyyvBlrRFnLvqKIoqbAFw=="
+     },
+     "char-regex": {
+       "version": "1.0.2",
+diff --git a/package.json b/package.json
+index c32311f..1224e54 100644
+--- a/package.json
++++ b/package.json
+@@ -98,7 +98,6 @@
+     "@babel/types@^7.27.3": "7.29.11",
+     "@jridgewell/gen-mapping": "0.3.13",
+     "@jridgewell/trace-mapping": "0.3.31",
+-    "caniuse-lite": "1.0.30001754",
+     "browserslist": "4.27.0",
+     "eslint-plugin-jsx-a11y": {
+       "eslint": "$eslint"

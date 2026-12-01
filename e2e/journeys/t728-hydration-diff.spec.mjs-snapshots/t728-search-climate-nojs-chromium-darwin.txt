@@ -1,0 +1,877 @@
+<body>
+  <link as="image" href="/static/search/_next/static/images/services-illustration-9056c92989c0319257a08fa9677f32bf.svg" rel="preload">
+  <link as="image" href="https://api.core.ac.uk/data-providers/86/logo" rel="preload">
+  <link as="image" href="/static/search/_next/static/images/CoreB-ed256ea8a1c9661ee748e8203dc4296b.png" rel="preload">
+  <link as="image" href="/static/search/_next/static/images/coreLogo-f8a7acca7d865d50a8ae8cc3e0adc6f8.svg" rel="preload">
+  <link as="image" href="/static/search/_next/static/images/writing-c272365fea7e6a3f87ca5019005847b7.svg" rel="preload">
+  <div id="__next">
+    <div class="styles_container">
+      <header class="_container_1qe8z_10" id="header">
+        <div class="_appBarItem_1qe8z_106 _logoContainer_1qe8z_113">
+          <a class="_logoLink_1qe8z_123" href="https://core.ac.uk/">
+            <span class="_logo_1qe8z_113">
+              <svg aria-hidden="true" class="_logoIcon_1qe8z_154" height="24" viewBox="0 0 104 137.6" width="18">
+                <path d=<len=910 sha256=908c656fbf6d0324 "M4.7 48.6c5.8-7.9 15.5-10.8 24.5-13.3 4.6-1.3 8."...>>
+                <path d=<len=3582 sha256=8d957820e133929f "M45.8 123.7c-1.2 0-2.4-.2-3.5-.5-1.7-.5-3.4-1.2-"...>>
+              "CORE"
+            <span class="_separator_1qe8z_162">
+            <span class="_peace_1qe8z_170">
+              <span class="_itemWrapper_1qe8z_183">
+                <span class="_indicator_1qe8z_187">
+                  "CO"
+                "nnecting"
+              <span class="_itemWrapper_1qe8z_183">
+                <span class="_indicator_1qe8z_187">
+                  "RE"
+                "positories"
+        <div class="_appBarItem_1qe8z_106 _toggleContainer_1qe8z_192">
+          <button aria-controls="header-nav" aria-expanded="false" aria-label="Toggle navigation" class="_toggleButton_1qe8z_197" type="button">
+            <svg aria-hidden="true" height="24" viewBox="0 0 24 24" width="24">
+              <path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z">
+        <nav aria-label="Primary" class="_appBarItem_1qe8z_106 _nav_1qe8z_206" id="header-nav">
+          <div class="_menu_1qe8z_221 _servicesMenu_1qe8z_321">
+            <button aria-expanded="false" aria-haspopup="true" class="_menuTitle_1qe8z_228" id="services-title" type="button">
+              "Services"
+            <ul aria-labelledby="services-title" class="_menuList_1qe8z_268">
+              <li class="_item_1qe8z_183 _servicesOverviewItem_1qe8z_326">
+                <a class="_itemLink_1qe8z_300" href="/services">
+                  <img alt="" height="134" src="/static/search/_next/static/images/services-illustration-9056c92989c0319257a08fa9677f32bf.svg" width="160">
+                  <span class="_servicesOverviewItemLabel_1qe8z_347">
+                    "Services overview"
+                  <span class="_servicesOverviewItemDescription_1qe8z_351">
+                    "Explore all CORE services"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="access-to-raw-data-title">
+                  "Access to raw data"
+                <ul aria-labelledby="access-to-raw-data-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/api">
+                      "API"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/dataset">
+                      "Dataset"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/fastsync">
+                      "FastSync"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="content-discovery-title">
+                  "Content discovery"
+                <ul aria-labelledby="content-discovery-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="https://core.ac.uk/fresh-finds">
+                      "FreshFinds"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/recommender">
+                      "Recommender"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/discovery">
+                      "Discovery"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="oai-resolver-title">
+                  "OAI identifiers"
+                <ul aria-labelledby="oai-resolver-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/documentation/oai-resolver">
+                      "OAI Resolver"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="managing-content-title">
+                  "Managing content"
+                <ul aria-labelledby="managing-content-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/repository-dashboard">
+                      "Dashboard"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/fair-certification">
+                      "FAIR Certification"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="contracts-title">
+                  "Bespoke contracts"
+                <ul aria-labelledby="contracts-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/services/consultancy">
+                      "Consultancy services"
+          <div class="_menu_1qe8z_221 _communitiesMenu_1qe8z_357">
+            <button aria-expanded="false" aria-haspopup="true" class="_menuTitle_1qe8z_228" id="communities-title" type="button">
+              "Support us"
+            <ul aria-labelledby="communities-title" class="_menuList_1qe8z_268">
+              <li class="_group_1qe8z_278 _supportMenu_1qe8z_382">
+                <h3 class="_groupTitle_1qe8z_287" id="membership-title">
+                  "Support us"
+                <div class="_groupList_1qe8z_383">
+                  <a class="_memberMenuItem_1qe8z_388" href="/membership">
+                    <span class="_memberMenuText_1qe8z_421">
+                      "Membership"
+                  <a class="_memberMenuItem_1qe8z_388" href="/sponsorship">
+                    <span class="_memberMenuText_1qe8z_421">
+                      "Sponsorship"
+                  <a class="_memberMenuItem_1qe8z_388" href="/governance/research">
+                    <span class="_memberMenuText_1qe8z_421">
+                      "Research partnership"
+          <div class="_menu_1qe8z_221 _aboutMenu_1qe8z_426">
+            <button aria-expanded="false" aria-haspopup="true" class="_menuTitle_1qe8z_228" id="about-title" type="button">
+              "About"
+            <ul aria-labelledby="about-title" class="_menuList_1qe8z_268">
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="about-us-title">
+                  "About"
+                <ul aria-labelledby="about-us-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about">
+                      "About us"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about#mission">
+                      "Our mission"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about#team">
+                      "Team"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="//blog.core.ac.uk">
+                      "Blog"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/faq">
+                      "FAQs"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about#contact">
+                      "Contact us"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="community-title">
+                  "Community governance"
+                <ul aria-labelledby="community-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance">
+                      "Governance"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance/advisory">
+                      "Advisory Board"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance/supporters">
+                      "Board of supporters"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/governance/research">
+                      "Research network"
+              <li class="_group_1qe8z_278">
+                <h3 class="_groupTitle_1qe8z_287" id="innovations-title">
+                  "Innovations"
+                <ul aria-labelledby="innovations-title" class="_groupList_1qe8z_383">
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/about/research-outputs">
+                      "Our research"
+                  <li class="_item_1qe8z_183">
+                    <a class="_itemLink_1qe8z_300" href="/innovations/labs">
+                      "Labs"
+      <main class="styles_main">
+        <div>
+          <div class="styles_container">
+            <unit DU-03>
+              <button type="button">
+              "Filters"
+            <ul class="styles_bar">
+          <div class="styles_container styles_layout styles_search">
+            <div class="styles_main">
+              <div class="styles_header">
+                <p>
+                  "1,956,781"
+                  <!--" "-->
+                  " research outputs found"
+                <div class="styles_action-buttons">
+                  <div>
+                    <unit DU-03>
+                      <button type="button">
+                      <svg height="24" role="img" width="24">
+                      <use href="/static/search/icons.svg#download">
+                  <div>
+                    <unit DU-03>
+                      <button type="button">
+                      <svg height="24" role="img" width="24">
+                      <use href="/static/search/icons.svg#share-variant">
+                <span class="styles_solid">
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-19211324" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/19211324/?t=fafad9968b7cd268c5fd64342bf88a26-19211324&search=q=climate">
+                      "Climate change 2015: growing risks, critical choices"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-19211324-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-19211324-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Climate Council)&t=fafad9968b7cd268c5fd64342bf88a26-19211324">
+                            <span itemprop="name">
+                              "Climate Council"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-19211324-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-19211324-venue-title">
+                      "Climate Council"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-19211324-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-19211324-publication-date-title" itemprop="datePublished">
+                      "2015"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-19211324-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-19211324-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a href="<stack>/download/30671329.pdf">
+                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30671329/large">
+                    "Full text link"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=882 sha256=ee8adc8e507f9fc7 "This latest Climate Council report provides an u"...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19211324">
+                      <span itemprop="name">
+                      "Analysis and Policy Observatory (APO)"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles-container-recommended-2a9gS styles_search-results" id="work-search-output-62704171" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <div class="styles-text-upper-header-3Z0Zx">
+                  "Recommended from our members"
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/62704171/?t=fafad9968b7cd268c5fd64342bf88a26-62704171&search=q=climate">
+                      "Climate and Airborne Pollutants"
+                  <div class="group-group-2Ka5T">
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-62704171-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-62704171-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Climate Change Science Program (U.S.))&t=fafad9968b7cd268c5fd64342bf88a26-62704171">
+                            <span itemprop="name">
+                              "Climate Change Science Program (U.S.)"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-62704171-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-62704171-venue-title">
+                      "Climate Change Science Program (U.S.)"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-62704171-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-62704171-publication-date-title" itemprop="datePublished">
+                      "2008"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-62704171-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-62704171-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a href="<stack>/download/216240794.pdf">
+                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/216240794/large">
+                    "Full text link"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    "Pamphlet describing climate projections based on emission scenarios for long-lived and short-lived radiatively active gases and aerosols"
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/2313?t=fafad9968b7cd268c5fd64342bf88a26-62704171">
+                      <span itemprop="name">
+                      "UNT (University of North Texas) Digital Library"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-19212910" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/19212910/?t=fafad9968b7cd268c5fd64342bf88a26-19212910&search=q=climate">
+                      "Thirsty country: climate change and drought in Australia"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-19212910-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-19212910-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Climate Council)&t=fafad9968b7cd268c5fd64342bf88a26-19212910">
+                            <span itemprop="name">
+                              "Climate Council"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-19212910-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-19212910-venue-title">
+                      "Climate Council"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-19212910-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-19212910-publication-date-title" itemprop="datePublished">
+                      "2015"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-19212910-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-19212910-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a href="<stack>/download/30672389.pdf">
+                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30672389/large">
+                    "Full text link"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=1172 sha256=1a0c29a91b8bc934 "This report argues that climate change is likely"...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19212910">
+                      <span itemprop="name">
+                      "Analysis and Policy Observatory (APO)"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-18872441" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/18872441/?t=fafad9968b7cd268c5fd64342bf88a26-18872441&search=q=climate">
+                      "Midwestern Regional Climate Center"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-18872441-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-18872441-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Midwestern Regional Climate Center)&t=fafad9968b7cd268c5fd64342bf88a26-18872441">
+                            <span itemprop="name">
+                              "Midwestern Regional Climate Center"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-18872441-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-18872441-venue-title">
+                      "Midwestern Regional Climate Center"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-18872441-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-18872441-publication-date-title" itemprop="datePublished">
+                      "01/01/2001"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-18872441-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-18872441-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a href="<stack>/download/158316893.pdf">
+                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/158316893/large">
+                    "Full text link"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=709 sha256=a261557a0adc1ebc "Made available in DSpace on 2016-11-14T22:36:27Z"...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/198?t=fafad9968b7cd268c5fd64342bf88a26-18872441">
+                      <span itemprop="name">
+                      "Illinois Digital Environment for Access to Learning and Scholarship Repository"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-17489114" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/17489114/?t=fafad9968b7cd268c5fd64342bf88a26-17489114&search=q=climate">
+                      "Seasonal Climate Forecasts and Risk Management Among Georgia Farmers"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-17489114-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-17489114-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Hoogenhoom, G.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Hoogenhoom  G."
+                        <li aria-setsize="14" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Broad, K.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Broad  K."
+                        <li aria-setsize="14" class="expandable-list-show-more-2ndlc">
+                          <unit DU-03>
+                            <button title="Show more">
+                            "+"
+                            <!--" "-->
+                            "12"
+                            <!--" "-->
+                            " more"
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Breuer, N.E)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Breuer  N.E"
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Paz, J.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Paz  J."
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Ingram, K.T)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Ingram  K.T"
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Roncoli, C.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Roncoli  C."
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Ingram, K.T.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Ingram  K.T."
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Crane, T.A)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Crane  T.A"
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Breuer, N.E.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Breuer  N.E."
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Crane, T.A.)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Crane  T.A."
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Broad, K)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Broad  K"
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Roncoli, C)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Roncoli  C"
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Hoogenhoom, G)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Hoogenhoom  G"
+                        <li aria-setsize="14" class="expandable-list-hide-2DCLG" itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Paz, J)&t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                            <span itemprop="name">
+                              "Paz  J"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-17489114-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-17489114-venue-title">
+                      "Southeast Climate Consortium"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-17489114-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-17489114-publication-date-title" itemprop="datePublished">
+                      "01/01/2008"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-17489114-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-17489114-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a href="<stack>/download/29255347.pdf">
+                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/29255347/large">
+                    "Full text link"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=1548 sha256=eb4e678488e58074 "Recent increases in the scientific robustness of"...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/679?t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                      <span itemprop="name">
+                      "Wageningen University & Research Publications"
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/14567?t=fafad9968b7cd268c5fd64342bf88a26-17489114">
+                      <span itemprop="name">
+                      "University of Miami: Scholarship@Miami"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-linked-1RAey styles_search-results" id="work-search-output-19213079" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/19213079/?t=fafad9968b7cd268c5fd64342bf88a26-19213079&search=q=climate">
+                      "Going for zero: state decarbonisation strategies for prosperity in a zero-emission world"
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-19213079-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-19213079-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Climate Institute)&t=fafad9968b7cd268c5fd64342bf88a26-19213079">
+                            <span itemprop="name">
+                              "Climate Institute"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-19213079-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-19213079-venue-title">
+                      "Climate Institute"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-19213079-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-19213079-publication-date-title" itemprop="datePublished">
+                      "2015"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-19213079-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-19213079-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a href="<stack>/download/30672404.pdf">
+                    <img alt="" itemprop="image" loading="lazy" src="<stack>/image/30672404/large">
+                    "Full text link"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=2153 sha256=2149212b3a9f60d8 "This paper explains why states should have a dec"...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/713?t=fafad9968b7cd268c5fd64342bf88a26-19213079">
+                      <span itemprop="name">
+                      "Analysis and Policy Observatory (APO)"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-153927213" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <div class="styles-text-upper-header-3Z0Zx">
+                  "Recommended from our members"
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/153927213/?t=fafad9968b7cd268c5fd64342bf88a26-153927213&search=q=climate">
+                      "Sixth Oregon climate assessment"
+                  <div class="group-group-2Ka5T">
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-153927213-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-153927213-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-153927213">
+                            <span itemprop="name">
+                              "Fleishman  Erica"
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-153927213">
+                            <span itemprop="name">
+                              "Oregon Climate Change Research Institute"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-153927213-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-153927213-venue-title">
+                      "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-153927213-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-153927213-publication-date-title" itemprop="datePublished">
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-153927213-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-153927213-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/153927213/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-153927213">
+                      <span itemprop="name">
+                      "ScholarsArchive@OSU"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-385302858" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <div class="styles-text-upper-header-3Z0Zx">
+                  "Recommended from our members"
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/385302858/?t=fafad9968b7cd268c5fd64342bf88a26-385302858&search=q=climate">
+                      "Sixth Oregon climate assessment"
+                  <div class="group-group-2Ka5T">
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-385302858-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-385302858-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-385302858">
+                            <span itemprop="name">
+                              "Fleishman  Erica"
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-385302858">
+                            <span itemprop="name">
+                              "Oregon Climate Change Research Institute"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-385302858-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-385302858-venue-title">
+                      "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-385302858-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-385302858-publication-date-title" itemprop="datePublished">
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-385302858-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-385302858-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/385302858/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-385302858">
+                      <span itemprop="name">
+                      "ScholarsArchive@OSU"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-366588237" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <div class="styles-text-upper-header-3Z0Zx">
+                  "Recommended from our members"
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/366588237/?t=fafad9968b7cd268c5fd64342bf88a26-366588237&search=q=climate">
+                      "Sixth Oregon climate assessment"
+                  <div class="group-group-2Ka5T">
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-366588237-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-366588237-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-366588237">
+                            <span itemprop="name">
+                              "Fleishman  Erica"
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-366588237">
+                            <span itemprop="name">
+                              "Oregon Climate Change Research Institute"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-366588237-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-366588237-venue-title">
+                      "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-366588237-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-366588237-publication-date-title" itemprop="datePublished">
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-366588237-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-366588237-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/366588237/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=676 sha256=310e7dfb2179e765 "Consistent with its charge under Oregon House Bi"...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-366588237">
+                      <span itemprop="name">
+                      "ScholarsArchive@OSU"
+              <div class="card-container-11P0y card-outlined-1ScI1 styles-container-2Sli1 styles-full-text-missing-itR-a styles-container-recommended-2a9gS styles_search-results" id="work-search-output-164917271" itemscope="" itemtype="https://schema.org/ScholarlyArticle">
+                <div class="styles-text-upper-header-3Z0Zx">
+                  "Recommended from our members"
+                <header class="styles-header-13tcI">
+                  <h3 class="styles-title-1k6Ib" itemprop="name">
+                    <unit DU-05>
+                      <a href="<stack>/works/164917271/?t=fafad9968b7cd268c5fd64342bf88a26-164917271&search=q=climate">
+                      "Seventh Oregon climate assessment"
+                  <div class="group-group-2Ka5T">
+                <dl class="metadata-list-list-3uNb8 styles-metadata-list-34iT8">
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-164917271-author-title">
+                      "Author"
+                    <dd aria-labelledby="search-output-164917271-author-title">
+                      <ol aria-label="Author" class="expandable-list-list-2znM0">
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Fleishman, Erica)&t=fafad9968b7cd268c5fd64342bf88a26-164917271">
+                            <span itemprop="name">
+                              "Fleishman  Erica"
+                        <li itemprop="author" itemscope="" itemtype="https://schema.org/Person">
+                          <a class="styles-link-ezM5z" href="/search?q=author:(Oregon Climate Change Research Institute)&t=fafad9968b7cd268c5fd64342bf88a26-164917271">
+                            <span itemprop="name">
+                              "Oregon Climate Change Research Institute"
+                  <div class="metadata-list-group-1lOSg">
+                    <dt id="search-output-164917271-venue-title">
+                      "Publication venue"
+                    <dd aria-labelledby="search-output-164917271-venue-title">
+                      "Corvallis, Oregon : Oregon Climate Change Research Institute, Oregon State University"
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-164917271-publication-date-title">
+                      "Publication date"
+                    <dd aria-labelledby="search-output-164917271-publication-date-title" itemprop="datePublished">
+                  <div class="metadata-list-group-1lOSg metadata-list-empty-1hpLJ">
+                    <dt id="search-output-164917271-field-title">
+                      "Field of study"
+                    <dd aria-labelledby="search-output-164917271-field-title" itemprop="about">
+                <figure class="styles-thumbnail-1xurx">
+                  <unit DU-05>
+                    <a>
+                    <img alt="" itemprop="image" loading="lazy" src="//core.ac.uk/image/164917271/medium">
+                    "No full text"
+                <div class="styles-content-35LN7" itemprop="abstract">
+                  <span>
+                    <len=553 sha256=f491ce6ba6793398 "Consistent with its charge under Oregon House Bi"...>
+                <div class="styles-footnote-2WLsl">
+                  <div class="styles-data-provider-DvgWY" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                    <unit DU-05>
+                      <a href="/data-providers/197?t=fafad9968b7cd268c5fd64342bf88a26-164917271">
+                      <span itemprop="name">
+                      "ScholarsArchive@OSU"
+              <ul class="styles_pagination">
+                <li>
+                  <unit DU-03>
+                    <button disabled="">
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-left">
+                <li>
+                  <unit DU-03>
+                    <button>
+                    "1"
+                <li>
+                  <unit DU-03>
+                    <button>
+                    "2"
+                <li>
+                  <unit DU-03>
+                    <button>
+                    "3"
+                <li class="styles_pagination-dots">
+                  "…"
+                <li>
+                  <unit DU-03>
+                    <button>
+                    "last"
+                <li>
+                  <unit DU-03>
+                    <button>
+                    <svg height="24" role="img" width="24">
+                    <use href="/static/search/icons.svg#chevron-right">
+            <div class="styles_sidebar" tag="aside">
+              <unit DU-05>
+                <a href="https://core.ac.uk/data-providers/86" rel="noopener noreferrer" target="_blank">
+                "CORE membership"
+                <img alt="Open University (ORO)" src="https://api.core.ac.uk/data-providers/86/logo">
+                <p>
+                "Sustaining"
+                <!--" "-->
+                " member"
+                <p>
+                "Open University (ORO)"
+              <unit DU-05>
+                <a href="https://www.core.ac.uk" rel="noopener noreferrer" target="_blank">
+                <img alt="core" src="/static/search/_next/static/images/CoreB-ed256ea8a1c9661ee748e8203dc4296b.png">
+      <footer class="footer" id="footer">
+        <div class="footer-container">
+          <div class="footer-section-logos">
+            <div class="footer-logos">
+              <unit DU-05>
+                <a aria-label="CORE" href="https://core.ac.uk">
+                <img alt="core logo" src="/static/search/_next/static/images/coreLogo-f8a7acca7d865d50a8ae8cc3e0adc6f8.svg">
+            <p class="footer-text">
+              "CORE (COnnecting REpositories) is a not-for-profit service supported by"
+              <!--" "-->
+              " "
+              <unit DU-05>
+                <a href="https://core.ac.uk/governance/supporters#membership-list">
+                "CORE Members."
+          <menu class="footer-menu">
+            <div>
+              <h6 class="footer-menu-title">
+                "Product"
+              <ul class="footer-list">
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/services">
+                    "Services"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/membership">
+                    "Membership"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/sponsorship">
+                    "Sponsorship"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/innovations/labs">
+                    "Labs"
+            <div>
+              <h6 class="footer-menu-title">
+                "Organisation"
+              <ul class="footer-list">
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about">
+                    "About us"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about#our-mission">
+                    "Governance"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about#team">
+                    "Team"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/benefits">
+                    "Data providers"
+            <div>
+              <h6 class="footer-menu-title">
+                "Support"
+              <ul class="footer-list">
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/terms">
+                    "Terms"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/faq">
+                    "FAQs"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="https://blog.core.ac.uk/">
+                    "Blog"
+                <li class="footer-item">
+                  <unit DU-05>
+                    <a href="/about#contact">
+                    "Contact us"
+          <div class="footer-section-card">
+            <div class="footer-card">
+              <div class="footer-card-content">
+                <h6 class="footer-card-title">
+                  "Writing about CORE?"
+                <p class="footer-card-desc">
+                  "Discover our"
+                  <!--" "-->
+                  " "
+                  <unit DU-05>
+                    <a href="/about/research-outputs">
+                    "research outputs"
+                  " "
+                  <!--" "-->
+                  "and cite our work."
+              <img alt="writing" class="footer-card-img" src="/static/search/_next/static/images/writing-c272365fea7e6a3f87ca5019005847b7.svg">
+            <div class="footer-contact">
+              <span class="footer-contact-label">
+                "Follow us:"
+              <div class="footer-social">
+                <unit DU-05>
+                  <a aria-label="Twitter" href="https://twitter.com/oacore" rel="noopener noreferrer" target="_blank">
+                  <img alt="twitter" src=<len=954 sha256=49c8b453ae376852 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+                <unit DU-05>
+                  <a aria-label="LinkedIn" href="https://www.linkedin.com/company/coreoa" rel="noopener noreferrer" target="_blank">
+                  <img alt="linkedin" src=<len=1110 sha256=90029afbd3f0d599 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+                <unit DU-05>
+                  <a aria-label="GitHub" href="https://github.com/oacore" rel="noopener noreferrer" target="_blank">
+                  <img alt="github" src=<len=3654 sha256=d524b834ce31df48 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD"...>>
+        <div class="footer-bottom">
+          <unit DU-05>
+            <a href="/accessibility">
+            "Accessibility"
+          <unit DU-05>
+            <a href="/cookies">
+            "Cookies"
+          <unit DU-05>
+            <a href="/privacy">
+            "Privacy"
+  <script next-owned="__NEXT_DATA__">

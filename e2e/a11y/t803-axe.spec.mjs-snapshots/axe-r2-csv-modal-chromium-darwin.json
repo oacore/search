@@ -1,0 +1,108 @@
+{
+  "state": "r2-csv-modal",
+  "route": "/search/?q=climate",
+  "viewport": "1440x900",
+  "axe": "4.14.0",
+  "tags": ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"],
+  "duplicateRules": [
+    "duplicate-id",
+    "duplicate-id-active",
+    "duplicate-id-aria"
+  ],
+  "violations": [
+    {
+      "id": "button-name",
+      "impact": "critical",
+      "nodes": [
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "nodes": [
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "nodes": [{ "target": ["div:nth-child(1) > .footer-menu"] }]
+    },
+    {
+      "id": "html-has-lang",
+      "impact": "serious",
+      "nodes": [{ "target": ["html"] }]
+    },
+    {
+      "id": "landmark-no-duplicate-contentinfo",
+      "impact": "moderate",
+      "nodes": [{ "target": ["#footer"] }]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": "moderate",
+      "nodes": [{ "target": ["#footer"] }]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "nodes": [{ "target": ["#modal-root"] }]
+    },
+    {
+      "id": "svg-img-alt",
+      "impact": "serious",
+      "nodes": [
+        {
+          "target": [".sort_sort-box > .icon-icon[role=\"img\"][width=\"24\"]"]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(1) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(2) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(3) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(4) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(5) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(6) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [".styles-prepend > .icon-icon[role=\"img\"][width=\"24\"]"]
+        },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] }
+      ]
+    }
+  ],
+  "duplicateIds": []
+}

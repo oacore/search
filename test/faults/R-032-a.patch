@@ -1,0 +1,63 @@
+diff --git a/next.config.js b/next.config.js
+index 4ab12b1..cc0ddeb 100644
+--- a/next.config.js
++++ b/next.config.js
+@@ -266,8 +266,6 @@ const nextConfig = {
+       'modules': path.join(__dirname, 'modules'),
+       'lib': path.join(__dirname, 'lib'),
+       '@sentry/node': isServer ? '@sentry/node' : '@sentry/browser',
+-      'react': path.join(__dirname, 'node_modules', 'react'),
+-      'react-dom': path.join(__dirname, 'node_modules', 'react-dom'),
+     })
+ 
+     return config
+diff --git a/package-lock.json b/package-lock.json
+index ae731ce..7be01ef 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -6350,6 +6350,7 @@
+       "resolved": "https://registry.npmjs.org/@tippyjs/react/-/react-4.2.6.tgz",
+       "integrity": "sha512-91RicDR+H7oDSyPycI13q3b7o4O60wa2oRbjlz2fyRLmHImc4vyDwuUP8NtZaN0VARJY5hybvDYrFzhY9+Lbyw==",
+       "dependencies": {
++        "react": "18.3.1",
+         "tippy.js": "^6.3.1"
+       },
+       "peerDependencies": {
+@@ -6357,6 +6358,18 @@
+         "react-dom": ">=16.8"
+       }
+     },
++    "node_modules/@tippyjs/react/node_modules/react": {
++      "version": "18.3.1",
++      "resolved": "https://registry.npmjs.org/react/-/react-18.3.1.tgz",
++      "integrity": "sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6n5jLrGQbkb4urgPE/0Rve+1kMB1v/oWgHgm4WIcV+i7F2pTVj+2iQ==",
++      "license": "MIT",
++      "dependencies": {
++        "loose-envify": "^1.1.0"
++      },
++      "engines": {
++        "node": ">=0.10.0"
++      }
++    },
+     "node_modules/@tybys/wasm-util": {
+       "version": "0.10.4",
+       "resolved": "https://registry.npmjs.org/@tybys/wasm-util/-/wasm-util-0.10.4.tgz",
+@@ -25343,7 +25356,18 @@
+       "resolved": "https://registry.npmjs.org/@tippyjs/react/-/react-4.2.6.tgz",
+       "integrity": "sha512-91RicDR+H7oDSyPycI13q3b7o4O60wa2oRbjlz2fyRLmHImc4vyDwuUP8NtZaN0VARJY5hybvDYrFzhY9+Lbyw==",
+       "requires": {
++        "react": "18.3.1",
+         "tippy.js": "^6.3.1"
++      },
++      "dependencies": {
++        "react": {
++          "version": "18.3.1",
++          "resolved": "https://registry.npmjs.org/react/-/react-18.3.1.tgz",
++          "integrity": "sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6n5jLrGQbkb4urgPE/0Rve+1kMB1v/oWgHgm4WIcV+i7F2pTVj+2iQ==",
++          "requires": {
++            "loose-envify": "^1.1.0"
++          }
++        }
+       }
+     },
+     "@tybys/wasm-util": {

@@ -1,0 +1,1953 @@
+{
+  "schema": 1,
+  "note": "faults that ran; a patch that did not run is never recorded as killed (I-15). Lean mode (owner notes section 0): detectors only on a clone of an installed build; the package field names the run that made the record; mode full = detectors + P0 smoke subset",
+  "faults": {
+    "R-001-a": {
+      "risk": "R-001",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-605", "T-739"],
+      "redCount": 16,
+      "red": [
+        {
+          "test": "T-605 c1 @P0 SSR DOM of the 200-routes: (DOM path, class tokens, behaviour attributes) normalised = baseline",
+          "file": "http/t605-class-census.spec.mjs",
+          "assertion": "Error: search-climate SSR class census = baseline"
+        },
+        {
+          "test": "T-605 c1 @P0 hydrated DOM search-climate (cookie popup client-only, Q-051) = baseline",
+          "file": "http/t605-class-census.spec.mjs",
+          "assertion": "Error: search-climate hydrated class census = baseline"
+        },
+        {
+          "test": "T-605 c1 @P0 hydrated DOM search-zzzzqqq (cookie popup client-only, Q-051) = baseline",
+          "file": "http/t605-class-census.spec.mjs",
+          "assertion": "Error: search-zzzzqqq hydrated class census = baseline"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T22:40:56.697Z"
+    },
+    "R-001-b": {
+      "risk": "R-001",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-605", "T-739"],
+      "redCount": 16,
+      "red": [
+        {
+          "test": "T-605 c1 @P0 SSR DOM of the 200-routes: (DOM path, class tokens, behaviour attributes) normalised = baseline",
+          "file": "http/t605-class-census.spec.mjs",
+          "assertion": "Error: search-climate SSR class census = baseline"
+        },
+        {
+          "test": "T-605 c1 @P0 hydrated DOM search-climate (cookie popup client-only, Q-051) = baseline",
+          "file": "http/t605-class-census.spec.mjs",
+          "assertion": "Error: search-climate hydrated class census = baseline"
+        },
+        {
+          "test": "T-605 c1 @P0 hydrated DOM search-zzzzqqq (cookie popup client-only, Q-051) = baseline",
+          "file": "http/t605-class-census.spec.mjs",
+          "assertion": "Error: search-zzzzqqq hydrated class census = baseline"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T22:42:11.476Z"
+    },
+    "R-002-a": {
+      "risk": "R-002",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-604", "T-702"],
+      "redCount": 8,
+      "red": [
+        {
+          "test": "T-604 c1 @P0 /search/_next/data/<id>/works/1001.json with and without CS-OPS-1: application/json + pageProps",
+          "file": "http/t604-next-data.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-604 c2 @P0 __N_REDIRECT",
+          "file": "http/t604-next-data.spec.mjs",
+          "assertion": ""
+        },
+        {
+          "test": "T-604 c3 @P0 {notFound:true}",
+          "file": "http/t604-next-data.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T22:43:36.968Z"
+    },
+    "R-002-b": {
+      "risk": "R-002",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": ["T-604", "T-702"],
+      "redCount": 8,
+      "red": [
+        {
+          "test": "T-604 c1 @P0 /search/_next/data/<id>/works/1001.json with and without CS-OPS-1: application/json + pageProps",
+          "file": "http/t604-next-data.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-604 c2 @P0 __N_REDIRECT",
+          "file": "http/t604-next-data.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-604 c3 @P0 {notFound:true}",
+          "file": "http/t604-next-data.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": ".expect does not hold",
+      "at": "2026-11-06T22:44:57.028Z"
+    },
+    "R-003-a": {
+      "risk": "R-003",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-602"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-602 c2 @P0 app-owned tags in order, set per page type (Q-053)",
+          "file": "http/t602-ssr-head.spec.mjs",
+          "assertion": "Error: works-1001 SEO tag order"
+        },
+        {
+          "test": "T-602 c3 @P0 head with only the 40 §1 normalisations = baseline",
+          "file": "http/t602-ssr-head.spec.mjs",
+          "assertion": "Error: works-1001 head = baseline"
+        },
+        {
+          "test": "T-602 c4 @P0 html-validate findings on the raw HTML pinned (Q-072 nested <a>, Q-089 duplicate ids)",
+          "file": "http/t602-ssr-head.spec.mjs",
+          "assertion": "Error: works-1001 html-validate findings = baseline"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T22:46:13.888Z"
+    },
+    "R-003-b": {
+      "risk": "R-003",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-602"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-602 c2 @P0 app-owned tags in order, set per page type (Q-053)",
+          "file": "http/t602-ssr-head.spec.mjs",
+          "assertion": "Error: works-1001 SEO tag order"
+        },
+        {
+          "test": "T-602 c3 @P0 head with only the 40 §1 normalisations = baseline",
+          "file": "http/t602-ssr-head.spec.mjs",
+          "assertion": "Error: works-1001 head = baseline"
+        },
+        {
+          "test": "T-602 c4 @P0 html-validate findings on the raw HTML pinned (Q-072 nested <a>, Q-089 duplicate ids)",
+          "file": "http/t602-ssr-head.spec.mjs",
+          "assertion": "Error: works-1001 html-validate findings = baseline"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T22:47:31.378Z"
+    },
+    "R-004-a": {
+      "risk": "R-004",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-209", "T-609"],
+      "redCount": 2,
+      "red": [
+        {
+          "test": "T-209 @P0 store isolation T-209 c1 @P0 server: a new store per call and concurrent states isolated",
+          "file": "test/unit/store/t209-store-isolation.test.js",
+          "assertion": "Error: expect(received).not.toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-609 c3 @P0 /data-providers/?q=<a> and ?q=<b> in the same mix: each SSR result list holds only its own q (R-004)",
+          "file": "http/t609-concurrency.spec.mjs",
+          "assertion": "Error: /data-providers/?q=birkbeck"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T22:48:44.704Z"
+    },
+    "R-005-a": {
+      "risk": "R-005",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-601", "T-602"],
+      "redCount": 9,
+      "red": [
+        {
+          "test": "T-601 c1 @P0 findings/02 §4.1 URLs ± slash, with queries: status, Location, marker",
+          "file": "http/t601-route-matrix.spec.mjs",
+          "assertion": ""
+        },
+        {
+          "test": "T-601 c3 @P0 500 fixtures W-410-*, W-emptydate, W-nodp, O-nofulltext",
+          "file": "http/t601-route-matrix.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-601 c5 @P0 .map 200 (S-9)",
+          "file": "http/t601-route-matrix.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T22:49:53.859Z"
+    },
+    "R-007-a": {
+      "risk": "R-007",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": [],
+      "redCount": 0,
+      "red": [],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": "build failed",
+      "at": "2026-11-06T22:50:31.447Z"
+    },
+    "R-007-b": {
+      "risk": "R-007",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": [],
+      "redCount": 0,
+      "red": [],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": "build failed",
+      "at": "2026-11-06T22:51:08.314Z"
+    },
+    "R-008-a": {
+      "risk": "R-008",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-003", "T-718", "T-739"],
+      "redCount": 18,
+      "red": [
+        {
+          "test": "T-003 @P0 built CSS T-003 c1 @P0 rules keyed by (source file, normalised selectors, at-rule chain, ordinal) via the CSS maps; 0 @media (--, 0 @extend, color-mod",
+          "file": "test/static/t003-built-css.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-003 @P0 built CSS T-003 c2 @P0 media-rule count per feature (prefers-*, hover, pointer, forced-colors) = reference; a diff passes only as an AD row",
+          "file": "test/static/t003-built-css.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-712 c2 @P1 works 1001 -> client nav to search -> Back at 767: E8 = 1 per mount (Back mounts twice, Q-100), held >= 1 s, loader before E8 resolves, remount loa",
+          "file": "journeys/t712-j10-similar.spec.mjs",
+          "assertion": "Error: pixel-exact: V12-works-loading-767-visual-darwin.png: size 767,823 x 2593,1745 (exact-rgba-v1)"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T22:52:37.540Z"
+    },
+    "R-008-b": {
+      "risk": "R-008",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-003", "T-718", "T-739"],
+      "redCount": 18,
+      "red": [
+        {
+          "test": "T-003 @P0 built CSS T-003 c1 @P0 rules keyed by (source file, normalised selectors, at-rule chain, ordinal) via the CSS maps; 0 @media (--, 0 @extend, color-mod",
+          "file": "test/static/t003-built-css.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-003 @P0 built CSS T-003 c2 @P0 media-rule count per feature (prefers-*, hover, pointer, forced-colors) = reference; a diff passes only as an AD row",
+          "file": "test/static/t003-built-css.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-712 c2 @P1 works 1001 -> client nav to search -> Back at 767: E8 = 1 per mount (Back mounts twice, Q-100), held >= 1 s, loader before E8 resolves, remount loa",
+          "file": "journeys/t712-j10-similar.spec.mjs",
+          "assertion": "Error: pixel-exact: V12-works-loading-767-visual-darwin.png: size 767,823 x 2593,1745 (exact-rgba-v1)"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T22:54:05.709Z"
+    },
+    "R-009-a": {
+      "risk": "R-009",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-003", "T-805"],
+      "redCount": 9,
+      "red": [
+        {
+          "test": "T-003 @P0 built CSS T-003 c1 @P0 rules keyed by (source file, normalised selectors, at-rule chain, ordinal) via the CSS maps; 0 @media (--, 0 @extend, color-mod",
+          "file": "test/static/t003-built-css.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-805 c4 @P1 search: @media rules of the runtime style sheets and their matches at the M widths = B0",
+          "file": "visual/t805-computed-styles.spec.mjs",
+          "assertion": "Error: t805-c4-search.json differs from the baseline e2e/visual/t805-computed-styles.spec.mjs-snapshots/t805-c4-search-visual-darwin.json:"
+        },
+        {
+          "test": "T-805 c4 @P1 works: @media rules of the runtime style sheets and their matches at the M widths = B0",
+          "file": "visual/t805-computed-styles.spec.mjs",
+          "assertion": "Error: t805-c4-works.json differs from the baseline e2e/visual/t805-computed-styles.spec.mjs-snapshots/t805-c4-works-visual-darwin.json:"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:00:49.691Z"
+    },
+    "R-009-b": {
+      "risk": "R-009",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-003", "T-805"],
+      "redCount": 9,
+      "red": [
+        {
+          "test": "T-003 @P0 built CSS T-003 c1 @P0 rules keyed by (source file, normalised selectors, at-rule chain, ordinal) via the CSS maps; 0 @media (--, 0 @extend, color-mod",
+          "file": "test/static/t003-built-css.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-805 c4 @P1 search: @media rules of the runtime style sheets and their matches at the M widths = B0",
+          "file": "visual/t805-computed-styles.spec.mjs",
+          "assertion": "Error: t805-c4-search.json differs from the baseline e2e/visual/t805-computed-styles.spec.mjs-snapshots/t805-c4-search-visual-darwin.json:"
+        },
+        {
+          "test": "T-805 c4 @P1 works: @media rules of the runtime style sheets and their matches at the M widths = B0",
+          "file": "visual/t805-computed-styles.spec.mjs",
+          "assertion": "Error: t805-c4-works.json differs from the baseline e2e/visual/t805-computed-styles.spec.mjs-snapshots/t805-c4-works-visual-darwin.json:"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:07:31.108Z"
+    },
+    "R-011-a": {
+      "risk": "R-011",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-203", "T-704"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-203 @P0 reactivity contract T-203 c1 @P0 observable, computed, action per field and method equals the frozen table",
+          "file": "test/unit/store/t203-reactivity.test.jsx",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-704 @P0 J21 facet search field filters the values on the client, no request",
+          "file": "journeys/t704-j2-filter-back.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-704 @P0 J21 facet search field after a filter lists the counts of the pill as it was opened (stale alias)",
+          "file": "journeys/t704-j2-filter-back.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:09:04.771Z"
+    },
+    "R-011-b": {
+      "risk": "R-011",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-203"],
+      "redCount": 1,
+      "red": [
+        {
+          "test": "T-203 @P0 reactivity contract T-203 c1 @P0 observable, computed, action per field and method equals the frozen table",
+          "file": "test/unit/store/t203-reactivity.test.jsx",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:10:26.488Z"
+    },
+    "R-012-a": {
+      "risk": "R-012",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-705", "T-801"],
+      "redCount": 10,
+      "red": [
+        {
+          "test": "T-705 @P0 J3 year facet on a fixed clock: quick ranges, Histoslider drag, Since 2016 replaces the range",
+          "file": "journeys/t705-j3-year.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-705 @P0 J21 year selects at 767 px: from 2010, then to 2015 (the upper bound becomes 20150)",
+          "file": "journeys/t705-j3-year.spec.mjs",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-801 c1 @P1 V33 facet boxes 1440 chromium",
+          "file": "visual/t801-p1-states.spec.mjs",
+          "assertion": "Error: pixel-exact differences"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:15:30.344Z"
+    },
+    "R-013-a": {
+      "risk": "R-013",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-406", "T-701"],
+      "redCount": 15,
+      "red": [
+        {
+          "test": "T-406 @P0 provider pagination T-406 c1 @P0 hrefs at offset 0 of 100 (Q-044)",
+          "file": "test/unit/templates/data-provider/t406-pagination.test.jsx",
+          "assertion": "Error: unexpected console output (not in console-allow/react-18.3.json):"
+        },
+        {
+          "test": "T-406 @P0 provider pagination T-406 c1 @P0 total 95 at offset 90: Last and Next stop at 90 and the stats read 91-100 of 95 (Q-044)",
+          "file": "test/unit/templates/data-provider/t406-pagination.test.jsx",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-406 @P0 provider pagination T-406 c2 @P0 one <a> per control, four in a row, no nested anchor",
+          "file": "test/unit/templates/data-provider/t406-pagination.test.jsx",
+          "assertion": "Error: expect(received).toHaveLength(expected)"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:17:54.968Z"
+    },
+    "R-013-b": {
+      "risk": "R-013",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-407", "T-701", "T-714"],
+      "redCount": 15,
+      "red": [
+        {
+          "test": "T-407 @P0 providers result card T-407 c1 @P0 anchor structure: icon, title link, webpage link, country",
+          "file": "test/unit/templates/data-providers/t407-result-card.test.jsx",
+          "assertion": "TestingLibraryElementError: Found multiple elements with the role \"link\" and name \"Open Research Online (Open University)\""
+        },
+        {
+          "test": "T-407 @P0 providers result card T-407 c2 @P0 click on the title -> client navigation to /data-providers/<id>",
+          "file": "test/unit/templates/data-providers/t407-result-card.test.jsx",
+          "assertion": "TestingLibraryElementError: Found multiple elements with the role \"link\" and name \"Open Research Online (Open University)\""
+        },
+        {
+          "test": "T-701 @P0 @engines data-providers UTC absent: no pageerror, console.error or window error outside the pinned tuples and the T-741 pins",
+          "file": "journeys/t701-console-hydration.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:19:46.177Z"
+    },
+    "R-015-a": {
+      "risk": "R-015",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": [],
+      "redCount": 0,
+      "red": [],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": "build failed",
+      "at": "2026-11-06T23:20:37.698Z"
+    },
+    "R-015-b": {
+      "risk": "R-015",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-008", "T-016", "T-013"],
+      "redCount": 6,
+      "red": [
+        {
+          "test": "T-008 @P0 install T-008 c1 @P0 npm ci accepts the lock offline with the Dockerfile flags, no fallback",
+          "file": "test/static/t008-install.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-008 @P0 install T-008 c2 @P0 strict-mode npm ls --all problems are within the 02 allow-list (lock)",
+          "file": "test/static/t008-install.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-008 @P0 install T-008 c2 @P0 the installed tree has the same strict-mode problem set",
+          "file": "test/static/t008-install.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:22:11.634Z"
+    },
+    "R-016-a": {
+      "risk": "R-016",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": [],
+      "redCount": 0,
+      "red": [],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": "build failed",
+      "at": "2026-11-06T23:22:54.287Z"
+    },
+    "R-018-a": {
+      "risk": "R-018",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-302", "T-722"],
+      "redCount": 6,
+      "red": [
+        {
+          "test": "T-302 @P0 useSyncUrlParamsWithStore T-302 c1 @P0 the first sync replaces with the sorted params, shallow",
+          "file": "test/unit/hooks/t302-sync-url-params.test.jsx",
+          "assertion": "Error: expect(jest.fn()).not.toHaveBeenCalled()"
+        },
+        {
+          "test": "T-722 c1 @P0 R5: type a query (shallow push), Back and Forward restore the query; Q-080",
+          "file": "journeys/t722-providers-history.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-722 c1 @P0 R5: Load more writes size=20, keeps the scroll, adds one entry",
+          "file": "journeys/t722-providers-history.spec.mjs",
+          "assertion": "Error: expect(received).toMatchObject(expected)"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:25:30.353Z"
+    },
+    "R-018-b": {
+      "risk": "R-018",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-302", "T-722"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-302 @P0 useSyncUrlParamsWithStore T-302 c1 @P0 routeChangeComplete copies the differing keys into the store (size becomes a number)",
+          "file": "test/unit/hooks/t302-sync-url-params.test.jsx",
+          "assertion": "TypeError: expect(received).toHaveLength(expected)"
+        },
+        {
+          "test": "T-302 @P0 useSyncUrlParamsWithStore T-302 c2 @P0 Q-048.U1 Back to a URL without q keeps the old q and the next sync pushes it again",
+          "file": "test/unit/hooks/t302-sync-url-params.test.jsx",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-722 c1 @P0 R5: type a query (shallow push), Back and Forward restore the query; Q-080",
+          "file": "journeys/t722-providers-history.spec.mjs",
+          "assertion": "Error: expect(locator).toHaveText(expected) failed"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:28:55.952Z"
+    },
+    "R-019-a": {
+      "risk": "R-019",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-204", "T-421", "T-706"],
+      "redCount": 4,
+      "red": [
+        {
+          "test": "T-204 @P0 Search store T-204 @P0 setSortOptions marks the chosen option, setActiveSortOption pushes it",
+          "file": "test/unit/store/t204-search.test.jsx",
+          "assertion": "Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)"
+        },
+        {
+          "test": "T-421 @P1 URL state from a non-default state search page T-421 c2 @P1 sort and \"Clear all filters\" keep every other router query key, page goes to 1",
+          "file": "test/unit/templates/search/t421-url-state.test.jsx",
+          "assertion": "Error: expect(received).toStrictEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-706 @P0 J4 sort: recent pushes sort=recent and page 1, the first result changes",
+          "file": "journeys/t706-j4-pagination-sort.spec.mjs",
+          "assertion": "Error: expect(page).toHaveURL(expected) failed"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:31:57.003Z"
+    },
+    "R-019-b": {
+      "risk": "R-019",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-202", "T-421", "T-704"],
+      "redCount": 6,
+      "red": [
+        {
+          "test": "T-202 @P0 Filters URL algebra T-202 c4 @P0 pathname undefined is pushed as it is",
+          "file": "test/unit/store/t202-filters-url-algebra.test.jsx",
+          "assertion": "Error: expect(received).toBeUndefined()"
+        },
+        {
+          "test": "T-421 @P1 URL state from a non-default state search page T-421 c2 @P1 sort and \"Clear all filters\" keep every other router query key, page goes to 1",
+          "file": "test/unit/templates/search/t421-url-state.test.jsx",
+          "assertion": "Error: expect(received).toStrictEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-704 @P0 J2 type facet: apply thesis, box stays open, Back, Forward, apply again removes it",
+          "file": "journeys/t704-j2-filter-back.spec.mjs",
+          "assertion": "Error: expect(page).toHaveURL(expected) failed"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:34:57.179Z"
+    },
+    "R-020-a": {
+      "risk": "R-020",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-010", "T-601", "T-612", "T-716", "T-731"],
+      "redCount": 10,
+      "red": [
+        {
+          "test": "T-010 @P0 routes manifest T-010 c1 @P0 (source, destination, headers) tuples = reference: prod data rewrite, /static rewrite, CSP = the T-116 string",
+          "file": "test/static/t010-routes-manifest.test.js",
+          "assertion": "Error: expect(received).toHaveLength(expected)"
+        },
+        {
+          "test": "T-010 @P0 routes manifest T-010 c2 @P0 the rewrite Next injects from 15 is whitelisted (only that one, only from 15); none today",
+          "file": "test/static/t010-routes-manifest.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-601 c1 @P0 findings/02 §4.1 URLs ± slash, with queries: status, Location, marker",
+          "file": "http/t601-route-matrix.spec.mjs",
+          "assertion": ""
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:39:00.159Z"
+    },
+    "R-020-b": {
+      "risk": "R-020",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-601", "T-716"],
+      "redCount": 2,
+      "red": [
+        {
+          "test": "T-601 c1 @P0 findings/02 §4.1 URLs ± slash, with queries: status, Location, marker",
+          "file": "http/t601-route-matrix.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-716 c1 @P1 /search/ without parameters: 308 to / (Q-002)",
+          "file": "journeys/t716-j14-errors.spec.mjs",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:40:19.821Z"
+    },
+    "R-021-a": {
+      "risk": "R-021",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-005", "T-605"],
+      "redCount": 9,
+      "red": [
+        {
+          "test": "T-005 @P0 static assets T-005 c2 @P0 next-images: 9 file URLs and 5 data URIs over the 14 import sites",
+          "file": "test/static/t005-static-assets.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-605 c1 @P0 SSR DOM of the 200-routes: (DOM path, class tokens, behaviour attributes) normalised = baseline",
+          "file": "http/t605-class-census.spec.mjs",
+          "assertion": "Error: search-climate SSR class census = baseline"
+        },
+        {
+          "test": "T-605 c1 @P0 hydrated DOM search-climate (cookie popup client-only, Q-051) = baseline",
+          "file": "http/t605-class-census.spec.mjs",
+          "assertion": "Error: search-climate hydrated class census = baseline"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:41:27.467Z"
+    },
+    "R-021-b": {
+      "risk": "R-021",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-005"],
+      "redCount": 1,
+      "red": [
+        {
+          "test": "T-005 @P0 static assets T-005 c4 @P0 public/images/* = the Dockerfile copy of public/static/images",
+          "file": "test/static/t005-static-assets.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:42:58.922Z"
+    },
+    "R-022-a": {
+      "risk": "R-022",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": [],
+      "redCount": 0,
+      "red": [],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": ".expect does not hold",
+      "at": "2026-11-06T23:48:48.715Z"
+    },
+    "R-022-b": {
+      "risk": "R-022",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-418", "T-006", "T-005", "T-721", "T-801"],
+      "redCount": 22,
+      "red": [
+        {
+          "test": "T-418 @P0 icon ids T-418 @P0 every app and design icon id is a <symbol> of the served production sprite /static/search/icons.svg",
+          "file": "test/static/t418-icon-ids.test.js",
+          "assertion": "Error: ENOENT: no such file or directory, open '<artifacts>/builds/48f7a7c8d9eafeae-lnR-022-b/public/icons.svg'"
+        },
+        {
+          "test": "T-006 @P0 design runtime config T-006 @P0 iconsPublicPath is /static/search/icons.svg in the built app",
+          "file": "test/static/t006-design-config.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-005 @P0 static assets T-005 c1 @P0 prod sprite: 48 symbols, duplicate ids office-building, account, open-in-new (Q-067), byte hash = reference",
+          "file": "test/static/t005-static-assets.test.js",
+          "assertion": "Error: ENOENT: no such file or directory, open '<artifacts>/builds/48f7a7c8d9eafeae-lnR-022-b/public/icons.svg'"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:49:43.273Z"
+    },
+    "R-023-a": {
+      "risk": "R-023",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-003", "T-805"],
+      "redCount": 9,
+      "red": [
+        {
+          "test": "T-003 @P0 built CSS T-003 c1 @P0 rules keyed by (source file, normalised selectors, at-rule chain, ordinal) via the CSS maps; 0 @media (--, 0 @extend, color-mod",
+          "file": "test/static/t003-built-css.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-805 c1 @P1 @engines V9 1440: computed styles of every element (40 §1 list) = B0",
+          "file": "visual/t805-computed-styles.spec.mjs",
+          "assertion": "Error: t805-c1-V9-1440.json differs from the baseline e2e/visual/t805-computed-styles.spec.mjs-snapshots/t805-c1-V9-1440-visual-darwin.json:"
+        },
+        {
+          "test": "T-805 c1 @P1 @engines V9 375: computed styles of every element (40 §1 list) = B0",
+          "file": "visual/t805-computed-styles.spec.mjs",
+          "assertion": "Error: t805-c1-V9-375.json differs from the baseline e2e/visual/t805-computed-styles.spec.mjs-snapshots/t805-c1-V9-375-visual-darwin.json:"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:51:30.465Z"
+    },
+    "R-023-b": {
+      "risk": "R-023",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-003", "T-805"],
+      "redCount": 9,
+      "red": [
+        {
+          "test": "T-003 @P0 built CSS T-003 c1 @P0 rules keyed by (source file, normalised selectors, at-rule chain, ordinal) via the CSS maps; 0 @media (--, 0 @extend, color-mod",
+          "file": "test/static/t003-built-css.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-805 c4 @P1 search: @media rules of the runtime style sheets and their matches at the M widths = B0",
+          "file": "visual/t805-computed-styles.spec.mjs",
+          "assertion": "Error: t805-c4-search.json differs from the baseline e2e/visual/t805-computed-styles.spec.mjs-snapshots/t805-c4-search-visual-darwin.json:"
+        },
+        {
+          "test": "T-805 c4 @P1 works: @media rules of the runtime style sheets and their matches at the M widths = B0",
+          "file": "visual/t805-computed-styles.spec.mjs",
+          "assertion": "Error: t805-c4-works.json differs from the baseline e2e/visual/t805-computed-styles.spec.mjs-snapshots/t805-c4-works-visual-darwin.json:"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:53:49.914Z"
+    },
+    "R-024-a": {
+      "risk": "R-024",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-003", "T-801"],
+      "redCount": 9,
+      "red": [
+        {
+          "test": "T-003 @P0 built CSS T-003 c1 @P0 rules keyed by (source file, normalised selectors, at-rule chain, ordinal) via the CSS maps; 0 @media (--, 0 @extend, color-mod",
+          "file": "test/static/t003-built-css.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-801 c1 @P0 V14 providers suggestions 1920",
+          "file": "visual/t801-content.spec.mjs",
+          "assertion": "Error: pixel-exact differences"
+        },
+        {
+          "test": "T-801 c1 @P0 @engines V14 providers suggestions 1440",
+          "file": "visual/t801-content.spec.mjs",
+          "assertion": "Error: pixel-exact differences"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:59:06.067Z"
+    },
+    "R-025-a": {
+      "risk": "R-025",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": ["T-016"],
+      "redCount": 4,
+      "red": [
+        {
+          "test": "T-016 @P0 vendored design T-016 c2 @P0 the 108 emitted design modules equal their files (modulo the minifier), no core-js import added",
+          "file": "test/static/t016-design-verbatim.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-016 @P0 vendored design T-016 c2 @P0 a tampered chunk is flagged: one changed directive, one changed source (negative control)",
+          "file": "test/static/t016-design-verbatim.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-016 @P0 vendored design T-016 c3 @P0 verify-design-verbatim: the installed design equals the 5.0.74 tarball except lib/config.js and the two files vendor/CHAN",
+          "file": "test/static/t016-design-verbatim.test.js",
+          "assertion": "Error: <artifacts>/builds/ccc53f513f12dc8d-lnR-025-a: {"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": ".expect does not hold",
+      "at": "2026-11-07T00:02:38.973Z"
+    },
+    "R-026-a": {
+      "risk": "R-026",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-116", "T-603"],
+      "redCount": 6,
+      "red": [
+        {
+          "test": "T-116 @P0 config modules c2 csp.config.js T-116 c2 @P0 NODE_ENV=production: the production policy, exactly",
+          "file": "test/unit/config/t116-config-modules.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-116 @P0 config modules c2 csp.config.js T-116 c2 @P0 NODE_ENV=development: the development policy, exactly",
+          "file": "test/unit/config/t116-config-modules.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-116 @P0 config modules c2 csp.config.js T-116 c2 @P0 the development policy is spelled out literally (script-src, script-src-elem, connect-src)",
+          "file": "test/unit/config/t116-config-modules.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:04:42.930Z"
+    },
+    "R-026-b": {
+      "risk": "R-026",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-116", "T-603"],
+      "redCount": 5,
+      "red": [
+        {
+          "test": "T-116 @P0 config modules c2 csp.config.js T-116 c2 @P0 NODE_ENV=production: the production policy, exactly",
+          "file": "test/unit/config/t116-config-modules.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-116 @P0 config modules c2 csp.config.js T-116 c2 @P0 NODE_ENV=development: the development policy, exactly",
+          "file": "test/unit/config/t116-config-modules.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-116 @P0 config modules c2 csp.config.js T-116 c2 @P0 the development policy is spelled out literally (script-src, script-src-elem, connect-src)",
+          "file": "test/unit/config/t116-config-modules.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:06:46.085Z"
+    },
+    "R-028-a": {
+      "risk": "R-028",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-101", "T-205", "T-702"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-101 @P0 api/index.js request builder c1 url, method, headers, body T-101 c1 @P0 a string body is sent as is, with the fetch default text/plain;charset=UTF-8 (",
+          "file": "test/unit/api/t101-request-builder.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-205 @P0 Claim store T-205 c2 @P0 the body is the raw JSON string sent as text/plain (Q-019)",
+          "file": "test/unit/store/t205-claim.test.jsx",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-702 c9 @P0 type a URL on /data-providers/: E16 per settled value, string body text/plain (Q-019)",
+          "file": "journeys/t702-navigation-network.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:08:37.504Z"
+    },
+    "R-028-b": {
+      "risk": "R-028",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-504", "T-102", "T-115", "T-610"],
+      "redCount": 19,
+      "red": [
+        {
+          "test": "T-504 @P0 /data-providers/[id] getServerSideProps T-504 c2 @P0 Q-035 the route id is coerced against the map, but sent raw T-504 c2 @P0 /data-providers/0x56: +\"",
+          "file": "test/pages/data-providers/t504-gssp.test.js",
+          "assertion": "TypeError: result.props.error.data.text is not a function"
+        },
+        {
+          "test": "T-504 @P0 /data-providers/[id] getServerSideProps T-504 c5 @P0 E13 error serialised T-504 c5 @P0 a non-JSON error body is a Blob, which serialises to {}",
+          "file": "test/pages/data-providers/t504-gssp.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-102 @P0 api/index.js responses and errors c1 bodies and errors T-102 c1 @P0 application/vnd.api+json resolves a Blob, not parsed JSON (Q-017)",
+          "file": "test/unit/api/t102-response-error.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:10:27.699Z"
+    },
+    "R-029-a": {
+      "risk": "R-029",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-702", "T-712"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-702 c9 @P0 client nav output A -> B: _next/data x1, E8 x0 (Q-055)",
+          "file": "journeys/t702-navigation-network.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-712 c1 @P1 Q-055 client nav outputs 2001 -> 2006: _next/data only, no E8, 2001's similar works stay on 2006",
+          "file": "journeys/t712-j10-similar.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-712 c1 @P1 Q-055 client nav works 1001 -> 1007: _next/data only, no E8, 1001's similar works stay on 1007",
+          "file": "journeys/t712-j10-similar.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:14:38.090Z"
+    },
+    "R-030-a": {
+      "risk": "R-030",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-403"],
+      "redCount": 2,
+      "red": [
+        {
+          "test": "T-403 @P0 filters bar T-403 c3 @P0 exact push: a toggle pushes { pathname: undefined, query: {...Router.query, q, page: 1} } once",
+          "file": "test/unit/modules/filters/t403-filters-bar.test.jsx",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-403 @P0 filters bar T-403 c3 @P0 exact push: a checked value is removed from q again, and the highlight goes",
+          "file": "test/unit/modules/filters/t403-filters-bar.test.jsx",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:16:05.099Z"
+    },
+    "R-031-a": {
+      "risk": "R-031",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-108", "T-801"],
+      "redCount": 10,
+      "red": [
+        {
+          "test": "T-108 @P0 locale, time zone and ICU c5 getCountryName through the rendered providers list T-108 c5 @P0 TR is Turkey (vendored 6.8.0 data, not Türkiye); an array",
+          "file": "test/unit/utils/t108-locale-tz-icu.test.jsx",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-108 @P0 locale, time zone and ICU c5 getCountryName through the rendered providers list T-108 c5 @P0 the code is upper-cased; null, a missing location and an ",
+          "file": "test/unit/utils/t108-locale-tz-icu.test.jsx",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-801 c1 @P0 V14 providers q with a TR provider 1920",
+          "file": "visual/t801-content.spec.mjs",
+          "assertion": "Error: expect(locator).toBeVisible() failed"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:20:36.655Z"
+    },
+    "R-032-a": {
+      "risk": "R-032",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-004", "T-701"],
+      "redCount": 9,
+      "red": [
+        {
+          "test": "T-004 @P0 bundles T-004 c1 @P0 client: one react and one react-dom copy, @sentry/browser bundled",
+          "file": "test/static/t004-bundles.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-701 @P0 @engines search-climate UTC absent: no pageerror, console.error or window error outside the pinned tuples and the T-741 pins",
+          "file": "journeys/t701-console-hydration.spec.mjs",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-701 @P0 @engines search-climate-p2-all-params UTC absent: no pageerror, console.error or window error outside the pinned tuples and the T-741 pins",
+          "file": "journeys/t701-console-hydration.spec.mjs",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:21:43.899Z"
+    },
+    "R-032-b": {
+      "risk": "R-032",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": ["T-004"],
+      "redCount": 1,
+      "red": [
+        {
+          "test": "T-004 @P0 bundles: client polyfills T-004 c6 @P0 per route, the core-js polyfill modules of its first-loaded scripts = reference (R-032 usage built-ins)",
+          "file": "test/static/detector-t004-c6-core-js.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": ".expect does not hold",
+      "at": "2026-11-07T00:24:18.329Z"
+    },
+    "R-033-a": {
+      "risk": "R-033",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-401", "T-001", "T-716"],
+      "redCount": 7,
+      "red": [
+        {
+          "test": "T-401 @P1 pages/search/index.jsx T-401 c2 @P1 queryError -> data re-render (Q-047) T-401 c2 @P1 the early return skips the hooks: the ErrorCard page has no head",
+          "file": "test/pages/search/t401-search-page.test.jsx",
+          "assertion": "Error: expect(received).toBeNull()"
+        },
+        {
+          "test": "T-401 @P1 pages/search/index.jsx T-401 c2 @P1 queryError -> data re-render (Q-047) T-401 c2 @P1 queryError -> data on the mounted instance: the hooks start, not",
+          "file": "test/pages/search/t401-search-page.test.jsx",
+          "assertion": "Error: expect(received).toBeNull()"
+        },
+        {
+          "test": "T-401 @P1 pages/search/index.jsx T-401 c2 @P1 queryError -> data re-render (Q-047) T-401 c2 @P1 the page alone, without the shell, behaves the same: nothing is ",
+          "file": "test/pages/search/t401-search-page.test.jsx",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:27:34.724Z"
+    },
+    "R-038-a": {
+      "risk": "R-038",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-412", "T-702", "T-734"],
+      "redCount": 28,
+      "red": [
+        {
+          "test": "T-412 @P1 claim card T-412 c1 @P1 findings 06 §5.2 and the claim rows 1-5, SSR vs final T-412 c1 @P1 claim row 1: provider 86 with accounts: the server markup a",
+          "file": "test/unit/templates/data-provider/t412-claim-card.test.jsx",
+          "assertion": "Error: expect(received).toHaveLength(expected)"
+        },
+        {
+          "test": "T-412 @P1 claim card T-412 c1 @P1 findings 06 §5.2 and the claim rows 1-5, SSR vs final T-412 c1 @P1 claim row 2: provider 4835 (a starting member) with no acco",
+          "file": "test/unit/templates/data-provider/t412-claim-card.test.jsx",
+          "assertion": "Error: expect(received).toHaveLength(expected)"
+        },
+        {
+          "test": "T-412 @P1 claim card T-412 c1 @P1 findings 06 §5.2 and the claim rows 1-5, SSR vs final T-412 c1 @P1 claim row 3: provider 86 with no accounts: the server marku",
+          "file": "test/unit/templates/data-provider/t412-claim-card.test.jsx",
+          "assertion": "Error: expect(received).toHaveLength(expected)"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:31:45.384Z"
+    },
+    "R-039-a": {
+      "risk": "R-039",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-408", "T-715", "T-735"],
+      "redCount": 9,
+      "red": [
+        {
+          "test": "T-408 @P1 Sort data-provider page T-408 c2 @P1 both options push sort=relevance (Q-043), id is removed from the router query, offset is kept",
+          "file": "test/unit/templates/t408-sort.test.jsx",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-408 @P1 Sort data-provider page T-408 c2 @P1 the pushed query keeps every other parameter, and offset is not reset by page: 1",
+          "file": "test/unit/templates/t408-sort.test.jsx",
+          "assertion": "Error: expect(jest.fn()).toHaveBeenLastCalledWith(...expected)"
+        },
+        {
+          "test": "T-408 @P1 Sort data-provider page T-408 c3 @P1 Q-049: any other re-render (here the claim card finding accounts) fills the menu",
+          "file": "test/unit/templates/t408-sort.test.jsx",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:35:05.546Z"
+    },
+    "R-040-a": {
+      "risk": "R-040",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": [],
+      "redCount": 0,
+      "red": [],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": "build failed",
+      "at": "2026-11-07T00:35:43.163Z"
+    },
+    "R-041-a": {
+      "risk": "R-041",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-740"],
+      "redCount": 7,
+      "red": [
+        {
+          "test": "T-740 @P0 J28 \"Essential cookies only\" removes both cookies without a path, then writes the essential one for a year; analytics stays off, also at the next load",
+          "file": "journeys/t740-j28-consent.spec.mjs",
+          "assertion": "Error: expect(locator).toHaveCount(expected) failed"
+        },
+        {
+          "test": "T-740 @P0 J28 with only the analytics cookie the popup is shown while GA runs; \"Essential cookies only\" leaves that cookie (the removal has no Path)",
+          "file": "journeys/t740-j28-consent.spec.mjs",
+          "assertion": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "test": "T-740 @P0 J28 /search/?q=climate cookie state essential: no popup, nothing is written",
+          "file": "journeys/t740-j28-consent.spec.mjs",
+          "assertion": "Error: expect(locator).toHaveCount(expected) failed"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:40:52.178Z"
+    },
+    "R-041-b": {
+      "risk": "R-041",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-305", "T-741"],
+      "redCount": 11,
+      "red": [
+        {
+          "test": "T-305 @P0 useAnalytics T-305 c1 @P0 Q-059 consent gating: initialize only with consent in production, send always",
+          "file": "test/unit/hooks/t305-analytics.test.jsx",
+          "assertion": "Error: expect(jest.fn()).not.toHaveBeenCalled()"
+        },
+        {
+          "test": "T-305 @P0 useAnalytics T-305 c2 @P0 Q-071 send({hitType: \"search\"}) is a no-op with a warning, on load and on every route change",
+          "file": "test/unit/hooks/t305-analytics.test.jsx",
+          "assertion": "Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)"
+        },
+        {
+          "test": "T-305 @P0 useAnalytics T-305 c3 @P0 Q-059 accepted in production with GA_TRACKING_CODE unset: initialize throws and the page unmounts",
+          "file": "test/unit/hooks/t305-analytics.test.jsx",
+          "assertion": "Error: expect(received).toThrow(expected)"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:43:44.750Z"
+    },
+    "R-049-a": {
+      "risk": "R-049",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-001", "T-801"],
+      "redCount": 10,
+      "red": [
+        {
+          "test": "T-001 @P0 lint parity T-001 c1 @P0 stylelint findings equal the baseline (path, rule, count)",
+          "file": "test/static/t001-lint-parity.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-001 @P0 lint parity T-001 c1 @P0 the run is a parity run: lint is red today, so parity and zero findings differ (OC-2)",
+          "file": "test/static/t001-lint-parity.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-801 c1 @P1 V21 header menus search 1920 chromium",
+          "file": "visual/t801-p1-states.spec.mjs",
+          "assertion": "Error: pixel-exact differences"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:48:25.915Z"
+    },
+    "R-051-a": {
+      "risk": "R-051",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-420", "T-707", "T-727"],
+      "redCount": 10,
+      "red": [
+        {
+          "test": "T-420 @P1 header search wiring T-420 c1 @P1 Q-057 config captured at mount, Q-012 unencoded query T-420 c1 @P1 Q-012 the work page pushes the term into the URL ",
+          "file": "test/unit/templates/t420-header-search.test.jsx",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-420 @P1 header search wiring T-420 c1 @P1 Q-057 config captured at mount, Q-012 unencoded query T-420 c1 @P1 Q-012 work page: \"C# & C++\" is pushed as \"/search",
+          "file": "test/unit/templates/t420-header-search.test.jsx",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-420 @P1 header search wiring T-420 c1 @P1 Q-057 config captured at mount, Q-012 unencoded query T-420 c1 @P1 Q-012 work page: \"a&page=5\" is pushed as \"/search",
+          "file": "test/unit/templates/t420-header-search.test.jsx",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:54:39.833Z"
+    },
+    "R-051-b": {
+      "risk": "R-051",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-707"],
+      "redCount": 1,
+      "red": [
+        {
+          "test": "T-707 @P0 J5: first result = full navigation to the absolute display URL, work page, Back",
+          "file": "journeys/t707-j5-work-back.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:55:53.665Z"
+    },
+    "R-052-a": {
+      "risk": "R-052",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-706"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-706 @P0 J4 pagination: page 2, Next and Previous push the page, the window is at the top, Back resyncs",
+          "file": "journeys/t706-j4-pagination-sort.spec.mjs",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-706 @P0 J4 pagination from a sorted list: page 2 of /search/?q=climate&sort=recent keeps sort=recent in the URL, the data request and the sort box",
+          "file": "journeys/t706-j4-pagination-sort.spec.mjs",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-706 @P0 J4 last page (Q-083): Next is unreachable by pointer, Enter on the focused Next pushes the page past the end",
+          "file": "journeys/t706-j4-pagination-sort.spec.mjs",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:58:01.900Z"
+    },
+    "R-053-a": {
+      "risk": "R-053",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-410"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-410 @P1 Cite modal T-410 c4 @P1 Q-037 malformed BibTeX throws a string in render T-410 c4 @P1 the recorded text with month=Sept: opening the modal throws a st",
+          "file": "test/unit/templates/output/t410-cite-modal.test.jsx",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-410 @P1 Cite modal T-410 c4 @P1 Q-037 malformed BibTeX throws a string in render T-410 c4 @P1 unterminated values throw their own strings, and the tree is unm",
+          "file": "test/unit/templates/output/t410-cite-modal.test.jsx",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-410 @P1 Cite modal T-410 c4 @P1 Q-037 malformed BibTeX throws a string in render T-410 c4 @P1 of the recorded answers month=Mar (work 1001) reads, month=Sept ",
+          "file": "test/unit/templates/output/t410-cite-modal.test.jsx",
+          "assertion": "TypeError: expect(received).toMatch(expected)"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:59:11.625Z"
+    },
+    "R-055-a": {
+      "risk": "R-055",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-119", "T-608"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-119 @P0 App.getInitialProps T-119 @P0 R-055 importing the app registers the unhandledRejection and uncaughtException handlers that report to Sentry",
+          "file": "test/pages/_app/t119-app-get-initial-props.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-608 c1 @P0 preload throws async: the prod-shaped test DSN build exits 1 within ~3 s",
+          "file": "http/t608-crash-semantics.spec.mjs",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-608 c3 @P0 unhandledRejection: the process survives and the counting stub receives the events",
+          "file": "http/t608-crash-semantics.spec.mjs",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:01:23.178Z"
+    },
+    "R-055-b": {
+      "risk": "R-055",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-608"],
+      "redCount": 1,
+      "red": [
+        {
+          "test": "T-608 c3 @P0 unhandledRejection: the process survives and the counting stub receives the events",
+          "file": "http/t608-crash-semantics.spec.mjs",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:03:31.054Z"
+    },
+    "R-065-a": {
+      "risk": "R-065",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-003"],
+      "redCount": 1,
+      "red": [
+        {
+          "test": "T-003 @P0 built CSS T-003 c1 @P0 rules keyed by (source file, normalised selectors, at-rule chain, ordinal) via the CSS maps; 0 @media (--, 0 @extend, color-mod",
+          "file": "test/static/t003-built-css.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:09:01.349Z"
+    },
+    "R-065-b": {
+      "risk": "R-065",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-003", "T-004"],
+      "redCount": 2,
+      "red": [
+        {
+          "test": "T-003 @P0 built CSS T-003 c1 @P0 rules keyed by (source file, normalised selectors, at-rule chain, ordinal) via the CSS maps; 0 @media (--, 0 @extend, color-mod",
+          "file": "test/static/t003-built-css.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-004 @P0 bundles: client polyfills T-004 c6 @P0 per route, the core-js polyfill modules of its first-loaded scripts = reference (R-032 usage built-ins)",
+          "file": "test/static/detector-t004-c6-core-js.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:14:32.688Z"
+    },
+    "R-067-a": {
+      "risk": "R-067",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-504", "T-601", "T-714"],
+      "redCount": 40,
+      "red": [
+        {
+          "test": "T-504 @P0 /data-providers/[id] getServerSideProps T-504 c1 @P0 notFound T-504 c1 @P0 provider 86: E11, E12 then E13; the exact props from the recorded answers",
+          "file": "test/pages/data-providers/t504-gssp.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-504 @P0 /data-providers/[id] getServerSideProps T-504 c1 @P0 notFound T-504 c1 @P0 E11 and E12 are sequential, E12 starts only after E11 answered",
+          "file": "test/pages/data-providers/t504-gssp.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-504 @P0 /data-providers/[id] getServerSideProps T-504 c2 @P0 Q-035 the route id is coerced against the map, but sent raw T-504 c2 @P0 /data-providers/0x56: +\"",
+          "file": "test/pages/data-providers/t504-gssp.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:17:05.402Z"
+    },
+    "R-068-a": {
+      "risk": "R-068",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-010", "T-604", "T-702"],
+      "redCount": 10,
+      "red": [
+        {
+          "test": "T-010 @P0 routes manifest T-010 c1 @P0 (source, destination, headers) tuples = reference: prod data rewrite, /static rewrite, CSP = the T-116 string",
+          "file": "test/static/t010-routes-manifest.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-010 @P0 routes manifest T-010 c2 @P0 the rewrite Next injects from 15 is whitelisted (only that one, only from 15); none today",
+          "file": "test/static/t010-routes-manifest.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-604 c1 @P0 /search/_next/data/<id>/works/1001.json with and without CS-OPS-1: application/json + pageProps",
+          "file": "http/t604-next-data.spec.mjs",
+          "assertion": "SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:18:25.734Z"
+    },
+    "R-068-b": {
+      "risk": "R-068",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": ["T-010", "T-604", "T-702"],
+      "redCount": 10,
+      "red": [
+        {
+          "test": "T-010 @P0 routes manifest T-010 c1 @P0 (source, destination, headers) tuples = reference: prod data rewrite, /static rewrite, CSP = the T-116 string",
+          "file": "test/static/t010-routes-manifest.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-010 @P0 routes manifest T-010 c2 @P0 the rewrite Next injects from 15 is whitelisted (only that one, only from 15); none today",
+          "file": "test/static/t010-routes-manifest.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-604 c1 @P0 /search/_next/data/<id>/works/1001.json with and without CS-OPS-1: application/json + pageProps",
+          "file": "http/t604-next-data.spec.mjs",
+          "assertion": "SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": ".expect does not hold",
+      "at": "2026-11-07T01:19:45.797Z"
+    },
+    "R-069-a": {
+      "risk": "R-069",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-602"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-602 c1 @P0 raw <title> bytes from the HTTP body; DOM parser with JS off, comments kept: one text node",
+          "file": "http/t602-ssr-head.spec.mjs",
+          "assertion": "Error: works-1001 raw <title> bytes"
+        },
+        {
+          "test": "T-602 c3 @P0 head with only the 40 §1 normalisations = baseline",
+          "file": "http/t602-ssr-head.spec.mjs",
+          "assertion": "Error: works-1001 head = baseline"
+        },
+        {
+          "test": "T-602 c4 @P0 html-validate findings on the raw HTML pinned (Q-072 nested <a>, Q-089 duplicate ids)",
+          "file": "http/t602-ssr-head.spec.mjs",
+          "assertion": "Error: works-1001 html-validate findings = baseline"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:20:50.453Z"
+    },
+    "R-075-a": {
+      "risk": "R-075",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": [],
+      "redCount": 0,
+      "red": [],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": "build failed",
+      "at": "2026-11-07T01:21:44.412Z"
+    },
+    "R-075-b": {
+      "risk": "R-075",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-016"],
+      "redCount": 7,
+      "red": [
+        {
+          "test": "T-016 @P0 vendored design T-016 c1 @P0 the installed design is a real directory, not a symlink, with 466 files",
+          "file": "test/static/t016-design-verbatim.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-016 @P0 vendored design T-016 c2 @P0 the 108 emitted design modules equal their files (modulo the minifier), no core-js import added",
+          "file": "test/static/t016-design-verbatim.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-016 @P0 vendored design T-016 c2 @P0 a tampered chunk is flagged: one changed directive, one changed source (negative control)",
+          "file": "test/static/t016-design-verbatim.test.js",
+          "assertion": "Error: expect(received).toBeGreaterThan(expected)"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901; not credited, lean artefacts (MID-E (a)): T-014 (a) (NEXT_DIR_A/B unset; MID-A (a) part 3 not committed), T-016 c2 on the harness reference, T-601 c5 on the harness reference; T-014 and T-601 taken out of redDetectors, every red assertion of theirs a listed case",
+      "reason": null,
+      "at": "2026-11-07T01:29:48.702Z"
+    },
+    "R-076-a": {
+      "risk": "R-076",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-607"],
+      "redCount": 1,
+      "red": [
+        {
+          "test": "T-607 c2 @P0 @wire Host, Authorization, Accept, Content-Type, UA, Accept-Encoding, sentry-trace/baggage of every SSR call = baseline (Q-022)",
+          "file": "http/t607-wire-headers.spec.mjs",
+          "assertion": "Error: /search/?q=climate GET https://api.core.ac.uk/internal/members"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:30:55.916Z"
+    },
+    "R-082-a": {
+      "risk": "R-082",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-721"],
+      "redCount": 8,
+      "red": [
+        {
+          "test": "T-721 c1 @P0 route search-climate: no image, icon, CSS or JS response >= 400",
+          "file": "journeys/t721-asset-4xx.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-721 c1 @P0 route search-climate-p2-all-params: no image, icon, CSS or JS response >= 400",
+          "file": "journeys/t721-asset-4xx.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-721 c1 @P0 route search-zzzzqqq: no image, icon, CSS or JS response >= 400",
+          "file": "journeys/t721-asset-4xx.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:32:00.484Z"
+    },
+    "R-083-a": {
+      "risk": "R-083",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-010", "T-603"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-010 @P0 routes manifest T-010 c1 @P0 (source, destination, headers) tuples = reference: prod data rewrite, /static rewrite, CSP = the T-116 string",
+          "file": "test/static/t010-routes-manifest.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-010 @P0 routes manifest T-010 c2 @P0 the rewrite Next injects from 15 is whitelisted (only that one, only from 15); none today",
+          "file": "test/static/t010-routes-manifest.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-603 c1 @P0 status and every header per route class, origin and proxy, GET, HEAD, conditional GET, br/gzip = contract.baseline.json",
+          "file": "http/t603-headers.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:33:08.342Z"
+    },
+    "R-083-b": {
+      "risk": "R-083",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-603"],
+      "redCount": 1,
+      "red": [
+        {
+          "test": "T-603 c1 @P0 status and every header per route class, origin and proxy, GET, HEAD, conditional GET, br/gzip = contract.baseline.json",
+          "file": "http/t603-headers.spec.mjs",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:34:16.208Z"
+    },
+    "R-084-a": {
+      "risk": "R-084",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-013"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-013 @P0 prod tree immutable T-013 c1 @P0 every <base'> lock entry keeps version, resolved and integrity",
+          "file": "test/static/t013-lock-immutable.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-013 @P0 prod tree immutable T-013 c2 @P0 npm ls --omit=dev --all is identical (and the non-dev lock entries)",
+          "file": "test/static/t013-lock-immutable.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-013 @P0 prod tree immutable T-013 c3 @P0 drift is pinned by overrides to <base'> versions only",
+          "file": "test/static/t013-lock-immutable.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:35:21.352Z"
+    },
+    "R-084-b": {
+      "risk": "R-084",
+      "clause": null,
+      "valid": false,
+      "killed": false,
+      "singleLayer": false,
+      "redDetectors": [],
+      "redCount": 0,
+      "red": [],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": "stale patch: git apply --3way failed: Applied patch to 'package-lock.json' with conflicts.\nApplied patch to 'package.json' with conflicts.\nU package-lock.json\nU package.json",
+      "at": "2026-11-07T01:35:21.353Z"
+    },
+    "R-091-a": {
+      "risk": "R-091",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-011", "T-006", "T-005", "T-721", "T-801"],
+      "redCount": 22,
+      "red": [
+        {
+          "test": "T-011 @P0 repo layout T-011 c2 @P0 git ls-files --others --ignored --exclude-standard -- test e2e is empty",
+          "file": "test/static/t011-repo-layout.test.js",
+          "assertion": "Error: expect(received).toEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-006 @P0 design runtime config T-006 @P0 iconsPublicPath is /static/search/icons.svg in the built app",
+          "file": "test/static/t006-design-config.test.js",
+          "assertion": "Error: expect(received).toBe(expected) // Object.is equality"
+        },
+        {
+          "test": "T-005 @P0 static assets T-005 c1 @P0 prod sprite: 48 symbols, duplicate ids office-building, account, open-in-new (Q-067), byte hash = reference",
+          "file": "test/static/t005-static-assets.test.js",
+          "assertion": "Error: ENOENT: no such file or directory, open '<artifacts>/builds/48f7a7c8d9eafeae-lnR-091-a/public/icons.svg'"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T01:36:38.953Z"
+    },
+    "R-019-c": {
+      "risk": "R-019",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-421", "T-706"],
+      "redCount": 3,
+      "red": [
+        {
+          "test": "T-421 @P1 URL state from a non-default state pagination T-421 c1 @P1 from a filtered and sorted list on page 3, Previous, Next, a number, \"first\" and \"last\" pus",
+          "file": "test/unit/templates/search/t421-url-state.test.jsx",
+          "assertion": "Error: expect(received).toStrictEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-421 @P1 URL state from a non-default state pagination T-421 c1 @P1 from a sorted list (/search/?q=climate&sort=recent), page 2 and Next push /search with q an",
+          "file": "test/unit/templates/search/t421-url-state.test.jsx",
+          "assertion": "Error: expect(received).toStrictEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-706 @P0 J4 pagination from a sorted list: page 2 of /search/?q=climate&sort=recent keeps sort=recent in the URL, the data request and the sort box",
+          "file": "journeys/t706-j4-pagination-sort.spec.mjs",
+          "assertion": "Error: expect(page).toHaveURL(expected) failed"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-06T23:37:52.735Z"
+    },
+    "R-028-c": {
+      "risk": "R-028",
+      "clause": null,
+      "valid": true,
+      "killed": true,
+      "singleLayer": false,
+      "redDetectors": ["T-421", "T-711"],
+      "redCount": 5,
+      "red": [
+        {
+          "test": "T-421 @P1 URL state from a non-default state search page T-421 c3 @P1 the CSV download of a filtered page sends the whole query, filters included, as the E3 bod",
+          "file": "test/unit/templates/search/t421-url-state.test.jsx",
+          "assertion": "Error: expect(received).toStrictEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-421 @P1 URL state from a non-default state search page T-421 c3 @P1 the CSV download of a filtered page sends the whole query, filters included, as the E3 bod",
+          "file": "test/unit/templates/search/t421-url-state.test.jsx",
+          "assertion": "Error: expect(received).toStrictEqual(expected) // deep equality"
+        },
+        {
+          "test": "T-421 @P1 URL state from a non-default state search page T-421 c3 @P1 the CSV download of a filtered page sends the whole query, filters included, as the E3 bod",
+          "file": "test/unit/templates/search/t421-url-state.test.jsx",
+          "assertion": "Error: expect(received).toStrictEqual(expected) // deep equality"
+        }
+      ],
+      "plan": "detectors only, lean (owner notes section 0): clone of an installed reference build + the app build step; no P0 smoke subset, no 20% rule, no T-901",
+      "reason": null,
+      "at": "2026-11-07T00:12:55.283Z"
+    }
+  }
+}

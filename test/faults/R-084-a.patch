@@ -1,0 +1,95 @@
+diff --git a/package-lock.json b/package-lock.json
+index ae731ce..1a47cfe 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -10,7 +10,6 @@
+       "license": "UNLICENSED",
+       "dependencies": {
+         "@babel/runtime": "7.29.10",
+-        "@mdi/svg": "5.9.55",
+         "@oacore/design": "file:vendor/oacore-design",
+         "@sentry/browser": "7.120.4",
+         "@sentry/node": "7.120.4",
+@@ -39,6 +38,7 @@
+         "@babel/preset-env": "7.29.7",
+         "@babel/preset-react": "7.29.7",
+         "@eslint/js": "10.0.1",
++        "@mdi/svg": "7.4.47",
+         "@stryker-mutator/core": "10.0.0",
+         "@stryker-mutator/jest-runner": "10.0.0",
+         "@testing-library/dom": "10.4.2",
+@@ -4619,9 +4619,10 @@
+       "license": "MIT"
+     },
+     "node_modules/@mdi/svg": {
+-      "version": "5.9.55",
+-      "resolved": "https://registry.npmjs.org/@mdi/svg/-/svg-5.9.55.tgz",
+-      "integrity": "sha512-gO0ZpKIeCn9vFg46QduK9MM+n1fuCNwSdcdlBTtbafnnuvwLveK2uj+byhdLtg/8VJGXDhp+DJ35QUMbeWeULA==",
++      "version": "7.4.47",
++      "resolved": "https://registry.npmjs.org/@mdi/svg/-/svg-7.4.47.tgz",
++      "integrity": "sha512-WQ2gDll12T9WD34fdRFgQVgO8bag3gavrAgJ0frN4phlwdJARpE6gO1YvLEMJR0KKgoc+/Ea/A0Pp11I00xBvw==",
++      "dev": true,
+       "license": "Apache-2.0"
+     },
+     "node_modules/@mswjs/interceptors": {
+@@ -4899,6 +4900,12 @@
+         "react-dom": "^17.0.1 || ^18.0.0 || ^19.0.0"
+       }
+     },
++    "node_modules/@oacore/design/node_modules/@mdi/svg": {
++      "version": "5.9.55",
++      "resolved": "https://registry.npmjs.org/@mdi/svg/-/svg-5.9.55.tgz",
++      "integrity": "sha512-gO0ZpKIeCn9vFg46QduK9MM+n1fuCNwSdcdlBTtbafnnuvwLveK2uj+byhdLtg/8VJGXDhp+DJ35QUMbeWeULA==",
++      "license": "Apache-2.0"
++    },
+     "node_modules/@open-draft/deferred-promise": {
+       "version": "3.0.0",
+       "resolved": "https://registry.npmjs.org/@open-draft/deferred-promise/-/deferred-promise-3.0.0.tgz",
+@@ -24325,9 +24332,10 @@
+       "dev": true
+     },
+     "@mdi/svg": {
+-      "version": "5.9.55",
+-      "resolved": "https://registry.npmjs.org/@mdi/svg/-/svg-5.9.55.tgz",
+-      "integrity": "sha512-gO0ZpKIeCn9vFg46QduK9MM+n1fuCNwSdcdlBTtbafnnuvwLveK2uj+byhdLtg/8VJGXDhp+DJ35QUMbeWeULA=="
++      "version": "7.4.47",
++      "resolved": "https://registry.npmjs.org/@mdi/svg/-/svg-7.4.47.tgz",
++      "integrity": "sha512-WQ2gDll12T9WD34fdRFgQVgO8bag3gavrAgJ0frN4phlwdJARpE6gO1YvLEMJR0KKgoc+/Ea/A0Pp11I00xBvw==",
++      "dev": true
+     },
+     "@mswjs/interceptors": {
+       "version": "0.41.9",
+@@ -24468,6 +24476,13 @@
+         "svgstore": "^3.0.0-2",
+         "throttle-debounce": "^3.0.1",
+         "yargs": "^16.1.0"
++      },
++      "dependencies": {
++        "@mdi/svg": {
++          "version": "5.9.55",
++          "resolved": "https://registry.npmjs.org/@mdi/svg/-/svg-5.9.55.tgz",
++          "integrity": "sha512-gO0ZpKIeCn9vFg46QduK9MM+n1fuCNwSdcdlBTtbafnnuvwLveK2uj+byhdLtg/8VJGXDhp+DJ35QUMbeWeULA=="
++        }
+       }
+     },
+     "@open-draft/deferred-promise": {
+diff --git a/package.json b/package.json
+index c32311f..c6eee13 100644
+--- a/package.json
++++ b/package.json
+@@ -16,7 +16,6 @@
+   "homepage": "https://github.com/oacore/search#readme",
+   "dependencies": {
+     "@babel/runtime": "7.29.10",
+-    "@mdi/svg": "5.9.55",
+     "@oacore/design": "file:vendor/oacore-design",
+     "@sentry/browser": "7.120.4",
+     "@sentry/node": "7.120.4",
+@@ -45,6 +44,7 @@
+     "@babel/preset-env": "7.29.7",
+     "@babel/preset-react": "7.29.7",
+     "@eslint/js": "10.0.1",
++    "@mdi/svg": "7.4.47",
+     "@stryker-mutator/core": "10.0.0",
+     "@stryker-mutator/jest-runner": "10.0.0",
+     "@testing-library/dom": "10.4.2",

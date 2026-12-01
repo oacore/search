@@ -1,0 +1,50 @@
+{
+  "state": "r2-empty",
+  "route": "/search/?q=zzzzqqq",
+  "viewport": "1440x900",
+  "axe": "4.14.0",
+  "tags": ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"],
+  "duplicateRules": [
+    "duplicate-id",
+    "duplicate-id-active",
+    "duplicate-id-aria"
+  ],
+  "violations": [
+    {
+      "id": "button-name",
+      "impact": "critical",
+      "nodes": [{ "target": ["<DU-03> button#1"] }]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "nodes": [{ "target": ["<DU-05> a#1"] }]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "nodes": [{ "target": ["div:nth-child(1) > .footer-menu"] }]
+    },
+    {
+      "id": "html-has-lang",
+      "impact": "serious",
+      "nodes": [{ "target": ["html"] }]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "nodes": [{ "target": ["html"] }]
+    },
+    {
+      "id": "svg-img-alt",
+      "impact": "serious",
+      "nodes": [
+        {
+          "target": [".styles-prepend > .icon-icon[role=\"img\"][width=\"24\"]"]
+        },
+        { "target": ["<DU-03> img#1"] }
+      ]
+    }
+  ],
+  "duplicateIds": []
+}

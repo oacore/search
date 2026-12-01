@@ -1,0 +1,11 @@
+diff --git a/Dockerfile b/Dockerfile
+--- a/Dockerfile
++++ b/Dockerfile
+@@ -21,7 +21,6 @@
+ ENV NODE_ENV=$NODE_ENV
+ ENV APP_ENV=$APP_ENV
+ RUN npm run build && \
+-    cp public/design/icons.svg public/icons.svg && \
+     mkdir -p public/images && \
+     cp -r public/static/images/* public/images/
+ EXPOSE 8080

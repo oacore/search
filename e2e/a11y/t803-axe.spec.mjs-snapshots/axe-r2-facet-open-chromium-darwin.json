@@ -1,0 +1,609 @@
+{
+  "state": "r2-facet-open",
+  "route": "/search/?q=climate",
+  "viewport": "1440x900",
+  "axe": "4.14.0",
+  "tags": ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"],
+  "duplicateRules": [
+    "duplicate-id",
+    "duplicate-id-active",
+    "duplicate-id-aria"
+  ],
+  "violations": [
+    {
+      "id": "button-name",
+      "impact": "critical",
+      "nodes": [
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] },
+        { "target": ["<DU-03> button#1"] }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "nodes": [
+        { "target": ["<DU-05> a#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] },
+        { "target": ["<DU-05> span#1"] }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "nodes": [{ "target": ["div:nth-child(1) > .footer-menu"] }]
+    },
+    {
+      "id": "html-has-lang",
+      "impact": "serious",
+      "nodes": [{ "target": ["html"] }]
+    },
+    {
+      "id": "list",
+      "impact": "serious",
+      "nodes": [{ "target": [".styles_filter-box"] }]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": "moderate",
+      "nodes": [{ "target": ["html"] }]
+    },
+    {
+      "id": "svg-img-alt",
+      "impact": "serious",
+      "nodes": [
+        {
+          "target": [".sort_sort-box > .icon-icon[role=\"img\"][width=\"24\"]"]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(1) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(2) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(3) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(4) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(5) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_bar-item-wrapper:nth-child(6) > .styles_bar-item[role=\"presentation\"] > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(10) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(100) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(101) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(11) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(12) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(13) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(14) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(15) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(16) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(17) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(18) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(19) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(2) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(20) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(21) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(22) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(23) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(24) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(25) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(26) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(27) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(28) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(29) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(3) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(30) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(31) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(32) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(33) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(34) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(35) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(36) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(37) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(38) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(39) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(4) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(40) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(41) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(42) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(43) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(44) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(45) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(46) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(47) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(48) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(49) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(5) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(50) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(51) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(52) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(53) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(54) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(55) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(56) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(57) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(58) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(59) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(6) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(60) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(61) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(62) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(63) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(64) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(65) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(66) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(67) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(68) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(69) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(7) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(70) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(71) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(72) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(73) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(74) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(75) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(76) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(77) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(78) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(79) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(8) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(80) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(81) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(82) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(83) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(84) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(85) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(86) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(87) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(88) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(89) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(9) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(90) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(91) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(92) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(93) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(94) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(95) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(96) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(97) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(98) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [
+            ".styles_filter-box-item[role=\"presentation\"]:nth-child(99) > .icon-icon[role=\"img\"][width=\"24\"]"
+          ]
+        },
+        {
+          "target": [".styles-prepend > .icon-icon[role=\"img\"][width=\"24\"]"]
+        },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] },
+        { "target": ["<DU-03> img#1"] }
+      ]
+    }
+  ],
+  "duplicateIds": []
+}

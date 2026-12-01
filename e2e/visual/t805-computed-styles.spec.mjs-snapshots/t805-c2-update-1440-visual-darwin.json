@@ -1,0 +1,2212 @@
+{
+  "shell": "update",
+  "url": "/outputs/update/",
+  "viewport": { "width": 1440, "height": 900 },
+  "interactive": [
+    "body[1]/div[1]/div[1]/header[1]/div[1]/a[1]",
+    "body[1]/div[1]/div[1]/header[1]/nav[1]/div[1]/button[1]",
+    "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/button[1]",
+    "body[1]/div[1]/div[1]/header[1]/nav[1]/div[3]/button[1]",
+    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/input[1]",
+    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/label[1]",
+    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/button[1]",
+    "body[1]/div[1]/div[1]/main[1]/section[3]/p[1]/a[1]",
+    "body[1]/div[1]/div[1]/main[1]/section[3]/ul[1]/li[1]/a[1]",
+    "body[1]/div[1]/div[1]/main[1]/section[3]/ul[1]/li[2]/a[1]",
+    "body[1]/div[1]/div[1]/main[1]/section[4]/p[1]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/p[1]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[1]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[2]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[3]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[4]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[1]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[2]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[3]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[4]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[1]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[2]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[3]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[4]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/p[1]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[2]/div[1]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[2]/div[1]/a[2]",
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[2]/div[1]/a[3]",
+    "body[1]/div[1]/div[1]/footer[1]/div[2]/a[1]",
+    "body[1]/div[1]/div[1]/footer[1]/div[2]/a[2]",
+    "body[1]/div[1]/div[1]/footer[1]/div[2]/a[3]"
+  ],
+  "forced": {
+    "body[1]/div[1]/div[1]/header[1]/div[1]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "background-color": "rgba(0, 0, 0, 0.04)",
+          "text-decoration": "underline",
+          "text-decoration-line": "underline"
+        },
+        "./span[1]": { "-webkit-text-decorations-in-effect": "underline" },
+        "./span[2]": { "-webkit-text-decorations-in-effect": "underline" },
+        "./span[3]": { "-webkit-text-decorations-in-effect": "underline" },
+        "./span[3]/span[1]": {
+          "-webkit-text-decorations-in-effect": "underline"
+        },
+        "./span[3]/span[1]/span[1]": {
+          "-webkit-text-decorations-in-effect": "underline"
+        },
+        "./span[3]/span[2]": {
+          "-webkit-text-decorations-in-effect": "underline"
+        },
+        "./span[3]/span[2]/span[1]": {
+          "-webkit-text-decorations-in-effect": "underline"
+        }
+      },
+      "focus": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "background-color": "rgba(0, 0, 0, 0.04)",
+          "text-decoration": "underline",
+          "text-decoration-line": "underline"
+        },
+        "./span[1]": { "-webkit-text-decorations-in-effect": "underline" },
+        "./span[2]": { "-webkit-text-decorations-in-effect": "underline" },
+        "./span[3]": { "-webkit-text-decorations-in-effect": "underline" },
+        "./span[3]/span[1]": {
+          "-webkit-text-decorations-in-effect": "underline"
+        },
+        "./span[3]/span[1]/span[1]": {
+          "-webkit-text-decorations-in-effect": "underline"
+        },
+        "./span[3]/span[2]": {
+          "-webkit-text-decorations-in-effect": "underline"
+        },
+        "./span[3]/span[2]/span[1]": {
+          "-webkit-text-decorations-in-effect": "underline"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(0, 95, 204)",
+          "outline-offset": "1px",
+          "outline-style": "auto",
+          "outline-width": "1px"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-fill-color": "rgba(0, 0, 0, 0.87)",
+          "-webkit-text-stroke-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-bottom-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-left-color": "rgba(0, 0, 0, 0.87)",
+          "border-right-color": "rgba(0, 0, 0, 0.87)",
+          "border-top-color": "rgba(0, 0, 0, 0.87)",
+          "caret-color": "rgba(0, 0, 0, 0.87)",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "column-rule-color": "rgba(0, 0, 0, 0.87)",
+          "outline-color": "rgba(0, 0, 0, 0.87)",
+          "row-rule-color": "rgba(0, 0, 0, 0.87)",
+          "text-decoration-color": "rgba(0, 0, 0, 0.87)",
+          "text-emphasis-color": "rgba(0, 0, 0, 0.87)"
+        },
+        "./span[1]": {
+          "-webkit-text-fill-color": "rgba(0, 0, 0, 0.87)",
+          "-webkit-text-stroke-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-bottom-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-left-color": "rgba(0, 0, 0, 0.87)",
+          "border-right-color": "rgba(0, 0, 0, 0.87)",
+          "border-top-color": "rgba(0, 0, 0, 0.87)",
+          "caret-color": "rgba(0, 0, 0, 0.87)",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "column-rule-color": "rgba(0, 0, 0, 0.87)",
+          "outline-color": "rgba(0, 0, 0, 0.87)",
+          "row-rule-color": "rgba(0, 0, 0, 0.87)",
+          "text-decoration-color": "rgba(0, 0, 0, 0.87)",
+          "text-emphasis-color": "rgba(0, 0, 0, 0.87)"
+        },
+        "./span[1]/svg[1]": {
+          "-webkit-text-fill-color": "rgba(0, 0, 0, 0.87)",
+          "-webkit-text-stroke-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-bottom-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-left-color": "rgba(0, 0, 0, 0.87)",
+          "border-right-color": "rgba(0, 0, 0, 0.87)",
+          "border-top-color": "rgba(0, 0, 0, 0.87)",
+          "caret-color": "rgba(0, 0, 0, 0.87)",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "column-rule-color": "rgba(0, 0, 0, 0.87)",
+          "fill": "rgba(0, 0, 0, 0.87)",
+          "outline-color": "rgba(0, 0, 0, 0.87)",
+          "row-rule-color": "rgba(0, 0, 0, 0.87)",
+          "text-decoration-color": "rgba(0, 0, 0, 0.87)",
+          "text-emphasis-color": "rgba(0, 0, 0, 0.87)"
+        },
+        "./span[1]/svg[1]/path[1]": {
+          "-webkit-text-fill-color": "rgba(0, 0, 0, 0.87)",
+          "-webkit-text-stroke-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-bottom-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-left-color": "rgba(0, 0, 0, 0.87)",
+          "border-right-color": "rgba(0, 0, 0, 0.87)",
+          "border-top-color": "rgba(0, 0, 0, 0.87)",
+          "caret-color": "rgba(0, 0, 0, 0.87)",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "column-rule-color": "rgba(0, 0, 0, 0.87)",
+          "fill": "rgba(0, 0, 0, 0.87)",
+          "outline-color": "rgba(0, 0, 0, 0.87)",
+          "row-rule-color": "rgba(0, 0, 0, 0.87)",
+          "text-decoration-color": "rgba(0, 0, 0, 0.87)",
+          "text-emphasis-color": "rgba(0, 0, 0, 0.87)"
+        },
+        "./span[1]/svg[1]/path[2]": {
+          "-webkit-text-fill-color": "rgba(0, 0, 0, 0.87)",
+          "-webkit-text-stroke-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-bottom-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-left-color": "rgba(0, 0, 0, 0.87)",
+          "border-right-color": "rgba(0, 0, 0, 0.87)",
+          "border-top-color": "rgba(0, 0, 0, 0.87)",
+          "caret-color": "rgba(0, 0, 0, 0.87)",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "column-rule-color": "rgba(0, 0, 0, 0.87)",
+          "fill": "rgba(0, 0, 0, 0.87)",
+          "outline-color": "rgba(0, 0, 0, 0.87)",
+          "row-rule-color": "rgba(0, 0, 0, 0.87)",
+          "text-decoration-color": "rgba(0, 0, 0, 0.87)",
+          "text-emphasis-color": "rgba(0, 0, 0, 0.87)"
+        },
+        "./span[2]": {
+          "-webkit-text-fill-color": "rgba(0, 0, 0, 0.87)",
+          "-webkit-text-stroke-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-block-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-bottom-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-end-color": "rgba(0, 0, 0, 0.87)",
+          "border-inline-start-color": "rgba(0, 0, 0, 0.87)",
+          "border-left-color": "rgba(0, 0, 0, 0.87)",
+          "border-right-color": "rgba(0, 0, 0, 0.87)",
+          "border-top-color": "rgba(0, 0, 0, 0.87)",
+          "caret-color": "rgba(0, 0, 0, 0.87)",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "column-rule-color": "rgba(0, 0, 0, 0.87)",
+          "outline-color": "rgba(0, 0, 0, 0.87)",
+          "row-rule-color": "rgba(0, 0, 0, 0.87)",
+          "text-decoration-color": "rgba(0, 0, 0, 0.87)",
+          "text-emphasis-color": "rgba(0, 0, 0, 0.87)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/header[1]/nav[1]/div[1]/button[1]": {
+      "hover": {
+        ".": {
+          "--button-overlay": "rgba(0,0,0,.067)",
+          "background-color": "rgba(0, 0, 0, 0.04)",
+          "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))"
+        }
+      },
+      "focus": {
+        ".": {
+          "--button-overlay": "rgba(0,0,0,.067)",
+          "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))",
+          "outline-width": "0px"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "box-shadow": "rgba(183, 84, 0, 0.25) 0px 0px 0px 3px",
+          "outline-width": "0px"
+        }
+      },
+      "active": {
+        ".": {
+          "box-shadow": "rgba(0, 0, 0, 0.2) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.067) 0px 0px 4px 0px inset"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/header[1]/nav[1]/div[2]/button[1]": {
+      "hover": {
+        ".": {
+          "--button-overlay": "rgba(0,0,0,.067)",
+          "background-color": "rgba(0, 0, 0, 0.04)",
+          "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))"
+        }
+      },
+      "focus": {
+        ".": {
+          "--button-overlay": "rgba(0,0,0,.067)",
+          "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))",
+          "outline-width": "0px"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "box-shadow": "rgba(183, 84, 0, 0.25) 0px 0px 0px 3px",
+          "outline-width": "0px"
+        }
+      },
+      "active": {
+        ".": {
+          "box-shadow": "rgba(0, 0, 0, 0.2) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.067) 0px 0px 4px 0px inset"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/header[1]/nav[1]/div[3]/button[1]": {
+      "hover": {
+        ".": {
+          "--button-overlay": "rgba(0,0,0,.067)",
+          "background-color": "rgba(0, 0, 0, 0.04)",
+          "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))"
+        }
+      },
+      "focus": {
+        ".": {
+          "--button-overlay": "rgba(0,0,0,.067)",
+          "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))",
+          "outline-width": "0px"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "box-shadow": "rgba(183, 84, 0, 0.25) 0px 0px 0px 3px",
+          "outline-width": "0px"
+        }
+      },
+      "active": {
+        ".": {
+          "box-shadow": "rgba(0, 0, 0, 0.2) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.067) 0px 0px 4px 0px inset"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/input[1]": {
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(0, 95, 204)",
+          "outline-style": "auto",
+          "outline-width": "1px"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/div[1]/label[1]": {
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(0, 95, 204)",
+          "outline-style": "auto",
+          "outline-width": "1px"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/main[1]/section[2]/form[1]/button[1]": {
+      "hover": {
+        ".": {
+          "--button-overlay": "rgba(0,0,0,.067)",
+          "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))"
+        }
+      },
+      "focus": {
+        ".": {
+          "--button-overlay": "rgba(0,0,0,.067)",
+          "background-image": "linear-gradient(rgba(0, 0, 0, 0.067), rgba(0, 0, 0, 0.067))",
+          "box-shadow": "none",
+          "outline-width": "0px"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(0, 95, 204)",
+          "outline-style": "auto",
+          "outline-width": "1px"
+        }
+      },
+      "active": {
+        ".": {
+          "box-shadow": "rgba(0, 0, 0, 0.2) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.067) 0px 0px 4px 0px inset"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/main[1]/section[3]/p[1]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(0, 95, 204)",
+          "outline-offset": "1px",
+          "outline-style": "auto",
+          "outline-width": "1px"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-fill-color": "rgb(0, 0, 0)",
+          "-webkit-text-stroke-color": "rgb(0, 0, 0)",
+          "border-block-end-color": "rgb(0, 0, 0)",
+          "border-block-start-color": "rgb(0, 0, 0)",
+          "border-bottom-color": "rgb(0, 0, 0)",
+          "border-inline-end-color": "rgb(0, 0, 0)",
+          "border-inline-start-color": "rgb(0, 0, 0)",
+          "border-left-color": "rgb(0, 0, 0)",
+          "border-right-color": "rgb(0, 0, 0)",
+          "border-top-color": "rgb(0, 0, 0)",
+          "caret-color": "rgb(0, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "column-rule-color": "rgb(0, 0, 0)",
+          "outline-color": "rgb(0, 0, 0)",
+          "row-rule-color": "rgb(0, 0, 0)",
+          "text-decoration-color": "rgb(0, 0, 0)",
+          "text-emphasis-color": "rgb(0, 0, 0)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/main[1]/section[3]/ul[1]/li[1]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(0, 95, 204)",
+          "outline-offset": "1px",
+          "outline-style": "auto",
+          "outline-width": "1px"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-fill-color": "rgb(0, 0, 0)",
+          "-webkit-text-stroke-color": "rgb(0, 0, 0)",
+          "border-block-start-color": "rgb(0, 0, 0)",
+          "border-inline-end-color": "rgb(0, 0, 0)",
+          "border-inline-start-color": "rgb(0, 0, 0)",
+          "border-left-color": "rgb(0, 0, 0)",
+          "border-right-color": "rgb(0, 0, 0)",
+          "border-top-color": "rgb(0, 0, 0)",
+          "caret-color": "rgb(0, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "column-rule-color": "rgb(0, 0, 0)",
+          "outline-color": "rgb(0, 0, 0)",
+          "row-rule-color": "rgb(0, 0, 0)",
+          "text-decoration-color": "rgb(0, 0, 0)",
+          "text-emphasis-color": "rgb(0, 0, 0)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/main[1]/section[3]/ul[1]/li[2]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(0, 95, 204)",
+          "outline-offset": "1px",
+          "outline-style": "auto",
+          "outline-width": "1px"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-fill-color": "rgb(0, 0, 0)",
+          "-webkit-text-stroke-color": "rgb(0, 0, 0)",
+          "border-block-start-color": "rgb(0, 0, 0)",
+          "border-inline-end-color": "rgb(0, 0, 0)",
+          "border-inline-start-color": "rgb(0, 0, 0)",
+          "border-left-color": "rgb(0, 0, 0)",
+          "border-right-color": "rgb(0, 0, 0)",
+          "border-top-color": "rgb(0, 0, 0)",
+          "caret-color": "rgb(0, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "column-rule-color": "rgb(0, 0, 0)",
+          "outline-color": "rgb(0, 0, 0)",
+          "row-rule-color": "rgb(0, 0, 0)",
+          "text-decoration-color": "rgb(0, 0, 0)",
+          "text-emphasis-color": "rgb(0, 0, 0)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/main[1]/section[4]/p[1]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(0, 95, 204)",
+          "outline-offset": "1px",
+          "outline-style": "auto",
+          "outline-width": "1px"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-fill-color": "rgb(0, 0, 0)",
+          "-webkit-text-stroke-color": "rgb(0, 0, 0)",
+          "border-block-end-color": "rgb(0, 0, 0)",
+          "border-block-start-color": "rgb(0, 0, 0)",
+          "border-bottom-color": "rgb(0, 0, 0)",
+          "border-inline-end-color": "rgb(0, 0, 0)",
+          "border-inline-start-color": "rgb(0, 0, 0)",
+          "border-left-color": "rgb(0, 0, 0)",
+          "border-right-color": "rgb(0, 0, 0)",
+          "border-top-color": "rgb(0, 0, 0)",
+          "caret-color": "rgb(0, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "column-rule-color": "rgb(0, 0, 0)",
+          "outline-color": "rgb(0, 0, 0)",
+          "row-rule-color": "rgb(0, 0, 0)",
+          "text-decoration-color": "rgb(0, 0, 0)",
+          "text-emphasis-color": "rgb(0, 0, 0)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        },
+        "./img[1]": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        },
+        "./img[1]": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-fill-color": "rgb(0, 0, 0)",
+          "-webkit-text-stroke-color": "rgb(0, 0, 0)",
+          "border-block-end-color": "rgb(0, 0, 0)",
+          "border-block-start-color": "rgb(0, 0, 0)",
+          "border-bottom-color": "rgb(0, 0, 0)",
+          "border-inline-end-color": "rgb(0, 0, 0)",
+          "border-inline-start-color": "rgb(0, 0, 0)",
+          "border-left-color": "rgb(0, 0, 0)",
+          "border-right-color": "rgb(0, 0, 0)",
+          "border-top-color": "rgb(0, 0, 0)",
+          "caret-color": "rgb(0, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "column-rule-color": "rgb(0, 0, 0)",
+          "outline-color": "rgb(0, 0, 0)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(0, 0, 0)",
+          "text-decoration-color": "rgb(0, 0, 0)",
+          "text-emphasis-color": "rgb(0, 0, 0)"
+        },
+        "./img[1]": {
+          "-webkit-text-fill-color": "rgb(0, 0, 0)",
+          "-webkit-text-stroke-color": "rgb(0, 0, 0)",
+          "border-block-end-color": "rgb(0, 0, 0)",
+          "border-block-start-color": "rgb(0, 0, 0)",
+          "border-bottom-color": "rgb(0, 0, 0)",
+          "border-inline-end-color": "rgb(0, 0, 0)",
+          "border-inline-start-color": "rgb(0, 0, 0)",
+          "border-left-color": "rgb(0, 0, 0)",
+          "border-right-color": "rgb(0, 0, 0)",
+          "border-top-color": "rgb(0, 0, 0)",
+          "caret-color": "rgb(0, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "column-rule-color": "rgb(0, 0, 0)",
+          "outline-color": "rgb(0, 0, 0)",
+          "row-rule-color": "rgb(0, 0, 0)",
+          "text-decoration-color": "rgb(0, 0, 0)",
+          "text-emphasis-color": "rgb(0, 0, 0)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/p[1]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-fill-color": "rgb(33, 33, 33)",
+          "-webkit-text-stroke-color": "rgb(33, 33, 33)",
+          "border-block-end-color": "rgb(33, 33, 33)",
+          "border-block-start-color": "rgb(33, 33, 33)",
+          "border-bottom-color": "rgb(33, 33, 33)",
+          "border-inline-end-color": "rgb(33, 33, 33)",
+          "border-inline-start-color": "rgb(33, 33, 33)",
+          "border-left-color": "rgb(33, 33, 33)",
+          "border-right-color": "rgb(33, 33, 33)",
+          "border-top-color": "rgb(33, 33, 33)",
+          "caret-color": "rgb(33, 33, 33)",
+          "color": "rgb(33, 33, 33)",
+          "column-rule-color": "rgb(33, 33, 33)",
+          "outline-color": "rgb(33, 33, 33)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(33, 33, 33)",
+          "text-decoration-color": "rgb(33, 33, 33)",
+          "text-emphasis-color": "rgb(33, 33, 33)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[1]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[2]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[3]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[1]/ul[1]/li[4]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[1]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[2]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[3]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[2]/ul[1]/li[4]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[1]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[2]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[3]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/menu[1]/div[3]/ul[1]/li[4]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/p[1]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(129, 39, 0)",
+          "-webkit-text-stroke-color": "rgb(129, 39, 0)",
+          "border-block-end-color": "rgb(129, 39, 0)",
+          "border-block-start-color": "rgb(129, 39, 0)",
+          "border-bottom-color": "rgb(129, 39, 0)",
+          "border-inline-end-color": "rgb(129, 39, 0)",
+          "border-inline-start-color": "rgb(129, 39, 0)",
+          "border-left-color": "rgb(129, 39, 0)",
+          "border-right-color": "rgb(129, 39, 0)",
+          "border-top-color": "rgb(129, 39, 0)",
+          "caret-color": "rgb(129, 39, 0)",
+          "color": "rgb(129, 39, 0)",
+          "column-rule-color": "rgb(129, 39, 0)",
+          "outline-color": "rgb(129, 39, 0)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(129, 39, 0)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(129, 39, 0)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(129, 39, 0)"
+        }
+      },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-fill-color": "rgb(33, 33, 33)",
+          "-webkit-text-stroke-color": "rgb(33, 33, 33)",
+          "border-block-end-color": "rgb(33, 33, 33)",
+          "border-block-start-color": "rgb(33, 33, 33)",
+          "border-bottom-color": "rgb(33, 33, 33)",
+          "border-inline-end-color": "rgb(33, 33, 33)",
+          "border-inline-start-color": "rgb(33, 33, 33)",
+          "border-left-color": "rgb(33, 33, 33)",
+          "border-right-color": "rgb(33, 33, 33)",
+          "border-top-color": "rgb(33, 33, 33)",
+          "caret-color": "rgb(33, 33, 33)",
+          "color": "rgb(33, 33, 33)",
+          "column-rule-color": "rgb(33, 33, 33)",
+          "outline-color": "rgb(33, 33, 33)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(33, 33, 33)",
+          "text-decoration-color": "rgb(33, 33, 33)",
+          "text-emphasis-color": "rgb(33, 33, 33)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[2]/div[1]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        },
+        "./img[1]": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        },
+        "./img[1]": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[2]/div[1]/a[2]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        },
+        "./img[1]": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        },
+        "./img[1]": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[2]/div[1]/a[3]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        },
+        "./img[1]": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        },
+        "./img[1]": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[2]/a[1]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[2]/a[2]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    },
+    "body[1]/div[1]/div[1]/footer[1]/div[2]/a[3]": {
+      "hover": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      },
+      "focus": { ".": { "outline-width": "0px" } },
+      "focus-visible": {
+        ".": {
+          "outline-color": "rgb(222, 172, 106)",
+          "outline-offset": "1px",
+          "outline-style": "solid",
+          "transition-behavior": "normal, normal",
+          "transition-property": "outline-offset, outline",
+          "transition-timing-function": "ease, ease"
+        }
+      },
+      "active": {
+        ".": {
+          "-webkit-text-decorations-in-effect": "underline",
+          "-webkit-text-fill-color": "rgb(171, 78, 1)",
+          "-webkit-text-stroke-color": "rgb(171, 78, 1)",
+          "border-block-end-color": "rgb(171, 78, 1)",
+          "border-block-start-color": "rgb(171, 78, 1)",
+          "border-bottom-color": "rgb(171, 78, 1)",
+          "border-inline-end-color": "rgb(171, 78, 1)",
+          "border-inline-start-color": "rgb(171, 78, 1)",
+          "border-left-color": "rgb(171, 78, 1)",
+          "border-right-color": "rgb(171, 78, 1)",
+          "border-top-color": "rgb(171, 78, 1)",
+          "caret-color": "rgb(171, 78, 1)",
+          "color": "rgb(171, 78, 1)",
+          "column-rule-color": "rgb(171, 78, 1)",
+          "outline-color": "rgb(171, 78, 1)",
+          "outline-width": "0px",
+          "row-rule-color": "rgb(171, 78, 1)",
+          "text-decoration": "underline",
+          "text-decoration-color": "rgb(171, 78, 1)",
+          "text-decoration-line": "underline",
+          "text-emphasis-color": "rgb(171, 78, 1)"
+        }
+      }
+    }
+  }
+}
