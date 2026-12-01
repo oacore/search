@@ -17,7 +17,7 @@
   "dependencies": {
     "@ant-design/cssinjs": "2.1.2",
     "@ant-design/icons": "6.3.4",
-    "@oacore/core-ui": "2.0.26",
+    "@oacore/core-ui": "2.0.27",
     "@sentry/nextjs": "11.16.0",
     "antd": "6.7.1",
     "axios": "1.21.1",
