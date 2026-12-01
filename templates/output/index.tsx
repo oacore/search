@@ -1,5 +1,6 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
 import React, { useEffect, useRef, useState } from 'react'
+import Image from 'next/image'
 import { useRouter } from 'next/router'
 
 import SimilarWorks from './similar-works'
@@ -22,6 +23,17 @@ import Button from 'components/common/button'
 import { getAssetsPath } from 'utils/helpers'
 import Search from 'modules/search-layout'
 import useHydrated from 'hooks/use-hydrated'
+
+const formatDocumentType = (value?: any): string | null => {
+  if (typeof value === 'string') return value || null
+  if (value && typeof value === 'object') {
+    const parts = Object.values(value).filter(
+      (part): part is string => typeof part === 'string' && part !== ''
+    )
+    return parts.length ? parts.join(', ') : null
+  }
+  return null
+}
 
 const ScientificOutputTemplate = ({
   data: {
@@ -54,6 +66,7 @@ const ScientificOutputTemplate = ({
   const router = useRouter()
   // Works without a data provider pass null; render without provider details.
   const dataProvider = rawDataProvider || {}
+  const documentTypeLabel = formatDocumentType(documentType)
 
   const includeOai = router.asPath.includes('source=oai')
   const [uniqueDoiArray, setUiqueDoiArray] = useState<any>([])
@@ -162,14 +175,20 @@ const ScientificOutputTemplate = ({
             )}
           </div>
           <div className={styles.info}>
-            {documentType && (
-              <span className={styles['document-type']}>{documentType}</span>
+            {documentTypeLabel && (
+              <span className={styles['document-type']}>
+                {documentTypeLabel}
+              </span>
             )}
             {oai && (
               <div className={styles.oai}>
-                <img
+                <Image
                   src={getAssetsPath('/static/images/oai.svg')}
                   alt="oai"
+                  width={38}
+                  height={18}
+                  loading="eager"
+                  unoptimized
                   className={styles.oaiLogo}
                 />
                 <a href={`https://api.core.ac.uk/oai/${oai}`}>{oai}</a>
