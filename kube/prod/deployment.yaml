@@ -91,4 +91,4 @@ spec:
               memory: 512Mi
             limits:
               cpu: 600m
-              memory: 768Mi
+              memory: 1024Mi
