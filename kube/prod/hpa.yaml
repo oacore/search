@@ -9,7 +9,7 @@ spec:
     kind: Deployment
     name: core-frontend-search
   minReplicas: 4
-  maxReplicas: 15   
+  maxReplicas: 20   
   metrics:
     - type: Resource
       resource:
