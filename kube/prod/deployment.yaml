@@ -25,6 +25,16 @@ spec:
       terminationGracePeriodSeconds: 60
       nodeSelector:
         agentpool: userpool
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: DoNotSchedule
+          nodeTaintsPolicy: Honor
+          labelSelector:
+            matchLabels:
+              app: core-frontend-search
+          matchLabelKeys:
+            - pod-template-hash
       # No hostAlias for api.core.ac.uk: server-side (SSR) API calls are routed
       # to the in-cluster API service via Internal_API (see env below), and
       # browser calls use the public host directly. So the pod never needs to
